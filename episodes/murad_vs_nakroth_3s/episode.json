@@ -1,0 +1,29 @@
+{
+  "episode_id": "murad_vs_nakroth_3s",
+  "title": "[AOV Fan-Made] Murad vs Nakroth — Truy Đuổi & Phản Đòn Vô Ảnh Đao (3D Mocap Action)",
+  "bgm": "game sound/mixkit-game-level-music-689.wav",
+  "disclaimer": "[AOV FAN-MADE LIVE-ACTION PROJECT]\nVideo này là tác phẩm hư cấu phi thương mại do cộng đồng người hâm mộ (Fan-made) sáng tạo bằng công nghệ AI & 3D dựa trên vũ trụ Liên Quân Mobile (Arena of Valor). Toàn bộ bản quyền gốc về nhân vật, tên gọi, cốt truyện và nhãn hiệu thuộc về Tencent Games, Timi Studio Group và Garena.",
+  "scenes": [
+    {
+      "index": 1,
+      "time_range": "0.0s - 1.0s",
+      "text": "[Fan-Made] Nakroth tăng tốc rượt đuổi Murad qua tàn tích sa mạc cổ.",
+      "image": "episodes/murad_vs_nakroth_3s/preview_frames/frame_015.png",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav"
+    },
+    {
+      "index": 2,
+      "time_range": "1.0s - 1.7s",
+      "text": "[Fan-Made] Nakroth bật nhảy tung song lưỡi hái bổ xuống; Murad để lại Tàn Ảnh né đòn trong gang tấc.",
+      "image": "episodes/murad_vs_nakroth_3s/preview_frames/frame_045.png",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav"
+    },
+    {
+      "index": 3,
+      "time_range": "1.7s - 3.0s",
+      "text": "[Fan-Made] Murad kích hoạt Vô Ảnh Đao phân thân 4 ảo ảnh 3D chém liên hoàn phản công Nakroth.",
+      "image": "episodes/murad_vs_nakroth_3s/preview_frames/frame_074.png",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav"
+    }
+  ]
+}

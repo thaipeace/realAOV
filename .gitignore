@@ -5,4 +5,11 @@ __pycache__/
 temp_render/
 tools/blender-*/
 tools/blender-*.zip
+tools/Blender.app/
+tools/bin/
+mocap/
+episodes/*/frames/
+episodes/*/preview_frames/
+episodes/*/*.blend
+episodes/*/*.blend1
 
