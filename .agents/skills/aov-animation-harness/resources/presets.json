@@ -1,0 +1,30 @@
+{
+  "assassin": {
+    "description": "Fast athletic glide, high forward lean, tight closed legs, weapon forward",
+    "stride_deg": 48.0,
+    "spine_lean": 32.0,
+    "cadence_frames": 24,
+    "has_weapons": true
+  },
+  "warrior": {
+    "description": "Heavy grounded stride, moderate lean, wider powerful footsteps",
+    "stride_deg": 42.0,
+    "spine_lean": 24.0,
+    "cadence_frames": 26,
+    "has_weapons": true
+  },
+  "marksman": {
+    "description": "Upright mobile sprint, ready to shoot, torso stable",
+    "stride_deg": 40.0,
+    "spine_lean": 18.0,
+    "cadence_frames": 24,
+    "has_weapons": true
+  },
+  "mage": {
+    "description": "Ethereal floating stride, slight lean, staff/orb forward",
+    "stride_deg": 36.0,
+    "spine_lean": 16.0,
+    "cadence_frames": 28,
+    "has_weapons": false
+  }
+}

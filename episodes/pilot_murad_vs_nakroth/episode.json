@@ -1,0 +1,58 @@
+{
+  "episode_id": "ep01_murad_vs_nakroth",
+  "title": "Murad vs Nakroth: Cát Bụi và Tử Thần",
+  "aspect_ratio": "16:9",
+  "resolution": "1920x1080",
+  "bgm": "game sound/mixkit-game-level-music-689.wav",
+  "bgm_volume": 0.22,
+  "scenes": [
+    {
+      "index": 1,
+      "title": "Đại Chiến Bắt Đầu",
+      "video": "episodes/pilot_murad_vs_nakroth/action_01_clash.mp4",
+      "speaker": "narrator",
+      "voice_id": "vi-VN-NamMinhNeural",
+      "pitch": "0Hz",
+      "rate": "0%",
+      "text": "Tại tàn tích cổ xưa Athanor, Hoàng tử Sa Mạc Murad chạm trán Phán Quan U Minh Nakroth!",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "sfx_delay_ms": 300
+    },
+    {
+      "index": 2,
+      "title": "Lưỡi Kiếm Sa Mạc",
+      "video": "episodes/pilot_murad_vs_nakroth/action_02_murad.mp4",
+      "speaker": "murad",
+      "voice_id": "vi-VN-NamMinhNeural",
+      "pitch": "+2Hz",
+      "rate": "+5%",
+      "text": "Thời gian và cát bụi... sẽ chôn vùi tất cả kẻ xâm lăng!",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "sfx_delay_ms": 500
+    },
+    {
+      "index": 3,
+      "title": "Lời Phán Quyết U Minh",
+      "video": "episodes/pilot_murad_vs_nakroth/action_03_nakroth.mp4",
+      "speaker": "nakroth",
+      "voice_id": "vi-VN-NamMinhNeural",
+      "pitch": "-4Hz",
+      "rate": "-5%",
+      "text": "Kẻ phá vỡ luật lệ... hãy đón nhận lưỡi hái phán quyết!",
+      "sfx": "game sound/mixkit-retro-video-game-bubble-laser-277.wav",
+      "sfx_delay_ms": 600
+    },
+    {
+      "index": 4,
+      "title": "Ảo Ảnh Trảm Đối Đầu Gươm Hành Quyết",
+      "video": "episodes/pilot_murad_vs_nakroth/action_01_clash.mp4",
+      "speaker": "narrator",
+      "voice_id": "vi-VN-NamMinhNeural",
+      "pitch": "+1Hz",
+      "rate": "+10%",
+      "text": "Ảo Ảnh Trảm đối đầu Gươm Hành Quyết! Trận chiến định đoạt số phận sa mạc!",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "sfx_delay_ms": 400
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "conflicts": [
+    {
+      "id": "murad_vs_azzenka",
+      "title": "Bão Cát & Phục Quốc: Mối Thù Sa Mạc Helios",
+      "faction_a": "Đế quốc Helios",
+      "faction_b": "Vực Hỗn Mang",
+      "champions": ["murad", "azzenka", "yena"],
+      "premise": "Đế quốc Helios thịnh vượng bị chôn vùi dưới bão cát tàn bạo của Azzen'Ka. Hoàng tử Murad đơn độc mang theo thanh thần khí thời gian, hợp lực cùng nữ chiến binh Yena trong hành trình báo thù và phục quốc.",
+      "cinematic_tone": "Epic Desert Fantasy, trầm buồn, kịch tính, bão cát ma thuật."
+    },
+    {
+      "id": "telannas_vs_volkath",
+      "title": "Mũi Tên Tinh Linh & Chúa Tể Hắc Ám",
+      "faction_a": "Rừng Nguyên Sinh",
+      "faction_b": "Vực Hỗn Mang",
+      "champions": ["telannas", "volkath", "marja"],
+      "premise": "Cuộc xâm lăng lần thứ nhất của Vực Hỗn Mang vào Rừng Chạng Vạng. Nữ hoàng Tel'Annas dùng trọn sinh mệnh bắn phát tiễn định mệnh xuyên thủng trái tim Chúa Tể Volkath, chìm vào giấc ngủ ngàn năm trong khi linh hồn Volkath chờ ngày hồi sinh.",
+      "cinematic_tone": "High Fantasy, thần thoại sử thi, tình yêu bi tráng và bóng tối ngự trị."
+    },
+    {
+      "id": "allain_butterfly_vs_quillen",
+      "title": "Ký Ức Đánh Mất & Lưỡi Kiếm Hội Ám Hoàng",
+      "faction_a": "Tân Liên Hiệp",
+      "faction_b": "Hội Ám Hoàng",
+      "champions": ["allain", "butterfly", "quillen", "veres"],
+      "premise": "Allain - vật thí nghiệm sống sót từ buồng giam của Hội Ám Hoàng mất toàn bộ trí nhớ, chỉ còn bản năng song kiếm. Butterfly liều mình bảo vệ Allain khỏi sự săn lùng tàn nhẫn của giáo đầu Quillen.",
+      "cinematic_tone": "Action Anime phong cách Live-Action, tình cảm sâu sắc, cận chiến dồn dập."
+    },
+    {
+      "id": "airi_vs_hayate",
+      "title": "Long Kiếm Trảm Phản Đồ: Biến Cố Đảo Sương Mù",
+      "faction_a": "Đảo Sương Mù",
+      "faction_b": "Vực Hỗn Mang",
+      "champions": ["airi", "hayate", "tachi"],
+      "premise": "Hayate vì tìm kiếm sức mạnh tự do đã phản bội gia tộc Ninja rồng, phá vỡ phong ấn Vực Hỗn Mang. Nữ thủ lĩnh Airi rút song kiếm truy sát người đồng môn từng thân thiết nhất.",
+      "cinematic_tone": "Ninja Martial Arts, mưa đêm, kiếm khí rồng vàng đối đầu phi tiêu hắc ám."
+    },
+    {
+      "id": "florentino_vs_richter",
+      "title": "Kiếm Vũ Quý Tộc Đối Đầu Thợ Săn Quỷ Vực Sâu",
+      "faction_a": "Vương quốc Norman",
+      "faction_b": "Vương quốc Norman",
+      "champions": ["florentino", "richter", "astrid"],
+      "premise": "Một màn so kiếm đỉnh cao giữa kiếm thuật hoa mỹ ngút trời của lãng tử Florentino và kiếm thuật sinh tồn tàn nhẫn, dạn dày sương gió của Richter - người sống sót trở về từ đáy Vực Hỗn Mang.",
+      "cinematic_tone": "Châu Âu trung cổ, nhịp đấu kiếm đỉnh cao, kỹ thuật đấu tay đôi nghẹt thở."
+    },
+    {
+      "id": "tulen_vs_aleister",
+      "title": "Lôi Thần Trừng Phạt Kẻ Phản Giáo",
+      "faction_a": "Tháp Quang Minh",
+      "faction_b": "Vực Hỗn Mang",
+      "champions": ["tulen", "aleister", "ilumia"],
+      "premise": "Aleister phản bội Tháp Quang Minh trốn theo bóng tối. Thiên tài ngạo nghễ Tulen nhận mệnh lệnh từ Nữ Thần Ilumia truy quét cựu đại pháp sư, mở ra trận đại chiến giữa sấm sét thần thánh và ma pháp cấm kỵ.",
+      "cinematic_tone": "Phép thuật hoành tráng, lôi điện rền vang, đấu trí mưu ma chước quỷ."
+    }
+  ]
+}

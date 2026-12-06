@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+*.log
+temp_render/
+tools/blender-*/
+tools/blender-*.zip
+
