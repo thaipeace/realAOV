@@ -1,0 +1,652 @@
+"""Gate 4 — Hybrid Level A/B/C/D Cinema Compositor (`03_ENGINE/gate4_compositor.py`).
+
+Supports both 16:9 (`factory169`) and 9:16 (`factory916`) canvases via channel_config.json,
+including Smart Focal-Tracking Vertical Reframe (`reframe_x: [x0, x1]`) for 16:9 -> 9:16
+conversion without losing subjects, sliding-window memory loading, Level B/C VFX,
+Level D AI Video I2V + Face-Lock clips, Boxless BeVietnamPro Subtitles, TikTok/Shorts Safe Zones,
+and mandatory [AOV Fan-Made] watermark & non-commercial Outro disclaimer card.
+"""
+from __future__ import annotations
+
+import math
+import subprocess
+import time
+from pathlib import Path
+from typing import Any
+
+import cv2
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+
+from core import CAST_PATH, FFMPEG, Episode, find_font, load_json
+
+
+def _smoothstep(x: float) -> float:
+    x = max(0.0, min(1.0, x))
+    return x * x * (3.0 - 2.0 * x)
+
+
+def _fit_height_or_cover(bgr: np.ndarray, w: int, h: int, extra: float = 1.0) -> np.ndarray:
+    """Scale preserving full aspect ratio so both dims >= target*extra (preserves full width for 16:9->9:16 panning!)."""
+    ih, iw = bgr.shape[:2]
+    tw, th = int(round(w * extra)), int(round(h * extra))
+    sc = max(tw / iw, th / ih)
+    nw, nh = int(round(iw * sc)), int(round(ih * sc))
+    return cv2.resize(bgr, (nw, nh), interpolation=cv2.INTER_LANCZOS4)
+
+
+def _unsharp(bgr: np.ndarray, amt: float = 0.28) -> np.ndarray:
+    return cv2.addWeighted(bgr, 1.0 + amt, cv2.GaussianBlur(bgr, (0, 0), 1.3), -amt, 0)
+
+
+def _crop_cam(big: np.ndarray, w: int, h: int, scale: float, px: float = 0.5, py: float = 0.5) -> np.ndarray:
+    """Subpixel-smooth viewport crop at (px, py) in [0..1] across available overscan width & height."""
+    bh, bw = big.shape[:2]
+    cw, ch = w / scale, h / scale
+    # Clamp focal center so viewport stays strictly inside image bounds
+    cx = max(0.0, min(bw - cw, bw * px - cw * 0.5))
+    cy = max(0.0, min(bh - ch, bh * py - ch * 0.5))
+    M = np.array([[scale, 0.0, -cx * scale], [0.0, scale, -cy * scale]], dtype=np.float32)
+    return cv2.warpAffine(big, M, (w, h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT_101)
+
+
+def _mood(bgr: np.ndarray, mood: str) -> np.ndarray:
+    f = bgr.astype(np.float32)
+    if mood == "flashback":
+        f[:, :, 0] *= 0.88
+        f[:, :, 1] *= 1.04
+        f[:, :, 2] *= 1.10
+        f += np.array([2.0, 5.0, 8.0], dtype=np.float32)
+    elif mood == "cool_aftermath":
+        g = cv2.cvtColor(bgr, cv2.COLOR_BGR2GRAY).astype(np.float32)[:, :, None]
+        f = f * 0.78 + g * 0.22
+        f[:, :, 0] *= 1.07
+        f[:, :, 2] *= 0.92
+    elif mood == "cold_suspicion":
+        f[:, :, 0] *= 1.06
+        f[:, :, 1] *= 0.98
+        f[:, :, 2] *= 0.93
+    return np.clip(f, 0, 255).astype(np.uint8)
+
+
+def _vignette(bgr: np.ndarray, w: int, h: int, strength: float, cache={}) -> np.ndarray:
+    key = (w, h, strength)
+    if key not in cache:
+        y, x = np.ogrid[:h, :w]
+        r2 = ((x - w / 2.0) / (w / 2.0)) ** 2 + ((y - h / 2.0) / (h / 2.0)) ** 2
+        cache[key] = np.clip(1.0 - strength * np.maximum(0.0, r2 - 0.35), 0.55, 1.0).astype(np.float32)[:, :, None]
+    return np.clip(bgr.astype(np.float32) * cache[key], 0, 255).astype(np.uint8)
+
+
+def _chromatic_shake(bgr: np.ndarray, w: int, h: int, strength: float, t: float) -> np.ndarray:
+    sh = int(round(7 * strength))
+    if sh > 0:
+        b, g, r = cv2.split(bgr)
+        bgr = cv2.merge([np.roll(b, -sh, axis=1), g, np.roll(r, sh, axis=1)])
+    dx, dy = int(round(10 * strength * math.sin(t * 48.0))), int(round(7 * strength * math.cos(t * 62.0)))
+    return cv2.warpAffine(bgr, np.array([[1.0, 0.0, dx], [0.0, 1.0, dy]], dtype=np.float32), (w, h), borderMode=cv2.BORDER_REFLECT_101)
+
+
+class ParticleField:
+    def __init__(self, w: int, h: int, count: int, seed: int, kind: str):
+        self.w, self.h, self.kind = w, h, kind
+        rng = np.random.default_rng(seed)
+        self.x = rng.uniform(0.0, w, count).astype(np.float32)
+        self.y = rng.uniform(0.0, h, count).astype(np.float32)
+        self.vx = rng.uniform(-22.0, 22.0, count).astype(np.float32)
+        if kind == "ember":
+            self.vy = rng.uniform(-90.0, -32.0, count).astype(np.float32)
+            self.r = rng.uniform(2.2, 5.5, count).astype(np.float32)
+        elif kind == "violet_smoke":
+            self.x = rng.uniform(0.05 * w, 0.48 * w, count).astype(np.float32)
+            self.y = rng.uniform(0.18 * h, 0.80 * h, count).astype(np.float32)
+            self.vy = rng.uniform(-32.0, -12.0, count).astype(np.float32)
+            self.r = rng.uniform(22.0, 56.0, count).astype(np.float32)
+        elif kind in ("ash", "war_ash"):
+            self.vy = rng.uniform(16.0, 42.0, count).astype(np.float32)
+            self.r = rng.uniform(2.0, 4.5, count).astype(np.float32)
+        else:
+            self.vy = rng.uniform(-28.0, -8.0, count).astype(np.float32)
+            self.r = rng.uniform(2.8, 6.0, count).astype(np.float32)
+        self.ph = rng.uniform(0.0, 2 * np.pi, count).astype(np.float32)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        ov = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        for i in range(len(self.x)):
+            px = int((self.x[i] + self.vx[i] * t + 14.0 * math.sin(t * 1.4 + self.ph[i])) % self.w)
+            py = int((self.y[i] + self.vy[i] * t) % self.h)
+            pu = 0.55 + 0.45 * math.sin(t * 3.1 + self.ph[i])
+            rad = max(1, int(self.r[i]))
+            if self.kind == "ember":
+                c = (20 * pu, 125 * pu, 255 * pu)
+                cv2.circle(ov, (px, py), rad + 3, (c[0] * 0.25, c[1] * 0.25, c[2] * 0.25), -1)
+                cv2.circle(ov, (px, py), rad, c, -1)
+            elif self.kind == "violet_smoke":
+                cv2.circle(ov, (px, py), rad, (95 * pu, 24 * pu, 68 * pu), -1)
+            elif self.kind == "ash":
+                c = (90 * pu, 235 * pu, 130 * pu) if i % 3 == 0 else (140 * pu, 145 * pu, 155 * pu)
+                cv2.circle(ov, (px, py), rad, c, -1)
+            elif self.kind == "war_ash":
+                c = (40 * pu, 95 * pu, 235 * pu) if i % 4 == 0 else (135 * pu, 138 * pu, 148 * pu)
+                cv2.circle(ov, (px, py), rad, c, -1)
+            else:
+                c = (90 * pu, 240 * pu, 180 * pu) if i % 2 else (70 * pu, 215 * pu, 255 * pu)
+                cv2.circle(ov, (px, py), rad + 4, (c[0] * 0.22, c[1] * 0.22, c[2] * 0.22), -1)
+                cv2.circle(ov, (px, py), rad, c, -1)
+        ov = cv2.GaussianBlur(ov, (0, 0), 22.0) * 0.36 if self.kind == "violet_smoke" else cv2.GaussianBlur(ov, (0, 0), 2.5) * 0.78
+        return np.clip(bgr.astype(np.float32) + ov, 0, 255).astype(np.uint8)
+
+
+class MeteorShowerField:
+    def __init__(self, w: int, h: int, count: int = 16, seed: int = 99, angle_deg: float = 122.0):
+        self.w, self.h, self.count = w, h, count
+        rng = np.random.default_rng(seed)
+        self.x0 = rng.uniform(0.05 * w, 1.45 * w, count).astype(np.float32)
+        self.y0 = rng.uniform(-0.35 * h, 0.55 * h, count).astype(np.float32)
+        self.speed = rng.uniform(760.0, 1450.0, count).astype(np.float32)
+        self.tail = rng.uniform(150.0, 320.0, count).astype(np.float32)
+        self.thick = rng.uniform(2.8, 6.2, count).astype(np.float32)
+        self.ph = rng.uniform(0.0, 2.2, count).astype(np.float32)
+        rad = math.radians(angle_deg)
+        self.dx, self.dy = math.cos(rad), math.sin(rad)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        glow = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        core = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        for i in range(self.count):
+            dist = ((t + self.ph[i]) % 1.65) * self.speed[i]
+            hx, hy = self.x0[i] + self.dx * dist, self.y0[i] + self.dy * dist
+            tx, ty = hx - self.dx * self.tail[i], hy - self.dy * self.tail[i]
+            if hy < -80 or hy > self.h + 320 or hx < -320 or hx > self.w + 320:
+                continue
+            p_h, p_t = (int(hx), int(hy)), (int(tx), int(ty))
+            p_m = (int(0.45 * hx + 0.55 * tx), int(0.45 * hy + 0.55 * ty))
+            th = max(2, int(self.thick[i]))
+            cv2.line(glow, p_t, p_h, (110, 255, 150), th * 3, cv2.LINE_AA)
+            cv2.line(glow, p_m, p_h, (130, 245, 255), th * 2, cv2.LINE_AA)
+            cv2.circle(glow, p_h, th * 3 + 4, (140, 255, 195), -1, cv2.LINE_AA)
+            cv2.line(core, p_m, p_h, (230, 255, 245), max(1, th - 1), cv2.LINE_AA)
+            cv2.circle(core, p_h, th + 1, (245, 255, 252), -1, cv2.LINE_AA)
+        return np.clip(bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 11.0) * 0.72 + cv2.GaussianBlur(core, (0, 0), 1.6) * 0.90, 0, 255).astype(np.uint8)
+
+
+class BladeStormField:
+    """High-energy crimson-violet executioner slash arcs & sparks for Nakroth's Gươm Hành Quyết."""
+    def __init__(self, w: int, h: int, count: int = 14, seed: int = 207):
+        self.w, self.h, self.count = w, h, count
+        rng = np.random.default_rng(seed)
+        self.cx = rng.uniform(0.15 * w, 0.85 * w, count).astype(np.float32)
+        self.cy = rng.uniform(0.18 * h, 0.82 * h, count).astype(np.float32)
+        self.ang = rng.uniform(-0.95, 0.95, count).astype(np.float32)
+        self.length = rng.uniform(220.0, 520.0, count).astype(np.float32)
+        self.ph = rng.uniform(0.0, 1.4, count).astype(np.float32)
+        self.thick = rng.uniform(3.0, 7.0, count).astype(np.float32)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        glow = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        core = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        for i in range(self.count):
+            cycle = (t * 1.9 + self.ph[i]) % 1.0
+            if cycle > 0.55:
+                continue
+            p = cycle / 0.55
+            alpha = math.sin(math.pi * p)
+            dx, dy = math.cos(self.ang[i]), math.sin(self.ang[i])
+            L = self.length[i] * (0.45 + 0.55 * p)
+            shift = (p - 0.5) * 140.0
+            x0, y0 = int(self.cx[i] - dx * L * 0.5 + dx * shift), int(self.cy[i] - dy * L * 0.5 + dy * shift)
+            x1, y1 = int(self.cx[i] + dx * L * 0.5 + dx * shift), int(self.cy[i] + dy * L * 0.5 + dy * shift)
+            th = max(2, int(self.thick[i] * alpha))
+            col = (180 * alpha, 45 * alpha, 255 * alpha) if i % 2 == 0 else (255 * alpha, 75 * alpha, 175 * alpha)
+            cv2.line(glow, (x0, y0), (x1, y1), col, th * 3, cv2.LINE_AA)
+            cv2.line(core, (x0, y0), (x1, y1), (245 * alpha, 220 * alpha, 255 * alpha), max(1, th - 1), cv2.LINE_AA)
+        return np.clip(bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 10.0) * 0.78 + cv2.GaussianBlur(core, (0, 0), 1.5) * 0.92, 0, 255).astype(np.uint8)
+
+
+def _wrap(draw: ImageDraw.ImageDraw, text: str, font, max_w: int, stroke: int = 4) -> list[str]:
+    lines, cur = [], []
+    for word in text.split():
+        trial = " ".join(cur + [word])
+        bb = draw.textbbox((0, 0), trial, font=font, stroke_width=stroke)
+        if bb[2] - bb[0] <= max_w or not cur:
+            cur.append(word)
+        else:
+            lines.append(" ".join(cur))
+            cur = [word]
+    if cur:
+        lines.append(" ".join(cur))
+    return lines
+
+
+def _blend_trans(prev_fr: np.ndarray, curr_fr: np.ndarray, ttype: str, p: float, w: int, h: int) -> np.ndarray:
+    sp = _smoothstep(p)
+    if ttype == "dissolve":
+        return cv2.addWeighted(prev_fr, 1.0 - sp, curr_fr, sp, 0)
+    if ttype in ("whip_pan_right", "whip_pan_left"):
+        sh = int(w * sp)
+        out = np.zeros_like(curr_fr)
+        if ttype == "whip_pan_right":
+            if sh < w:
+                out[:, : w - sh] = prev_fr[:, sh:]
+            if sh > 0:
+                out[:, w - sh :] = curr_fr[:, :sh]
+        else:
+            if sh > 0:
+                out[:, :sh] = curr_fr[:, w - sh :]
+            if sh < w:
+                out[:, sh:] = prev_fr[:, : w - sh]
+        return cv2.blur(out, (29, 1)) if 0.15 < sp < 0.85 else out
+    if ttype == "luma_wipe":
+        luma = cv2.cvtColor(prev_fr, cv2.COLOR_BGR2GRAY).astype(np.float32) / 255.0
+        m = np.clip((sp * 1.35 - luma) * 4.0, 0.0, 1.0)[:, :, None]
+        return np.clip(prev_fr * (1.0 - m) + curr_fr * m, 0, 255).astype(np.uint8)
+    if ttype == "zoom_punch":
+        sc = 1.0 + 0.16 * (1.0 - sp)
+        nw, nh = int(w * sc), int(h * sc)
+        zm = cv2.resize(curr_fr, (nw, nh), interpolation=cv2.INTER_LINEAR)
+        x0, y0 = (nw - w) // 2, (nh - h) // 2
+        return zm[y0 : y0 + h, x0 : x0 + w]
+    if ttype == "fade_white_soft":
+        wf = np.full_like(curr_fr, (225, 255, 238))
+        if sp < 0.35:
+            return cv2.addWeighted(prev_fr, 1.0 - sp / 0.35, wf, sp / 0.35, 0)
+        q = (sp - 0.35) / 0.65
+        return cv2.addWeighted(wf, 1.0 - q, curr_fr, q, 0)
+    return curr_fr
+
+
+class _SceneLoader:
+    def __init__(self, ep: Episode, sc: dict[str, Any], w: int, h: int):
+        self.ep, self.sc, self.w, self.h = ep, sc, w, h
+        self.id = sc["id"]
+        self.start, self.end = float(sc["start"]), float(sc["end"])
+        self.dur = self.end - self.start
+        self.preset = sc.get("motion_preset", "static_hold")
+        self.reframe_x = sc.get("reframe_x")  # Optional [x0, x1] in [0..1] for 16:9->9:16 dynamic focal tracking!
+        self.reframe_delay = float(sc.get("reframe_delay", 0.0))  # Hold x0 until fraction p=delay, then glide to x1
+        self.frames = self.img_big = self.img_blur = self.particles = self.meteors = None
+
+    def _focal_x(self, p: float, default_x: float) -> float:
+        if not self.reframe_x:
+            return default_x
+        x0, x1 = float(self.reframe_x[0]), float(self.reframe_x[1])
+        if self.reframe_delay > 0.0:
+            if p <= self.reframe_delay:
+                return x0
+            q = (p - self.reframe_delay) / max(1e-5, 1.0 - self.reframe_delay)
+            return x0 + (x1 - x0) * _smoothstep(q)
+        return x0 + (x1 - x0) * _smoothstep(p)
+
+    def load(self):
+        if self.sc.get("motion_level") == "D" and self.sc.get("video"):
+            vp = self.ep.resolve_path(self.sc["video"])
+            if vp.exists():
+                cap = cv2.VideoCapture(str(vp))
+                raw, max_f = [], self.sc.get("max_frame")
+                while True:
+                    ok, fr = cap.read()
+                    if not ok or (max_f is not None and len(raw) >= int(max_f)):
+                        break
+                    # Keep full horizontal width when upscaling to vertical height so smart reframe_x can pan across entire 16:9 scene!
+                    raw.append(_unsharp(_fit_height_or_cover(fr, self.w, self.h, 1.0), 0.30))
+                cap.release()
+                self.frames = raw
+                return
+        bgr = cv2.imread(str(self.ep.resolve_path(self.sc["image"])))
+        extra = 1.44 if self.preset in ("battlefield_epic_zoomout", "battlefield_breakout_zoomout") else 1.12
+        self.img_big = _fit_height_or_cover(bgr, self.w, self.h, extra)
+        if self.preset == "rack_focus_drift":
+            self.img_blur = cv2.GaussianBlur(self.img_big, (0, 0), 9.0)
+            self.particles = ParticleField(self.w, self.h, 42, 10, "ember")
+        elif self.preset == "pan_right_flashback":
+            self.particles = ParticleField(self.w, self.h, 36, 20, "firefly")
+        elif self.preset == "pan_down_flashback":
+            self.particles = ParticleField(self.w, self.h, 32, 22, "ember")
+        elif self.preset == "static_hold_light_sweep":
+            self.particles = ParticleField(self.w, self.h, 16, 30, "violet_smoke")
+        elif self.preset == "slow_pull_out_firelight":
+            self.particles = ParticleField(self.w, self.h, 32, 50, "ember")
+        elif self.preset == "slow_pull_out_ash":
+            self.particles = ParticleField(self.w, self.h, 40, 100, "ash")
+        elif self.preset == "starfall_summon_1080p":
+            self.particles = ParticleField(self.w, self.h, 45, 90, "firefly")
+            self.meteors = MeteorShowerField(self.w, self.h, 16, 91, 122.0)
+        elif self.preset == "blade_storm_1080p":
+            self.particles = ParticleField(self.w, self.h, 48, 207, "ember")
+            self.meteors = BladeStormField(self.w, self.h, 14, 208)
+        elif self.preset == "lokheim_veera_reveal_1080p":
+            self.particles = ParticleField(self.w, self.h, 36, 209, "ember")
+            self.meteors = ParticleField(self.w, self.h, 18, 210, "violet_smoke")
+        elif self.preset == "battlefield_epic_zoomout":
+            self.particles = ParticleField(self.w, self.h, 52, 95, "ember")
+            self.meteors = MeteorShowerField(self.w, self.h, 22, 96, 118.0)
+        elif self.preset == "battlefield_breakout_zoomout":
+            self.particles = ParticleField(self.w, self.h, 64, 211, "ember")
+            self.meteors = ParticleField(self.w, self.h, 36, 212, "war_ash")
+        elif self.sc.get("beat_type") == "ending":
+            base = _fit_height_or_cover(bgr, self.w, self.h, 1.0)
+            self.img_big = (cv2.GaussianBlur(_crop_cam(base, self.w, self.h, 1.0, 0.5, 0.5), (0, 0), 18.0).astype(np.float32) * 0.36).astype(np.uint8)
+
+    def unload(self):
+        self.frames = self.img_big = self.img_blur = self.particles = self.meteors = None
+
+    def render(self, t_rel: float) -> np.ndarray:
+        p = max(0.0, min(1.0, t_rel / max(self.dur, 1e-6)))
+        sp = _smoothstep(p)
+        if self.frames is not None:
+            fpos = p * (len(self.frames) - 1)
+            i0, i1 = int(math.floor(fpos)), min(len(self.frames) - 1, int(math.floor(fpos)) + 1)
+            a = fpos - i0
+            raw_fr = self.frames[i0] if (a < 1e-3 or i0 == i1) else cv2.addWeighted(self.frames[i0], 1.0 - a, self.frames[i1], a, 0)
+            px = self._focal_x(p, 0.5)
+            fr = _crop_cam(raw_fr, self.w, self.h, 1.0, px, 0.5)
+            if self.preset == "ai_i2v_impact" and 0.85 <= t_rel <= 1.45:
+                fr = _chromatic_shake(fr, self.w, self.h, math.sin(math.pi * (t_rel - 0.85) / 0.60), t_rel)
+            elif self.preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact"):
+                if 0.25 <= t_rel <= 0.95:
+                    fr = _chromatic_shake(fr, self.w, self.h, math.sin(math.pi * (t_rel - 0.25) / 0.70) * 1.25, t_rel)
+                if 0.28 <= t_rel <= 0.56:
+                    fl = math.sin(math.pi * (t_rel - 0.28) / 0.28) * 0.42
+                    flash_bgr = (225, 195, 255) if self.preset == "ai_i2v_blade_impact" else (215, 255, 232)
+                    fr = cv2.addWeighted(fr, 1.0 - fl, np.full_like(fr, flash_bgr), fl, 0)
+            return _vignette(fr, self.w, self.h, 0.22)
+
+        if self.sc.get("beat_type") == "ending":
+            if t_rel < 0.30:
+                return np.zeros((self.h, self.w, 3), dtype=np.uint8)
+            return np.clip(self.img_big.astype(np.float32) * _smoothstep((t_rel - 0.30) / 0.65), 0, 255).astype(np.uint8)
+
+        px = self._focal_x(p, 0.5)
+        if self.preset == "rack_focus_drift":
+            sh = _crop_cam(self.img_big, self.w, self.h, 1.08 - 0.06 * sp, px, 0.64 - 0.18 * sp)
+            bl = _crop_cam(self.img_blur, self.w, self.h, 1.08 - 0.06 * sp, px, 0.64 - 0.18 * sp)
+            yg = np.linspace(1.0, 0.0, self.h, dtype=np.float32)[:, None, None]
+            ba = (1.0 - _smoothstep((p - 0.22) / 0.45)) * 0.85 * yg
+            return _vignette(self.particles.draw(np.clip(sh * (1.0 - ba) + bl * ba, 0, 255).astype(np.uint8), t_rel), self.w, self.h, 0.30)
+        if self.preset == "pan_right_flashback":
+            fx = self._focal_x(p, 0.16 + 0.68 * sp)
+            return _vignette(self.particles.draw(_mood(_crop_cam(self.img_big, self.w, self.h, 1.06, fx, 0.48), "flashback"), t_rel), self.w, self.h, 0.28)
+        if self.preset == "pan_down_flashback":
+            return _vignette(self.particles.draw(_mood(_crop_cam(self.img_big, self.w, self.h, 1.08, px, 0.36 + 0.22 * sp), "flashback"), t_rel), self.w, self.h, 0.28)
+        if self.preset == "static_hold_light_sweep":
+            fr = _mood(_crop_cam(self.img_big, self.w, self.h, 1.00 + 0.025 * sp, px, 0.5), "cold_suspicion")
+            sx = int(self.w * (0.25 + 0.55 * sp))
+            glow = np.exp(-0.5 * ((np.arange(self.w, dtype=np.float32) - sx) / (self.w * 0.20)) ** 2)[None, :, None] * 26.0 * (0.7 + 0.3 * math.sin(t_rel * 7.5))
+            fr = np.clip(fr.astype(np.float32) + glow * np.array([4.0, 14.0, 26.0], dtype=np.float32) / 26.0, 0, 255).astype(np.uint8)
+            return _vignette(self.particles.draw(fr, t_rel), self.w, self.h, 0.34)
+        if self.preset == "slow_pull_out_firelight":
+            fr = _crop_cam(self.img_big, self.w, self.h, 1.09 - 0.08 * sp, px, 0.50)
+            fl = 0.5 + 0.5 * math.sin(t_rel * 11.0) * math.cos(t_rel * 5.3)
+            fr = np.clip(fr.astype(np.float32) + np.linspace(1.0, 0.0, self.w, dtype=np.float32)[None, :, None] * (14.0 * fl) * np.array([0.1, 0.45, 1.0], dtype=np.float32), 0, 255).astype(np.uint8)
+            return _vignette(self.particles.draw(fr, t_rel), self.w, self.h, 0.28)
+        if self.preset == "starfall_summon_1080p":
+            fr = _crop_cam(self.img_big, self.w, self.h, 1.02 + 0.075 * sp, px, 0.50 + 0.014 * math.sin(t_rel * 1.45))
+            pu = 0.5 + 0.5 * math.sin(t_rel * 2.8)
+            ys = np.linspace(1.0, 0.0, self.h, dtype=np.float32)[:, None, None] ** 1.8
+            fr = np.clip(fr.astype(np.float32) + ys * (14.0 * pu) * np.array([0.4, 1.0, 0.65], dtype=np.float32), 0, 255).astype(np.uint8)
+            return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.22)
+        if self.preset == "blade_storm_1080p":
+            fr = _crop_cam(self.img_big, self.w, self.h, 1.02 + 0.085 * sp, px, 0.50 + 0.012 * math.sin(t_rel * 2.2))
+            pu = 0.5 + 0.5 * math.sin(t_rel * 3.8)
+            ys = np.linspace(0.0, 1.0, self.h, dtype=np.float32)[:, None, None] ** 1.6
+            fr = np.clip(fr.astype(np.float32) + ys * (16.0 * pu) * np.array([0.65, 0.20, 1.0], dtype=np.float32), 0, 255).astype(np.uint8)
+            return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.24)
+        if self.preset == "lokheim_veera_reveal_1080p":
+            fr = _crop_cam(self.img_big, self.w, self.h, 1.00 + 0.10 * sp, 0.50 + 0.07 * sp, 0.50 - 0.07 * sp)
+            pu = 0.55 + 0.45 * math.sin(t_rel * 3.2)
+            yy, xx = np.ogrid[:self.h, :self.w]
+            gx, gy = self.w * (0.79 - 0.03 * sp), self.h * (0.23 + 0.02 * sp)
+            orb = np.exp(-((xx - gx) ** 2 + (yy - gy) ** 2) / (2.0 * (self.w * 0.16) ** 2)).astype(np.float32)[:, :, None]
+            fr = np.clip(fr.astype(np.float32) + orb * (32.0 * pu) * np.array([1.0, 0.25, 0.85], dtype=np.float32), 0, 255).astype(np.uint8)
+            return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.30)
+        elif self.preset == "battlefield_epic_zoomout" or self.preset == "battlefield_breakout_zoomout":
+            eo = 1.0 - (1.0 - p) ** 2.1
+            fr = self.particles.draw(self.meteors.draw(_crop_cam(self.img_big, self.w, self.h, 1.40 - 0.40 * eo, px, 0.60 - 0.10 * eo), t_rel), t_rel)
+            if t_rel >= self.dur - 0.75:
+                bl = _smoothstep((t_rel - (self.dur - 0.75)) / 0.75) * 0.42
+                fade_col = (210, 218, 228) if self.preset == "battlefield_breakout_zoomout" else (220, 255, 236)
+                fr = cv2.addWeighted(fr, 1.0 - bl, np.full_like(fr, fade_col), bl, 0)
+            return _vignette(fr, self.w, self.h, 0.26)
+        if self.preset == "slow_pull_out_ash":
+            return _vignette(self.particles.draw(_mood(_crop_cam(self.img_big, self.w, self.h, 1.08 - 0.07 * sp, px, 0.52 - 0.03 * sp), "cool_aftermath"), t_rel), self.w, self.h, 0.32)
+        return _crop_cam(self.img_big, self.w, self.h, 1.0, px, 0.5)
+
+
+def _build_branding_plate(w: int, h: int, ch: dict[str, Any], font_path: str) -> Image.Image:
+    """Render VCH red badge + series_name (top-left), [Fan-Made] tag (top-right),
+    and subtle VẠN CHUYỆN watermark (lower-right safe zone), matching socialScamStories."""
+    plate = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    dr = ImageDraw.Draw(plate)
+    is_landscape = w >= h
+    base = min(w, h)
+
+    # 1. Top-left VCH red badge + series name ("AOV - BÌNH NGUYÊN KÝ")
+    badge_h = max(24, round(base * (0.034 if is_landscape else 0.032)))
+    lf = ImageFont.truetype(font_path, max(14, round(badge_h * 0.62)))
+    lt = str(ch.get("logo_text", "VCH"))
+    lb = dr.textbbox((0, 0), lt, font=lf)
+    tw, th = lb[2] - lb[0], lb[3] - lb[1]
+    pad = round(badge_h * 0.45)
+    bw = tw + pad * 2
+    mx = 48 if is_landscape else round(base * 0.028)
+    my = 34 if is_landscape else mx
+    logo_rgb = tuple(ch.get("logo_color_rgb", [214, 30, 38]))
+    logo_alpha = round(255 * float(ch.get("logo_opacity", 0.88)))
+    dr.rounded_rectangle(
+        (mx, my, mx + bw, my + badge_h),
+        radius=max(4, round(badge_h * 0.22)),
+        fill=(*logo_rgb, logo_alpha),
+    )
+    dr.text(
+        (mx + (bw - tw) / 2 - lb[0], my + (badge_h - th) / 2 - lb[1]),
+        lt,
+        font=lf,
+        fill=(255, 255, 255, 255),
+    )
+    sf = ImageFont.truetype(font_path, max(12, round(badge_h * 0.50)))
+    series_name = str(ch.get("series_name", "AOV - BÌNH NGUYÊN KÝ"))
+    dr.text(
+        (mx + bw + 12, my + badge_h / 2),
+        series_name,
+        font=sf,
+        anchor="lm",
+        fill=(255, 255, 255, 215),
+        stroke_width=2,
+        stroke_fill=(0, 0, 0, 165),
+    )
+
+    # 2. Top-right subtle [Fan-Made] anti-impersonation label (aligned cleanly with VCH row)
+    tag = str(ch.get("tag", "[Fan-Made]"))
+    if tag:
+        tf = ImageFont.truetype(font_path, max(12, round(badge_h * 0.46)))
+        dr.text(
+            (w - mx, my + badge_h / 2),
+            tag,
+            font=tf,
+            anchor="rm",
+            fill=(240, 248, 245, 190),
+            stroke_width=2,
+            stroke_fill=(0, 0, 0, 155),
+        )
+
+    # 3. Lower-right subtle VẠN CHUYỆN watermark (inside platform Safe Zone)
+    wt = str(ch.get("watermark_text", "VẠN CHUYỆN"))
+    wf = ImageFont.truetype(font_path, max(16, round(base * 0.024)))
+    wb = dr.textbbox((0, 0), wt, font=wf)
+    wx = w - (wb[2] - wb[0]) - (54 if is_landscape else int(base * 0.06))
+    wy = (h - 138) if is_landscape else int(h * 0.742)
+    wa = float(ch.get("watermark_opacity", 0.24))
+    dr.text((wx + 2, wy + 2), wt, font=wf, fill=(0, 0, 0, round(255 * wa * 0.65)))
+    dr.text((wx, wy), wt, font=wf, fill=(255, 255, 255, round(255 * wa)))
+    return plate
+
+
+def run_gate4(ep: Episode) -> Path:
+    t0 = time.time()
+    W, H, FPS = int(ep.channel["canvas"]["width"]), int(ep.channel["canvas"]["height"]), int(ep.channel["canvas"]["fps"])
+    sz = ep.channel["safe_zone"]
+    ep.staging_dir.mkdir(parents=True, exist_ok=True)
+    out_mp4 = ep.staging_mp4
+    scenes = ep.data["scenes"]
+    total_dur = float(ep.data["duration_sec"])
+    total_frames = int(round(total_dur * FPS))
+
+    font_path = find_font(True)
+    is_vert = H > W
+    fonts = {
+        "hook": ImageFont.truetype(font_path, 28 if is_vert else 28),
+        "sub": ImageFont.truetype(font_path, 42 if is_vert else 42),
+        "wm": ImageFont.truetype(font_path, 22),
+        "outro_t": ImageFont.truetype(font_path, 46 if is_vert else 54),
+        "outro_q": ImageFont.truetype(font_path, 34 if is_vert else 34),
+        "outro_c": ImageFont.truetype(font_path, 28 if is_vert else 28),
+        "outro_l": ImageFont.truetype(font_path, 21 if is_vert else 20),
+    }
+
+    cast_raw = load_json(CAST_PATH)["speakers"]
+    cast_colors = {}
+    for k, v in cast_raw.items():
+        rgb = tuple(v.get("subtitle_rgb", [255, 255, 255]))
+        cast_colors[k.upper()] = rgb
+        cast_colors[str(v.get("label_short", k)).upper()] = rgb
+    subs = [(float(ln["start"]), float(ln["start"]) + float(ln["duration"]) + 0.15, ln["text"], ln.get("speaker", ""), ln.get("cast_key", "")) for sc in scenes for ln in sc.get("lines", [])]
+    acc_rgb = tuple(ep.data.get("theme_accent_rgb", [76, 235, 160]))
+    acc_dark = (max(8, acc_rgb[0] // 10), max(10, acc_rgb[1] // 10), max(12, acc_rgb[2] // 10))
+
+    proc = subprocess.Popen([
+        FFMPEG, "-y", "-v", "error",
+        "-f", "rawvideo", "-vcodec", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+        "-i", str(ep.master_audio),
+        "-map", "0:v:0", "-map", "1:a:0",
+        "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p",
+        "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "-shortest",
+        str(out_mp4),
+    ], stdin=subprocess.PIPE)
+
+    loaders = [_SceneLoader(ep, sc, W, H) for sc in scenes]
+    cur_idx = -1
+    prev_last = np.zeros((H, W, 3), dtype=np.uint8)
+    qa_samples: dict[str, np.ndarray] = {}
+    tdurs = {"fade_black": 0.40, "dissolve": 0.40, "whip_pan_right": 0.24, "whip_pan_left": 0.22, "luma_wipe": 0.35, "zoom_punch": 0.24, "fade_white_soft": 0.55}
+    outro_cfg = ep.data.get("outro_card", {})
+    ch_cfg = {**ep.channel["channel"], **(ep.data.get("branding") or {})}
+    branding_plate = _build_branding_plate(W, H, ch_cfg, font_path)
+
+    print(f"[Gate 4] Compositing {total_frames} frames ({total_dur:.2f}s @ {FPS}fps, {W}x{H}) -> {out_mp4}", flush=True)
+    for fi in range(total_frames):
+        tg = fi / FPS
+        si = next((i for i, sc in enumerate(scenes) if sc["start"] <= tg < sc["end"]), len(scenes) - 1)
+        if si != cur_idx:
+            if cur_idx >= 0:
+                prev_last = loaders[cur_idx].render(loaders[cur_idx].dur)
+                loaders[cur_idx].unload()
+            loaders[si].load()
+            cur_idx = si
+
+        ld, sc = loaders[si], scenes[si]
+        tr = tg - ld.start
+        fr = ld.render(tr)
+        tt = sc.get("transition_in", "cut")
+        td = tdurs.get(tt, 0.0)
+        if tt == "fade_black" and tr < td:
+            fr = np.clip(fr.astype(np.float32) * _smoothstep(tr / td), 0, 255).astype(np.uint8)
+        elif td > 0 and tr < td and si > 0:
+            fr = _blend_trans(prev_last, fr, tt, tr / td, W, H)
+        if tg > total_dur - 0.50:
+            fr = np.clip(fr.astype(np.float32) * _smoothstep((total_dur - tg) / 0.50), 0, 255).astype(np.uint8)
+
+        img = Image.fromarray(cv2.cvtColor(fr, cv2.COLOR_BGR2RGB)).convert("RGBA")
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        dr = ImageDraw.Draw(lay)
+
+        # 1. Hook Banner (Safe Zone top)
+        if sc.get("hook_banner") and 0.45 <= tg <= 3.85:
+            ha = _smoothstep((tg - 0.45) / 0.40) if tg < 0.85 else (_smoothstep((3.85 - tg) / 0.50) if tg > 3.35 else 1.0)
+            htxt = sc["hook_banner"]
+            bb = dr.textbbox((0, 0), htxt, font=fonts["hook"])
+            bw_h, bh_h = bb[2] - bb[0], bb[3] - bb[1]
+            x0 = (W - (bw_h + 52)) // 2 if is_vert else int(sz["left_x"])
+            y0 = int(sz["top_hook_y"])
+            dr.rounded_rectangle([x0, y0, x0 + bw_h + 52, y0 + bh_h + 24], radius=10, fill=(*acc_dark, int(195 * ha)), outline=(*acc_rgb, int(210 * ha)), width=2)
+            dr.rectangle([x0, y0, x0 + 7, y0 + bh_h + 24], fill=(*acc_rgb, int(255 * ha)))
+            dr.text((x0 + 26, y0 + 10), htxt, font=fonts["hook"], fill=(248, 252, 255, int(255 * ha)))
+
+        # 2. Boxless Subtitles (Strictly inside platform Safe Zone!)
+        for st_s, en_s, txt, spk, ckey in subs:
+            if st_s <= tg <= en_s:
+                rgb = cast_colors.get(ckey.upper(), cast_colors.get(spk.upper(), (255, 255, 255)))
+                max_sw = 820 if is_vert else int((sz["right_x"] - sz["left_x"]) * 0.85)
+                lines = _wrap(dr, txt, fonts["sub"], max_sw)
+                lh = 56 if is_vert else 54
+                yb = int(sz["subtitle_bottom_y"]) - len(lines) * lh
+                # Slightly left-shifted center on 9:16 to stay completely clear of TikTok/Shorts right-side icon rail!
+                center_x = int(W * 0.46) if is_vert else W // 2
+                for li, line in enumerate(lines):
+                    lw = dr.textbbox((0, 0), line, font=fonts["sub"], stroke_width=4)[2]
+                    lx, ly = max(54, center_x - lw // 2), yb + li * lh
+                    dr.text((lx + 3, ly + 4), line, font=fonts["sub"], fill=(0, 0, 0, 195))
+                    dr.text((lx, ly), line, font=fonts["sub"], fill=(*rgb, 255), stroke_width=4, stroke_fill=(8, 12, 14, 245))
+                break
+
+        # 3. Outro Translucent Fan-Made Teaser & Disclaimer Card (Auto-fitted height for balanced framing!)
+        if sc.get("beat_type") == "ending" and tr >= 0.35:
+            oa = _smoothstep(min(1.0, (tr - 0.35) / 0.55)) * (_smoothstep((total_dur - tg) / 0.50) if tg > total_dur - 0.50 else 1.0)
+            cx0, cx1 = (68, W - 68) if is_vert else (int(W * 0.135), int(W * 0.865))
+            inner_w = (cx1 - cx0) - 84
+            title_rgb = (min(255, acc_rgb[0] + 65), min(255, acc_rgb[1] + 55), min(255, acc_rgb[2] + 55))
+            blocks = [
+                (outro_cfg.get("title", ep.data.get("hero", "AOV LORE")), fonts["outro_t"], (*title_rgb, int(255 * oa)), 62, 40),
+                (outro_cfg.get("question", "Bình luận vị tướng bạn muốn xem tiếp theo!"), fonts["outro_q"], (255, 255, 255, int(255 * oa)), 46, 32),
+                (outro_cfg.get("cta", "Bình luận tên vị tướng bạn muốn xem ở Tập tiếp theo!"), fonts["outro_c"], (255, 224, 150, int(242 * oa)), 40, 56),
+                ("[AOV Fan-Made Project] · Tác phẩm hư cấu phi thương mại do người hâm mộ tạo bằng AI. Bản quyền nhân vật & cốt truyện gốc thuộc về Tencent Games, Timi Studio Group và Garena.", fonts["outro_l"], (195, 212, 206, int(215 * oa)), 32, 0),
+            ]
+            wrapped_blocks = [(_wrap(dr, txt, fnt, inner_w, stroke=0), fnt, col, step_y, gap_after) for txt, fnt, col, step_y, gap_after in blocks]
+            content_h = sum(len(lns) * step_y + gap_after for lns, _, _, step_y, gap_after in wrapped_blocks)
+            pad_top, pad_bot = (74, 62) if is_vert else (64, 54)
+            box_h = pad_top + content_h + pad_bot
+            center_y = int(H * 0.455) if is_vert else H // 2
+            cy0 = max(140, center_y - box_h // 2)
+            cy1 = cy0 + box_h
+            dr.rounded_rectangle([cx0, cy0, cx1, cy1], radius=24, fill=(*acc_dark, int(215 * oa)), outline=(*acc_rgb, int(205 * oa)), width=3)
+            cur_y = cy0 + pad_top
+            for lns, fnt, col, step_y, gap_after in wrapped_blocks:
+                for line in lns:
+                    lw = dr.textbbox((0, 0), line, font=fnt)[2]
+                    dr.text(((W - lw) // 2, cur_y), line, font=fnt, fill=col)
+                    cur_y += step_y
+                cur_y += gap_after
+
+        # 4. Channel Branding Plate (VCH + AOV - BÌNH NGUYÊN KÝ + [Fan-Made] + VẠN CHUYỆN watermark)
+        lay = Image.alpha_composite(lay, branding_plate)
+
+        out_bgr = cv2.cvtColor(np.array(Image.alpha_composite(img, lay).convert("RGB")), cv2.COLOR_RGB2BGR)
+        if sc["id"] not in qa_samples and tr >= ld.dur * 0.58:
+            qa_samples[sc["id"]] = out_bgr.copy()
+        proc.stdin.write(out_bgr.tobytes())
+
+    if cur_idx >= 0:
+        loaders[cur_idx].unload()
+    proc.stdin.close()
+    if proc.wait() != 0:
+        raise RuntimeError("FFmpeg muxing failed in Gate 4")
+
+    # Export multi-panel QA scene sheet
+    story = [sc for sc in scenes if sc.get("beat_type") != "ending"]
+    cols = 5 if not is_vert else 7
+    rows = math.ceil(len(story) / cols)
+    tw, th = (384, 216) if not is_vert else (270, 480)
+    grid = np.zeros((th * rows, tw * cols, 3), dtype=np.uint8)
+    for idx, sc in enumerate(story):
+        if sc["id"] in qa_samples:
+            tile = cv2.resize(qa_samples[sc["id"]], (tw, th), interpolation=cv2.INTER_AREA)
+            cv2.putText(tile, f"{sc['id']} ({sc['motion_level']})", (10, 32), cv2.FONT_HERSHEY_SIMPLEX, 0.72, (0, 0, 0), 4)
+            cv2.putText(tile, f"{sc['id']} ({sc['motion_level']})", (10, 32), cv2.FONT_HERSHEY_SIMPLEX, 0.72, (140, 255, 200), 2)
+            r_i, c_i = divmod(idx, cols)
+            grid[r_i * th : (r_i + 1) * th, c_i * tw : (c_i + 1) * tw] = tile
+    cv2.imwrite(str(ep.staging_dir / "qa_scene_sheet.png"), grid)
+    for sc in scenes:
+        if sc.get("beat_type") == "ending" and sc["id"] in qa_samples:
+            cv2.imwrite(str(ep.staging_dir / "qa_outro.png"), qa_samples[sc["id"]])
+
+    print(f"[Gate 4 OK] {out_mp4} ({out_mp4.stat().st_size / (1024*1024):.2f} MB) in {time.time()-t0:.1f}s")
+    return out_mp4

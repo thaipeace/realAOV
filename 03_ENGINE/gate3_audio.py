@@ -1,0 +1,240 @@
+"""Gate 3 — Multi-Act Procedural Cinema Score + Royalty-Free SFX + Voice Auto-Ducking (`03_ENGINE/gate3_audio.py`)."""
+from __future__ import annotations
+
+import subprocess
+from pathlib import Path
+import numpy as np
+import soundfile as sf
+
+from core import FFMPEG, Episode
+
+SR = 48000
+
+
+def _env(n: int, attack_s: float, release_s: float) -> np.ndarray:
+    e = np.ones(n, dtype=np.float32)
+    a, r = min(int(attack_s * SR), n // 2), min(int(release_s * SR), n // 2)
+    if a > 0:
+        e[:a] = np.linspace(0.0, 1.0, a, dtype=np.float32)
+    if r > 0:
+        e[-r:] = np.linspace(1.0, 0.0, r, dtype=np.float32)
+    return e
+
+
+def _add(buf: np.ndarray, clip: np.ndarray, start_s: float, gain: float = 1.0, pan: float = 0.0):
+    i0 = int(start_s * SR)
+    if i0 < 0 or i0 >= len(buf):
+        return
+    if clip.ndim == 1:
+        seg = np.stack([clip * gain * np.sqrt(0.5 * (1.0 - pan)), clip * gain * np.sqrt(0.5 * (1.0 + pan))], axis=1)
+    else:
+        seg = clip * gain
+    end = min(len(buf), i0 + len(seg))
+    if end > i0:
+        buf[i0:end] += seg[: end - i0]
+
+
+def _load_48k(path: Path, tmp_dir: Path) -> np.ndarray:
+    tmp = tmp_dir / "_tmp_48k.wav"
+    subprocess.run([FFMPEG, "-y", "-v", "error", "-i", str(path), "-ar", str(SR), "-ac", "2", str(tmp)], check=True)
+    data, _ = sf.read(str(tmp), dtype="float32")
+    tmp.unlink(missing_ok=True)
+    return data
+
+
+def _pad(freqs, dur_s: float, att: float = 0.7, rel: float = 0.9, shimmer: float = 0.0) -> np.ndarray:
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    l, r = np.zeros(n, dtype=np.float32), np.zeros(n, dtype=np.float32)
+    for idx, f in enumerate(freqs):
+        det = 0.0025 * (1 if idx % 2 == 0 else -1)
+        vib = 1.0 + 0.002 * np.sin(2 * np.pi * (0.4 + 0.1 * idx) * t)
+        sig = (np.sin(2 * np.pi * f * vib * t) + 0.30 * np.sin(4 * np.pi * f * (1 + det) * t) + 0.10 * np.sin(6 * np.pi * f * (1 - det) * t)) / (len(freqs) * 1.15)
+        l += sig * (0.65 if idx % 2 == 0 else 0.45)
+        r += sig * (0.45 if idx % 2 == 0 else 0.65)
+    if shimmer > 0:
+        sh = shimmer * np.sin(8 * np.pi * freqs[-1] * t) * (0.5 + 0.5 * np.sin(2 * np.pi * 1.6 * t))
+        l += sh * 0.6
+        r += sh * 0.6
+    e = _env(n, att, rel)
+    return np.stack([l * e, r * e], axis=1)
+
+
+def _boom(dur_s: float = 1.8, f0: float = 120.0, f1: float = 34.0) -> np.ndarray:
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    ph = 2 * np.pi * np.cumsum(f0 * (f1 / f0) ** np.clip(t / (dur_s * 0.55), 0, 1)) / SR
+    punch = np.random.default_rng(7).standard_normal(n).astype(np.float32) * np.exp(-t * 22.0) * 0.35
+    return (np.sin(ph) * np.exp(-t * 2.6) + punch).astype(np.float32)
+
+
+def _whoosh(dur_s: float = 2.0, seed: int = 42, intensity: float = 1.0) -> np.ndarray:
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    w = np.random.default_rng(seed).standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 420.0) / 340.0) ** 2) + 0.45 * np.exp(-0.5 * ((f - 1250.0) / 550.0) ** 2)
+    sig = np.fft.irfft(spec * bp, n).astype(np.float32)
+    sig /= max(np.max(np.abs(sig)), 1e-6)
+    return (sig * (np.sin(np.pi * t / dur_s) ** 1.4) * (0.72 + 0.28 * np.sin(2 * np.pi * 2.2 * t)) * intensity).astype(np.float32)
+
+
+def _riser(dur_s: float = 3.0, f0: float = 95.0, f1: float = 540.0) -> np.ndarray:
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    p = t / dur_s
+    ph = 2 * np.pi * np.cumsum(f0 * (f1 / f0) ** (p ** 1.6)) / SR
+    noise = np.random.default_rng(19).standard_normal(n).astype(np.float32) * 0.16
+    return ((0.55 * np.sin(ph) + 0.25 * np.sin(2 * ph) + noise) * (p ** 2.2) * _env(n, 0.05, 0.08)).astype(np.float32)
+
+
+def _fire(dur_s: float) -> np.ndarray:
+    n = max(1, int(dur_s * SR))
+    rng = np.random.default_rng(101)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    rumble = np.fft.irfft(spec / (1.0 + (f / 320.0) ** 2), n).astype(np.float32)
+    rumble /= max(np.max(np.abs(rumble)), 1e-6)
+    cr = np.zeros(n, dtype=np.float32)
+    for _ in range(int(dur_s * 14)):
+        pos = rng.integers(0, max(1, n - 400))
+        ln = rng.integers(40, 220)
+        cr[pos : pos + ln] += rng.standard_normal(ln).astype(np.float32) * np.exp(-np.linspace(0, 6, ln)) * 0.45
+    return ((rumble * 0.42 + cr * 0.32) * _env(n, 0.3, 0.4)).astype(np.float32)
+
+
+def _note(freq: float, dur_s: float, vib_hz: float = 4.5) -> np.ndarray:
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    v = 1.0 + 0.004 * np.sin(2 * np.pi * vib_hz * t) * np.clip(t / 0.35, 0, 1)
+    sig = 0.72 * np.sin(2 * np.pi * freq * v * t) + 0.20 * np.sin(4 * np.pi * freq * v * t) + 0.08 * np.sin(6 * np.pi * freq * v * t)
+    return (sig * _env(n, 0.12, 0.35)).astype(np.float32)
+
+
+def run_gate3(ep: Episode) -> Path:
+    total_dur = float(ep.data["duration_sec"])
+    n_total = int(total_dur * SR)
+    bgm = np.zeros((n_total, 2), dtype=np.float32)
+    sfx = np.zeros((n_total, 2), dtype=np.float32)
+    voice = np.zeros((n_total, 2), dtype=np.float32)
+    tmp_dir = ep.draft_dir / "audio"
+    tmp_dir.mkdir(parents=True, exist_ok=True)
+    sfx_cache: dict[str, np.ndarray] = {}
+
+    def get_sfx(rel_path: str) -> np.ndarray:
+        if rel_path not in sfx_cache:
+            sfx_cache[rel_path] = _load_48k(ep.resolve_path(rel_path), tmp_dir)
+        return sfx_cache[rel_path]
+
+    drum = _boom(0.55, 110.0, 46.0)
+    # Scene-driven procedural score based on beat_type & mood
+    for sc in ep.data["scenes"]:
+        st, en = float(sc["start"]), float(sc["end"])
+        dur = en - st
+        bt = sc.get("beat_type", "normal")
+        preset = sc.get("motion_preset", "")
+
+        if bt == "establishing":
+            _add(bgm, _pad([73.42, 110.0, 146.83, 174.61], dur, 0.3, 0.25), st, 0.33)
+            _add(sfx, _fire(dur), st, 0.22)
+            for ts in np.arange(st + 0.25, en - 0.3, 1.55):
+                _add(bgm, drum, ts, 0.25)
+            _add(sfx, _boom(1.1, 130.0, 40.0), st + 0.45, 0.30)
+        elif bt == "anomaly" and sc["id"] == "s01":
+            _add(bgm, _pad([146.83, 220.0, 293.66, 329.63], dur, 0.7, 0.6, shimmer=0.06), st, 0.18)
+            _add(sfx, _whoosh(1.0, 11, 0.22), max(0.0, st - 0.08), 0.65)
+        elif "flashback" in preset:
+            mid = st + dur * 0.50
+            _add(bgm, _pad([87.31, 130.81, 174.61, 220.0], dur * 0.54, 1.0, 1.0, shimmer=0.04), st, 0.24)
+            _add(bgm, _pad([73.42, 110.0, 174.61, 220.0], dur * 0.52, 1.0, 1.2, shimmer=0.05), mid, 0.24)
+            for off, f, d in [(0.3, 587.33, 1.4), (1.8, 698.46, 1.2), (3.1, 880.0, 1.9), (5.5, 783.99, 1.4), (7.4, 698.46, 1.5), (9.6, 659.25, 1.8), (11.8, 587.33, 2.5)]:
+                if st + off < en - 0.5:
+                    _add(bgm, _note(f, d), st + off, 0.085, pan=-0.18)
+        elif bt == "suspicion":
+            _add(bgm, _pad([65.41, 98.0, 138.59, 196.0], dur, 0.5, 0.5, shimmer=0.03), st, 0.30)
+            _add(sfx, _boom(2.0, 88.0, 32.0), st + dur * 0.60, 0.28)
+        elif bt == "normal":
+            _add(bgm, _pad([73.42, 110.0, 164.81, 220.0], dur, 0.25, 0.3), st, 0.35)
+            for ts in np.arange(st + 0.15, en - 0.2, 1.05):
+                _add(bgm, drum, ts, 0.28)
+            _add(sfx, _riser(min(2.6, max(1.0, dur - 0.3)), 95.0, 480.0), max(st, en - 2.6), 0.22)
+        elif bt == "climax":
+            is_high = preset in ("starfall_summon_1080p", "blade_storm_1080p", "ai_i2v_meteor_impact", "ai_i2v_blade_impact", "battlefield_epic_zoomout", "battlefield_breakout_zoomout")
+            ch = [98.0, 196.0, 293.66, 392.0, 587.33] if is_high else [73.42, 146.83, 220.0, 293.66, 349.23]
+            _add(bgm, _pad(ch, dur + 0.15, 0.15, 0.35, shimmer=0.12 if is_high else 0.08), st, 0.45 if is_high else 0.40)
+            for ts in np.arange(st + 0.1, en - 0.2, 0.625):
+                _add(bgm, drum, ts, 0.30)
+            arp = [587.33, 698.46, 880.0, 1174.66, 880.0, 698.46]
+            for k, ts in enumerate(np.arange(st + 0.15, en - 0.2, 0.3125)):
+                _add(bgm, _note(arp[k % len(arp)], 0.32, 0.0), ts, 0.05, pan=0.25 if k % 2 else -0.25)
+            if preset in ("starfall_summon_1080p", "blade_storm_1080p"):
+                _add(sfx, _riser(max(2.0, dur - 0.6), 120.0, 760.0), st + 0.5, 0.28)
+            elif preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact"):
+                _add(sfx, _whoosh(1.2, 91, 0.95), max(0.0, st - 0.25), 0.65)
+                _add(sfx, _boom(2.0, 210.0, 28.0), st + 0.32, 0.58)
+            elif preset in ("battlefield_epic_zoomout", "battlefield_breakout_zoomout"):
+                for off in [0.25, 0.95, 1.65, 2.25]:
+                    if st + off < en:
+                        _add(sfx, _boom(1.4, 165.0, 32.0), st + off, 0.38)
+                _add(sfx, _whoosh(min(2.8, dur), 92, 0.60), st + 0.1, 0.55)
+            elif sc["id"] == "s08":
+                _add(sfx, _boom(1.8, 150.0, 34.0), st + 0.05, 0.45)
+                _add(sfx, _whoosh(min(4.3, dur), 88, 0.85), st + 0.05, 0.65)
+        elif bt == "aftermath":
+            _add(bgm, _pad([73.42, 110.0, 146.83, 174.61], dur, 0.8, 1.6, shimmer=0.02), st, 0.25)
+            _add(sfx, _whoosh(min(4.5, dur), 20, 0.12), st + 0.2, 0.5)
+        elif bt == "anomaly":  # Cliffhanger with hard cut to silence!
+            _add(bgm, _pad([65.41, 130.81, 155.56], max(0.5, dur - 0.05), 0.7, 0.08), st, 0.14)
+            _add(sfx, _boom(1.8, 92.0, 32.0), st + 0.45, 0.34)
+            bgm[int(en * SR) :] = 0.0
+        elif bt == "ending":
+            _add(bgm, _pad([73.42, 146.83, 220.0], max(0.5, dur - 0.35), 0.6, 1.2), st + 0.35, 0.14)
+
+        # Layer configured royalty-free Mixkit SFX for scene
+        if sc.get("sfx"):
+            clip = get_sfx(sc["sfx"])
+            gain = float(sc.get("sfx_gain", 0.26 if bt == "climax" else 0.18))
+            offset = float(sc.get("sfx_offset", 0.30 if bt == "climax" else 0.15))
+            _add(sfx, clip, st + offset, gain)
+
+    # Save standalone procedural BGM into approved assets/audio dir
+    bgm_out_path = ep.resolve_path(ep.data.get("bgm", "assets/audio/bgm_cinema.wav"))
+    bgm_out_path.parent.mkdir(parents=True, exist_ok=True)
+    sf.write(str(bgm_out_path), np.clip(bgm, -0.95, 0.95), SR, subtype="PCM_16")
+
+    # Place voice WAVs + smooth auto-ducking
+    duck_gain = float(ep.channel["audio"].get("duck_bgm_gain", 0.36))
+    duck_mask = np.ones(n_total, dtype=np.float32)
+    for sc in ep.data["scenes"]:
+        for ln in sc.get("lines", []):
+            wav_p = ep.tts_dir / f"{ln['id']}.wav"
+            v_data, _ = sf.read(str(wav_p), dtype="float32")
+            if v_data.ndim > 1:
+                v_data = v_data.mean(axis=1)
+            rms = float(np.sqrt(np.mean(v_data ** 2))) + 1e-8
+            target_rms = 0.130 if ln.get("speaker") == "Tel'Annas" else 0.155
+            v_norm = np.clip(v_data * (target_rms / rms), -0.92, 0.92)
+            t_start = float(ln["start"])
+            _add(voice, v_norm, t_start, 1.0)
+            i0 = max(0, int((t_start - 0.18) * SR))
+            i1 = min(n_total, int((t_start + len(v_norm) / SR + 0.22) * SR))
+            duck_mask[i0:i1] = np.minimum(duck_mask[i0:i1], duck_gain)
+
+    win = int(0.16 * SR)
+    duck_smooth = np.clip(np.convolve(duck_mask, np.ones(win, dtype=np.float32) / win, mode="same"), duck_gain, 1.0)
+    mix = bgm * duck_smooth[:, None] + sfx * (0.62 + 0.38 * duck_smooth[:, None]) + voice
+    peak = float(np.max(np.abs(mix)))
+    if peak > 0.88:
+        mix = np.tanh(mix / peak * 1.15) * 0.88
+
+    fi, fo = int(0.15 * SR), int(0.60 * SR)
+    mix[:fi] *= np.linspace(0.0, 1.0, fi, dtype=np.float32)[:, None]
+    mix[-fo:] *= np.linspace(1.0, 0.0, fo, dtype=np.float32)[:, None]
+
+    sf.write(str(ep.master_audio), mix.astype(np.float32), SR, subtype="PCM_16")
+    rms_db = 20.0 * np.log10(float(np.sqrt(np.mean(mix ** 2))) + 1e-9)
+    peak_db = 20.0 * np.log10(float(np.max(np.abs(mix))) + 1e-9)
+    print(f"[Gate 3 OK] {ep.master_audio} | dur={total_dur:.2f}s | RMS={rms_db:.1f} dBFS | Peak={peak_db:.1f} dBFS")
+    return ep.master_audio

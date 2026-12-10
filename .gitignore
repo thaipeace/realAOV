@@ -1,15 +1,25 @@
+# Secrets & OS clutter
 .env
+.env.local
+.DS_Store
 __pycache__/
 *.pyc
 *.log
-temp_render/
-tools/blender-*/
-tools/blender-*.zip
-tools/Blender.app/
-tools/bin/
-mocap/
-episodes/*/frames/
-episodes/*/preview_frames/
-episodes/*/*.blend
-episodes/*/*.blend1
 
+# Heavy local MLX / Python / FFmpeg runtime binaries (reproducible locally)
+tools/models/
+tools/venv_video/
+tools/python311/
+tools/mlx-video/
+tools/bin/
+
+# Heavy generated video & audio artifacts (keep scripts, episode.json, harnesses, lore DB in git)
+assets/audio/*.wav
+factory*/materialAndDraft/*/assets/i2v/
+factory*/materialAndDraft/*/assets/i2v_facelock/
+factory*/materialAndDraft/*/assets/audio/
+factory*/materialAndDraft/*/audio/
+factory*/staging/
+factory*/production/*/*.mp4
+06_RENDERED_VIDEOS/*.mp4
+06_RENDERED_SHORTS/*.mp4

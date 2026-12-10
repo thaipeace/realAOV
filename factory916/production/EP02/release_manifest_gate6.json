@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP02",
+  "packaged_at": "2026-12-10T17:40:01+0700",
+  "title": "[Fan-Made] NAKROTH — Khi Lòng Trung Thành Bị Bán Đứng | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP02/EP02_Nakroth_KhiLongTrungThanhBiBanDung_916_FanMade.mp4",
+      "sha256": "3fce7ca42854f6853d6acfef93b1f79e7ee4bc9765afbcce1f38044a5bbed805"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP02_Nakroth_KhiLongTrungThanhBiBanDung_916_FanMade.mp4",
+      "sha256": "3fce7ca42854f6853d6acfef93b1f79e7ee4bc9765afbcce1f38044a5bbed805"
+    },
+    "srt": {
+      "path": "factory916/production/EP02/EP02_Nakroth_KhiLongTrungThanhBiBanDung_916.srt",
+      "sha256": "cae60db15462470a2ab865ae547eb73cc26c62e1dc8a1cc32ef25f8985bda7b0"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP02/EP02_cover_1080x1920.jpg",
+      "sha256": "98d3fa23de6709f60ad885434ea7887658963be11e883ff2c4f94ca6f310e84e"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP02/PUBLISH_PACKAGE_EP02.md",
+      "sha256": "0ee0ee94ea975821e31d307cdea19cfd26f52b2bd09e73ed1d5f0e95f5bd93f7"
+    }
+  }
+}

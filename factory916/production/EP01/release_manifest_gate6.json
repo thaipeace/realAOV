@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP01",
+  "packaged_at": "2026-12-10T15:58:31+0700",
+  "title": "[Fan-Made] KRIXI — Đêm Rừng Nguyên Sinh Bị Phản Bội | Lore Liên Quân AI Cinema",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP01/EP01_Krixi_DemRungNguyenSinhBiPhanBoi_916_FanMade.mp4",
+      "sha256": "a4cd484c82ef04520f1bf784974ad4f79858e5fac106ac6798c878da076c6484"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP01_Krixi_DemRungNguyenSinhBiPhanBoi_916_FanMade.mp4",
+      "sha256": "a4cd484c82ef04520f1bf784974ad4f79858e5fac106ac6798c878da076c6484"
+    },
+    "srt": {
+      "path": "factory916/production/EP01/EP01_Krixi_DemRungNguyenSinhBiPhanBoi_916.srt",
+      "sha256": "28c11b18fec54e713cafe0bf6f07b8e1359ee3eb9bdf3c1d152b174901911c27"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP01/EP01_cover_1080x1920.jpg",
+      "sha256": "14cd2bb50aff00a8f44da21b3a9196c44c1d5136abe7b0865672371ee12e2a7b"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP01/PUBLISH_PACKAGE_EP01.md",
+      "sha256": "9c487bd95d257f4950143405eab30191538abe16147879ae0550bd366dcbaebe"
+    }
+  }
+}

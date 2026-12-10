@@ -1,0 +1,184 @@
+{
+  "episode_id": "EP01",
+  "slug": "Krixi_DemRungNguyenSinhBiPhanBoi_916",
+  "title": "[Fan-Made] KRIXI — Đêm Rừng Nguyên Sinh Bị Phản Bội | Lore Liên Quân AI Cinema",
+  "hero": "Krixi (Tinh Linh Thiên Nhiên)",
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 89.8,
+  "bgm": "assets/audio/bgm_elborne_cinema.wav",
+  "scenes": [
+    {
+      "index": 0, "id": "s00", "act": "Mở màn — Đêm Rừng Bị Phản Bội",
+      "start": 0.0, "end": 6.6, "beat_type": "establishing",
+      "motion_level": "B", "motion_preset": "rack_focus_drift", "transition_in": "fade_black",
+      "reframe_x": [0.50, 0.56],
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "hook_banner": "KHU RỪNG CHẠNG VẠNG · ĐÊM BỊ PHẢN BỘI",
+      "lines": [
+        {"id": "l01_ch", "cast_key": "chi_huy", "speaker": "Chỉ huy", "start": 1.20, "duration": 4.57, "text": "Bọn tinh linh chỉ biết hát bên hồ… đốt sạch đường vào cho ta!"}
+      ]
+    },
+    {
+      "index": 1, "id": "s01", "act": "Mở màn — Đêm Rừng Bị Phản Bội",
+      "start": 6.6, "end": 11.4, "beat_type": "anomaly",
+      "motion_level": "D", "motion_preset": "ai_i2v", "transition_in": "whip_pan_right",
+      "reframe_x": [0.50, 0.50],
+      "image": "assets/keyframes/s01.jpg", "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {"id": "l02_kx", "cast_key": "krixi", "speaker": "Krixi", "start": 7.15, "duration": 3.45, "text": "Các ngươi nghĩ… cánh rừng này hiền lành đến thế sao?"}
+      ]
+    },
+    {
+      "index": 2, "id": "s02", "act": "Hồi 1 — Ký ức hồ Elborne & Lời dặn Tel'Annas",
+      "start": 11.4, "end": 27.3, "beat_type": "normal",
+      "motion_level": "B", "motion_preset": "pan_right_flashback", "transition_in": "dissolve",
+      "reframe_x": [0.42, 0.65],
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {"id": "l03_nd", "cast_key": "nguoi_dan", "speaker": "Người dẫn truyện", "start": 11.95, "duration": 6.99, "text": "Thuở trước, Krixi chỉ là nàng tiên của hoa cỏ và khúc ca yên bình bên bờ hồ Elborne."},
+        {"id": "l04_ta", "cast_key": "tel_annas", "speaker": "Tel'Annas", "start": 19.55, "duration": 6.92, "text": "Khi ta chìm vào giấc ngủ, nhịp thở của Afata… giao lại cho muội."}
+      ]
+    },
+    {
+      "index": 3, "id": "s03", "act": "Hồi 1 — Kẻ phản bội trong bóng tối",
+      "start": 27.3, "end": 36.2, "beat_type": "suspicion",
+      "motion_level": "C", "motion_preset": "static_hold_light_sweep", "transition_in": "luma_wipe",
+      "reframe_x": [0.28, 0.58],
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {"id": "l05_nd", "cast_key": "nguoi_dan", "speaker": "Người dẫn truyện", "start": 27.85, "duration": 7.39, "text": "Nhưng lòng tham đã mua chuộc một kẻ phản bội, mở lối cho gót giày sắt tràn vào thánh địa."}
+      ]
+    },
+    {
+      "index": 4, "id": "s04", "act": "Hồi 2 — Đối đầu ngoài tầm kiếm",
+      "start": 36.2, "end": 41.7, "beat_type": "suspicion",
+      "motion_level": "D", "motion_preset": "ai_i2v", "transition_in": "dissolve",
+      "reframe_x": [0.66, 0.60],
+      "image": "assets/keyframes/s04.jpg", "video": "assets/i2v_facelock/s04.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {"id": "l06_kx", "cast_key": "krixi", "speaker": "Krixi", "start": 36.75, "duration": 4.21, "text": "Một bước nữa qua ranh giới… tro tàn sẽ giữ các ngươi lại."}
+      ]
+    },
+    {
+      "index": 5, "id": "s05", "act": "Hồi 2 — Đối đầu ngoài tầm kiếm",
+      "start": 41.7, "end": 46.6, "beat_type": "normal",
+      "motion_level": "B", "motion_preset": "slow_pull_out_firelight", "transition_in": "cut",
+      "reframe_x": [0.22, 0.45],
+      "image": "assets/keyframes/s05.jpg",
+      "lines": [
+        {"id": "l07_ch", "cast_key": "chi_huy", "speaker": "Chỉ huy", "start": 42.15, "duration": 3.73, "text": "Chỉ có một ả tinh linh đơn độc! Xạ thủ bắn rụng đôi cánh nó!"}
+      ]
+    },
+    {
+      "index": 6, "id": "s06", "act": "Hồi 3 — Thịnh nộ Rừng Nguyên Sinh",
+      "start": 46.6, "end": 50.8, "beat_type": "climax",
+      "motion_level": "D", "motion_preset": "ai_i2v", "transition_in": "whip_pan_left",
+      "reframe_x": [0.70, 0.26], "reframe_delay": 0.45,
+      "image": "assets/keyframes/s06.jpg", "video": "assets/i2v_facelock/s06.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {"id": "l08_kx", "cast_key": "krixi", "speaker": "Krixi", "start": 47.05, "duration": 2.61, "text": "Bướm Ảo… quay về đón khách đi."}
+      ]
+    },
+    {
+      "index": 7, "id": "s07", "act": "Hồi 3 — Thịnh nộ Rừng Nguyên Sinh",
+      "start": 50.8, "end": 54.6, "beat_type": "climax",
+      "motion_level": "D", "motion_preset": "ai_i2v_impact", "transition_in": "cut",
+      "reframe_x": [0.43, 0.54],
+      "image": "assets/keyframes/s07.jpg", "video": "assets/i2v/s07.mp4",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "lines": [
+        {"id": "l09_ch", "cast_key": "chi_huy", "speaker": "Chỉ huy", "start": 51.20, "duration": 2.44, "text": "Cái gì?! Nó đánh ngược từ sau lưng tới!"}
+      ]
+    },
+    {
+      "index": 8, "id": "s08", "act": "Hồi 3 — Thịnh nộ Rừng Nguyên Sinh",
+      "start": 54.6, "end": 59.1, "beat_type": "climax",
+      "motion_level": "D", "motion_preset": "ai_i2v", "transition_in": "zoom_punch",
+      "reframe_x": [0.46, 0.68], "reframe_delay": 0.30,
+      "image": "assets/keyframes/s08.jpg", "video": "assets/i2v_facelock/s08.mp4",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "lines": []
+    },
+    {
+      "index": 9, "id": "s09a", "act": "Cao trào — Mưa Sao Băng",
+      "start": 59.1, "end": 64.6, "beat_type": "climax",
+      "motion_level": "B", "motion_preset": "starfall_summon_1080p", "transition_in": "dissolve",
+      "reframe_x": [0.50, 0.50],
+      "image": "assets/keyframes/s09.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {"id": "l10_kx", "cast_key": "krixi", "speaker": "Krixi", "start": 59.55, "duration": 4.71, "text": "Đừng bao giờ nhầm lẫn… lòng nhân từ với sự yếu đuối!"}
+      ]
+    },
+    {
+      "index": 10, "id": "s09b", "act": "Cao trào — Mưa Sao Băng",
+      "start": 64.6, "end": 67.4, "beat_type": "climax",
+      "motion_level": "D", "motion_preset": "ai_i2v_meteor_impact", "transition_in": "zoom_punch",
+      "reframe_x": [0.68, 0.30], "reframe_delay": 0.28,
+      "image": "assets/keyframes/s09b.jpg", "video": "assets/i2v/s09b.mp4",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "lines": []
+    },
+    {
+      "index": 11, "id": "s09c", "act": "Cao trào — Mưa Sao Băng",
+      "start": 67.4, "end": 70.6, "beat_type": "climax",
+      "motion_level": "B", "motion_preset": "battlefield_epic_zoomout", "transition_in": "whip_pan_left",
+      "reframe_x": [0.32, 0.56],
+      "image": "assets/keyframes/s09c.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": []
+    },
+    {
+      "index": 12, "id": "s10", "act": "Hồi 4 — Hiệp ước Hòa bình",
+      "start": 70.6, "end": 79.4, "beat_type": "aftermath",
+      "motion_level": "B", "motion_preset": "slow_pull_out_ash", "transition_in": "fade_white_soft",
+      "reframe_x": [0.38, 0.72], "reframe_delay": 0.32,
+      "image": "assets/keyframes/s10.jpg",
+      "lines": [
+        {"id": "l11_ch_short", "cast_key": "chi_huy", "speaker": "Chỉ huy", "start": 71.00, "duration": 2.59, "text": "Đủ rồi… rút quân! Ký hòa ước ngay!"},
+        {"id": "l12_nd_short", "cast_key": "nguoi_dan", "speaker": "Người dẫn truyện", "start": 73.85, "duration": 5.39, "text": "Hòa ước được lập — Krixi trở thành Lãnh tụ Thủ vệ quân Afata."}
+      ]
+    },
+    {
+      "index": 13, "id": "s11", "act": "Kết mở — Mảnh ấn ký Vực Hỗn Mang",
+      "start": 79.4, "end": 85.0, "beat_type": "anomaly",
+      "motion_level": "D", "motion_preset": "ai_i2v_hardcut", "transition_in": "dissolve",
+      "reframe_x": [0.47, 0.47],
+      "image": "assets/keyframes/s11.jpg", "video": "assets/i2v/s11.mp4",
+      "lines": [
+        {"id": "l13_kx", "cast_key": "krixi", "speaker": "Krixi", "start": 80.35, "duration": 3.84, "text": "Kẻ đứng sau bọn chúng… cuối cùng cũng lộ mặt rồi."}
+      ]
+    },
+    {
+      "index": 14, "id": "s12", "act": "Outro",
+      "start": 85.0, "end": 89.8, "beat_type": "ending",
+      "motion_level": "A", "motion_preset": "static_hold", "transition_in": "hard_black_cut",
+      "reframe_x": [0.50, 0.50],
+      "image": "assets/keyframes/s01.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "KRIXI — TINH LINH THIÊN NHIÊN",
+    "question": "Ai đã gửi mảnh ấn ký Vực Hỗn Mang vào Rừng Chạng Vạng?",
+    "cta": "Bình luận tên vị tướng bạn muốn xem ở Tập 02!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s11.jpg",
+    "thumbnail_lines": ["ĐỪNG CHỌC", "VÀO RỪNG"],
+    "thumbnail_kicker": "VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+    "summary": "Giữa đêm trăng Rừng Nguyên Sinh Elborne bị phản bội và bốc cháy, nàng tiên Krixi thức tỉnh sức mạnh thật sự của Lãnh tụ Thủ vệ quân Afata.",
+    "alt_titles": [
+      "[Fan-Made] KRIXI — Đêm Rừng Nguyên Sinh Bị Phản Bội #LienQuanMobile #Shorts",
+      "[Fan-Made] Đừng Bao Giờ Chọc Vào Rừng Của Krixi! | Lore Liên Quân AI Cinema",
+      "[Fan-Made] Ai Đứng Sau Mảnh Ấn Ký Vực Hỗn Mang? | Lore Krixi"
+    ],
+    "pinned_comment": "Theo bạn, ai là kẻ đứng sau mảnh ấn ký Vực Hỗn Mang ở cuối video (Veera, Nakroth hay Maloch)? Bình luận tướng bạn muốn xem ở Tập 02 nhé!"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP01",
+  "approved_by": "Chủ kênh",
+  "note": "Approved Staging v3 — Launch AI Cinema Factory",
+  "timestamp": "2026-12-10T14:57:00+0700",
+  "episode_json_sha256": "de43dc575a953ee8ff9fb8a9b42a3f148acab451c968073416dc86952dfe86e5",
+  "staging_mp4_sha256": "ffe5fb279e9f8fcd43d6e20fe8ade2e1955868c340482817640776491ae19182",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

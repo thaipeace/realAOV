@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP02",
+  "approved_by": "Chủ kênh",
+  "note": "Approved EP02 Nakroth 9:16 VCH AOV - BINH NGUYEN KY Staging",
+  "timestamp": "2026-12-10T17:39:08+0700",
+  "episode_json_sha256": "a5f20862311a9c8f546ff641bcb3832da522b9c63f640b1e17b5744061eef8d3",
+  "staging_mp4_sha256": "3fce7ca42854f6853d6acfef93b1f79e7ee4bc9765afbcce1f38044a5bbed805",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

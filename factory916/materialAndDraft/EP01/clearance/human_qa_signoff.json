@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP01",
+  "approved_by": "Chủ kênh",
+  "note": "Approved EP01 9:16 VCH AOV - BINH NGUYEN KY Staging",
+  "timestamp": "2026-12-10T15:58:29+0700",
+  "episode_json_sha256": "f59b8023fe3471335375db5f5a222a7ec8c5e3e4229ddd7302af71781cd9ced0",
+  "staging_mp4_sha256": "a4cd484c82ef04520f1bf784974ad4f79858e5fac106ac6798c878da076c6484",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "_note": "Bảng giọng cố định cho AOV AI Cinema Factory (dùng chung cho factory169 & factory916). Khóa cố định model + voice + style + af cho từng nhân vật xuyên suốt tập. CẤM dùng asetrate/atempo.",
+  "default_model": "gemini-3.8-flash-tts",
+  "speakers": {
+    "nguoi_dan": {
+      "label": "Người Dẫn Truyện Sử Thi Athanor",
+      "label_short": "DẪN TRUYỆN",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Charon",
+      "style": "Giọng nam trung niên miền Nam trầm ấm điện ảnh kiểu người kể chuyện sử thi, phát âm chuẩn phương ngữ miền Nam, nhịp điệu có độ trầm lắng, ngắt nghỉ giàu cảm xúc và nhấn đúng từ khóa quan trọng; giữ cố định một âm sắc duy nhất.",
+      "subtitle_rgb": [255, 255, 255],
+      "af": "highpass=f=70,equalizer=f=150:width_type=o:width=1.2:g=2.4,acompressor=threshold=-18dB:ratio=2.5:attack=10:release=120:makeup=2dB,alimiter=limit=0.92"
+    },
+    "krixi": {
+      "label": "Krixi — Tinh Linh Thiên Nhiên (Trưởng thành ~25t)",
+      "label_short": "KRIXI",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Aoede",
+      "style": "Giọng nữ miền Nam Sài Gòn khoảng 25 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc mềm mượt quyến rũ nhưng ẩn chứa sự lạnh lùng sắc sảo và quyền lực ngầm của một nữ tinh linh trưởng thành; giữ cố định một tông giọng duy nhất, tiết tấu có ngắt nghỉ rõ ràng đầy kịch tính, không đọc đều đều.",
+      "subtitle_rgb": [232, 255, 242],
+      "af": "highpass=f=75,equalizer=f=180:width_type=o:width=1.2:g=1.8,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    },
+    "tel_annas": {
+      "label": "Tel'Annas — Nữ Vương Tinh Linh (Ký ức / Vang)",
+      "label_short": "TEL'ANNAS",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "style": "Giọng nữ miền Nam điềm tĩnh, trang nghiêm, êm ái và sâu lắng như lời gửi gắm thiêng liêng của Nữ vương Tinh Linh trước giấc ngủ ngàn năm; nhịp chậm rãi, vang nhẹ trong ký ức, phát âm chuẩn phương ngữ miền Nam.",
+      "subtitle_rgb": [248, 236, 190],
+      "af": "memory"
+    },
+    "chi_huy": {
+      "label": "Chỉ Huy / Tướng Xâm Lược / Phản Diện Nam",
+      "label_short": "CHỈ HUY",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Fenrir",
+      "style": "Giọng nam trung niên miền Nam Sài Gòn khoảng 42 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc trầm dày hơi khàn đầy uy áp của tướng chỉ huy chiến trận; giữ cố định một tông giọng duy nhất, diễn xuất cảm xúc rõ nét, tiết tấu mạnh mẽ sống động.",
+      "subtitle_rgb": [255, 240, 214],
+      "af": "highpass=f=75,equalizer=f=180:width_type=o:width=1.2:g=1.8,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    },
+    "nakroth": {
+      "label": "Nakroth — Phán Quan Địa Ngục (Nam trầm lạnh sắc bén)",
+      "label_short": "NAKROTH",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Orus",
+      "style": "Giọng nam miền Nam trầm lạnh, dứt khoát, kiêu hãnh và sắc lẹm như lưỡi đao phán xét; ít lời, không lên gân sáo rỗng, giữ cố định một tông giọng xuyên suốt tập.",
+      "subtitle_rgb": [210, 225, 255],
+      "af": "highpass=f=70,equalizer=f=160:width_type=o:width=1.2:g=2.0,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    },
+    "veera": {
+      "label": "Veera — Nữ Hoàng Bóng Đêm (Nữ trầm ma mị, nguy hiểm)",
+      "label_short": "VEERA",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Sulafat",
+      "style": "Giọng nữ miền Nam trầm mượt, ma mị, chậm rãi đầy thao túng và hiểm độc ngầm; nhấn chữ tinh tế, giữ cố định một tông giọng xuyên suốt tập.",
+      "subtitle_rgb": [235, 195, 255],
+      "af": "highpass=f=75,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    }
+  }
+}

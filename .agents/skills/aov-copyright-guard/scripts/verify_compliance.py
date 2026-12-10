@@ -69,8 +69,9 @@ def check_episode(episode_json_path: Path) -> dict:
     # 4. Check images existence
     for scene in data.get("scenes", []):
         img_rel = scene.get("image", "")
-        img_path = episode_json_path.parent.parent.parent / img_rel
-        if not img_path.exists():
+        cand_local = episode_json_path.parent / img_rel
+        cand_root = Path.cwd() / img_rel
+        if not cand_local.exists() and not cand_root.exists():
             errors.append(f"Scene {scene.get('index')} image does not exist: {img_rel}")
 
     status = "PASS" if not errors else "FAIL"

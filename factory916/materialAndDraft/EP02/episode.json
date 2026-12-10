@@ -1,0 +1,369 @@
+{
+  "episode_id": "EP02",
+  "slug": "Nakroth_KhiLongTrungThanhBiBanDung_916",
+  "title": "[Fan-Made] NAKROTH — Khi Lòng Trung Thành Bị Bán Đứng | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Nakroth (Lưỡi Đao Phán Xét)",
+  "theme_accent_rgb": [230, 58, 78],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 83.47,
+  "bgm": "assets/audio/bgm_blood_knights_cinema.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Đồi Huyết Sắc & Cú Bán Đứng",
+      "start": 0.0,
+      "end": 5.69,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "hook_banner": "ĐỒI HUYẾT SẮC · CÚ BÁN ĐỨNG LỊCH SỬ",
+      "lines": [
+        {
+          "id": "l01_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy",
+          "start": 0.9,
+          "duration": 4.24,
+          "mood": "Cười khẩy ngạo mạn, tàn nhẫn, nhấn mỉa mai vào cụm 'chính vua ngươi bán ngươi rồi'",
+          "text": "Cứu viện của ngươi không tới đâu… chính vua ngươi bán ngươi rồi!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Đồi Huyết Sắc & Cú Bán Đứng",
+      "start": 5.69,
+      "end": 11.84,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 81,
+      "i2v_seed": 201,
+      "i2v_prompt": "Steady locked cinematic close-up camera, strictly NO camera rotation. Dark fantasy AAA CGI vertical shot of armored demonic assassin Nakroth in his full-face obsidian horned helmet standing in pouring storm rain. His narrow visor slit flares brighter with cold crimson-red glowing eyes, rain droplets slide down dark scratched steel plates, his tattered dark crimson cape whips violently in the wind, faint crimson sparks crackle off his raised jagged hooked dual blades. Realistic subtle head tilt and breathing, hyper-detailed cinema lighting.",
+      "lines": [
+        {
+          "id": "l02_nk",
+          "cast_key": "nakroth",
+          "speaker": "Nakroth",
+          "start": 6.14,
+          "duration": 5.15,
+          "mood": "Lạnh như băng, cực kỳ điềm tĩnh nhưng đầy sát khí, dừng nhẹ sau 'Tốt lắm' và 'đêm nay', kết câu sắc lẹm",
+          "text": "Tốt lắm. Vậy đêm nay… không ai được rời đi."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Bất Bại Tướng Quân Norman",
+      "start": 11.84,
+      "end": 20.01,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_down_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 12.29,
+          "duration": 7.17,
+          "mood": "Trầm ấm hồi tưởng sử thi, trang trọng, nhấn sâu vào 'chỉ để dân được yên'",
+          "text": "Thuở ấy, Nakroth là bất bại tướng quân của Norman — cầm kiếm chỉ để dân được yên."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Sự Thật Sau Bức Mật Thư",
+      "start": 20.01,
+      "end": 29.78,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 20.41,
+          "duration": 5.08,
+          "mood": "Hạ giọng phẫn uất lạnh lùng, nhấn cay đắng vào 'sòng bạc cướp bóc'",
+          "text": "Nhưng chiến tranh hóa ra chỉ là sòng bạc cướp bóc của giới quyền quý."
+        },
+        {
+          "id": "l05_vua",
+          "cast_key": "chi_huy",
+          "speaker": "Vua Norman",
+          "af": "memory",
+          "start": 25.84,
+          "duration": 3.44,
+          "mood": "Giọng quý tộc trịch thượng, ngọt nhạt giả tạo, vang nhẹ như tiếng đọc từ bức thư hoàng gia",
+          "text": "Khanh còn trẻ lắm… cứ đánh tiếp vì vương quốc."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Cạm Bẫy Song Phương",
+      "start": 29.78,
+      "end": 35.98,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "lines": [
+        {
+          "id": "l06_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 30.18,
+          "duration": 5.25,
+          "mood": "Dồn dập bi tráng, nhấn mạnh vào 'cả hai phe hợp mưu xóa sổ'",
+          "text": "Muốn chấm dứt vở kịch, Huyết Sắc Kỵ Sĩ bị cả hai phe hợp mưu xóa sổ."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Bồi Thẩm Đoàn & Nguồn Cơn Rắc Rối",
+      "start": 35.98,
+      "end": 40.3,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_impact",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v/s05.mp4",
+      "max_frame": 26,
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 81,
+      "i2v_seed": 205,
+      "i2v_prompt": "Steady locked cinematic action camera, strictly NO camera rotation or spinning. Dark fantasy AAA CGI vertical action shot in pouring night rain and firelight: horned obsidian-armored assassin Nakroth explodes upward in a blazing crimson slash lunge, knocking two heavy melee armored soldiers airborne with flying sparks and splintered shields, while a hooded enemy mage in the background flinches and raises a glowing staff. Razor-sharp motion trails, dramatic embers and storm rain.",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy",
+          "start": 36.43,
+          "duration": 2.52,
+          "mood": "Gào thét hoảng loạn giữa chiến trận hỗn loạn, nhịp gấp gáp dữ dội",
+          "text": "Giữ đội hình! Bắn hạ con quái vật đó ngay!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Bồi Thẩm Đoàn & Nguồn Cơn Rắc Rối",
+      "start": 40.3,
+      "end": 44.73,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v/s06.mp4",
+      "max_frame": 30,
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 81,
+      "i2v_seed": 206,
+      "i2v_prompt": "Steady locked cinematic action camera, strictly NO camera rotation. Dark fantasy AAA CGI vertical shot: horned dark-armored assassin Nakroth vaults backward effortlessly dodging incoming flaming arrows and arcane bolts, twisting mid-air as his dual hooked demon blades unleash a wide glowing crimson-violet crescent shockwave arc cutting through enemy spears in pouring rain. Crisp sparks, flowing tattered cloak, grounded physics.",
+      "lines": [
+        {
+          "id": "l08_nk",
+          "cast_key": "nakroth",
+          "speaker": "Nakroth",
+          "start": 40.7,
+          "duration": 2.73,
+          "mood": "Sắc lẹm, khinh bỉ, ngắt nhịp kịch tính giữa câu, giọng trầm uy áp",
+          "text": "Gươm của ta… không phục vụ kẻ phản bội."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào — Gươm Hành Quyết",
+      "start": 44.73,
+      "end": 48.57,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "blade_storm_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l09_nk",
+          "cast_key": "nakroth",
+          "speaker": "Nakroth",
+          "start": 45.18,
+          "duration": 1.99,
+          "mood": "Gầm trầm đầy nội lực tối thượng lúc tung chiêu cuối, dứt khoát bùng nổ vào chữ 'khai trảm'",
+          "text": "Gươm Hành Quyết — khai trảm!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào — Gươm Hành Quyết",
+      "start": 48.57,
+      "end": 52.57,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_blade_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "sfx_gain": 0.36,
+      "sfx_offset": 0.25,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 207,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation or zoom blur. Dramatic slow-motion dark-fantasy AAA CGI continuation of the exact starting frame: the blazing crimson-red and violet X-shaped blade shockwave flashes intensely across the armored enemy commander's cracking shield and chestplate, molten steel sparks and wood splinters burst outward in slow motion, storm rain pours down diagonally, and the commander reels backward while airborne soldiers fly back through rain and mud spray.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào — Gươm Hành Quyết",
+      "start": 52.57,
+      "end": 60.31,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "battlefield_breakout_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l10_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 52.97,
+          "duration": 6.69,
+          "mood": "Trầm lắng xót xa đến lặng người, ngắt nhịp trước 'chỉ còn đúng bảy kẻ và chín chiến mã'",
+          "text": "Hơn một nghìn người ra trận… chỉ còn đúng bảy kẻ và chín chiến mã sống sót."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Lời Mời Của Quỷ Dữ",
+      "start": 60.31,
+      "end": 71.01,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l11_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 60.71,
+          "duration": 5.08,
+          "mood": "Lạnh lùng điềm đạm, nhấn dứt khoát ở 'nhưng hắn đã từ chối'",
+          "text": "Vua Norman vẫn muốn giữ hắn làm công cụ… nhưng hắn đã từ chối."
+        },
+        {
+          "id": "l12_nk",
+          "cast_key": "nakroth",
+          "speaker": "Nakroth",
+          "start": 66.14,
+          "duration": 4.32,
+          "mood": "Trầm sâu, lạnh gáy như lời tuyên án không thể đảo ngược",
+          "text": "Món nợ máu này… ta sẽ tự phán xét."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở — Ngai Bóng Tối Vực Hỗn Mang",
+      "start": 71.01,
+      "end": 78.67,
+      "beat_type": "anomaly",
+      "motion_level": "C",
+      "motion_preset": "lokheim_veera_reveal_1080p",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "lines": [
+        {
+          "id": "l13_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 71.56,
+          "duration": 6.46,
+          "mood": "Chậm rãi, trầm mượt, ma mị và đầy nguy hiểm, kéo nhẹ nụ cười trong giọng nói ở cuối câu",
+          "text": "Chào mừng về nhà, Phán Quan… trò chơi mới bắt đầu rồi."
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 78.67,
+      "end": 83.47,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s01.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "NAKROTH — LƯỠI ĐAO PHÁN XÉT",
+    "question": "Theo bạn, ai đáng sợ hơn: Quỷ Vực Hỗn Mang hay lòng người phản bội?",
+    "cta": "Bình luận vị tướng tiếp theo cho Tập 03 (Veera · Zephys · Murad)!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s01.jpg",
+    "thumbnail_lines": [
+      "KHI LÒNG TRUNG",
+      "BỊ BÁN ĐỨNG"
+    ],
+    "thumbnail_kicker": "VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+    "summary": "Bất bại tướng quân của Vương quốc Norman bị chính triều đình bắt tay cùng quân địch bán đứng. Từ đống tro tàn 7 người và 9 chiến mã, Lưỡi Đao Phán Xét Nakroth bước vào Vực Hỗn Mang.",
+    "alt_titles": [
+      "[Fan-Made] NAKROTH — Khi Lòng Trung Thành Bị Bán Đứng #LienQuanMobile #Shorts",
+      "[Fan-Made] Bí Mật Đồi Huyết Sắc: 7 Người 9 Ngựa Của Nakroth! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Ai Đã Biến Tướng Quân Norman Thành Phán Quan Vực Hỗn Mang? | Lore Nakroth"
+    ],
+    "pinned_comment": "Từ Krixi (EP01) đến Nakroth & mảnh ấn ký của Veera (EP02) — bạn muốn Tập 03 gọi tên ai: Veera, Zephys hay Murad?"
+  }
+}

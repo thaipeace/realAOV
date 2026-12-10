@@ -1,0 +1,71 @@
+{
+  "factory_id": "factory169",
+  "channel": {
+    "name": "VẠN CHUYỆN",
+    "logo_text": "VCH",
+    "logo_color_rgb": [214, 30, 38],
+    "logo_opacity": 0.88,
+    "series_name": "AOV - BÌNH NGUYÊN KÝ",
+    "tag": "[Fan-Made]",
+    "watermark_text": "VẠN CHUYỆN",
+    "watermark_opacity": 0.24
+  },
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect_ratio": "16:9"
+  },
+  "format": {
+    "default_duration_sec": 95.0,
+    "min_duration_sec": 45.0,
+    "max_duration_sec": 600.0,
+    "hook_must_start_before_sec": 2.0,
+    "recommended_words_per_line": 22,
+    "max_words_per_line": 30,
+    "min_visual_lead_before_voice_sec": 0.30,
+    "rendered_dir": "06_RENDERED_VIDEOS"
+  },
+  "safe_zone": {
+    "left_x": 92,
+    "right_x": 1828,
+    "top_hook_y": 68,
+    "subtitle_bottom_y": 985
+  },
+  "audio": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "target_rms_dbfs": [-21.5, -14.5],
+    "max_peak_dbfs": -1.0,
+    "duck_bgm_gain": 0.36
+  },
+  "tts": {
+    "model": "gemini-3.8-flash-tts",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "env_var": "GEMINI_API_KEY"
+  },
+  "i2v_local": {
+    "model_dir": "tools/models/Wan2.2-TI2V-5B-mlx-q8",
+    "default_width": 960,
+    "default_height": 544,
+    "closeup_width": 1280,
+    "closeup_height": 704,
+    "default_frames": 81,
+    "impact_frames": 65,
+    "default_steps": 24,
+    "guide_scale": 5.0,
+    "shift": 5.0,
+    "scheduler": "unipc",
+    "small_face_lock_threshold_px": 140
+  },
+  "compliance": {
+    "required_title_tags": ["[Fan-Made]", "AOV Fan Project"],
+    "forbidden_keywords": ["official", "chính thức", "garena phát hành", "tencent release", "bản quyền chính hãng", "mua vé"],
+    "approved_audio_dirs": ["game sound", "assets/audio", "royalty_free"]
+  },
+  "publish": {
+    "ai_disclosure": "🤖 Hình ảnh, chuyển động và giọng nói trong video được tạo bằng công nghệ AI.",
+    "disclaimer_vi": "[AOV FAN-MADE PROJECT] Video này là tác phẩm hư cấu phi thương mại do cộng đồng người hâm mộ (Fan-made) sáng tạo bằng công nghệ AI dựa trên vũ trụ Liên Quân Mobile (Arena of Valor). Toàn bộ bản quyền gốc về nhân vật, tên gọi, cốt truyện và nhãn hiệu thuộc về Tencent Games, Timi Studio Group và Garena.",
+    "default_hashtags": ["#VanChuyen", "#BinhNguyenKy", "#LienQuanMobile", "#AOVLore", "#AOVFanMade"]
+  }
+}
