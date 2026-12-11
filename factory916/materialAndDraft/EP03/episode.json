@@ -1,0 +1,388 @@
+{
+  "episode_id": "EP03",
+  "slug": "Valhein_TuCongPhamDenThoSanQuy_916",
+  "title": "[Fan-Made] VALHEIN — Từ Cống Phẩm Máu Đến Thợ Săn Quỷ | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Valhein (Thợ Săn Quỷ)",
+  "theme_accent_rgb": [
+    238,
+    178,
+    54
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 78.87,
+  "bgm": "assets/audio/bgm_demon_hunter_cinema.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Đêm Trăng Máu & Cống Phẩm Nổi Dậy",
+      "start": 0.0,
+      "end": 5.98,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "hook_banner": "ĐÊM TRĂNG MÁU · CỐNG PHẨM NỔI DẬY",
+      "lines": [
+        {
+          "id": "l01_lc",
+          "cast_key": "chi_huy",
+          "speaker": "Lãnh Chúa Huyết Tộc",
+          "start": 0.7,
+          "duration": 4.73,
+          "mood": "Ngạo mạn, tàn bạo, cười khẩy khinh miệt, gằn lạnh đầy uy áp vào cụm 'cống phẩm… quỳ xuống!'",
+          "text": "Dòng máu nhà ngươi sinh ra chỉ để làm cống phẩm… quỳ xuống!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Đêm Trăng Máu & Cống Phẩm Nổi Dậy",
+      "start": 5.98,
+      "end": 10.29,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 81,
+      "i2v_seed": 301,
+      "i2v_prompt": "Steady locked cinematic close-up camera, strictly NO camera rotation. Dark gothic fantasy AAA CGI vertical portrait in pouring storm rain: brooding demon hunter Valhein in his wide-brimmed dark navy hunter hat slightly tilts his chin up revealing sharp glowing amber eyes beneath the hat shadow. Rain droplets stream off the leather hat brim and dark navy high-collar coat. His gloved left hand spins a glowing golden-yellow four-bladed throwing glaive crackling with crisp gold electric sparks, while his right hand raises a gleaming silver arcane handgun with subtle blue rune shimmer. Natural subtle blinking, breathing, flowing damp coat edges, cinema lighting.",
+      "lines": [
+        {
+          "id": "l02_vh",
+          "cast_key": "valhein",
+          "speaker": "Valhein",
+          "start": 6.43,
+          "duration": 2.51,
+          "mood": "Điềm tĩnh, ngông lạnh sắc bén, nhếch mép tự tin, dừng nhẹ sau 'Tiếc thật…' rồi chốt gọn đầy sát khí",
+          "text": "Tiếc thật… đêm nay tới lượt ta đi săn."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Gia Tộc Cống Phẩm",
+      "start": 10.29,
+      "end": 18.23,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_down_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 10.74,
+          "duration": 6.94,
+          "mood": "Trầm lắng bi tráng, đau đáu xót xa, nhấn sâu vào 'cống phẩm chờ hút máu'",
+          "text": "Hàng trăm năm, dòng tộc Valhein bị Huyết Tộc nuôi nhốt như cống phẩm chờ hút máu."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Phá Xiềng & Quân Đoàn Thế Hệ 2",
+      "start": 18.23,
+      "end": 28.53,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 18.63,
+          "duration": 5.5,
+          "mood": "Hào hùng kiên cường, đẩy nhịp dứt khoát ở 'phá xiềng' và 'Thợ Săn Quỷ thế hệ mới'",
+          "text": "Không cam chịu quỳ gối, hắn phá xiềng, lập Quân đoàn Thợ Săn Quỷ thế hệ mới."
+        },
+        {
+          "id": "l05_vh_oath",
+          "cast_key": "valhein",
+          "speaker": "Valhein",
+          "af": "memory",
+          "start": 24.48,
+          "duration": 3.55,
+          "mood": "Lời thề danh dự nghiêm nghị, rắn rỏi, vang nhẹ đầy quyết tâm sắt đá",
+          "text": "Hễ bóng tối còn thở… súng ta chưa ngừng nổ."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Cửa Ngõ Lâu Đài Khởi Nguyên",
+      "start": 28.53,
+      "end": 35.12,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "lines": [
+        {
+          "id": "l06_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 28.93,
+          "duration": 5.64,
+          "mood": "Dồn dập khẩn trương, bi tráng hào hùng; đọc tên tướng 'Valhein' chuẩn là 'Vao-hen' rõ ràng như câu trước, nhấn mạnh vào 'chặn đứng triều cường Huyết Tộc'",
+          "text": "Để dân làng kịp về Lâu Đài Khởi Nguyên, Valhein ở lại chặn đứng triều cường Huyết Tộc."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Chuyến Săn Mạo Hiểm (Phi Tiêu Đỏ)",
+      "start": 35.12,
+      "end": 39.21,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_impact",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 28,
+      "face_lock": {
+        "max_frame": 28,
+        "ellipse": [0.425, 0.278, 0.058, 0.036],
+        "track_box": [0.28, 0.19, 0.56, 0.34]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 315,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO character turning around or walking away. Dramatic slow-motion dark gothic fantasy AAA CGI continuation of the exact starting frame: demon hunter Valhein remains firmly braced and anchored in the left foreground facing forward beneath his wide-brimmed dark navy hat holding his silver revolver steady, his long navy trench coat billowing fiercely in wind and pouring rain. In the right midground, the spinning glowing crimson-red four-bladed glaive blazes intensely above the fiery scarlet shockwave ring expanding across wet cobblestones, blasting the two snarling vampire monsters backward through the air amid flying glowing sparks, embers, stone fragments, and storm rain while the hooded blood mage braces behind his crimson staff.",
+      "lines": [
+        {
+          "id": "l07_lc",
+          "cast_key": "chi_huy",
+          "speaker": "Lãnh Chúa Huyết Tộc",
+          "start": 35.57,
+          "duration": 2.34,
+          "mood": "Gầm thét giận dữ, gấp gáp ra lệnh giữa trận chiến rực lửa",
+          "text": "Giết hắn! Đừng để tên xạ thủ đó giữ khoảng cách!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Lời Nguyền Tử Vong (Phi Tiêu Vàng)",
+      "start": 39.21,
+      "end": 43.83,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "face_lock": {
+        "ellipse": [0.708, 0.338, 0.072, 0.044],
+        "track_box": [0.53, 0.22, 0.87, 0.41]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 316,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera zoom or character walking off screen. Dramatic slow-motion dark gothic fantasy AAA CGI continuation of the exact starting frame: demon hunter Valhein remains firmly anchored in his braced marksman stance in the right foreground facing forward beneath his wide-brimmed dark navy hat, holding his silver revolver steady while his dark navy trench coat whips in storm wind and pouring rain and the glowing red magic beam streaks past behind him. In the upper-left midground, the giant glowing golden-yellow four-bladed glaive embedded in the winged Vampire Lord blazes brightly as crackling golden lightning stun chains tighten and burst with golden electric sparks freezing the struggling Vampire Lord mid-air.",
+      "lines": [
+        {
+          "id": "l08_vh",
+          "cast_key": "valhein",
+          "speaker": "Valhein",
+          "start": 39.61,
+          "duration": 3.17,
+          "mood": "Sắc sảo, tự tin đầy khiêu khích lạnh lùng, nhấn chắc nịch vào 'một phi tiêu vàng!'",
+          "text": "Đứng yên đó… tặng ngươi một phi tiêu vàng!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào — Bão Đạn (Nhịp 1: Triệu Hồi)",
+      "start": 43.83,
+      "end": 47.67,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "bullet_storm_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l09_vh",
+          "cast_key": "valhein",
+          "speaker": "Valhein",
+          "start": 44.28,
+          "duration": 2.09,
+          "mood": "Hô vang đầy nội lực tối thượng lúc tung chiêu cuối, phát âm rõ sắc nét dấu ngã và dấu nặng của cụm 'Bão đạn' (đạn súng bạc, tuyệt đối không đọc nhầm thành đảng), dứt khoát bùng nổ vào 'thanh tẩy bóng tối!'",
+          "text": "Bão đạn — thanh tẩy bóng tối!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào — Bão Đạn (Nhịp 2: Đòn Trực Diện)",
+      "start": 47.67,
+      "end": 51.67,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_silver_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "sfx_gain": 0.36,
+      "sfx_offset": 0.25,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 307,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation or zoom blur. Dramatic slow-motion dark gothic fantasy AAA CGI continuation of the exact starting frame: six blinding silver-cyan and golden arcane bullets streak in a tight fan slamming directly into the golden-stunned Vampire Lord and surrounding dark vampire warriors. Massive purifying silver-gold shockwaves explode outward, shattering crimson armor plates and disintegrating vampires into glowing silver embers and flying ash through pouring night rain.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào — Bão Đạn (Nhịp 3: Toàn Cảnh Bình Minh)",
+      "start": 51.67,
+      "end": 59.07,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "battlefield_breakout_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l10_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 52.07,
+          "duration": 6.35,
+          "mood": "Hùng tráng trầm lắng, trang nghiêm đầy dư âm sử thi khi bình minh ló rạng",
+          "text": "Đạo quân Huyết Tộc tan thành tro trước bình minh — lời thề Thợ Săn vang khắp Athanor."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Mảnh Ấn Ký Trong Tro Tàn",
+      "start": 59.07,
+      "end": 68.56,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l11_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 59.42,
+          "duration": 5.07,
+          "mood": "Hạ giọng bí ẩn, rùng mình cảnh giác",
+          "text": "Nhưng trong đống tro tàn, hắn thấy thứ không thuộc về Huyết Tộc."
+        },
+        {
+          "id": "l12_vh",
+          "cast_key": "valhein",
+          "speaker": "Valhein",
+          "start": 64.74,
+          "duration": 3.42,
+          "mood": "Lạnh lùng sắc bén, ánh mắt đanh lại đầy cảnh giác trước cơn bão lớn hơn",
+          "text": "Ấn ký Vực Hỗn Mang… cuộc săn mới chỉ bắt đầu."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở — Đồng Đội Thế Hệ 2: Violet",
+      "start": 68.56,
+      "end": 74.07,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "max_frame": 34,
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 309,
+      "i2v_prompt": "Steady locked cinematic close-up camera, strictly NO camera rotation. Dark gothic fantasy AAA CGI vertical portrait in drifting misty dawn fog: sharp cool female sharpshooter Violet with sleek dark hair and tactical dark indigo-violet mercenary jacket steps slowly forward out of dissipating blue-gold gunsmoke. Twin ornate silver pistols held ready, faint wisps of smoke curl from the muzzle, glowing violet Lokheim sigil smoke drifts softly in the distant background. Subtle confident smirk, blinking eyes, wind gently moving hair strands, razor-sharp cinema lighting.",
+      "lines": [
+        {
+          "id": "l13_vl",
+          "cast_key": "violet",
+          "speaker": "Violet",
+          "start": 69.11,
+          "duration": 3.91,
+          "mood": "Lạnh lùng sắc sảo, ngầu lòi, dừng nhẹ sau 'chỉ huy…' rồi chốt câu hỏi đầy khí chất sẵn sàng chiến đấu",
+          "text": "Bọn chúng gom quân rồi, chỉ huy… đi săn tiếp chứ?"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 74.07,
+      "end": 78.87,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s01.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "VALHEIN — THỢ SĂN QUỶ",
+    "question": "\"AD Quốc Dân\" Valhein trong lòng bạn đỉnh nhất pha nào: Phi tiêu vàng hay Bão Đạn gánh team?",
+    "cta": "Bình luận vị tướng tiếp theo cho Tập 04 (Violet · Richter · Veera)!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s01.jpg",
+    "thumbnail_lines": [
+      "TỪ CỐNG PHẨM",
+      "THÀNH THỢ SĂN QUỶ"
+    ],
+    "thumbnail_kicker": "VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+    "summary": "Ít ai biết đằng sau danh xưng 'AD Quốc Dân' Valhein là bi kịch cả dòng tộc bị Huyết Tộc nuôi nhốt làm cống phẩm. Đêm trăng máu trước cổng Lâu Đài Khởi Nguyên, Thợ Săn Quỷ đã phá xiềng và tung Bão Đạn thanh tẩy bóng tối.",
+    "alt_titles": [
+      "[Fan-Made] VALHEIN — Từ Cống Phẩm Máu Đến Thợ Săn Quỷ #LienQuanMobile #Shorts",
+      "[Fan-Made] Bí Mật Đen Tối Của 'AD Quốc Dân' Valhein & Lời Thề Thợ Săn Quỷ! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Vì Sao Valhein Phải Một Mình Chặn Đứng Huyết Tộc Trước Lâu Đài Khởi Nguyên?"
+    ],
+    "pinned_comment": "Từ Krixi (EP01), Nakroth (EP02) đến Valhein & màn xuất hiện của Violet (EP03) — Tập 04 bạn muốn gọi tên ai: Violet, Richter hay Veera?"
+  }
+}

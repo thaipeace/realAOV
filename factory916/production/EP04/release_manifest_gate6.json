@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP04",
+  "packaged_at": "2026-12-11T14:21:03+0700",
+  "title": "[Fan-Made] ARTHUR — Vị Vua Mở Kỷ Nguyên Nhân Loại | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP04/EP04_Arthur_ThanhGuomChinhNghia_916_FanMade.mp4",
+      "sha256": "604a8def4bdce7b957e6283fef22e8e662e5c710e14181d8eb4cb56878449172"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP04_Arthur_ThanhGuomChinhNghia_916_FanMade.mp4",
+      "sha256": "604a8def4bdce7b957e6283fef22e8e662e5c710e14181d8eb4cb56878449172"
+    },
+    "srt": {
+      "path": "factory916/production/EP04/EP04_Arthur_ThanhGuomChinhNghia_916.srt",
+      "sha256": "7f5bf05e9c359efa87a964ebcc3d6e3f7bb8a04c70fbee64583d73f33de81753"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP04/EP04_cover_1080x1920.jpg",
+      "sha256": "08a542eabe657837c44f5d8eadb9f31791a2874d35b8113540a9312f41a34955"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP04/PUBLISH_PACKAGE_EP04.md",
+      "sha256": "85069b50e9226e6a5df21f4a69d143594a5c980ba786a7776201a30c62896e3c"
+    }
+  }
+}

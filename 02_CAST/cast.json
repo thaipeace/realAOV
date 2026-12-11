@@ -55,6 +55,60 @@
       "style": "Giọng nữ miền Nam trầm mượt, ma mị, chậm rãi đầy thao túng và hiểm độc ngầm; nhấn chữ tinh tế, giữ cố định một tông giọng xuyên suốt tập.",
       "subtitle_rgb": [235, 195, 255],
       "af": "highpass=f=75,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    },
+    "valhein": {
+      "label": "Valhein — Thợ Săn Quỷ (Nam ~27t, sắc bén, ngông lạnh bản lĩnh)",
+      "label_short": "VALHEIN",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Puck",
+      "style": "Giọng nam thanh niên miền Nam Sài Gòn khoảng 27 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc gọn gàng sắc bén, phong trần và hơi ngông lạnh đầy bản lĩnh của một xạ thủ thợ săn quỷ dạn dày chiến trận; giữ cố định một tông giọng duy nhất, ngắt nghỉ kịch tính sắc nét.",
+      "subtitle_rgb": [255, 232, 168],
+      "af": "highpass=f=75,equalizer=f=185:width_type=o:width=1.2:g=1.8,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    },
+    "violet": {
+      "label": "Violet — Tay Súng Quả Cảm (Nữ sắc sảo, dứt khoát, ngầu lòi)",
+      "label_short": "VIOLET",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Kore",
+      "style": "Giọng nữ miền Nam Sài Gòn khoảng 25 tuổi, phát âm chuẩn phương ngữ miền Nam, âm sắc sắc sảo, lạnh lùng, dứt khoát và đầy tự tin ngầu lòi của một nữ thiện xạ lính đánh thuê; giữ cố định một tông giọng duy nhất, nhấn chữ gọn gàng đầy khí chất.",
+      "subtitle_rgb": [196, 234, 255],
+      "af": "highpass=f=80,equalizer=f=200:width_type=o:width=1.2:g=1.5,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    },
+    "arthur": {
+      "label": "Arthur — Thanh Gươm Chính Nghĩa (Nam ~30t, trầm vang chính trực, hào sảng uy nghiêm)",
+      "label_short": "ARTHUR",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Alnilam",
+      "style": "Giọng nam chiến binh hoàng gia miền Nam Sài Gòn khoảng 30 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc trầm vang chính trực, dõng dạc, hào sảng và đầy uy nghiêm bất khuất của một vị vua hiệp sĩ xung phong tuyến đầu; giữ cố định một tông giọng duy nhất, ngắt nghỉ hào hùng sắc nét.",
+      "subtitle_rgb": [255, 228, 140],
+      "af": "highpass=f=70,equalizer=f=165:width_type=o:width=1.2:g=2.0,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=115:makeup=2dB,alimiter=limit=0.92"
+    },
+    "ilumia": {
+      "label": "Ilumia — Nữ Thần Ánh Sáng (Trang nghiêm, thánh thót vang vọng)",
+      "label_short": "ILUMIA",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "style": "Giọng nữ thần miền Nam cao quý, trang nghiêm, êm ái mà đầy quyền uy thiêng liêng vọng xuống từ Tháp Quang Minh; nhịp chậm rãi thanh thoát, phát âm chuẩn phương ngữ miền Nam.",
+      "subtitle_rgb": [255, 246, 204],
+      "af": "memory"
+    },
+    "helen": {
+      "label": "Helen — Thần Rừng Hộ Mệnh (Nữ trẻ ~20t, trong trẻo giàu cảm xúc, kiên định ấm áp)",
+      "label_short": "HELEN",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Leda",
+      "style": "Giọng nữ trẻ miền Nam Sài Gòn khoảng 20 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc trong trẻo ấm áp giàu cảm xúc, vừa mềm mại tinh khiết của tinh linh rừng xanh vừa kiên định vững vàng của người thủ hộ; giữ cố định một tông giọng duy nhất, ngắt nghỉ giàu cảm xúc.",
+      "subtitle_rgb": [196, 255, 214],
+      "af": "highpass=f=80,equalizer=f=200:width_type=o:width=1.2:g=1.6,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    },
+    "payna": {
+      "label": "Payna — Thần Hươu Hộ Mệnh (Hiền từ, ấm áp như người mẹ, vang nhẹ ký ức)",
+      "label_short": "PAYNA",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "style": "Giọng nữ miền Nam hiền từ, dịu dàng, ấm áp sâu lắng như lời dặn dò đầy yêu thương của một người mẹ dành cho đứa con gái bé bỏng trước giờ chia ly; nhịp chậm rãi êm ái, phát âm chuẩn phương ngữ miền Nam.",
+      "subtitle_rgb": [244, 248, 200],
+      "af": "memory"
     }
   }
 }

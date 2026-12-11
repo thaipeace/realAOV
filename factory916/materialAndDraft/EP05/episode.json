@@ -1,0 +1,385 @@
+{
+  "episode_id": "EP05",
+  "slug": "Helen_ThanRungHoMenh_916",
+  "title": "[Fan-Made] HELEN — Lời Hứa Dưới Tán Tổ Thụ & Sự Hy Sinh Của Payna | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Helen (Thần Rừng Hộ Mệnh)",
+  "theme_accent_rgb": [
+    86,
+    224,
+    152
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 91.83,
+  "bgm": "assets/audio/bgm_forest_sanctuary_cinema.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Biển Hoa Bốc Cháy & Cái Giá Của Sự Lơ Là",
+      "start": 0.0,
+      "end": 8.29,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "hook_banner": "BIỂN HOA BỐC CHÁY · CÁI GIÁ CỦA SỰ LƠ LÀ",
+      "lines": [
+        {
+          "id": "l01_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 0.65,
+          "duration": 7.14,
+          "mood": "Châm biếm lạnh lùng, ma mị tàn nhẫn, nhấn sắc vào 'trả giá bằng mạng sư phụ ngươi!'",
+          "text": "Chỉ một phút lơ là của nhóc… mà cả khu rừng phải trả giá bằng mạng sư phụ ngươi!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Lời Thề Thức Tỉnh Của Helen",
+      "start": 8.29,
+      "end": 12.64,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 501,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dark ethereal fantasy AAA CGI vertical close-up portrait in drifting glowing embers and floating flower petals at night: graceful young forest spirit priestess Helen with luminous emerald eyes, long honey-blonde hair adorned with tiny forest blossoms, and delicate glowing crystal-wood deer antlers slowly lifts her gaze with fierce newfound resolve as a single shimmering tear glistens on her cheek. Her delicate emerald-and-gold forest priestess robes stir in the warm wind, her glowing emerald-gold flower staff flares brighter in the foreground, and bioluminescent fireflies drift gently past. Natural subtle blinking, breathing, hyper-detailed cinema lighting.",
+      "lines": [
+        {
+          "id": "l02_hl",
+          "cast_key": "helen",
+          "speaker": "Helen",
+          "start": 8.74,
+          "duration": 2.75,
+          "mood": "Nghẹn ngào nhưng dứt khoát bừng lên ý chí sắt đá, nhấn mạnh vào 'không bao giờ chạy trốn nữa!'",
+          "text": "Ta sẽ không bao giờ chạy trốn nữa!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Tinh Linh Cuối Cùng Của Tổ Thụ Bình Minh",
+      "start": 12.64,
+      "end": 21.29,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_down_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 13.09,
+          "duration": 7.7,
+          "mood": "Trầm ấm dịu dàng hồi tưởng, đọc tên 'He-len', 'Pay-na' và 'Y-bờ-nét' (Y'bneth) thật mượt tự nhiên",
+          "text": "Là tinh linh cuối cùng của Tổ Thụ Bình Minh, Helen được Payna và đại thụ Y'bneth yêu thương nuôi lớn."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Sự Hy Sinh Của Sư Phụ Payna",
+      "start": 21.29,
+      "end": 34.21,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 21.69,
+          "duration": 7.12,
+          "mood": "Trầm buồn xót xa, đọc tên 'Pay-na' rõ ràng, nhấn sâu vào 'đánh đổi sinh mệnh phong ấn cửa rừng'",
+          "text": "Nhưng một lần tự ý bỏ vị trí… đã khiến Payna phải đánh đổi sinh mệnh phong ấn cửa rừng."
+        },
+        {
+          "id": "l05_pn",
+          "cast_key": "payna",
+          "speaker": "Payna",
+          "af": "memory",
+          "start": 29.16,
+          "duration": 4.55,
+          "mood": "Ấm áp dịu dàng như người mẹ phút chia ly, không hề trách mắng mà tràn đầy yêu thương",
+          "text": "Đừng tự trách, con gái… hãy chọn con đường của riêng con."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Cửa Ngõ Biển Hoa & Sứ Mệnh Bảo Kê",
+      "start": 34.21,
+      "end": 42.63,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "lines": [
+        {
+          "id": "l06_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 34.61,
+          "duration": 7.52,
+          "mood": "Sâu lắng kiên cường, đọc tên 'He-len' rõ, nhấn ấm áp vào 'bảo vệ người mình thương'",
+          "text": "Không còn ham chứng tỏ bản thân, Helen hiểu rằng sức mạnh thật sự là để bảo vệ người mình thương."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Ánh Sáng Thần Thánh (Bảo Kê Đồng Đội)",
+      "start": 42.63,
+      "end": 46.98,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_impact",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v/s05.mp4",
+      "max_frame": 38,
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 505,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO character turning around or walking away. Dramatic slow-motion ethereal dark fantasy AAA CGI continuation of the exact starting frame: graceful forest priestess Helen remains firmly anchored in the foreground-left facing forward in her emerald-and-ivory robes with glowing crystal-wood deer antlers, her long honey-blonde hair and flowing ribbons stirring gently in storm rain as she channels her radiant flower staff. Streams of luminous emerald-green and golden healing light surge outward across the rain-lit clearing, enveloping the two wounded elven forest guardians ahead in shimmering protective golden-emerald shields that deflect incoming dark violet demon fire.",
+      "lines": [
+        {
+          "id": "l07_hl",
+          "cast_key": "helen",
+          "speaker": "Helen",
+          "start": 43.08,
+          "duration": 2.85,
+          "mood": "Kiên định, ấm áp tiếp sức giữa chiến trận nguy cấp, nhấn rõ 'Ánh Sáng Thần Thánh'",
+          "text": "Đừng ngã xuống — Ánh Sáng Thần Thánh ở ngay đây!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Linh Hoa Thánh Khiết (Choáng Liên Hoàn)",
+      "start": 46.98,
+      "end": 51.22,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 22,
+      "face_lock": {
+        "max_frame": 22,
+        "ellipse": [0.652, 0.348, 0.056, 0.042],
+        "track_box": [0.58, 0.28, 0.73, 0.41]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 506,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera zoom or character walking off screen. Dramatic slow-motion ethereal dark fantasy AAA CGI continuation of the exact starting frame: forest priestess Helen stands firmly anchored in the foreground-right facing forward with glowing antlers and poised flower staff, hair and flowing emerald robes drifting in night wind. In the left midground across the forest clearing, the radiant glowing emerald-gold spirit bird bursts with dazzling golden blossom shockwaves bouncing seamlessly between two charging clawed abyssal demons and the hooded purple shadow-mage behind them, binding and stunning all three in glowing golden-green floral light rings amid falling embers and rain.",
+      "lines": [
+        {
+          "id": "l08_hl",
+          "cast_key": "helen",
+          "speaker": "Helen",
+          "start": 47.38,
+          "duration": 2.74,
+          "mood": "Sắc sảo quyết đoán, vang sáng đầy nội lực bảo vệ khu rừng",
+          "text": "Linh Hoa Thánh Khiết — giữ chân bọn chúng lại!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào — Kết Giới Sinh Mệnh (Nhịp 1: Triệu Hồi)",
+      "start": 51.22,
+      "end": 55.07,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "sanctuary_bloom_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l09_hl",
+          "cast_key": "helen",
+          "speaker": "Helen",
+          "start": 51.67,
+          "duration": 2.05,
+          "mood": "Trang nghiêm bùng nổ thần lực rừng nguyên sinh, phát âm rõ sắc nét 'Kết giới sinh mệnh — khai mở!'",
+          "text": "Kết giới sinh mệnh — khai mở!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào — Kết Giới Sinh Mệnh (Nhịp 2: Sóng Thanh Tẩy)",
+      "start": 55.07,
+      "end": 59.07,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_sanctuary_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "max_frame": 23,
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "sfx_gain": 0.34,
+      "sfx_offset": 0.25,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 507,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation or zoom blur. Dramatic slow-motion ethereal fantasy AAA CGI continuation of the exact starting frame: a colossal radiant emerald-green and golden-white purifying lotus shockwave expands rapidly outward across the forest gate, vaporizing dark violet abyssal smoke into thousands of shimmering luminous petals and golden light motes while blasting the stunned horned demons and dark shadow-mage backward through the air in pouring night rain.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào — Kết Giới Sinh Mệnh (Nhịp 3: Biển Hoa Hồi Sinh)",
+      "start": 59.07,
+      "end": 68.43,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "battlefield_epic_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l10_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 59.47,
+          "duration": 8.36,
+          "mood": "Hùng tráng mà dịu dàng xúc động khi Biển Hoa nở rộ trở lại, đọc tên 'Pay-na' mượt mà",
+          "text": "Kể từ ngày ấy, Biển Hoa đã có vị Thần Rừng Hộ Mệnh mới — kế thừa trọn vẹn ý chí của Payna."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Bí Mật Dưới Tán Cổ Thụ",
+      "start": 68.43,
+      "end": 80.0,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l11_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 68.78,
+          "duration": 6.79,
+          "mood": "Ấm áp lắng đọng đầy cảm xúc",
+          "text": "Người đi qua rừng tưởng nàng cô độc… nhưng nàng chưa bao giờ một mình."
+        },
+        {
+          "id": "l12_hl",
+          "cast_key": "helen",
+          "speaker": "Helen",
+          "start": 75.82,
+          "duration": 3.73,
+          "mood": "Mỉm cười nhẹ nhàng xúc động, thầm thì đầy bình yên ấm áp",
+          "text": "Bí mật là… sư phụ chưa bao giờ rời xa ta."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở — Giấc Mơ Tổ Thụ Bốc Cháy & Veera",
+      "start": 80.0,
+      "end": 87.03,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 509,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dark gothic fantasy AAA CGI vertical close-up portrait at night: sinister demonic Queen of the Night Veera with curved dark obsidian horns, glowing magenta-violet eyes, dark violet-black hair, and baroque crimson-purple armored sorceress attire smiles wickedly straight into the camera as ominous dark purple Lokheim smoke curls around her raised clawed fingertips. Behind her in the foggy distance, the colossal ancient World Tree burns darkly with purple-crimson flames and drifting glowing embers. Subtle slow smirk, blinking eyes, gentle dark bat-wing stir, razor-sharp cinema lighting.",
+      "lines": [
+        {
+          "id": "l13_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 80.45,
+          "duration": 5.73,
+          "mood": "Chậm rãi, trầm mượt, ma mị lạnh gáy, nhấn sắc vào 'Tổ Thụ sẽ là kế tiếp'",
+          "text": "Payna đã ngã xuống rồi… Tổ Thụ sẽ là kế tiếp."
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 87.03,
+      "end": 91.83,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s01.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "HELEN — THẦN RỪNG HỘ MỆNH",
+    "question": "Bạn nhớ nhất khoảnh khắc nào của bộ đôi Payna – Helen, và chấm đội hình 5 tướng quốc dân mấy điểm?",
+    "cta": "Bình luận Tập 06 bạn muốn xem: Veera · Y'bneth hay Krixi Phần 2!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s01.jpg",
+    "thumbnail_lines": [
+      "SỰ HY SINH CỦA PAYNA",
+      "HELEN THỨC TỈNH"
+    ],
+    "thumbnail_kicker": "VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+    "summary": "Chốt mảnh ghép Support Quốc Dân trong đội hình 5 đường: câu chuyện đẫm nước mắt đằng sau Helen — tinh linh cuối cùng của Tổ Thụ Bình Minh, sự hy sinh của sư phụ Payna trước Veera và lời tiên tri Tổ Thụ bốc cháy.",
+    "alt_titles": [
+      "[Fan-Made] HELEN — Lời Hứa Dưới Tán Tổ Thụ & Sự Hy Sinh Của Payna #LienQuanMobile #Shorts",
+      "[Fan-Made] Vì Sao Payna Biến Mất Khỏi Liên Quân Để Nhường Chỗ Cho Helen? | AOV Bình Nguyên Ký",
+      "[Fan-Made] Bí Mật Khiến Fan Rưng Rưng Của Support Quốc Dân Helen: Sư Phụ Chưa Bao Giờ Rời Xa!"
+    ],
+    "pinned_comment": "Đủ trọn bộ đội hình 5 đường quốc dân rồi: Krixi (Mid) · Nakroth (Rừng) · Valhein (AD) · Arthur (Top) · Helen (SP)! Tập 06 bạn muốn mở đại chiến với ai: Veera, Y'bneth hay Krixi Phần 2?"
+  }
+}

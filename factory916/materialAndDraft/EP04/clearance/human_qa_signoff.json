@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP04",
+  "approved_by": "Chủ kênh",
+  "note": "User approved Staging + tightened thumbnail text fit",
+  "timestamp": "2026-12-11T14:21:00+0700",
+  "episode_json_sha256": "61095a078d7ed7bceb5128f6f30a02d6260895e0286a1000e26c08da27158001",
+  "staging_mp4_sha256": "604a8def4bdce7b957e6283fef22e8e662e5c710e14181d8eb4cb56878449172",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

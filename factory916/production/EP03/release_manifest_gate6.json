@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP03",
+  "packaged_at": "2026-12-11T12:01:54+0700",
+  "title": "[Fan-Made] VALHEIN — Từ Cống Phẩm Máu Đến Thợ Săn Quỷ | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP03/EP03_Valhein_TuCongPhamDenThoSanQuy_916_FanMade.mp4",
+      "sha256": "4339ebe28eed733b72dadd21177406e064da5329a0e131b4e319fadbc1a4e1bb"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP03_Valhein_TuCongPhamDenThoSanQuy_916_FanMade.mp4",
+      "sha256": "4339ebe28eed733b72dadd21177406e064da5329a0e131b4e319fadbc1a4e1bb"
+    },
+    "srt": {
+      "path": "factory916/production/EP03/EP03_Valhein_TuCongPhamDenThoSanQuy_916.srt",
+      "sha256": "ea0e2eb871d9508f7d2966d99d4668e127faa3c1ec47b10286ac452441d151e6"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP03/EP03_cover_1080x1920.jpg",
+      "sha256": "adf8230a650824f7e0d62a7ba0b213bbba065a67c6a1603f0e137f39c02a9e60"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP03/PUBLISH_PACKAGE_EP03.md",
+      "sha256": "6f80809615328713d6597047bf075eedb9118ab7787fcfbb2a1182facdd87391"
+    }
+  }
+}

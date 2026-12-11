@@ -161,7 +161,7 @@ def run_gate3(ep: Episode) -> Path:
                 _add(bgm, drum, ts, 0.28)
             _add(sfx, _riser(min(2.6, max(1.0, dur - 0.3)), 95.0, 480.0), max(st, en - 2.6), 0.22)
         elif bt == "climax":
-            is_high = preset in ("starfall_summon_1080p", "blade_storm_1080p", "ai_i2v_meteor_impact", "ai_i2v_blade_impact", "battlefield_epic_zoomout", "battlefield_breakout_zoomout")
+            is_high = preset in ("starfall_summon_1080p", "blade_storm_1080p", "bullet_storm_1080p", "holy_judgment_1080p", "sanctuary_bloom_1080p", "ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "battlefield_epic_zoomout", "battlefield_breakout_zoomout")
             ch = [98.0, 196.0, 293.66, 392.0, 587.33] if is_high else [73.42, 146.83, 220.0, 293.66, 349.23]
             _add(bgm, _pad(ch, dur + 0.15, 0.15, 0.35, shimmer=0.12 if is_high else 0.08), st, 0.45 if is_high else 0.40)
             for ts in np.arange(st + 0.1, en - 0.2, 0.625):
@@ -169,11 +169,17 @@ def run_gate3(ep: Episode) -> Path:
             arp = [587.33, 698.46, 880.0, 1174.66, 880.0, 698.46]
             for k, ts in enumerate(np.arange(st + 0.15, en - 0.2, 0.3125)):
                 _add(bgm, _note(arp[k % len(arp)], 0.32, 0.0), ts, 0.05, pan=0.25 if k % 2 else -0.25)
-            if preset in ("starfall_summon_1080p", "blade_storm_1080p"):
+            if preset in ("starfall_summon_1080p", "blade_storm_1080p", "bullet_storm_1080p", "holy_judgment_1080p", "sanctuary_bloom_1080p"):
                 _add(sfx, _riser(max(2.0, dur - 0.6), 120.0, 760.0), st + 0.5, 0.28)
-            elif preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact"):
+            elif preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact"):
                 _add(sfx, _whoosh(1.2, 91, 0.95), max(0.0, st - 0.25), 0.65)
-                _add(sfx, _boom(2.0, 210.0, 28.0), st + 0.32, 0.58)
+                if preset == "ai_i2v_silver_impact":
+                    for k in range(6):
+                        _add(sfx, _boom(0.32, 340.0 + k * 25.0, 68.0), st + 0.16 + k * 0.085, 0.36, pan=-0.35 + k * 0.14)
+                elif preset in ("ai_i2v_holy_impact", "ai_i2v_sanctuary_impact"):
+                    _add(sfx, _boom(2.4, 240.0, 26.0), st + 0.26, 0.62)
+                    _add(sfx, _pad([293.66, 440.0, 587.33, 880.0], 2.2, 0.08, 1.4, shimmer=0.16), st + 0.28, 0.32)
+                _add(sfx, _boom(2.0, 210.0, 28.0), st + 0.32, 0.55)
             elif preset in ("battlefield_epic_zoomout", "battlefield_breakout_zoomout"):
                 for off in [0.25, 0.95, 1.65, 2.25]:
                     if st + off < en:
@@ -227,7 +233,11 @@ def run_gate3(ep: Episode) -> Path:
     mix = bgm * duck_smooth[:, None] + sfx * (0.62 + 0.38 * duck_smooth[:, None]) + voice
     peak = float(np.max(np.abs(mix)))
     if peak > 0.88:
-        mix = np.tanh(mix / peak * 1.15) * 0.88
+        mix = np.tanh(mix / 0.88) * 0.88
+    cur_rms = float(np.sqrt(np.mean(mix ** 2))) + 1e-9
+    if 20.0 * np.log10(cur_rms) < -20.8:
+        gain_up = min(1.38, (10.0 ** (-20.0 / 20.0)) / cur_rms)
+        mix = np.tanh((mix * gain_up) / 0.88) * 0.88
 
     fi, fo = int(0.15 * SR), int(0.60 * SR)
     mix[:fi] *= np.linspace(0.0, 1.0, fi, dtype=np.float32)[:, None]

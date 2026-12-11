@@ -1,0 +1,390 @@
+{
+  "episode_id": "EP04",
+  "slug": "Arthur_ThanhGuomChinhNghia_916",
+  "title": "[Fan-Made] ARTHUR — Vị Vua Mở Kỷ Nguyên Nhân Loại | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Arthur (Thanh Gươm Chính Nghĩa)",
+  "theme_accent_rgb": [
+    244,
+    196,
+    56
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 84.56,
+  "bgm": "assets/audio/bgm_sword_of_justice_cinema.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Kỷ Nguyên Bóng Tối & Ngọn Cờ Đầu Tiên",
+      "start": 0.0,
+      "end": 6.61,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "hook_banner": "KỶ NGUYÊN BÓNG TỐI · NGỌN CỜ ĐẦU TIÊN",
+      "lines": [
+        {
+          "id": "l01_tq",
+          "cast_key": "chi_huy",
+          "speaker": "Tướng Quỷ",
+          "start": 0.65,
+          "duration": 5.46,
+          "mood": "Khinh miệt, tàn bạo, gầm trầm khàn đầy ngạo mạn của tướng ác quỷ Vực Hỗn Mang",
+          "text": "Loài người hèn yếu… không thần linh nào cứu nổi lũ sâu kiến các ngươi đâu!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Kỷ Nguyên Bóng Tối & Ngọn Cờ Đầu Tiên",
+      "start": 6.61,
+      "end": 11.47,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 401,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dark epic fantasy AAA CGI vertical close-up portrait in fiery storm rain: heroic blonde knight Arthur in heavy ornate battle-scarred golden plate armor and flowing royal-blue cape lifts his chin firmly with fierce determined blue eyes. Wet golden hair strands stir in the storm wind, embers and raindrops stream across his ornate golden pauldrons, and his massive golden holy greatsword held diagonally glows intensely brighter with shimmering radiant golden holy runes. Natural subtle blinking, breathing, stoic royal resolve, hyper-detailed cinema lighting.",
+      "lines": [
+        {
+          "id": "l02_ar",
+          "cast_key": "arthur",
+          "speaker": "Arthur",
+          "start": 7.06,
+          "duration": 3.51,
+          "mood": "Dõng dạc, kiêu hùng bất khuất, dừng ngắn sau 'Không cần thần linh cứu…' rồi chốt vang đầy khí phách",
+          "text": "Không cần thần linh cứu… chính ta sẽ mở đường!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Thời Đại Đức Tin Sụp Đổ",
+      "start": 11.47,
+      "end": 19.92,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_down_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 11.92,
+          "duration": 7.5,
+          "mood": "Trầm ấm sử thi, nặng trĩu bi thương về thời đại hỗn loạn của nhân loại",
+          "text": "Thuở đức tin sụp đổ, loài người chia rẽ bị quỷ dữ tàn sát và muôn tộc khinh rẻ."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Hội Hiệp Sĩ & Ân Sủng Tháp Quang Minh",
+      "start": 19.92,
+      "end": 32.42,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 20.32,
+          "duration": 6.19,
+          "mood": "Hùng tráng trang nghiêm, nhấn rõ 'Hoàng tử Okka' và 'Tháp Quang Minh ban thánh quang hộ mệnh'",
+          "text": "Hoàng tử Okka lập Hội Hiệp Sĩ, khiến cả Tháp Quang Minh phải ban thánh quang hộ mệnh."
+        },
+        {
+          "id": "l05_il",
+          "cast_key": "ilumia",
+          "speaker": "Nữ Thần Ilumia",
+          "af": "memory",
+          "start": 26.86,
+          "duration": 5.06,
+          "mood": "Thiêng liêng, cao quý vang vọng từ bầu trời ánh sáng, chậm rãi đầy quyền năng",
+          "text": "Hãy mang ánh sáng công lý… dẫn lối nhân loại."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Cái Gai Trong Mắt Ma Vương Maloch",
+      "start": 32.42,
+      "end": 38.84,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "lines": [
+        {
+          "id": "l06_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 32.82,
+          "duration": 5.47,
+          "mood": "Dồn dập căng thẳng, đọc tên 'Ma Vương Ma-lốc' rõ ràng, nhấn uy hiểm vào 'ác quỷ phục kích'",
+          "text": "Trở thành cái gai trong mắt Ma Vương Maloch, Hội Hiệp Sĩ liên tục bị ác quỷ phục kích."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Gươm Chính Nghĩa (Câm Lặng Pháp Sư)",
+      "start": 38.84,
+      "end": 43.18,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_impact",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 36,
+      "face_lock": {
+        "max_frame": 36,
+        "ellipse": [0.378, 0.338, 0.054, 0.042],
+        "track_box": [0.30, 0.27, 0.46, 0.40]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 405,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO character turning around or walking away. Dramatic slow-motion dark epic fantasy AAA CGI continuation of the exact starting frame: golden-armored blonde knight Arthur remains firmly anchored in the foreground-left facing forward in his heroic frontline strike pose, his royal-blue cape billowing violently in fiery wind and golden holy aura radiating off his ornate armor. His raised massive golden greatsword emits a blazing crescent wave of radiant golden light that smashes directly into the hooded demon fire-mage in the right midground, shattering his crimson spell circle into bursting golden silence runes, sparks, and flying embers while demons recoil in rain.",
+      "lines": [
+        {
+          "id": "l07_tq",
+          "cast_key": "chi_huy",
+          "speaker": "Tướng Quỷ",
+          "start": 39.29,
+          "duration": 2.84,
+          "mood": "Gào thét hoảng loạn giận dữ giữa chiến trận rực lửa, nhịp dồn dập",
+          "text": "Chặn hắn lại! Đừng để tên hoàng tử đó phá đội hình!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Thần Vật Hộ Thân (Vòng Thánh Kiếm)",
+      "start": 43.18,
+      "end": 47.75,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 36,
+      "face_lock": {
+        "max_frame": 36,
+        "ellipse": [0.504, 0.348, 0.054, 0.042],
+        "track_box": [0.42, 0.27, 0.58, 0.40]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 406,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera zoom or character walking off screen. Dramatic slow-motion dark epic fantasy AAA CGI continuation of the exact starting frame: golden-armored blonde knight Arthur stands rock-solid anchored in the center foreground facing forward with steely blue eyes and billowing royal-blue cape, holding his massive golden greatsword braced across his chest. Three radiant glowing golden ethereal holy swords orbit swiftly in a blazing golden light ring around his body, deflecting heavy demon axes and blasting two charging clawed hell-warriors backward on both sides in a shower of bright golden sparks and storm rain.",
+      "lines": [
+        {
+          "id": "l08_ar",
+          "cast_key": "arthur",
+          "speaker": "Arthur",
+          "start": 43.58,
+          "duration": 3.12,
+          "mood": "Vang dội hào sảng, chính trực bất khuất, nhấn chắc nịch vào 'công lý!'",
+          "text": "Bóng tối… không bao giờ khuất phục được công lý!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào — Công Lý Phán Quyết (Nhịp 1: Triệu Hồi)",
+      "start": 47.75,
+      "end": 52.14,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "holy_judgment_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l09_ar",
+          "cast_key": "arthur",
+          "speaker": "Arthur",
+          "start": 48.2,
+          "duration": 2.79,
+          "mood": "Gầm vang đầy thần lực tối thượng lúc tung chiêu cuối, phát âm rõ ràng sắc nét từng chữ 'Công lý phán quyết — giáng thế!'",
+          "text": "Công lý phán quyết — giáng thế!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào — Công Lý Phán Quyết (Nhịp 2: Đòn Trực Diện)",
+      "start": 52.14,
+      "end": 56.14,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_holy_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "max_frame": 27,
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "sfx_gain": 0.36,
+      "sfx_offset": 0.25,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 407,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation or zoom blur. Dramatic slow-motion dark epic fantasy AAA CGI continuation of the exact starting frame: the colossal blazing golden holy greatsword slams down into the cracked volcanic stone ground, unleashing a blinding eruption of golden divine lightning and towering pillars of radiant sunlight through fissures. Massive shockwaves hurl the armored demon general and surrounding dark hell-warriors high into the air amid shattering rocks, flying golden sparks, and swirling dust in pouring rain.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào — Công Lý Phán Quyết (Nhịp 3: Toàn Cảnh Bình Minh)",
+      "start": 56.14,
+      "end": 63.42,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "battlefield_breakout_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l10_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 56.54,
+          "duration": 6.23,
+          "mood": "Hào hùng vang dội, trang nghiêm đầy niềm tự hào sử thi khi ánh dương bừng sáng",
+          "text": "Kể từ đêm ấy, nhân loại không còn quỳ gối — ánh sáng Công Lý đã mở ra kỷ nguyên mới."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Truyền Ngọn Đuốc Cho Tri Kỷ Thane",
+      "start": 63.42,
+      "end": 73.1,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l11_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 63.77,
+          "duration": 5.36,
+          "mood": "Trầm ấm xúc động, đọc tên 'Thên' (Thane) chuẩn tự nhiên",
+          "text": "Và ngọn đuốc bất khuất ấy… được Arthur trao tiếp cho người bạn tri kỷ Thane."
+        },
+        {
+          "id": "l12_ar",
+          "cast_key": "arthur",
+          "speaker": "Arthur",
+          "start": 69.38,
+          "duration": 3.27,
+          "mood": "Trầm hùng, gửi gắm tin tưởng sâu sắc như lời truyền ngôi bất diệt",
+          "text": "Chừng nào kiếm còn sáng… nhân loại còn đứng vững."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở — Lời Hăm Dọa Của Ma Vương Maloch",
+      "start": 73.1,
+      "end": 79.76,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 409,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dark hellish fantasy AAA CGI vertical close-up portrait inside a blazing volcanic obsidian throne hall of Lokheim: terrifying Demon Lord Maloch with massive curved obsidian horns, huge dark bat wings spreading subtly behind him, scorched iron armor, and blazing molten crimson eyes tilts his horned head menacingly forward as hellfire embers drift upward and his colossal glowing magma-red demon cleaver sword flares intensely in his clawed fist. Subtle breathing, smoldering dark smoke, razor-sharp cinema lighting.",
+      "lines": [
+        {
+          "id": "l13_ml",
+          "cast_key": "chi_huy",
+          "speaker": "Ma Vương Maloch",
+          "start": 73.55,
+          "duration": 5.36,
+          "mood": "Gầm trầm rùng mình, lạnh gáy đầy sát khí hủy diệt của Ma Vương địa ngục, nhấn gằn vào 'đích thân ta sẽ bẻ gãy!'",
+          "text": "Thanh gươm ánh sáng đó… đích thân ta sẽ bẻ gãy!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 79.76,
+      "end": 84.56,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s01.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "ARTHUR — THANH GƯƠM CHÍNH NGHĨA",
+    "question": "\"Đấu Sĩ Quốc Dân\" Arthur trong ký ức bạn đỉnh nhất: xoay chiêu 2 càn giao tranh hay bổ Công Lý Phán Quyết?",
+    "cta": "Bình luận vị tướng tiếp theo cho Tập 05 (Maloch · Ilumia · Thane)!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s01.jpg",
+    "thumbnail_lines": [
+      "THANH GƯƠM",
+      "CHÍNH NGHĨA"
+    ],
+    "thumbnail_kicker": "VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+    "summary": "Không chỉ là 'Đấu Sĩ Quốc Dân' gắn liền tuổi thơ game thủ Liên Quân, trong Lore gốc Athanor, Hoàng tử Okka Arthur chính là vị lãnh đạo đầu tiên dựng ngọn cờ Hội Hiệp Sĩ, nhận ân sủng Tháp Quang Minh và đối đầu trực diện quân đoàn Ma Vương Maloch.",
+    "alt_titles": [
+      "[Fan-Made] ARTHUR — Vị Vua Mở Kỷ Nguyên Nhân Loại #LienQuanMobile #Shorts",
+      "[Fan-Made] Lore Đỉnh Cao Của 'Đấu Sĩ Quốc Dân' Arthur: Cái Gai Trong Mắt Ma Vương Maloch! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Vì Sao Cả Tháp Quang Minh Phải Ban Thánh Quang Cho Arthur? | Lore Liên Quân"
+    ],
+    "pinned_comment": "Từ Krixi (EP01), Nakroth (EP02), Valhein (EP03) đến Đấu Sĩ Quốc Dân Arthur & lời khiêu chiến của Ma Vương Maloch (EP04) — Tập 05 bạn muốn gọi tên ai: Maloch, Ilumia hay Thane?"
+  }
+}

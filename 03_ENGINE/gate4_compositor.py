@@ -203,6 +203,133 @@ class BladeStormField:
         return np.clip(bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 10.0) * 0.78 + cv2.GaussianBlur(core, (0, 0), 1.5) * 0.92, 0, 255).astype(np.uint8)
 
 
+class BulletStormField:
+    """Radiating 6-bolt silver-cyan & gold arcane bullet fan & muzzle sparks for Valhein's Bão Đạn."""
+    def __init__(self, w: int, h: int, count: int = 18, seed: int = 307):
+        self.w, self.h, self.count = w, h, count
+        rng = np.random.default_rng(seed)
+        # 6 signature silver fan rays + ambient high-speed silver/gold streaks
+        self.fan_angles = np.linspace(-0.48, 0.48, 6, dtype=np.float32)
+        self.ang = rng.uniform(-0.62, 0.62, count).astype(np.float32)
+        self.speed = rng.uniform(950.0, 1700.0, count).astype(np.float32)
+        self.tail = rng.uniform(140.0, 320.0, count).astype(np.float32)
+        self.ph = rng.uniform(0.0, 1.0, count).astype(np.float32)
+        self.thick = rng.uniform(2.6, 5.4, count).astype(np.float32)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        glow = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        core = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        ox, oy = self.w * 0.50, self.h * 0.305
+        # Pulsing silver-gold arcane charge ring around Valhein's pistol barrel
+        pulse = 0.55 + 0.45 * math.sin(t * 7.5)
+        cv2.circle(glow, (int(ox), int(oy)), int(38 + 26 * pulse), (255 * pulse, 210 * pulse, 130 * pulse), 6, cv2.LINE_AA)
+        # 6 fan silver bullet tracers sweeping outward
+        for k, a in enumerate(self.fan_angles):
+            cyc = (t * 2.1 + k * 0.06) % 1.0
+            dist = 45.0 + cyc * (self.h * 0.72)
+            dx, dy = math.sin(a), math.cos(a) * (0.42 if k % 2 == 0 else -0.35)
+            norm = math.hypot(dx, dy) + 1e-6
+            dx, dy = dx / norm, dy / norm
+            hx, hy = ox + dx * dist, oy + dy * dist
+            tx, ty = ox + dx * max(20.0, dist - 220.0), oy + dy * max(20.0, dist - 220.0)
+            fade = math.sin(math.pi * cyc)
+            col_g = (255 * fade, 225 * fade, 145 * fade) if k % 2 == 0 else (150 * fade, 225 * fade, 255 * fade)
+            cv2.line(glow, (int(tx), int(ty)), (int(hx), int(hy)), col_g, 11, cv2.LINE_AA)
+            cv2.circle(glow, (int(hx), int(hy)), 12, (255 * fade, 240 * fade, 195 * fade), -1, cv2.LINE_AA)
+            cv2.line(core, (int(tx), int(ty)), (int(hx), int(hy)), (255 * fade, 250 * fade, 240 * fade), 3, cv2.LINE_AA)
+        # Ambient radial silver/gold sparks
+        for i in range(self.count):
+            cyc = (t * 1.85 + self.ph[i]) % 1.0
+            dist = 35.0 + cyc * self.speed[i] * 0.52
+            ang = self.ang[i] * 2.6 + (0.0 if i % 2 == 0 else math.pi)
+            dx, dy = math.cos(ang), math.sin(ang)
+            hx, hy = ox + dx * dist, oy + dy * dist
+            tx, ty = hx - dx * self.tail[i] * 0.45, hy - dy * self.tail[i] * 0.45
+            al = math.sin(math.pi * cyc)
+            th = max(2, int(self.thick[i] * al))
+            col = (255 * al, 220 * al, 120 * al) if i % 3 else (120 * al, 215 * al, 255 * al)
+            cv2.line(glow, (int(tx), int(ty)), (int(hx), int(hy)), col, th * 2, cv2.LINE_AA)
+            cv2.line(core, (int(tx), int(ty)), (int(hx), int(hy)), (250 * al, 245 * al, 235 * al), max(1, th - 1), cv2.LINE_AA)
+        return np.clip(bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 9.0) * 0.72 + cv2.GaussianBlur(core, (0, 0), 1.4) * 0.90, 0, 255).astype(np.uint8)
+
+
+class HolyJudgmentField:
+    """Descending heavenly golden light pillar, sacred sword-aura streaks & rising embers for Arthur's Công Lý Phán Quyết."""
+    def __init__(self, w: int, h: int, count: int = 16, seed: int = 407):
+        self.w, self.h, self.count = w, h, count
+        rng = np.random.default_rng(seed)
+        self.xs = rng.uniform(0.18 * w, 0.82 * w, count).astype(np.float32)
+        self.speed = rng.uniform(420.0, 920.0, count).astype(np.float32)
+        self.length = rng.uniform(130.0, 310.0, count).astype(np.float32)
+        self.ph = rng.uniform(0.0, 1.0, count).astype(np.float32)
+        self.thick = rng.uniform(2.5, 5.5, count).astype(np.float32)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        glow = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        core = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        # Pulsing heavenly golden pillar centered on Arthur & his raised greatsword
+        cx = self.w * 0.50
+        pulse = 0.65 + 0.35 * math.sin(t * 5.4)
+        xx = np.arange(self.w, dtype=np.float32)
+        beam = np.exp(-0.5 * ((xx - cx) / (self.w * 0.14)) ** 2)[None, :, None]
+        yfade = np.linspace(1.0, 0.35, self.h, dtype=np.float32)[:, None, None]
+        pillar = beam * yfade * (42.0 * pulse) * np.array([0.35, 0.82, 1.0], dtype=np.float32)
+        # Rising/converging golden holy energy streaks
+        for i in range(self.count):
+            cyc = (t * 1.45 + self.ph[i]) % 1.0
+            y1 = self.h * 0.92 - cyc * (self.h * 0.88)
+            y0 = y1 + self.length[i] * (0.6 + 0.4 * math.sin(math.pi * cyc))
+            x = int(self.xs[i] + math.sin(t * 2.5 + i) * 18.0)
+            al = math.sin(math.pi * cyc)
+            th = max(2, int(self.thick[i] * al))
+            cv2.line(glow, (x, int(y0)), (x, int(y1)), (75 * al, 205 * al, 255 * al), th * 3, cv2.LINE_AA)
+            cv2.line(core, (x, int(y0)), (x, int(y1)), (210 * al, 245 * al, 255 * al), max(1, th - 1), cv2.LINE_AA)
+        return np.clip(
+            bgr.astype(np.float32) + pillar + cv2.GaussianBlur(glow, (0, 0), 10.0) * 0.68 + cv2.GaussianBlur(core, (0, 0), 1.5) * 0.88,
+            0, 255,
+        ).astype(np.uint8)
+
+
+class SanctuaryBloomField:
+    """Expanding emerald-gold healing sanctuary rings & rising luminous flower petals for Helen's Kết Giới Sinh Mệnh."""
+    def __init__(self, w: int, h: int, count: int = 26, seed: int = 507):
+        self.w, self.h, self.count = w, h, count
+        rng = np.random.default_rng(seed)
+        self.xs = rng.uniform(0.08 * w, 0.92 * w, count).astype(np.float32)
+        self.speed = rng.uniform(180.0, 440.0, count).astype(np.float32)
+        self.ph = rng.uniform(0.0, 1.0, count).astype(np.float32)
+        self.rad = rng.uniform(4.0, 10.0, count).astype(np.float32)
+        self.sway = rng.uniform(14.0, 42.0, count).astype(np.float32)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        glow = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        core = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        cx, cy = int(self.w * 0.50), int(self.h * 0.82)
+        # Expanding concentric healing emerald-gold sanctuary ripples
+        for k in range(3):
+            cyc = (t * 0.85 + k * 0.333) % 1.0
+            rx = int(self.w * (0.14 + 0.44 * cyc))
+            ry = int(rx * 0.36)
+            al = math.sin(math.pi * cyc)
+            col = (140 * al, 255 * al, 175 * al) if k % 2 == 0 else (115 * al, 235 * al, 255 * al)
+            cv2.ellipse(glow, (cx, cy), (rx, ry), 0, 0, 360, col, 10, cv2.LINE_AA)
+            cv2.ellipse(core, (cx, cy), (rx, ry), 0, 0, 360, (220 * al, 255 * al, 235 * al), 2, cv2.LINE_AA)
+        # Rising luminous bioluminescent blossoms & healing pollen motes
+        for i in range(self.count):
+            cyc = (t * 0.58 + self.ph[i]) % 1.0
+            y = int(self.h * 0.94 - cyc * self.h * 0.88)
+            x = int(self.xs[i] + math.sin(t * 2.4 + i * 1.1) * self.sway[i])
+            al = math.sin(math.pi * cyc)
+            r = max(2, int(self.rad[i] * (0.7 + 0.4 * al)))
+            col = (130 * al, 255 * al, 170 * al) if i % 2 == 0 else (120 * al, 235 * al, 255 * al)
+            cv2.circle(glow, (x, y), r * 2 + 2, col, -1, cv2.LINE_AA)
+            cv2.circle(core, (x, y), max(2, r - 2), (235 * al, 255 * al, 240 * al), -1, cv2.LINE_AA)
+        return np.clip(
+            bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 11.0) * 0.70 + cv2.GaussianBlur(core, (0, 0), 1.6) * 0.88,
+            0, 255,
+        ).astype(np.uint8)
+
+
 def _wrap(draw: ImageDraw.ImageDraw, text: str, font, max_w: int, stroke: int = 4) -> list[str]:
     lines, cur = [], []
     for word in text.split():
@@ -314,6 +441,15 @@ class _SceneLoader:
         elif self.preset == "blade_storm_1080p":
             self.particles = ParticleField(self.w, self.h, 48, 207, "ember")
             self.meteors = BladeStormField(self.w, self.h, 14, 208)
+        elif self.preset == "bullet_storm_1080p":
+            self.particles = ParticleField(self.w, self.h, 46, 307, "ember")
+            self.meteors = BulletStormField(self.w, self.h, 18, 308)
+        elif self.preset == "holy_judgment_1080p":
+            self.particles = ParticleField(self.w, self.h, 52, 407, "ember")
+            self.meteors = HolyJudgmentField(self.w, self.h, 16, 408)
+        elif self.preset == "sanctuary_bloom_1080p":
+            self.particles = ParticleField(self.w, self.h, 54, 507, "firefly")
+            self.meteors = SanctuaryBloomField(self.w, self.h, 26, 508)
         elif self.preset == "lokheim_veera_reveal_1080p":
             self.particles = ParticleField(self.w, self.h, 36, 209, "ember")
             self.meteors = ParticleField(self.w, self.h, 18, 210, "violet_smoke")
@@ -342,12 +478,21 @@ class _SceneLoader:
             fr = _crop_cam(raw_fr, self.w, self.h, 1.0, px, 0.5)
             if self.preset == "ai_i2v_impact" and 0.85 <= t_rel <= 1.45:
                 fr = _chromatic_shake(fr, self.w, self.h, math.sin(math.pi * (t_rel - 0.85) / 0.60), t_rel)
-            elif self.preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact"):
+            elif self.preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact"):
                 if 0.25 <= t_rel <= 0.95:
                     fr = _chromatic_shake(fr, self.w, self.h, math.sin(math.pi * (t_rel - 0.25) / 0.70) * 1.25, t_rel)
-                if 0.28 <= t_rel <= 0.56:
-                    fl = math.sin(math.pi * (t_rel - 0.28) / 0.28) * 0.42
-                    flash_bgr = (225, 195, 255) if self.preset == "ai_i2v_blade_impact" else (215, 255, 232)
+                if 0.28 <= t_rel <= 0.58:
+                    fl = math.sin(math.pi * (t_rel - 0.28) / 0.30) * 0.44
+                    if self.preset == "ai_i2v_blade_impact":
+                        flash_bgr = (225, 195, 255)
+                    elif self.preset == "ai_i2v_silver_impact":
+                        flash_bgr = (255, 240, 205)
+                    elif self.preset == "ai_i2v_holy_impact":
+                        flash_bgr = (175, 238, 255)
+                    elif self.preset == "ai_i2v_sanctuary_impact":
+                        flash_bgr = (195, 255, 220)
+                    else:
+                        flash_bgr = (215, 255, 232)
                     fr = cv2.addWeighted(fr, 1.0 - fl, np.full_like(fr, flash_bgr), fl, 0)
             return _vignette(fr, self.w, self.h, 0.22)
 
@@ -391,6 +536,24 @@ class _SceneLoader:
             ys = np.linspace(0.0, 1.0, self.h, dtype=np.float32)[:, None, None] ** 1.6
             fr = np.clip(fr.astype(np.float32) + ys * (16.0 * pu) * np.array([0.65, 0.20, 1.0], dtype=np.float32), 0, 255).astype(np.uint8)
             return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.24)
+        if self.preset == "bullet_storm_1080p":
+            fr = _crop_cam(self.img_big, self.w, self.h, 1.02 + 0.08 * sp, px, 0.50 + 0.010 * math.sin(t_rel * 2.6))
+            pu = 0.5 + 0.5 * math.sin(t_rel * 4.2)
+            ys = np.linspace(0.0, 1.0, self.h, dtype=np.float32)[:, None, None] ** 1.5
+            fr = np.clip(fr.astype(np.float32) + ys * (15.0 * pu) * np.array([1.0, 0.85, 0.48], dtype=np.float32), 0, 255).astype(np.uint8)
+            return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.22)
+        if self.preset == "holy_judgment_1080p":
+            fr = _crop_cam(self.img_big, self.w, self.h, 1.02 + 0.085 * sp, px, 0.52 - 0.025 * sp)
+            pu = 0.5 + 0.5 * math.sin(t_rel * 4.0)
+            ys = np.linspace(1.0, 0.0, self.h, dtype=np.float32)[:, None, None] ** 1.4
+            fr = np.clip(fr.astype(np.float32) + ys * (18.0 * pu) * np.array([0.35, 0.84, 1.0], dtype=np.float32), 0, 255).astype(np.uint8)
+            return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.20)
+        if self.preset == "sanctuary_bloom_1080p":
+            fr = _crop_cam(self.img_big, self.w, self.h, 1.02 + 0.075 * sp, px, 0.52 - 0.020 * sp)
+            pu = 0.5 + 0.5 * math.sin(t_rel * 3.4)
+            ys = np.linspace(0.0, 1.0, self.h, dtype=np.float32)[:, None, None] ** 1.6
+            fr = np.clip(fr.astype(np.float32) + ys * (17.0 * pu) * np.array([0.45, 1.0, 0.72], dtype=np.float32), 0, 255).astype(np.uint8)
+            return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.20)
         if self.preset == "lokheim_veera_reveal_1080p":
             fr = _crop_cam(self.img_big, self.w, self.h, 1.00 + 0.10 * sp, 0.50 + 0.07 * sp, 0.50 - 0.07 * sp)
             pu = 0.55 + 0.45 * math.sin(t_rel * 3.2)

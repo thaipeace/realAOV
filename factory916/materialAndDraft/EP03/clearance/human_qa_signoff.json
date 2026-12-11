@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP03",
+  "approved_by": "Chủ kênh",
+  "note": "User approved Staging (lên production)",
+  "timestamp": "2026-12-11T12:01:50+0700",
+  "episode_json_sha256": "428aae1a924eb760a8fee36e5a168d0a87f37cf1473d44307231deb9a7128052",
+  "staging_mp4_sha256": "4339ebe28eed733b72dadd21177406e064da5329a0e131b4e319fadbc1a4e1bb",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}
