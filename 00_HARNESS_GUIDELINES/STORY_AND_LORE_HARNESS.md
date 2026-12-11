@@ -17,3 +17,11 @@
 - Mọi câu thoại ngắn, sắc, tự nhiên theo phương ngữ miền Nam (`≤ 22 từ/câu`, mật độ ~100–130 từ/phút).
 - Phân tách rõ rệt âm sắc theo `02_CAST/cast.json` (tối thiểu 3–4 giọng khác nhau về độ trầm/sáng); khóa cố định 1 model TTS (`gemini-3.8-flash-tts`), **cấm `asetrate`/`atempo`**, nghe kiểm tra từng file WAV rồi mới dàn lại timeline (`Real-TTS Retiming`).
 - **Hình vào trước tiếng (`≥ 0.30s`):** Khi cắt sang cảnh mới, hình phải lên trước rồi giọng mới cất lên.
+
+## 4. Liên Hoàn Theo Season Playlist & Dấu Vết Thứ Tự (`aov-lore-continuity`)
+- **1 Tướng = 1 Short Lore gốc · 1 Season = 1 Playlist hoàn chỉnh:** Nhân vật xuất hiện ở ≥ 2 Season (`🔁` như `Veera`, `Maloch`, `Richter`, `Rourke`, `Capheny`, `Valhein`, `Bonnie`, `Lorion`, `Eland'orr`, `Ilumia`, `Aleister`, `Errol`) dùng chung **1 video duy nhất** được add vào cả các Playlist liên quan.
+- **Kiểm tra trước khi viết kịch bản:** Chạy `python3 .agents/skills/aov-lore-continuity/scripts/continuity_check.py <hero_slug>` để lấy đúng vị trí Playlist, **Dấu vết hồi đáp (`Incoming Clues`)**, **Dấu vết mở đường (`Outgoing Breadcrumbs`)** và **Khóa thứ tự thời gian (`Causal Locks`)**.
+- **Quy tắc Kết mở theo loại tập:**
+  - *Tập đơn tuyến (1 Season):* Hồi đáp chi tiết tập đứng ngay trước và cài Hook dẫn thẳng sang tập đứng ngay sau.
+  - *Tập cầu nối dùng chung (`🔁`):* **BẮT BUỘC dùng Kết mở vũ trụ trung tính** (cấm đọc số tập, tên Season, hay chỉ đích danh 1 tập kế tiếp cố định), chỉ cài chi tiết canon đa tuyến để thả vào Playlist nào cũng khớp nhịp tự nhiên.
+- **Khối Continuity bắt buộc trong `SCRIPT.md`:** Ghi rõ Season(s) + vị trí, loại Kết mở, cảnh cài dấu vết Incoming/Outgoing và xác nhận không vi phạm khóa thời gian trước khi trình user duyệt.

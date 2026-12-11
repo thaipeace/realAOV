@@ -17,7 +17,7 @@ Use this skill for **ALL** AOV Lore Cinema episodes in `/Users/thainguyendev/pro
 - **Lore & Cast Databases:** `01_LORE_MAP/aov_heroes_master.json`, `02_CAST/cast.json`, `02_CAST/character_sheets/`
 
 ## Mandatory Production Rules
-1. **Canon Lore First, Zero Wikipedia Narration:** Always verify hero canon lore in `01_LORE_MAP/` + web if needed. Draft a reviewable script with Setup–Payoff map, 00:00 Hook, 3-beat Climax (`summon -> direct impact -> battlefield zoom-out`), tight aftermath (`≤ 9s`), and chilling universe cliffhanger with hard cut to black. Wait for user script sign-off before rendering.
+1. **Canon Lore First, Season-Playlist Continuity & Zero Wikipedia Narration:** Always activate `aov-lore-continuity` and run `python3 .agents/skills/aov-lore-continuity/scripts/continuity_check.py <hero_slug>` BEFORE outlining or writing a script. Verify hero canon lore in `01_LORE_MAP/aov_heroes_master.json` + official sources if empty. Embed required incoming/outgoing Season Playlist breadcrumbs, obey chronological causal locks, and enforce a **Neutral Universe Cliffhanger** for any Shared Bridge Hero (`🔁`, appearing in ≥ 2 Seasons). Draft a reviewable script with Continuity Matrix, Setup–Payoff map, 00:00 Hook, 3-beat Climax (`summon -> direct impact -> battlefield zoom-out`), tight aftermath (`≤ 9s`), and hard cut to black. Wait for user script sign-off before rendering.
 2. **Character Sheet Lock & Small-Face VAE Law:**
    - Generate and visually verify a 10/10 Master Character Sheet in `02_CAST/character_sheets/` first, and reference it in every hero scene keyframe.
    - **NEVER** use raw Wan2.2 `960×544` I2V on medium/wide hero shots without running `facelock` and visually inspecting the zoomed `300×300` `face_qc_sheet.png`!
