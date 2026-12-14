@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP08",
+  "packaged_at": "2026-12-14T11:31:11+0700",
+  "title": "[Fan-Made] FLORENTINO — Công Tử Ăn Chơi Hay Kiếm Thánh Của Norman? | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP08/EP08_Florentino_TayKiemHaoHoa_916_FanMade.mp4",
+      "sha256": "780b13db4bc9c704103b5a4931bd39574729b8d680469e085181927565ab8c88"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP08_Florentino_TayKiemHaoHoa_916_FanMade.mp4",
+      "sha256": "780b13db4bc9c704103b5a4931bd39574729b8d680469e085181927565ab8c88"
+    },
+    "srt": {
+      "path": "factory916/production/EP08/EP08_Florentino_TayKiemHaoHoa_916.srt",
+      "sha256": "71724d896ebfbf066b4dc00430c955722da4f7135e57c8fdeb8f246036571bfc"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP08/EP08_cover_1080x1920.jpg",
+      "sha256": "b05b01eb30cd8d57f4ad48bca0381dfbfb9615452a65dd6a0255f2aa68613983"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP08/PUBLISH_PACKAGE_EP08.md",
+      "sha256": "6448a79c6cad1f6e5dab3c8e9c052e112f3d28be8c6e9da7d750c02e4daf6687"
+    }
+  }
+}

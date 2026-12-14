@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP10",
+  "packaged_at": "2026-12-14T14:52:40+0700",
+  "title": "[Fan-Made] ROURKE — Tự Chặt Tay Cười Vang & Lão Tướng Nỏ Máy Biên Giới | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP10/EP10_Rourke_LaoTuongLacQuan_916_FanMade.mp4",
+      "sha256": "e28b4b980fc07d1265e0ed7beadef09bcdc849adf94d77867d55ef17d09d0c1c"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP10_Rourke_LaoTuongLacQuan_916_FanMade.mp4",
+      "sha256": "e28b4b980fc07d1265e0ed7beadef09bcdc849adf94d77867d55ef17d09d0c1c"
+    },
+    "srt": {
+      "path": "factory916/production/EP10/EP10_Rourke_LaoTuongLacQuan_916.srt",
+      "sha256": "09bd996b630c7490af0605cce944f3a4863d397dd91f761f6496d2e5689bff13"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP10/EP10_cover_1080x1920.jpg",
+      "sha256": "c382bee3a71de1f19b9f7fdd1f28b20a72a42e45a38248e9d1c0de539ceb6d79"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP10/PUBLISH_PACKAGE_EP10.md",
+      "sha256": "0c5a39c4076efeac39383436b9e5f7e96053814f5e6bf71e09fb4f801563551b"
+    }
+  }
+}

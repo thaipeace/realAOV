@@ -1,0 +1,389 @@
+{
+  "episode_id": "EP07",
+  "slug": "Arduin_LinhHonPhanNo_916",
+  "title": "[Fan-Made] ARDUIN — Từ Chiến Tướng Veda Đến Linh Hồn Giáp Băng | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Arduin (Linh Hồn Phẫn Nộ)",
+  "theme_accent_rgb": [
+    120,
+    210,
+    255
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 106.05,
+  "bgm": "assets/audio/bgm_frostfire_wrath_cinema.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Tuyệt Địa Băng Sương & Cái Bẫy Của Veera",
+      "start": 0.0,
+      "end": 9.3,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "hook_banner": "TUYỆT ĐỊA BĂNG SƯƠNG · CÁI BẪY CỦA VEERA",
+      "lines": [
+        {
+          "id": "l01_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 0.4,
+          "duration": 8.51,
+          "mood": "Ma mị, hiểm độc, mỉa mai đầy đắc thắng giữa biển băng hỏa rực cháy",
+          "text": "Tự dẫn quân vào tuyệt địa băng sương… ngươi tự chôn sống cả quân đoàn rồi, Arduin!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Lời Thề Của Chiến Tướng Veda",
+      "start": 9.3,
+      "end": 13.85,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 701,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dark epic fantasy AAA CGI vertical close-up portrait inside a freezing icy canyon blazing with unnatural blue-violet frost fire: battle-scarred living human Veda paladin-general Arduin with rugged dark-brown hair, fierce determined eyes, scorched ornate silver-and-gold sun-crest plate armor and tattered crimson cape lifts his blood-and-soot-streaked jaw defiantly while gripping his massive double-headed battle axe tightly. Swirling icy blue-violet frost-fire embers, snow, and ash sweep fiercely across his scarred armor as cracks in his Veda breastplate glow softly. Natural subtle blinking, heavy intense breathing, heroic wrathful resolve, hyper-detailed cinema lighting.",
+      "lines": [
+        {
+          "id": "l02_ad",
+          "cast_key": "arduin",
+          "speaker": "Arduin",
+          "start": 9.68,
+          "duration": 3.78,
+          "mood": "Gầm trầm khàn dữ dội, nặng nghĩa khí bất khuất sẵn sàng đổi mạng cứu anh em",
+          "text": "Muốn lấy mạng anh em ta… bước qua xác ta trước đi!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Từ Đối Thủ Đến Tri Kỷ Của Vua Thane",
+      "start": 13.85,
+      "end": 23.6,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_down_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 14.23,
+          "duration": 8.99,
+          "mood": "Trầm ấm sử thi, hào hùng về tình bạn sinh tử giữa Arduin và Vua Thane",
+          "text": "Từng là chiến tướng Veda, Arduin từ đối thủ trở thành tri kỷ kề vai Vua Thane đánh lui quân Sa Đọa."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Cuộc Cãi Vã Định Mệnh",
+      "start": 23.6,
+      "end": 38.1,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 23.98,
+          "duration": 8.83,
+          "mood": "Trầm nặng căng thẳng, báo hiệu bước ngoặt chia rẽ chí mạng",
+          "text": "Nhưng trận cuối cùng, cả hai bất đồng — Arduin quyết truy kích vào Vực Thẳm diệt tận gốc bóng tối."
+        },
+        {
+          "id": "l05_th",
+          "cast_key": "thane",
+          "speaker": "Vua Thane",
+          "start": 33.05,
+          "duration": 4.66,
+          "mood": "Gấp gáp, nghiêm nghị nhưng đầy lo lắng cho người bạn tri kỷ, nhấn mạnh lời can ngăn",
+          "text": "Đừng tiến nữa, Arduin! Đi tiếp sẽ hủy hoại tất cả thành quả chúng ta!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Bẫy Băng Hỏa Arctica & Hồn Huyết",
+      "start": 38.1,
+      "end": 45.8,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "lines": [
+        {
+          "id": "l06_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 38.48,
+          "duration": 6.94,
+          "mood": "Bi tráng dồn dập, nhấn rõ nỗi ân hận của Arduin khi lao vào biển băng hỏa cứu đồng đội",
+          "text": "Dính bẫy băng hỏa Veera ở Arctica, Arduin mang nỗi ân hận lao thẳng vào biển lửa cứu quân."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Chiêu 1: Hồn Trảm",
+      "start": 45.8,
+      "end": 51.0,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_impact",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 28,
+      "face_lock": {
+        "max_frame": 28,
+        "ellipse": [0.468, 0.302, 0.068, 0.056],
+        "track_box": [0.38, 0.24, 0.56, 0.38]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 705,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO character turning around or walking away. Dramatic slow-motion dark epic fantasy AAA CGI continuation of the exact starting frame: battle-scarred living human Veda paladin-general Arduin in scorched silver-gold sun-crest armor and tattered crimson cape stays anchored center-left swinging his massive double-headed battle axe forward. A jagged wave of glowing golden-cyan energy cleaves across the icy canyon floor, shattering frost fire and slamming two armored horned hell-warriors backward in flying ice shards, embers, and swirling snow.",
+      "lines": [
+        {
+          "id": "l07_tq",
+          "cast_key": "chi_huy",
+          "speaker": "Tướng Quỷ",
+          "start": 46.18,
+          "duration": 4.43,
+          "mood": "Gầm thét khát máu tàn độc giữa trận phục kích băng hỏa",
+          "text": "Giáp thánh của hắn cháy rụi rồi! Xông lên xé xác tên tướng loài người đó!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Chiêu 2: Hồn Giáp (Che Chắn Đồng Đội)",
+      "start": 51.0,
+      "end": 59.25,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 28,
+      "face_lock": {
+        "max_frame": 28,
+        "ellipse": [0.502, 0.378, 0.060, 0.052],
+        "track_box": [0.42, 0.32, 0.59, 0.44]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 706,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera zoom or character walking off screen. Dramatic slow-motion dark epic fantasy AAA CGI continuation of the exact starting frame: scorched human paladin-general Arduin stays rock-solid anchored in center foreground holding his massive battle axe braced before wounded retreating Norman soldiers behind him. A blazing spherical protective shield of golden Veda holy light clashing against icy blue-violet frost fire erupts outward from his armor, deflecting incoming dark-violet spells and blasting encircling demon warriors backward in bright sparks and blizzard snow.",
+      "lines": [
+        {
+          "id": "l08_ad",
+          "cast_key": "arduin",
+          "speaker": "Arduin",
+          "start": 51.38,
+          "duration": 7.46,
+          "mood": "Gào vang khản đặc đầy cảm xúc bi tráng, dốc cạn sinh lực bảo vệ anh em rút lui",
+          "text": "Chạy đi anh em! Chừng nào rìu ta còn xoay… không con quỷ nào chạm được các ngươi!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào — Câu Hồn Rìu (Nhịp 1: Xoay Bão Mở Đường)",
+      "start": 59.25,
+      "end": 63.85,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "frost_axe_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l09_ad",
+          "cast_key": "arduin",
+          "speaker": "Arduin",
+          "start": 59.63,
+          "duration": 3.82,
+          "mood": "Gầm rống tuyệt mệnh đầy uy lực tối thượng lúc tung chiêu cuối 'Câu Hồn Rìu — mở đường máu!'",
+          "text": "Câu Hồn Rìu — mở đường máu!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào — Câu Hồn Rìu (Nhịp 2: Xé Toác Bẫy Băng Hỏa)",
+      "start": 63.85,
+      "end": 67.85,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_frost_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "max_frame": 28,
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "sfx_gain": 0.36,
+      "sfx_offset": 0.25,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 707,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation or zoom blur. Dramatic slow-motion dark epic fantasy AAA CGI continuation of the exact starting frame: a colossal spinning double-headed battle axe wreathed in a violent whirlwind of blazing icy-cyan and violet frost fire tears straight through the wall of Abyssal demons in the frozen canyon, blasting a clear fiery corridor through the blizzard as armored hell-warriors and the demon general are hurled violently airborne amid exploding ice boulders and shockwave sparks.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào — Tuyệt Địa Băng Sương & Cờ Hoa Hồng Đổ Gục",
+      "start": 67.85,
+      "end": 76.85,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "battlefield_breakout_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l10_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 68.23,
+          "duration": 8.25,
+          "mood": "Bi thương trầm hùng, nghẹn lại khi nhắc đến lá cờ Hoa Hồng đổ gục giữa Arctica",
+          "text": "Vài binh sĩ sống sót thoát thân… còn Arduin cùng cờ Hoa Hồng đổ gục giữa tuyệt địa băng sương."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Băng Hỏa Thiêu Xác & Ấn Pháp Trận Của Veera",
+      "start": 76.85,
+      "end": 95.1,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l11_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 77.23,
+          "duration": 9.03,
+          "mood": "Lạnh lẽo rùng mình khi thân xác Arduin hóa tro và bị khắc ấn hắc ám vào bộ giáp rỗng",
+          "text": "Thân xác hóa tro tàn, nhưng Veera rót băng hỏa khắc ấn hắc ám giữ linh hồn hắn trong giáp rỗng."
+        },
+        {
+          "id": "l12_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 86.5,
+          "duration": 8.2,
+          "mood": "Mê hoặc, lạnh gáy đầy chiếm hữu tàn nhẫn của Nữ Hoàng Bóng Đêm",
+          "text": "Hồn ngươi quá đẹp để chết… từ nay băng hỏa là sinh mệnh ngươi."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở — Sự Trở Lại Của Linh Hồn Phẫn Nộ",
+      "start": 95.1,
+      "end": 101.25,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 709,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dark icy gothic fantasy AAA CGI vertical close-up portrait in swirling blizzard mist: corrupted spectral warrior Arduin — hollow charred black-and-silver Veda armor burning inside with piercing freezing cyan-violet spectral frost-fire eyes inside his dark cracked helm and a glowing violet-crimson Veera dark seal pulsing on his chestplate — slowly raises his frost-fire wreathed battle axe edge across the frame as ghostly icy blue-purple flames billow upward from his armor joints. Chilling motionless dread, floating ash and snow, hyper-detailed cinema lighting.",
+      "lines": [
+        {
+          "id": "l13_ad",
+          "cast_key": "arduin",
+          "speaker": "Arduin",
+          "start": 95.48,
+          "duration": 5.37,
+          "mood": "Trầm khàn vang rợn người từ bên trong bộ giáp sắt rỗng, lạnh gáy báo hiệu ngày trở lại đối đầu nhân loại",
+          "text": "Kẻ khóc thương Arduin… sẽ không ngờ ta trở lại thế này!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 101.25,
+      "end": 106.05,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "ARDUIN — LINH HỒN PHẪN NỘ",
+    "question": "Bi kịch thảm bại Arctica trong Season 1: bạn thương Arduin bị Veera thiêu xác hay ấn tượng pha xoay rìu cứu anh em hơn?",
+    "cta": "Tiếp tục Season 1 Vương Quốc Norman: Tập tới Florentino & Astrid (nỗi đau cờ Hoa Hồng)!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "LINH HỒN",
+      "GIÁP BĂNG"
+    ],
+    "thumbnail_kicker": "SEASON 1 · VƯƠNG QUỐC NORMAN",
+    "summary": "Tập 4/7 trong Season 1 Vương Quốc Norman — giải mã thảm kịch băng nguyên Arctica! Từ chiến tướng Veda kề vai Vua Thane (EP06), một lần bất đồng định mệnh đã đẩy Arduin vào bẫy băng hỏa của Veera, nơi anh liều chết mở đường máu cho lính thoát thân rồi bị thiêu xác hóa thành Linh Hồn Phẫn Nộ, gieo mầm bi kịch cờ Hoa Hồng sang tập Astrid.",
+    "alt_titles": [
+      "[Fan-Made] ARDUIN — Từ Chiến Tướng Veda Đến Linh Hồn Giáp Băng #LienQuanMobile #Shorts",
+      "[Fan-Made] Bi Kịch Băng Nguyên Arctica: Vì Sao Tri Kỷ Của Vua Thane Hóa Giáp Hồn? | AOV Bình Nguyên Ký",
+      "[Fan-Made] Cái Bẫy Băng Hỏa Của Veera & Sự Ra Đời Của Arduin | Season 1 Vương Quốc Norman"
+    ],
+    "pinned_comment": "Season 1 Vương Quốc Norman đã đi qua 4/7 mảnh ghép: Arthur (EP04) → Thane (EP06) → Nakroth (EP02) → Arduin (EP07)! Cờ Hoa Hồng đổ xuống Arctica chính là điềm báo mở thẳng sang Florentino & Astrid — bạn hóng tập nào kế tiếp?"
+  }
+}

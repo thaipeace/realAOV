@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP08",
+  "approved_by": "Chủ kênh",
+  "note": "Approved Staging",
+  "timestamp": "2026-12-14T11:31:09+0700",
+  "episode_json_sha256": "29fc57e248ff05095750566ca52c27bd054dad128575c04233c07e3d5f7ea617",
+  "staging_mp4_sha256": "780b13db4bc9c704103b5a4931bd39574729b8d680469e085181927565ab8c88",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

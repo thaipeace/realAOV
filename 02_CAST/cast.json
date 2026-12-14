@@ -109,6 +109,69 @@
       "style": "Giọng nữ miền Nam hiền từ, dịu dàng, ấm áp sâu lắng như lời dặn dò đầy yêu thương của một người mẹ dành cho đứa con gái bé bỏng trước giờ chia ly; nhịp chậm rãi êm ái, phát âm chuẩn phương ngữ miền Nam.",
       "subtitle_rgb": [244, 248, 200],
       "af": "memory"
+    },
+    "thane": {
+      "label": "Thane — Thanh Gươm Anh Dũng (Vua Norman ~32t, trầm ấm điềm tĩnh, chính trực uy nghi)",
+      "label_short": "THANE",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Iapetus",
+      "style": "Giọng nam minh vương miền Nam Sài Gòn khoảng 32 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc trầm ấm, điềm tĩnh, chính trực và đầy uy nghiêm vững chãi của một vị vua dẫn đầu Kỵ Sĩ Bàn Tròn; giữ cố định một tông giọng duy nhất, ngắt nghỉ khoan thai sắc bén đầy khí chất đế vương.",
+      "subtitle_rgb": [196, 232, 255],
+      "af": "highpass=f=70,equalizer=f=155:width_type=o:width=1.2:g=2.0,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=115:makeup=2dB,alimiter=limit=0.92"
+    },
+    "arthur_memory": {
+      "label": "Arthur — Thanh Gươm Chính Nghĩa (Ký ức vang của tri kỷ từ EP04)",
+      "label_short": "ARTHUR",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Alnilam",
+      "style": "Giọng nam chiến binh hoàng gia miền Nam Sài Gòn khoảng 30 tuổi, trầm vang chân thành và sâu lắng như lời gửi gắm thiêng liêng của người bạn tri kỷ vang vọng trong ký ức; giữ cố định âm sắc từ EP04, nhịp chậm rãi ấm áp.",
+      "subtitle_rgb": [255, 228, 140],
+      "af": "memory"
+    },
+    "arduin": {
+      "label": "Arduin — Linh Hồn Phẫn Nộ (Nam ~34t, khàn trầm dữ dội, bi tráng nặng nghĩa khí)",
+      "label_short": "ARDUIN",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Algenib",
+      "style": "Giọng nam chiến tướng miền Nam Sài Gòn khoảng 34 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc trầm khàn dữ dội nhưng nặng tình đồng đội và mang nỗi uất hận bi tráng của một mãnh tướng bị thiêu thành linh hồn giáp sắt; giữ cố định một tông giọng duy nhất, ngắt nghỉ mạnh mẽ đầy kịch tính.",
+      "subtitle_rgb": [172, 232, 255],
+      "af": "highpass=f=68,equalizer=f=145:width_type=o:width=1.2:g=2.2,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=115:makeup=2dB,alimiter=limit=0.92"
+    },
+    "florentino": {
+      "label": "Florentino — Tay Kiếm Hào Hoa (Nam ~28t, lịch lãm phong lưu, điềm tĩnh nguy hiểm)",
+      "label_short": "FLORENTINO",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Enceladus",
+      "style": "Giọng nam quý tộc miền Nam Sài Gòn khoảng 28 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc ấm mượt, lịch lãm, phong lưu pha chút trêu đùa ung dung nhưng ẩn chứa khí chất sắc lạnh tự tin tuyệt đối của một bậc thầy kiếm thuật; giữ cố định một tông giọng duy nhất, ngắt nghỉ duyên dáng giàu nhịp điệu.",
+      "subtitle_rgb": [255, 214, 178],
+      "af": "highpass=f=72,equalizer=f=170:width_type=o:width=1.2:g=1.9,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    },
+    "astrid": {
+      "label": "Astrid — Nữ Kiếm Sư Hoa Hồng (Nữ trẻ ~17-19t, kiêu hãnh sắc bén, kiên định khí phách)",
+      "label_short": "ASTRID",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Callirrhoe",
+      "style": "Giọng nữ quý tộc trẻ miền Nam Sài Gòn khoảng 18 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc trong sáng nhưng sắc bén, kiêu hãnh, dứt khoát và đầy khí phách kỵ sĩ nhà Hoa Hồng; giữ cố định một tông giọng duy nhất, ngắt nghỉ rắn rỏi đầy nội lực.",
+      "subtitle_rgb": [255, 198, 204],
+      "af": "highpass=f=80,equalizer=f=195:width_type=o:width=1.2:g=1.7,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    },
+    "taara": {
+      "label": "Taara — Đại Tướng Phẫn Nộ (Nữ chiến tướng trầm khàn dữ dội, uy áp tàn bạo)",
+      "label_short": "TAARA",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Gacrux",
+      "style": "Giọng nữ chiến tướng miền Nam Sài Gòn khoảng 30 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc trầm dày dữ dội, ngạo mạn và đầy uy áp cuồng chiến của đại tướng cầm búa dẫn quân Hắc Ám; giữ cố định một tông giọng duy nhất, ngắt nghỉ mạnh mẽ khốc liệt.",
+      "subtitle_rgb": [255, 188, 160],
+      "af": "highpass=f=72,equalizer=f=165:width_type=o:width=1.2:g=2.0,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    },
+    "rourke": {
+      "label": "Rourke — Lão Tướng Lạc Quan (Nam ~38t, sảng khoái ấm áp, hào sảng bất khuất)",
+      "label_short": "ROURKE",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Schedar",
+      "style": "Giọng nam chiến binh miền Nam Sài Gòn khoảng 38 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc vang ấm, sảng khoái, lạc quan hào sảng đầy tiếng cười phóng khoáng nhưng khi cần lại vô cùng đanh thép uy nghiêm của một vị Cảnh sát trưởng lão luyện; giữ cố định một tông giọng duy nhất, giàu năng lượng sống động.",
+      "subtitle_rgb": [255, 224, 152],
+      "af": "highpass=f=70,equalizer=f=160:width_type=o:width=1.2:g=2.0,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
     }
   }
 }

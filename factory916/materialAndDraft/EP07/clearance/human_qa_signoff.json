@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP07",
+  "approved_by": "Chủ kênh",
+  "note": "Approved Staging",
+  "timestamp": "2026-12-13T18:42:58+0700",
+  "episode_json_sha256": "99de5b5fa2e4bef109e039ec37bd62ae5219d648ec6388b4aa488b076a3ace8d",
+  "staging_mp4_sha256": "c1d5accb176392569f0527f9465e896a0db4ff39aae2877b18b9571ba785c418",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

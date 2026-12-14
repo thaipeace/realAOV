@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP06",
+  "packaged_at": "2026-12-13T17:48:57+0700",
+  "title": "[Fan-Made] THANE — Thanh Gươm Trong Đá & Vị Vua Khởi Nguyên | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP06/EP06_Thane_ThanhGuomAnhDung_916_FanMade.mp4",
+      "sha256": "cba07b38ebd7268be593c358f37a404f53a43f6fbcd69d136204e7842ae687c0"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP06_Thane_ThanhGuomAnhDung_916_FanMade.mp4",
+      "sha256": "cba07b38ebd7268be593c358f37a404f53a43f6fbcd69d136204e7842ae687c0"
+    },
+    "srt": {
+      "path": "factory916/production/EP06/EP06_Thane_ThanhGuomAnhDung_916.srt",
+      "sha256": "3f8454ece1f02776dedc0b5c02244048c4bcd4cccfa0c8e06dd8334013ebb10e"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP06/EP06_cover_1080x1920.jpg",
+      "sha256": "fad3dd57bd0b803a30e6feb43065dc56ffe76af832f07aba12fa1e23e68a7781"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP06/PUBLISH_PACKAGE_EP06.md",
+      "sha256": "c0cc7f66dd4327e2e16c2823bec0f6be4608d481d3c3385167876f017fa9ae03"
+    }
+  }
+}

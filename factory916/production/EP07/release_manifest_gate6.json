@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP07",
+  "packaged_at": "2026-12-13T18:43:01+0700",
+  "title": "[Fan-Made] ARDUIN — Từ Chiến Tướng Veda Đến Linh Hồn Giáp Băng | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP07/EP07_Arduin_LinhHonPhanNo_916_FanMade.mp4",
+      "sha256": "c1d5accb176392569f0527f9465e896a0db4ff39aae2877b18b9571ba785c418"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP07_Arduin_LinhHonPhanNo_916_FanMade.mp4",
+      "sha256": "c1d5accb176392569f0527f9465e896a0db4ff39aae2877b18b9571ba785c418"
+    },
+    "srt": {
+      "path": "factory916/production/EP07/EP07_Arduin_LinhHonPhanNo_916.srt",
+      "sha256": "1b1fbd53e572193d3c257bf2d31e1f6de5c3c8f5b9f3e49321ba4d7603167c01"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP07/EP07_cover_1080x1920.jpg",
+      "sha256": "cdaf17c1e30a56222512db89c3ddfdcb7f92ecd531e528173feec8e627e80aa9"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP07/PUBLISH_PACKAGE_EP07.md",
+      "sha256": "98825556ef7373a502f4bfda6a5a8f438e27b87fc4fefc6a0f1184f32a73bcc2"
+    }
+  }
+}

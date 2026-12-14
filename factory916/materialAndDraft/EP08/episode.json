@@ -1,0 +1,401 @@
+{
+  "episode_id": "EP08",
+  "slug": "Florentino_TayKiemHaoHoa_916",
+  "title": "[Fan-Made] FLORENTINO — Công Tử Ăn Chơi Hay Kiếm Thánh Của Norman? | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Florentino (Tay Kiếm Hào Hoa)",
+  "theme_accent_rgb": [
+    255,
+    198,
+    130
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 103.0,
+  "bgm": "assets/audio/bgm_floral_blade_cinema.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Du Thuyền Đẫm Máu Trên Sông Biên Giới Okka",
+      "start": 0.0,
+      "end": 5.35,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "hook_banner": "DU THUYỀN ĐẪM MÁU · BÍ MẬT CÔNG TỬ CASANOVA",
+      "lines": [
+        {
+          "id": "l01_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Kỵ Sĩ Sa Đọa",
+          "start": 0.38,
+          "duration": 4.59,
+          "mood": "Khát máu ngạo mạn, khinh miệt tên công tử ăn chơi giữa đêm phục kích trên du thuyền",
+          "text": "Hạ gục tiểu thư nhà Hoa Hồng! Tên công tử ăn chơi kia thì làm được gì!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Lời Đáp Lịch Lãm Của Tay Kiếm Hào Hoa",
+      "start": 5.35,
+      "end": 10.95,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 801,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dark romantic epic fantasy AAA CGI vertical close-up portrait on a medieval Renaissance gilded wooden sailing ship deck at midnight amid mist and warm lantern light: handsome aristocratic swordsman Florentino with wavy dark-chestnut hair, charming dangerous half-smirk, ornate dark-burgundy and navy velvet gold-embroidered duelist coat, crisp white cravat and crimson lapel rose calmly lifts his gleaming silver-gold basket-hilted rapier upward as glowing crimson rose petals and warm embers drift across the blade. Subtle confident eyebrow raise, natural breathing, effortless deadly elegance, hyper-detailed cinema lighting.",
+      "lines": [
+        {
+          "id": "l02_fl",
+          "cast_key": "florentino",
+          "speaker": "Florentino",
+          "start": 5.73,
+          "duration": 4.83,
+          "mood": "Điềm tĩnh ung dung, lịch lãm pha chút mỉa mai lạnh sắc đầy tự tin trước kẻ địch",
+          "text": "Động tới mỹ nhân trên thuyền ta… các ngươi thật thiếu lịch sự đấy."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Hậu Phương Casanova & Gia Tộc Nước Hoa",
+      "start": 10.95,
+      "end": 21.55,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_down_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 11.33,
+          "duration": 9.86,
+          "mood": "Trầm ấm sử thi pha nét tinh tế khi hé lộ bí mật phía sau vẻ ăn chơi xa hoa của Florentino",
+          "text": "Ở hậu phương Casanova, Florentino nổi tiếng ăn chơi xa hoa, nhưng tiền thuế nhà anh lại nuôi Kỵ Sĩ Hoa Hồng."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Du Thuyền Ngắm Rừng Elborne & Lời Cảnh Cáo Của Astrid",
+      "start": 21.55,
+      "end": 36.15,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 21.93,
+          "duration": 8.27,
+          "mood": "Kể chuyện cuốn hút, nhấn sự tương phản giữa Florentino phóng khoáng và tiểu thư Astrid nghiêm nghị",
+          "text": "Giới quý tộc chê cười anh yếu ớt. Khi anh mở du thuyền ngắm rừng Elborne, tiểu thư Astrid đích thân hộ tống."
+        },
+        {
+          "id": "l05_as",
+          "cast_key": "astrid",
+          "speaker": "Astrid",
+          "start": 30.44,
+          "duration": 5.33,
+          "mood": "Kiêu hãnh, nghiêm nghị lạnh lùng cảnh cáo tên công tử nổi tiếng ăn chơi",
+          "text": "Nghe lời ta, ta sẽ giữ cái đầu cho ngươi. Đừng gây rắc rối, Florentino!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Kỵ Sĩ Okka Nhiễm Tà Khí Phục Kích",
+      "start": 36.15,
+      "end": 45.9,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "lines": [
+        {
+          "id": "l06_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 36.53,
+          "duration": 9.01,
+          "mood": "Căng thẳng dồn dập khi biến cố phục kích tà khí nổ ra giữa sương đêm biên giới Okka",
+          "text": "Vừa vào địa phận Okka, kỵ sĩ nhiễm tà khí Vực Thẳm bất ngờ tập kích — Astrid trúng đòn sát thủ giữa hỗn loạn!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Chiêu 1: Hào Hoa (Tung Hoa Đỡ Đòn Cứu Astrid)",
+      "start": 45.9,
+      "end": 51.9,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_impact",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 12,
+      "face_lock": {
+        "max_frame": 12,
+        "ellipse": [0.432, 0.268, 0.068, 0.054],
+        "track_box": [0.35, 0.21, 0.52, 0.34],
+        "extra_faces": [
+          {
+            "label": "astrid",
+            "ellipse": [0.128, 0.512, 0.044, 0.036],
+            "track_box": [0.06, 0.47, 0.21, 0.57]
+          }
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 805,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO character turning around or walking away. Dramatic slow-motion dark romantic fantasy AAA CGI continuation of the exact starting frame on a moonlit medieval Renaissance gilded wooden sailing ship deck: aristocratic swordsman Florentino in burgundy-and-navy gold-embroidered velvet duelist coat stays anchored center-left thrusting his slender silver-gold rapier cleanly forward. Three luminous crimson roses burst outward in swirling golden perfume trails, deflecting a dark-purple hooded Abyssal assassin's lunging curved blade in bright golden sparks and drifting rose petals.",
+      "lines": [
+        {
+          "id": "l07_fl",
+          "cast_key": "florentino",
+          "speaker": "Florentino",
+          "start": 46.28,
+          "duration": 5.23,
+          "mood": "Lịch lãm nhẹ nhàng với Astrid nhưng đầy khí chất áp đảo khi rút kiếm bước lên",
+          "text": "Lùi ra sau đi tiểu thư… để ta dạy lũ thô lỗ này cách khiêu vũ."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Chiêu 2: Thưởng Hoa (Bộ Pháp Lướt Hoa Phá Giáp)",
+      "start": 51.9,
+      "end": 58.45,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 28,
+      "face_lock": {
+        "max_frame": 28,
+        "ellipse": [0.515, 0.140, 0.088, 0.068],
+        "track_box": [0.41, 0.07, 0.62, 0.22]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 806,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera zoom or character walking off screen. Dramatic slow-motion dark romantic fantasy AAA CGI continuation of the exact starting frame on the misty gilded ship deck: Florentino stays calmly anchored upright center foreground with an effortless aristocratic smirk, subtly flicking his gloved left fingers and angling his silver-gold rapier while swirling champagne-gold and crimson-rose energy ribbons whip outward from the glowing roses around his boots, shattering the dark-violet armor of the two staggered corrupted Okka knights on left and right in bright golden sparks and drifting crimson petals.",
+      "lines": [
+        {
+          "id": "l08_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Kỵ Sĩ Sa Đọa",
+          "start": 52.28,
+          "duration": 5.79,
+          "mood": "Hoảng loạn sửng sốt tột độ trước kiếm pháp siêu phàm không thể tin nổi",
+          "text": "Không thể nào! Kiếm pháp quái quỷ gì thế này?! Hắn không phải công tử ăn chơi sao?!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào — Chiêu Cuối: Tài Hoa (Nhịp 1: Khởi Điệu Bão Hoa Kiếm)",
+      "start": 58.45,
+      "end": 62.95,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "floral_blade_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l09_fl",
+          "cast_key": "florentino",
+          "speaker": "Florentino",
+          "start": 58.83,
+          "duration": 3.73,
+          "mood": "Vang sắc tự tin kiêu hãnh tối thượng khi tung tuyệt kỹ Tài Hoa",
+          "text": "Tài Hoa — thưởng thức điệu kiếm cuối cùng đi!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào — Chiêu Cuối: Tài Hoa (Nhịp 2: Bão Hoa Xé Toác Địch)",
+      "start": 62.95,
+      "end": 66.95,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_floral_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "max_frame": 28,
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "sfx_gain": 0.34,
+      "sfx_offset": 0.25,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 807,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation or zoom blur. Dramatic slow-motion dark romantic medieval Renaissance fantasy AAA CGI continuation of the exact starting frame on a moonlit carved wooden sailing ship deck with brass lanterns and rigging: a dazzling whirlwind of razor-sharp glowing champagne-gold rapier slash ribbons and hundreds of blazing crimson rose petals tears straight through the dark-violet mist, shattering black corrupted broadswords and launching armored corrupted Okka knights and the hooded Abyssal assassin violently backward across the oak planks in radiant sparks and swirling petals.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào — Boong Tàu Phủ Cánh Hoa & Lời Thề Tuyệt Mật",
+      "start": 66.95,
+      "end": 76.2,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "battlefield_breakout_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l10_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 67.33,
+          "duration": 8.48,
+          "mood": "Trầm lặng đầy kính nể khi hé lộ sự kinh ngạc của giới quý tộc và lời thề giữ bí mật chính trị",
+          "text": "Tất cả khách quý chết lặng trước kiếm pháp vượt xa phàm nhân — và cùng thề giữ kín bí mật suốt nhiều năm."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Cơn Điên Của Astrid (Lễ Bái Sư Chấn Động Vương Quốc)",
+      "start": 76.2,
+      "end": 94.15,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l11_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 76.58,
+          "duration": 10.43,
+          "mood": "Trang trọng sâu lắng kể về sự lột xác trưởng thành của tiểu thư Astrid gây chấn động vương quốc",
+          "text": "Một tháng sau thuyền quay về. Astrid trở nên điềm tĩnh lạ thường và trịnh trọng quỳ bái sư, gây chấn động cả vương quốc."
+        },
+        {
+          "id": "l12_as",
+          "cast_key": "astrid",
+          "speaker": "Astrid",
+          "start": 87.25,
+          "duration": 6.52,
+          "mood": "Trịnh trọng, điềm tĩnh trưởng thành vượt tuổi, ánh lên quyết tâm sắt đá của người kế thừa nhà Hoa Hồng",
+          "text": "Xin ngài truyền kiếm thuật cho ta, Florentino — để sau này ta đủ sức bảo vệ cờ Hoa Hồng!"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở — Nụ Cười Tay Kiếm Hào Hoa",
+      "start": 94.15,
+      "end": 98.2,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v_facelock/s09.mp4",
+      "face_lock": {
+        "max_frame": 49,
+        "ellipse": [0.784, 0.394, 0.044, 0.042],
+        "track_box": [0.72, 0.35, 0.86, 0.45]
+      },
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 809,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Golden sunlit aristocratic fantasy AAA CGI vertical close-up portrait on a marble rose-garden balcony in Casanova: handsome swordsman Florentino in burgundy-and-navy gold-embroidered velvet coat slowly twirls a fresh crimson rose near his chin with a charming, knowing smirk while behind him in soft depth of field young crimson-haired noblewoman Astrid stands tall gripping her training steel blade beneath a sunlit Flaming Rose banner. Drifting rose petals, warm sunbeams, charismatic cinematic presence.",
+      "lines": [
+        {
+          "id": "l13_fl",
+          "cast_key": "florentino",
+          "speaker": "Florentino",
+          "start": 94.53,
+          "duration": 3.25,
+          "mood": "Phong lưu duyên dáng, mỉm cười đầy ẩn ý và tự tin trước khi màn hình cắt đen đột ngột",
+          "text": "Từ chối một cô gái đẹp ư? Ta chưa bao giờ làm được!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 98.2,
+      "end": 103.0,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "FLORENTINO — TAY KIẾM HÀO HOA",
+    "question": "Pha công tử ăn chơi Florentino rút kiếm múa hoa cứu Astrid đỉnh cỡ nào? Bạn chấm mấy điểm cho điệu Tài Hoa?",
+    "cta": "Tiếp tục Season 1 Vương Quốc Norman: Tập tới Astrid — Nữ Công Tước Hoa Hồng Thép!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "TAY KIẾM",
+      "HÀO HOA"
+    ],
+    "thumbnail_kicker": "SEASON 1 · VƯƠNG QUỐC NORMAN",
+    "summary": "Tập 5/7 trong Season 1 Vương Quốc Norman — giải mã huyền thoại 'Cơn điên của Astrid'! Bị cả giới quý tộc Casanova chế giễu là công tử ăn chơi yếu ớt, Florentino lại bất ngờ lộ kiếm pháp siêu phàm trong đêm du thuyền bị kỵ sĩ Okka nhiễm tà khí phục kích, một mình cứu sống tiểu thư Astrid và trở thành sư phụ đặt nền móng cho Nữ Công Tước Hoa Hồng tương lai.",
+    "alt_titles": [
+      "[Fan-Made] FLORENTINO — Công Tử Ăn Chơi Hay Kiếm Thánh Của Norman? #LienQuanMobile #Shorts",
+      "[Fan-Made] Bí Mật 'Cơn Điên Của Astrid': Đêm Florentino Rút Kiếm Múa Hoa Trên Du Thuyền | AOV Bình Nguyên Ký",
+      "[Fan-Made] Vì Sao Tiểu Thư Astrid Quỳ Bái Sư Công Tử Ăn Chơi Florentino? | Season 1 Vương Quốc Norman"
+    ],
+    "pinned_comment": "Season 1 Vương Quốc Norman đã đi qua 5/7 mảnh ghép: Arthur (EP04) → Thane (EP06) → Nakroth (EP02) → Arduin (EP07) → Florentino (EP08)! Nền tảng kiếm thuật này sẽ đưa thẳng sang tập kế tiếp: Astrid — Nữ Công Tước Hoa Hồng Thép!"
+  }
+}

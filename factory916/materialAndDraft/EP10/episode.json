@@ -1,0 +1,380 @@
+{
+  "episode_id": "EP10",
+  "slug": "Rourke_LaoTuongLacQuan_916",
+  "title": "[Fan-Made] ROURKE — Tự Chặt Tay Cười Vang & Lão Tướng Nỏ Máy Biên Giới | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Rourke (Lão Tướng Lạc Quan)",
+  "theme_accent_rgb": [
+    255,
+    196,
+    84
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 96.75,
+  "bgm": "assets/audio/bgm_frontier_captain_cinema.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Băng Cướp Biên Giới Gây Loạn Thị Trấn Thương Mại",
+      "start": 0.0,
+      "end": 6.9,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "hook_banner": "PHÁO ĐÀI CASANOVA · NỤ CƯỜI GIỮA TUYỆT VỌNG",
+      "lines": [
+        {
+          "id": "l01_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Trùm Băng Cướp",
+          "start": 0.38,
+          "duration": 6.14,
+          "mood": "Ngạo mạn hung hăng, khinh miệt vị cảnh sát trưởng cụt tay giữa chợ biên giới",
+          "text": "Thị trấn biên giới này thuộc về bọn tao! Một lão già cụt tay còn dám ra mặt quản chuyện sao?!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Tiếng Cười Sảng Khoái & Cánh Tay Nỏ Máy",
+      "start": 6.9,
+      "end": 12.35,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1001,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Epic steampunk-fantasy AAA CGI vertical close-up portrait on a warm lantern-lit cobblestone frontier town street at dusk (solo character, no distant small people): rugged broad-shouldered 38-year-old veteran Captain Rourke with windswept dark-chestnut hair, thick warm beard, fearless radiant grin, weathered brown leather and crimson-trimmed Norman-Federation frontier coat with gleaming brass captain badge raises his massive ornate brass-and-steel right-arm mechanical repeating crossbow forward as amber crystal bolts ignite with golden sparks. Natural hearty confident expression, subtle breathing, cinematic lighting.",
+      "lines": [
+        {
+          "id": "l02_rk",
+          "cast_key": "rourke",
+          "speaker": "Rourke",
+          "start": 7.28,
+          "duration": 4.67,
+          "mood": "Hào sảng đanh thép, nửa đùa nửa uy áp cứng rắn khi lên cò cánh tay nỏ máy",
+          "text": "Muốn dùng bạo lực giải quyết vấn đề ư? Ta sẽ dùng bạo lực dẹp sạch NGƯƠI!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Trận Bashkir & Cú Tự Chặt Tay Trúng Nguyền",
+      "start": 12.35,
+      "end": 22.5,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_down_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 12.73,
+          "duration": 9.4,
+          "mood": "Bi tráng hào hùng, tôn vinh nghị lực phi thường của chiến binh pháo đài Casanova",
+          "text": "Từng mất sạch người thân, mất đồng đội ở trận Bashkir và tự chặt cánh tay phải trúng nguyền… Rourke vẫn cười vang!"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Tặng Dinh Thự Hoa Hồng & Lá Thư Tiến Cử Của Astrid",
+      "start": 22.5,
+      "end": 37.1,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 22.88,
+          "duration": 9.34,
+          "mood": "Ấm áp cảm động khi kể về tấm lòng hào hiệp của Rourke dành cho thân nhân đồng đội đã ngã xuống",
+          "text": "Anh lặng lẽ tặng lại dinh thự Nữ Công Tước Astrid ban thưởng cho nhà đồng đội, rồi cầm thư tiến cử sang Tân Liên Hiệp."
+        },
+        {
+          "id": "l05_rk",
+          "cast_key": "rourke",
+          "speaker": "Rourke",
+          "start": 32.46,
+          "duration": 4.27,
+          "mood": "Lạc quan sảng khoái tràn đầy hy vọng trên hành trình bước sang trang mới",
+          "text": "Ít nhất chúng ta đã thắng trận rồi! Đến lúc mở ra cuộc đời mới thôi!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Xưởng Cơ Khí Tân Liên Hiệp & Cánh Tay Nỏ Máy",
+      "start": 37.1,
+      "end": 46.15,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "lines": [
+        {
+          "id": "l06_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 37.48,
+          "duration": 8.28,
+          "mood": "Hào hứng sôi nổi giới thiệu cánh tay nỏ máy cơ khí và uy danh Cảnh sát trưởng biên giới",
+          "text": "Thợ rèn Tân Liên Hiệp đúc cho anh cánh tay nỏ máy. Từ ngày làm Cảnh sát trưởng, không kẻ xấu nào dám lộng hành!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Chiêu 1: Đoạt Mệnh Nỏ (Loạt Tên Tán Xạ)",
+      "start": 46.15,
+      "end": 51.85,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_impact",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 18,
+      "face_lock": {
+        "max_frame": 18,
+        "ellipse": [0.354, 0.310, 0.066, 0.056],
+        "track_box": [0.27, 0.25, 0.44, 0.38]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1005,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO character turning around or walking away. Dramatic slow-motion steampunk-fantasy AAA CGI continuation of the exact starting frame on a lantern-lit frontier town street: rugged Captain Rourke in weathered leather-and-crimson coat stays solidly anchored center-left firing a wide blazing golden-amber fan-spread of mechanical crossbow bolts from his right-arm brass repeating crossbow, blasting sparks off iron shields and knocking two masked armored frontier thugs backward on the right.",
+      "lines": [
+        {
+          "id": "l07_rk",
+          "cast_key": "rourke",
+          "speaker": "Rourke",
+          "start": 46.53,
+          "duration": 4.92,
+          "mood": "Cứng rắn uy nghiêm nhưng vẫn giữ chất ngông sảng khoái của vị Cảnh sát trưởng giữ luật thị trấn",
+          "text": "Ra ngoài đánh nhau thế nào mặc bay — nhưng đã bước vào thị trấn ta, phải theo luật ta!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Chiêu 2: Xung Phong (Đạp Tan Phép Khống Chế)",
+      "start": 51.85,
+      "end": 57.65,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 24,
+      "face_lock": {
+        "max_frame": 24,
+        "ellipse": [0.515, 0.295, 0.078, 0.064],
+        "track_box": [0.42, 0.22, 0.61, 0.37]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1006,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera zoom or character walking off screen. Dramatic slow-motion steampunk-fantasy AAA CGI continuation of the exact starting frame on the cobblestone border street: Captain Rourke stays rock-solid anchored center foreground wrapped in a blazing golden-amber invulnerable energy barrier shattering dark-violet binding chains and blasting two masked iron-armored gang bruisers left and right backward in golden sparks and dust.",
+      "lines": [
+        {
+          "id": "l08_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Trùm Băng Cướp",
+          "start": 52.23,
+          "duration": 5.0,
+          "mood": "Kinh hoàng hốt hoảng khi đòn khống chế vỡ nát trước sức mạnh cơ khí bất khuất của Rourke",
+          "text": "Quái vật gì thế này?! Phép khống chế không cản nổi hắn sao?! Cả cánh tay máy đó mạnh quá!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào — Chiêu Cuối: Càng Chiến Càng Hăng (Nhịp 1: Khiên Vàng Tụ Nỏ)",
+      "start": 57.65,
+      "end": 62.6,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "scatter_bolt_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l09_rk",
+          "cast_key": "rourke",
+          "speaker": "Rourke",
+          "start": 58.03,
+          "duration": 4.19,
+          "mood": "Hào sảng bùng nổ khí thế tối thượng khi kích hoạt khiên vàng và loạt nỏ liên thanh",
+          "text": "Càng chiến càng hăng — nếm thử loạt nỏ liên thanh Casanova đi!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào — Loạt Tán Xạ Quét Sạch Băng Cướp (Im Lặng 4.0s)",
+      "start": 62.6,
+      "end": 66.6,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_scatter_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "max_frame": 24,
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "sfx_gain": 0.36,
+      "sfx_offset": 0.25,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1007,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation or zoom blur. Dramatic slow-motion steampunk-fantasy AAA CGI continuation of the exact starting frame down the lantern-lit frontier town street: a blazing golden-amber storm of mechanical repeating crossbow plasma bolts rips across the cobblestone street from foreground-left, shattering wooden barricades and hurling four masked dark-armored gang thugs violently airborne into flying splinters, sparks, and golden shockwave smoke.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào — Thị Trấn Biên Giới Yên Bình & Tiếng Cười Dân Làng",
+      "start": 66.6,
+      "end": 76.25,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "battlefield_breakout_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l10_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 66.98,
+          "duration": 8.89,
+          "mood": "Ấm áp hào sảng ca ngợi niềm tin và tình cảm của dân thị trấn dành cho vị Cảnh sát trưởng",
+          "text": "Trật tự tuyến thương mại được lập lại — dân thị trấn yêu quý vị Cảnh sát trưởng luôn mang tiếng cười đi tuần mỗi đêm."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Rừng Verno Cùng Đại Thụ Cổ Xưa & Lòng Khoan Dung Biên Giới",
+      "start": 76.25,
+      "end": 87.05,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l11_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 76.63,
+          "duration": 10.05,
+          "mood": "Trầm ấm sâu lắng mang âm hưởng rộng mở kết nối rừng Verno và vùng biên giới Tân Liên Hiệp",
+          "text": "Đêm xuống, anh trò chuyện bên rừng Verno cùng đại thụ cổ xưa, giữ trọn lòng khoan dung với những kẻ lạc lối biết quay đầu."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở Trung Tính — Nụ Cười Đổi Thế Giới",
+      "start": 87.05,
+      "end": 91.95,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1009,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Radiant golden sunrise AAA steampunk-fantasy CGI vertical close-up portrait at the wooden gates of a sunlit frontier town overlooking distant misty forests (solo character, strictly NO distant small people): rugged broad-shouldered Captain Rourke with windswept dark-chestnut hair, thick warm beard, weathered brown leather and crimson frontier coat looks straight into camera with a warm, fearless, radiant grin while resting his gleaming brass-and-steel right-arm mechanical repeating crossbow proudly across his chest. Warm sunbeams, floating dust motes, natural subtle breathing and blinking, iconic timeless charisma.",
+      "lines": [
+        {
+          "id": "l12_rk",
+          "cast_key": "rourke",
+          "speaker": "Rourke",
+          "start": 87.43,
+          "duration": 4.07,
+          "mood": "Ấm áp hào sảng đầy truyền cảm hứng bất khuất trước khi màn hình cắt đen đột ngột",
+          "text": "Thế giới không đổi nổi nụ cười ta… chính ta sẽ đổi nó!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 91.95,
+      "end": 96.75,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "ROURKE — LÃO TƯỚNG LẠC QUAN",
+    "question": "Chi tiết Rourke tự chặt tay trúng nguyền vẫn cười vang hay cảnh lặng lẽ tặng dinh thự cho nhà đồng đội khiến bạn nể nhất?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ để đón xem trọn vẹn các chương tiếp theo của biên niên sử Athanor!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "LÃO TƯỚNG",
+      "NỎ MÁY"
+    ],
+    "thumbnail_kicker": "AOV · BÌNH NGUYÊN KÝ",
+    "summary": "Tập cầu nối đặc biệt khép lại hành trình Vương Quốc Norman (Season 1) và mở sang biên giới Tân Liên Hiệp – Thành Phố Cơ Khí Mildar (Season 5)! Mất sạch gia đình, mất đồng đội ở trận Bashkir và tự chặt cánh tay phải trúng nguyền nhưng vẫn cười vang, Rourke lặng lẽ tặng dinh thự của Nữ Công Tước Astrid cho thân nhân đồng đội rồi vác nỏ máy cơ khí lập lại trật tự tuyến thương mại nối rừng Verno.",
+    "alt_titles": [
+      "[Fan-Made] ROURKE — Tự Chặt Tay Cười Vang & Lão Tướng Nỏ Máy Biên Giới #LienQuanMobile #Shorts",
+      "[Fan-Made] Vì Sao Rourke Từ Bỏ Dinh Thự Nữ Công Tước Astrid Để Ra Biên Giới Làm Cảnh Sát Trưởng? | AOV Bình Nguyên Ký",
+      "[Fan-Made] Bi Kịch Trận Bashkir & Nụ Cười Đổi Thế Giới Của Rourke | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Một trong những người đàn ông bản lĩnh và lạc quan nhất Athanor: mất hết tất cả vẫn cười vang, tự chặt tay trúng nguyền vẫn đứng dậy giữ bình yên cho cả thị trấn biên giới! Bạn ấn tượng khoảnh khắc nào nhất của Rourke?"
+  }
+}

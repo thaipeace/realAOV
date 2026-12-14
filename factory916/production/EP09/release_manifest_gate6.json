@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP09",
+  "packaged_at": "2026-12-14T13:25:00+0700",
+  "title": "[Fan-Made] ASTRID — Nữ Công Tước 18 Tuổi & Cự Kiếm Hoa Hồng Thép | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP09/EP09_Astrid_NuKiemSuHoaHong_916_FanMade.mp4",
+      "sha256": "55a7d32884a3f75c01ef6e3f4be791a7893e3a026eb45dcaa0d2b4ffc5f14d60"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP09_Astrid_NuKiemSuHoaHong_916_FanMade.mp4",
+      "sha256": "55a7d32884a3f75c01ef6e3f4be791a7893e3a026eb45dcaa0d2b4ffc5f14d60"
+    },
+    "srt": {
+      "path": "factory916/production/EP09/EP09_Astrid_NuKiemSuHoaHong_916.srt",
+      "sha256": "a979b070adea565ea62aba6b1b92bba2224bb6d5ef9ca848d3e08461e1534d38"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP09/EP09_cover_1080x1920.jpg",
+      "sha256": "9ee84192b266ad8a43e494cd218306852a204b27da4315b8f72806d0676c0742"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP09/PUBLISH_PACKAGE_EP09.md",
+      "sha256": "1cd8d390ff886604fc9e55b601c6aebf777278dd247f70578f3540aa9d71defb"
+    }
+  }
+}

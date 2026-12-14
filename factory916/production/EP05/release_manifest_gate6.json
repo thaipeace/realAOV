@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP05",
+  "packaged_at": "2026-12-13T17:59:34+0700",
+  "title": "[Fan-Made] HELEN — Lời Hứa Dưới Tán Tổ Thụ & Sự Hy Sinh Của Payna | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP05/EP05_Helen_ThanRungHoMenh_916_FanMade.mp4",
+      "sha256": "23474ad6e830b9c593564b42bcc2deefc5513c626f08fd9b196685ba43b042a4"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP05_Helen_ThanRungHoMenh_916_FanMade.mp4",
+      "sha256": "23474ad6e830b9c593564b42bcc2deefc5513c626f08fd9b196685ba43b042a4"
+    },
+    "srt": {
+      "path": "factory916/production/EP05/EP05_Helen_ThanRungHoMenh_916.srt",
+      "sha256": "b8fbebdd90a16afd0842a5da5eea3e719ebcbbbd9db20f40c2632176ce57be6a"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP05/EP05_cover_1080x1920.jpg",
+      "sha256": "f48e33cb572dc7e4d717ee0b1dc7bed24037252cae33bed68499eaecf3015447"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP05/PUBLISH_PACKAGE_EP05.md",
+      "sha256": "bd172b3b2015a6c92ebeffc9414ffc95f98e58e638d3ff6831961734082b4e71"
+    }
+  }
+}

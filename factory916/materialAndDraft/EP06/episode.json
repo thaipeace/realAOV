@@ -1,0 +1,411 @@
+{
+  "episode_id": "EP06",
+  "slug": "Thane_ThanhGuomAnhDung_916",
+  "title": "[Fan-Made] THANE — Thanh Gươm Trong Đá & Vị Vua Khởi Nguyên | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Thane (Thanh Gươm Anh Dũng)",
+  "theme_accent_rgb": [
+    86,
+    182,
+    255
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 92.47,
+  "bgm": "assets/audio/bgm_king_of_origin_cinema.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Ngai Vàng Bỏ Trống & Thanh Gươm Trong Đá",
+      "start": 0.0,
+      "end": 6.16,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "hook_banner": "NGAI VÀNG BỎ TRỐNG · THANH GƯƠM TRONG ĐÁ",
+      "lines": [
+        {
+          "id": "l01_lc",
+          "cast_key": "chi_huy",
+          "speaker": "Lãnh Chúa Tranh Ngôi",
+          "start": 0.55,
+          "duration": 5.06,
+          "mood": "Hống hách, kiêu ngạo, trầm khàn đầy tham vọng giữa đấu trường đổ máu đêm mưa",
+          "text": "Cựu vương đã chết… thanh gươm này chỉ thuộc về kẻ mạnh nhất đấu trường!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Rút Thanh Excalibur Khỏi Đá",
+      "start": 6.16,
+      "end": 12.42,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 601,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dark medieval epic fantasy AAA CGI vertical close-up portrait in stormy night rain: chivalrous King Thane with neatly styled dark chestnut-brown hair, trimmed short royal beard, silver-and-gold open circlet crown, ornate silver-steel and sapphire-blue royal plate armor and white-sapphire cape stands firmly with piercing calm blue eyes. His armored gauntleted hand grips the ornate sapphire-and-gold hilt of Excalibur pulled free from ancient stone, radiant ice-blue and golden royal runes blazing intensely upward through pouring rain and rising sparks. Natural subtle blinking, steady breathing, majestic royal composure, hyper-detailed cinema lighting.",
+      "lines": [
+        {
+          "id": "l02_th",
+          "cast_key": "thane",
+          "speaker": "Thane",
+          "start": 6.61,
+          "duration": 5.11,
+          "mood": "Điềm tĩnh, uy nghiêm, chính trực đầy bản lĩnh minh quân, dừng nhẹ sau 'khát máu…' rồi nhấn chắc vào 'giữ bình yên!'",
+          "text": "Ngai vàng không dành cho kẻ khát máu… mà cho người giữ bình yên!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Tuổi Thơ Tị Nạn & Tri Kỷ Arthur",
+      "start": 12.42,
+      "end": 21.91,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_down_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 12.87,
+          "duration": 8.49,
+          "mood": "Trầm ấm sử thi, sâu lắng về tuổi thơ tị nạn ở Okka và tình bạn tri kỷ cùng Arthur",
+          "text": "Thuở nhỏ phải rời hoàng cung đi tị nạn, Thane học đạo trị quốc từ mẹ và kết tri kỷ cùng Arthur."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Liên Minh Thành Khởi Nguyên",
+      "start": 21.91,
+      "end": 34.38,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 22.31,
+          "duration": 6.72,
+          "mood": "Hùng tráng trang nghiêm, nhấn rõ 'Liên Minh Thành Khởi Nguyên'",
+          "text": "Rút thanh gươm trong đá, vị tân vương dựng nên Liên Minh Thành Khởi Nguyên chấm dứt hỗn loạn."
+        },
+        {
+          "id": "l05_ar",
+          "cast_key": "arthur_memory",
+          "speaker": "Arthur",
+          "af": "memory",
+          "start": 29.38,
+          "duration": 4.45,
+          "mood": "Trầm vang chân thành, ấm áp tin tưởng như lời gửi gắm từ ký ức của người bạn tri kỷ",
+          "text": "Ngọn đuốc nhân loại… từ nay nhờ cả vào huynh, Thane."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Phòng Tuyến Thành Khởi Nguyên",
+      "start": 34.38,
+      "end": 41.69,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "lines": [
+        {
+          "id": "l06_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 34.78,
+          "duration": 6.36,
+          "mood": "Dồn dập căng thẳng khi tiếng tù và chiến sự vang lên trước đại quân Vực Hỗn Mang",
+          "text": "Nhưng ngai vàng vừa yên, tiếng tù và chiến trận lại rền vang trước đại quân Vực Hỗn Mang."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Chiêu 1: Xung Phong (Đại Khiên Sư Tử)",
+      "start": 41.69,
+      "end": 45.96,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_impact",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 20,
+      "face_lock": {
+        "max_frame": 20,
+        "ellipse": [
+          0.475,
+          0.335,
+          0.062,
+          0.044
+        ],
+        "track_box": [
+          0.39,
+          0.26,
+          0.56,
+          0.4
+        ]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 605,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO character turning around or walking off screen. Dramatic slow-motion dark epic fantasy AAA CGI continuation of the exact starting frame: royal armored King Thane in polished silver-steel and sapphire-blue plate armor with open circlet crown and billowing white-sapphire cape remains firmly anchored in the foreground-left charging forward behind his massive glowing sapphire-and-gold lion tower shield. A blazing cyan-gold kinetic shockwave erupts from his shield impact, slamming two heavy dark armored demon warriors sliding backward in showers of golden sparks and mud while disrupting the hooded hell-mage spell circle in the right background amidst rain.",
+      "lines": [
+        {
+          "id": "l07_tq",
+          "cast_key": "chi_huy",
+          "speaker": "Tướng Quỷ",
+          "start": 42.09,
+          "duration": 3.22,
+          "mood": "Gào thét giận dữ hoảng loạn giữa tiếng va chạm khiên thép chói tai",
+          "text": "Chặn cái khiên của hắn lại! Đội hình đang bị xé toạc rồi!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Chiêu 2: Gươm Thần (Địa Chấn Thánh Quang)",
+      "start": 45.96,
+      "end": 51.25,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 36,
+      "face_lock": {
+        "max_frame": 36,
+        "ellipse": [
+          0.5,
+          0.354,
+          0.052,
+          0.038
+        ],
+        "track_box": [
+          0.42,
+          0.29,
+          0.58,
+          0.41
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 606,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera zoom or character walking off screen. Dramatic slow-motion dark epic fantasy AAA CGI continuation of the exact starting frame: silver-and-sapphire armored King Thane with dark chestnut-brown hair, short royal beard, silver-gold circlet crown, and billowing white-sapphire cape stays rock-solid anchored in the center foreground, plunging his glowing Excalibur greatsword downward into cracked stone while bracing his sapphire lion shield. A blinding circular ring of sapphire-blue and golden holy shockwave light bursts outward from the ground, hurling surrounding clawed hell-demons airborne on both sides in flying stone shards, sparks, and pouring storm rain.",
+      "lines": [
+        {
+          "id": "l08_th",
+          "cast_key": "thane",
+          "speaker": "Thane",
+          "start": 46.36,
+          "duration": 4.24,
+          "mood": "Vang dội rắn rỏi, uy quyền bất khuất của vị vua giữ cổng thành",
+          "text": "Một bước qua cổng thành… các ngươi đều phải trả giá!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào — Excalibur: Vinh Quang Của Vua (Nhịp 1: Triệu Hồi)",
+      "start": 51.25,
+      "end": 55.83,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "excalibur_summon_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l09_th",
+          "cast_key": "thane",
+          "speaker": "Thane",
+          "start": 51.7,
+          "duration": 3.48,
+          "mood": "Gầm vang đầy thần uy tối thượng lúc triệu hồi chiêu cuối, phát âm rõ ràng 'Ex-ca-li-bơ — Vinh Quang Của Vua!'",
+          "text": "Excalibur — Vinh Quang Của Vua!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào — Excalibur: Vinh Quang Của Vua (Nhịp 2: Nhát Chém Trực Diện)",
+      "start": 55.83,
+      "end": 59.83,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_excalibur_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "max_frame": 27,
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "sfx_gain": 0.36,
+      "sfx_offset": 0.25,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 607,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation or zoom blur. Dramatic slow-motion dark epic fantasy AAA CGI continuation of the exact starting frame: a colossal blazing sapphire-blue and radiant golden cross-shaped sword wave of Excalibur tears straight across the dark battlefield, cleaving the stone ground open in a towering geyser of azure and golden lightning. Massive luminous shockwaves blast the armored demon general, frontline hell-warriors, and backline crimson mage violently backward into the stormy sky amid shattering rocks, glowing embers, and torrential rain.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào — Excalibur (Nhịp 3: Toàn Cảnh Bình Minh Thành Khởi Nguyên)",
+      "start": 59.83,
+      "end": 67.69,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "battlefield_breakout_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l10_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 60.23,
+          "duration": 6.91,
+          "mood": "Hào hùng vang dội, trang nghiêm đầy tự hào sử thi khi bình minh chiếu rọi Thành Khởi Nguyên",
+          "text": "Thanh gươm anh dũng đã giữ vững Thành Khởi Nguyên — đưa vương quyền Norman lên đỉnh cao nhất."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Đồng Minh Arduin & Lòng Tham Quý Tộc",
+      "start": 67.69,
+      "end": 81.09,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l11_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 68.04,
+          "duration": 8.13,
+          "mood": "Trầm lắng nhưng ẩn chứa nỗi bất an khi bóng tối lòng người âm ỉ dưới lớp hào quang",
+          "text": "Liên minh vững như bàn thạch… nhưng dưới hào quang vương quốc, lòng tham quý tộc vẫn âm ỉ."
+        },
+        {
+          "id": "l12_th",
+          "cast_key": "thane",
+          "speaker": "Thane",
+          "start": 76.52,
+          "duration": 3.92,
+          "mood": "Điềm tĩnh, kiên định, chắc nịch như lời thề sắt đá của vị vua",
+          "text": "Gươm còn trên tay… ta sẽ nghiền nát mọi tà ác."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở — Bàn Cờ Quyền Lực Của Nữ Thần Ilumia",
+      "start": 81.09,
+      "end": 87.67,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 609,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Ethereal dark-toned celestial high-fantasy AAA CGI vertical close-up portrait inside the blinding golden marble Cloud Palace of Veda: majestic Goddess of Light Ilumia wearing an elaborate golden sunburst halo headdress and ivory-gold divine robes gazes coldly straight into the camera with piercing luminous golden eyes and a subtle calculating regal smirk. Floating golden light motes and radiant translucent chess-like castle holograms shimmer softly before her palm as ethereal divine sunbeams sweep behind her crown. Subtle blinking, poised breathing, chilling divine authority, razor-sharp cinema lighting.",
+      "lines": [
+        {
+          "id": "l13_il",
+          "cast_key": "ilumia",
+          "speaker": "Nữ Thần Ilumia",
+          "af": "memory",
+          "start": 81.54,
+          "duration": 5.43,
+          "mood": "Êm ái cao quý nhưng lạnh gáy đầy toan tính quyền lực, dừng nhẹ sau 'quá mạnh rồi…' rồi thả chậm câu kết đầy ẩn ý",
+          "text": "Vua Norman quá mạnh rồi… hãy để lòng người thử thách ngài."
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 87.67,
+      "end": 92.47,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s01.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "THANE — THANH GƯƠM ANH DŨNG",
+    "question": "Mở màn Season 1 Vương Quốc Norman: bạn ấn tượng nhất pha Xung Phong ủi vỡ đội hình hay nhát chém Excalibur của Vua Thane?",
+    "cta": "Xem tiếp Season 1: EP02 Nakroth → Tập tới: Arduin · Florentino · Astrid!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s01.jpg",
+    "thumbnail_lines": [
+      "THANH GƯƠM",
+      "TRONG ĐÁ"
+    ],
+    "thumbnail_kicker": "SEASON 1 · VƯƠNG QUỐC NORMAN",
+    "summary": "Tập 2/7 trong Season 1 Vương Quốc Norman — nối trực tiếp ngọn đuốc nhân loại từ Arthur (EP04). Từ cậu bé hoàng tộc đi tị nạn ở Okka, Thane rút phăng Excalibur khỏi đá lập nên Liên Minh Thành Khởi Nguyên, đối đầu đại quân Vực Hỗn Mang và bước vào ván cờ quyền lực ngầm với Tháp Quang Minh của Nữ Thần Ilumia.",
+    "alt_titles": [
+      "[Fan-Made] THANE — Thanh Gươm Trong Đá & Vị Vua Khởi Nguyên #LienQuanMobile #Shorts",
+      "[Fan-Made] Lore Gốc Vua Thane: Tri Kỷ Arthur, Thành Khởi Nguyên & Ánh Nhìn Lạnh Gáy Của Ilumia! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Vì Sao Nữ Thần Ilumia Dè Chừng Vua Thane? | Season 1 Vương Quốc Norman"
+    ],
+    "pinned_comment": "Season 1 Vương Quốc Norman đang dần ghép đủ mảnh: EP04 Arthur [1/7] → EP06 Thane [2/7] → EP02 Nakroth [3/7]! Bạn đang hóng tập kế tiếp nào nhất trong Season 1: Arduin, Florentino hay Astrid?"
+  }
+}

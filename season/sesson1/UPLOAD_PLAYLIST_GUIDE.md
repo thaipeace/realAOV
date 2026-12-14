@@ -1,0 +1,174 @@
+# HƯỚNG DẪN ĐĂNG TẢI & VẬN HÀNH PLAYLIST SEASON 1 (YOUTUBE SHORTS · TIKTOK · FACEBOOK REELS)
+
+Tài liệu này là **cẩm nang vận hành đăng tải trực tiếp** cho trọn bộ **7/7 tập Season 1: Vương Quốc Norman — Thanh Gươm & Hoa Hồng Thép** thuộc kênh **`VẠN CHUYỆN (VCH) · AOV - BÌNH NGUYÊN KÝ`**.
+
+---
+
+## 1. Quy Tắc Bắt Buộc Trước Khi Bấm Đăng (An Toàn Bản Quyền & Chống Gậy)
+
+1. **BẮT BUỘC bật nhãn nội dung AI của nền tảng** trên mọi tập:
+   - **YouTube Studio:** `Altered or synthetic content` → chọn **Yes** (*Nội dung đã chỉnh sửa hoặc tổng hợp bằng AI*).
+   - **TikTok:** Bật công tắc **AI-generated content (Nội dung do AI tạo)**.
+   - **Facebook / Instagram Reels:** Bật nhãn **AI Info (Thông tin về AI)**.
+2. **BẮT BUỘC giữ nhãn `[Fan-Made]` trên tiêu đề** và **KHÔNG** dùng các từ *"chính thức"*, *"official"*, *"Garena phát hành"*, *"Tencent"* như thể đại diện nhà phát hành.
+3. **BẮT BUỘC dán đoạn Disclaimer phi thương mại** ở cuối mỗi mô tả video (đã nhúng sẵn mẫu chuẩn bên dưới).
+4. **Âm thanh an toàn 100%:** Toàn bộ 7 file MP4 trong `06_RENDERED_SHORTS/` chỉ dùng nhạc nền procedural tự tổng hợp + SFX Mixkit royalty-free + giọng Gemini TTS → **KHÔNG** chọn thêm nhạc nền thương mại/OST trong thư viện TikTok/Reels để tránh xung đột tiếng hoặc dính Content ID.
+5. **Quy tắc Tập Cầu Nối (`EP10 — Rourke`):** Chỉ **upload duy nhất 1 video EP10** trên kênh; sau đó **Add video đó vào Playlist Season 1 (vị trí 7/7)**, và sau này khi ra **Season 5 (Mildar)** thì **Add lại đúng video đó vào vị trí 3/6** (tuyệt đối không re-upload trùng lặp gây bóp tương tác).
+
+---
+
+## 2. Thiết Lập Danh Sách Phát (Playlist / Series)
+
+### Tên Playlist chuẩn
+- **YouTube Playlist:** `AOV - BÌNH NGUYÊN KÝ | Season 1: Vương Quốc Norman — Thanh Gươm & Hoa Hồng Thép [Fan-Made]`
+- **TikTok Playlist:** `AOV Bình Nguyên Ký - Season 1: Vương Quốc Norman`
+- **Facebook Reels Series / Album:** `AOV - BÌNH NGUYÊN KÝ | Season 1: Vương Quốc Norman`
+
+### Mô tả Playlist (copy-paste)
+```text
+Trọn bộ 7 tập Season 1 [Fan-Made AI Cinema] thuộc series VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — kể lại biên niên sử Vương Quốc Norman bám sát cốt truyện gốc Athanor theo đúng trình tự thời gian:
+
+1. Arthur — Vị Vua Mở Kỷ Nguyên Nhân Loại
+2. Thane — Thanh Gươm Trong Đá & Vị Vua Khởi Nguyên
+3. Nakroth — Khi Lòng Trung Thành Bị Bán Đứng
+4. Arduin — Từ Chiến Tướng Veda Đến Linh Hồn Giáp Băng
+5. Florentino — Công Tử Ăn Chơi Hay Kiếm Thánh Của Norman?
+6. Astrid — Nữ Công Tước 18 Tuổi & Cự Kiếm Hoa Hồng Thép
+7. Rourke — Tự Chặt Tay Cười Vang & Lão Tướng Nỏ Máy Biên Giới
+
+* Tác phẩm hư cấu phi thương mại do người hâm mộ tạo bằng AI (Fan-Made). Bản quyền nhân vật & thế giới gốc thuộc về Tencent Games, Timi Studio Group và Garena.
+```
+
+---
+
+## 3. Lịch Đăng & Chiến Lược Kéo Chuỗi Xem (Binge-Watch Strategy)
+
+- **Thứ tự đăng BẮT BUỘC:** `1/7 Arthur (EP04)` → `2/7 Thane (EP06)` → `3/7 Nakroth (EP02)` → `4/7 Arduin (EP07)` → `5/7 Florentino (EP08)` → `6/7 Astrid (EP09)` → `7/7 Rourke (EP10)`.
+- **Nhịp đăng tối ưu (14 ngày trọn mùa — giữ đà thuật toán mạnh nhất):**
+  - **Cách 1 (Khuyến nghị — 2 ngày/tập):** Đăng vào khung giờ vàng **19:30 – 20:30 (GMT+7)** các ngày `T2 – T4 – T6 – CN`, phủ gọn 2 tuần liên tục để người xem nhớ mạch truyện từ tập trước sang tập sau.
+  - **Cách 2 (Ra mắt dồn tập — Binge Launch):** Ngày 1 đăng liên tiếp Tập 1 (`Arthur`) + Tập 2 (`Thane`) để tạo sẵn Playlist có mạch xem liền, sau đó giữ nhịp **1 ngày/tập** đến hết Tập 7 (`Rourke`).
+- **Tối ưu chuyển tiếp trên YouTube Shorts:**
+  - Ngay sau khi đăng Tập kế tiếp, vào YouTube Studio mục **Related video (Video liên quan)** của Tập trước để trỏ thẳng sang Tập sau (`Arthur → Thane → Nakroth → Arduin → Florentino → Astrid → Rourke`), đồng thời **ghim bình luận (Pinned Comment)** ngay trong 5 phút đầu sau khi public!
+- **Phụ đề (`.srt`) & Ảnh bìa (`cover`):**
+  - Video đã có phụ đề tiếng Việt burn-in cực nét trong vùng Safe Zone; vẫn nên **upload file `.srt`** đi kèm trên YouTube Studio (Subtitles → Vietnamese) để tăng SEO tìm kiếm theo tên tướng & địa danh (`Arctica`, `Embertrail`, `Excalibur`, `Casanova`).
+  - Dùng đúng file `EPxx_cover_1080x1920.jpg` làm ảnh bìa TikTok / Facebook Reels / khung chọn Thumbnail Shorts trên điện thoại YouTube.
+
+---
+
+## 4. Bộ Copy-Paste Đăng Tải Chi Tiết Từng Tập (`1/7` → `7/7`)
+
+### Mẫu Disclaimer Chuẩn (Dán ở cuối phần Mô tả của MỌI tập)
+```text
+---
+[AOV FAN-MADE AI CINEMA PROJECT]
+Tuyên bố miễn trừ trách nhiệm (Disclaimer): Video này là tác phẩm hư cấu phi thương mại do cộng đồng người hâm mộ (Fan-made) sáng tạo bằng công nghệ AI dựa trên vũ trụ Liên Quân Mobile (Arena of Valor). Toàn bộ bản quyền gốc về nhân vật, tên gọi, cốt truyện và nhãn hiệu thuộc về Tencent Games, Timi Studio Group và Garena. Dự án nhằm mục đích giải trí và tôn vinh cốt truyện game, không thương mại hóa hay mạo danh nhà phát hành.
+```
+
+---
+
+### Tập 1 / 7 — ARTHUR (`EP04`)
+- **Video Master:** `06_RENDERED_SHORTS/EP04_Arthur_ThanhGuomChinhNghia_916_FanMade.mp4` (`84.56s`)
+- **Ảnh bìa 9:16:** `factory916/production/EP04/EP04_cover_1080x1920.jpg`
+- **Phụ đề SRT:** `factory916/production/EP04/EP04_Arthur_ThanhGuomChinhNghia_916.srt`
+- **Tiêu đề chính:** `[Fan-Made] ARTHUR — Vị Vua Mở Kỷ Nguyên Nhân Loại | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ`
+- **Tiêu đề ngắn (TikTok/Reels/A-B test):** `[Fan-Made] Lore Đỉnh Cao Của 'Đấu Sĩ Quốc Dân' Arthur: Cái Gai Trong Mắt Ma Vương Maloch! #LienQuanMobile #Shorts`
+- **Mô tả ngắn:**
+  > Tập 1/7 mở màn Season 1 Vương Quốc Norman! Không chỉ là "Đấu Sĩ Quốc Dân" gắn liền tuổi thơ game thủ Liên Quân, trong Lore gốc Athanor, Hoàng tử Okka Arthur chính là vị lãnh đạo đầu tiên dựng ngọn cờ Hội Hiệp Sĩ, nhận ân sủng Tháp Quang Minh và đối đầu trực diện quân đoàn Ma Vương Maloch — trước khi truyền ngọn đuốc cho người bạn tri kỷ Thane. *(+ dán Disclaimer)*
+- **Hashtags:** `#AOV #LienQuanMobile #Arthur #FanMade #AOVBinhNguyenKy #VanChuyen #AICinema #LoreLienQuan #Shorts`
+- **Bình luận ghim (Pinned Comment):**
+  > Mở màn Season 1 Vương Quốc Norman (1/7): Đấu Sĩ Quốc Dân Arthur & ngọn đuốc nhân loại! Bạn có bất ngờ khi biết Arthur chính là người bạn thuở nhỏ truyền lửa cho Vua Thane ở Tập 2/7 không?
+
+---
+
+### Tập 2 / 7 — THANE (`EP06`)
+- **Video Master:** `06_RENDERED_SHORTS/EP06_Thane_ThanhGuomAnhDung_916_FanMade.mp4` (`92.47s`)
+- **Ảnh bìa 9:16:** `factory916/production/EP06/EP06_cover_1080x1920.jpg`
+- **Phụ đề SRT:** `factory916/production/EP06/EP06_Thane_ThanhGuomAnhDung_916.srt`
+- **Tiêu đề chính:** `[Fan-Made] THANE — Thanh Gươm Trong Đá & Vị Vua Khởi Nguyên | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ`
+- **Tiêu đề ngắn (TikTok/Reels/A-B test):** `[Fan-Made] Vì Sao Nữ Thần Ilumia Dè Chừng Vua Thane? | Season 1 Vương Quốc Norman #LienQuanMobile #Shorts`
+- **Mô tả ngắn:**
+  > Tập 2/7 trong Season 1 Vương Quốc Norman — nối trực tiếp ngọn đuốc nhân loại từ Arthur (Tập 1/7). Từ cậu bé hoàng tộc đi tị nạn ở Okka, Thane rút phăng Excalibur khỏi đá lập nên Liên Minh Thành Khởi Nguyên, đối đầu đại quân Vực Hỗn Mang và bước vào ván cờ quyền lực ngầm với Tháp Quang Minh của Nữ Thần Ilumia. *(+ dán Disclaimer)*
+- **Hashtags:** `#AOV #LienQuanMobile #Thane #Excalibur #FanMade #AOVBinhNguyenKy #VanChuyen #AICinema #Shorts`
+- **Bình luận ghim (Pinned Comment):**
+  > Tập 2/7 Season 1: Vua Thane rút Excalibur & cái bắt tay với chiến tướng Veda ở cuối phim! Đố bạn nhận ra vị chiến tướng kề vai Thane đó là ai trước khi sang Tập 3/7 (Nakroth) & Tập 4/7 (Arduin)?
+
+---
+
+### Tập 3 / 7 — NAKROTH (`EP02`)
+- **Video Master:** `06_RENDERED_SHORTS/EP02_Nakroth_KhiLongTrungThanhBiBanDung_916_FanMade.mp4` (`83.47s`)
+- **Ảnh bìa 9:16:** `factory916/production/EP02/EP02_cover_1080x1920.jpg`
+- **Phụ đề SRT:** `factory916/production/EP02/EP02_Nakroth_KhiLongTrungThanhBiBanDung_916.srt`
+- **Tiêu đề chính:** `[Fan-Made] NAKROTH — Khi Lòng Trung Thành Bị Bán Đứng | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ`
+- **Tiêu đề ngắn (TikTok/Reels/A-B test):** `[Fan-Made] Bí Mật Đồi Huyết Sắc: 7 Người 9 Ngựa Của Nakroth! #LienQuanMobile #Shorts`
+- **Mô tả ngắn:**
+  > Tập 3/7 trong Season 1 Vương Quốc Norman — vén màn mặt tối của cuộc chiến Norman – Okka! Bất bại tướng quân của Vương quốc Norman bị chính triều đình bắt tay cùng quân địch bán đứng. Từ đống tro tàn 7 người và 9 chiến mã, Lưỡi Đao Phán Xét Nakroth nhận chiếc móng tay đen của Veera bước vào Vực Hỗn Mang. *(+ dán Disclaimer)*
+- **Hashtags:** `#AOV #LienQuanMobile #Nakroth #Veera #FanMade #AOVBinhNguyenKy #VanChuyen #AICinema #Shorts`
+- **Bình luận ghim (Pinned Comment):**
+  > Tập 3/7 Season 1: 7 người 9 ngựa và chiếc móng tay đen lạnh gáy của Veera! Nhưng Nakroth không phải vị tướng nhân loại duy nhất rơi vào cái bẫy của ả — đón xem thảm kịch băng nguyên Arctica ở Tập 4/7: Arduin!
+
+---
+
+### Tập 4 / 7 — ARDUIN (`EP07`)
+- **Video Master:** `06_RENDERED_SHORTS/EP07_Arduin_LinhHonPhanNo_916_FanMade.mp4` (`106.05s`)
+- **Ảnh bìa 9:16:** `factory916/production/EP07/EP07_cover_1080x1920.jpg`
+- **Phụ đề SRT:** `factory916/production/EP07/EP07_Arduin_LinhHonPhanNo_916.srt`
+- **Tiêu đề chính:** `[Fan-Made] ARDUIN — Từ Chiến Tướng Veda Đến Linh Hồn Giáp Băng | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ`
+- **Tiêu đề ngắn (TikTok/Reels/A-B test):** `[Fan-Made] Bi Kịch Băng Nguyên Arctica: Vì Sao Tri Kỷ Của Vua Thane Hóa Giáp Hồn? #LienQuanMobile #Shorts`
+- **Mô tả ngắn:**
+  > Tập 4/7 trong Season 1 Vương Quốc Norman — giải mã thảm kịch băng nguyên Arctica! Từ chiến tướng Veda kề vai Vua Thane (Tập 2/7), một lần bất đồng định mệnh đã đẩy Arduin vào bẫy băng hỏa của Veera, nơi anh liều chết xoay rìu mở đường máu cho lính thoát thân rồi bị thiêu xác hóa thành Linh Hồn Phẫn Nộ, gieo mầm bi kịch lá cờ Hoa Hồng đổ gục sang tập Astrid. *(+ dán Disclaimer)*
+- **Hashtags:** `#AOV #LienQuanMobile #Arduin #Thane #Veera #FanMade #AOVBinhNguyenKy #VanChuyen #Shorts`
+- **Bình luận ghim (Pinned Comment):**
+  > Season 1 Vương Quốc Norman đã đi qua 4/7 mảnh ghép: Arthur → Thane → Nakroth → Arduin! Lá cờ Hoa Hồng đổ xuống Arctica chính là điềm báo mở thẳng sang Florentino (5/7) & Astrid (6/7) — bạn thương Arduin hay nể pha Câu Hồn Rìu mở đường máu hơn?
+
+---
+
+### Tập 5 / 7 — FLORENTINO (`EP08`)
+- **Video Master:** `06_RENDERED_SHORTS/EP08_Florentino_TayKiemHaoHoa_916_FanMade.mp4` (`103.00s`)
+- **Ảnh bìa 9:16:** `factory916/production/EP08/EP08_cover_1080x1920.jpg`
+- **Phụ đề SRT:** `factory916/production/EP08/EP08_Florentino_TayKiemHaoHoa_916.srt`
+- **Tiêu đề chính:** `[Fan-Made] FLORENTINO — Công Tử Ăn Chơi Hay Kiếm Thánh Của Norman? | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ`
+- **Tiêu đề ngắn (TikTok/Reels/A-B test):** `[Fan-Made] Bí Mật 'Cơn Điên Của Astrid': Đêm Florentino Rút Kiếm Múa Hoa Trên Du Thuyền #LienQuanMobile #Shorts`
+- **Mô tả ngắn:**
+  > Tập 5/7 trong Season 1 Vương Quốc Norman — giải mã huyền thoại "Cơn điên của Astrid"! Bị cả giới quý tộc Casanova chế giễu là công tử ăn chơi yếu ớt, Florentino lại bất ngờ lộ kiếm pháp siêu phàm trong đêm du thuyền bị kỵ sĩ Okka nhiễm tà khí phục kích, một mình cứu sống tiểu thư Astrid và trở thành sư phụ đặt nền móng cho Nữ Công Tước Hoa Hồng tương lai. *(+ dán Disclaimer)*
+- **Hashtags:** `#AOV #LienQuanMobile #Florentino #Astrid #FanMade #AOVBinhNguyenKy #VanChuyen #Shorts`
+- **Bình luận ghim (Pinned Comment):**
+  > Tập 5/7 Season 1: Bạn chấm mấy điểm cho pha công tử ăn chơi Florentino rút kiếm múa Tài Hoa cứu Astrid? Nền tảng kiếm thuật này sẽ mở thẳng sang cao trào Tập 6/7: Astrid — Nữ Công Tước Hoa Hồng Thép!
+
+---
+
+### Tập 6 / 7 — ASTRID (`EP09`)
+- **Video Master:** `06_RENDERED_SHORTS/EP09_Astrid_NuKiemSuHoaHong_916_FanMade.mp4` (`93.50s`)
+- **Ảnh bìa 9:16:** `factory916/production/EP09/EP09_cover_1080x1920.jpg`
+- **Phụ đề SRT:** `factory916/production/EP09/EP09_Astrid_NuKiemSuHoaHong_916.srt`
+- **Tiêu đề chính:** `[Fan-Made] ASTRID — Nữ Công Tước 18 Tuổi & Cự Kiếm Hoa Hồng Thép | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ`
+- **Tiêu đề ngắn (TikTok/Reels/A-B test):** `[Fan-Made] Công Tước Có Thể Ngồi Lâu Đài, Nhưng Kỵ Sĩ Phải Xung Trận! | Astrid #LienQuanMobile #Shorts`
+- **Mô tả ngắn:**
+  > Tập 6/7 cao trào của Season 1 Vương Quốc Norman! Mất cả cha lẫn anh trai sau thảm kịch Arctica (Tập 4/7), cô gái chưa đầy 18 tuổi Astrid mang nền tảng kiếm thuật từ sư phụ Florentino (Tập 5/7) cầm thanh cự kiếm Embertrail quỳ thề ủng hộ Vua Thane (Tập 2/7), cởi áo choàng Nữ Công Tước dẫn quân đối đầu Taara, Arduin sa ngã và Mina — đồng thời ký lá thư tiến cử mở sang tập chốt hạ Season 1: Rourke! *(+ dán Disclaimer)*
+- **Hashtags:** `#AOV #LienQuanMobile #Astrid #Arduin #Thane #Taara #FanMade #AOVBinhNguyenKy #VanChuyen #Shorts`
+- **Bình luận ghim (Pinned Comment):**
+  > Cao trào 6/7 Season 1: Khoảnh khắc Astrid 18 tuổi đối đầu Arduin Giáp Băng & đại quân Taara có làm bạn nổi da gà không? Đón xem lá thư tiến cử dấu Hoa Hồng Đỏ ở cuối phim dẫn sang tập chốt hạ 7/7: Rourke!
+
+---
+
+### Tập 7 / 7 — ROURKE (`EP10` · 🔁 Tập Cầu Nối Dùng Chung `S1 [7/7]` & `S5 [3/6]`)
+- **Video Master:** `06_RENDERED_SHORTS/EP10_Rourke_LaoTuongLacQuan_916_FanMade.mp4` (`96.75s`)
+- **Ảnh bìa 9:16:** `factory916/production/EP10/EP10_cover_1080x1920.jpg`
+- **Phụ đề SRT:** `factory916/production/EP10/EP10_Rourke_LaoTuongLacQuan_916.srt`
+- **Tiêu đề chính:** `[Fan-Made] ROURKE — Tự Chặt Tay Cười Vang & Lão Tướng Nỏ Máy Biên Giới | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ`
+- **Tiêu đề ngắn (TikTok/Reels/A-B test):** `[Fan-Made] Vì Sao Rourke Từ Bỏ Dinh Thự Nữ Công Tước Astrid Để Ra Biên Giới Làm Cảnh Sát Trưởng? #LienQuanMobile #Shorts`
+- **Mô tả ngắn (Trung tính — dùng chung cho cả Playlist S1 và S5):**
+  > Tập cầu nối đặc biệt khép lại hành trình Vương Quốc Norman (Season 1) và mở sang biên giới Tân Liên Hiệp – Thành Phố Cơ Khí Mildar (Season 5)! Mất sạch gia đình, mất đồng đội ở trận Bashkir và tự chặt cánh tay phải trúng nguyền nhưng vẫn cười vang, Rourke lặng lẽ tặng dinh thự của Nữ Công Tước Astrid cho thân nhân đồng đội rồi vác nỏ máy cơ khí lập lại trật tự tuyến thương mại nối rừng Verno. *(+ dán Disclaimer)*
+- **Hashtags:** `#AOV #LienQuanMobile #Rourke #Astrid #FanMade #AOVBinhNguyenKy #VanChuyen #AICinema #Shorts`
+- **Bình luận ghim (Pinned Comment — Trung tính):**
+  > Một trong những người đàn ông bản lĩnh và lạc quan nhất Athanor: mất hết tất cả vẫn cười vang, tự chặt tay trúng nguyền vẫn đứng dậy giữ bình yên cho cả thị trấn biên giới! Bạn ấn tượng khoảnh khắc nào nhất của Rourke — và có nhận ra đại thụ rừng Verno + cô gái đeo kính bảo hộ ở cuối phim không?
+
+---
+
+## 5. Checklist Nhanh Trước Khi Public Mỗi Tập
+- [ ] Chọn đúng file `06_RENDERED_SHORTS/EPxx_..._FanMade.mp4` (KHÔNG lấy file `_staging.mp4`).
+- [ ] Kiểm tra tiêu đề có chữ `[Fan-Made]` và không chứa từ `"chính thức"` / `"official"`.
+- [ ] Dán đầy đủ Mô tả + Disclaimer phi thương mại + Hashtags.
+- [ ] Bật nhãn **AI-generated / Altered or synthetic content**.
+- [ ] Upload file phụ đề `.srt` (YouTube) và chọn đúng ảnh bìa `EPxx_cover_1080x1920.jpg` (TikTok / Reels).
+- [ ] Thêm video vào Playlist **`Season 1: Vương Quốc Norman`** đúng thứ tự `1/7 → 7/7` và gắn **Related Video** trỏ sang tập kế tiếp.
+- [ ] Đăng ngay **Bình luận ghim (Pinned Comment)** để kích thích thảo luận giữ chân người xem.

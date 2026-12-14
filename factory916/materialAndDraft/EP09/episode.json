@@ -1,0 +1,380 @@
+{
+  "episode_id": "EP09",
+  "slug": "Astrid_NuKiemSuHoaHong_916",
+  "title": "[Fan-Made] ASTRID — Nữ Công Tước 18 Tuổi & Cự Kiếm Hoa Hồng Thép | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Astrid (Nữ Kiếm Sư)",
+  "theme_accent_rgb": [
+    255,
+    118,
+    92
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 93.5,
+  "bgm": "assets/audio/bgm_embertrail_rose_cinema.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Đại Quân Taara, Arduin Sa Ngã & Mina Áp Sát Rosenburg",
+      "start": 0.0,
+      "end": 6.85,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "hook_banner": "NỮ CÔNG TƯỚC HOA HỒNG · CHƯA ĐẦY 18 TUỔI",
+      "lines": [
+        {
+          "id": "l01_ta",
+          "cast_key": "taara",
+          "speaker": "Taara",
+          "start": 0.38,
+          "duration": 6.06,
+          "mood": "Ngạo mạn khát máu, cười khinh miệt lá cờ Hoa Hồng và nữ công tước mười tám tuổi",
+          "text": "Cờ Hoa Hồng đã gãy ở Arctica rồi! Một con bé mười tám tuổi dám cản đại quân ta sao?!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Lời Thề Kiếm Sĩ Của Astrid",
+      "start": 6.85,
+      "end": 11.8,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 901,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dark epic fantasy AAA CGI vertical close-up portrait on a storm-lit burning medieval battlefield: fierce 18-year-old Duchess Astrid with fiery crimson hair in a high ponytail with golden rose hairpin, sharp amber-crimson eyes, ornate obsidian-silver and crimson-gold battle plate armor with golden rose filigree raises her blazing crimson-orange greatsword Embertrail diagonally beside her face as her crimson duchess mantle whips violently backward in glowing embers and sparks. Subtle intense breathing, steely unbreakable gaze, hyper-detailed cinema lighting.",
+      "lines": [
+        {
+          "id": "l02_as",
+          "cast_key": "astrid",
+          "speaker": "Astrid",
+          "start": 7.23,
+          "duration": 4.17,
+          "mood": "Đanh thép, kiêu hãnh và rực cháy quyết tâm bất khuất của người kế thừa nhà Hoa Hồng",
+          "text": "Ta sẽ hóa thành thanh kiếm… chặt phăng mọi gai nhọn cho Norman!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Lời Thề Tuổi 18 Trước Vua Thane",
+      "start": 11.8,
+      "end": 21.85,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_down_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 12.18,
+          "duration": 9.28,
+          "mood": "Trang nghiêm bi tráng khi kể về cô gái chưa đầy 18 tuổi gánh vác vận mệnh gia tộc sau thảm kịch Arctica",
+          "text": "Cha và anh trai tử trận ở Arctica. Chưa đầy mười tám tuổi, Astrid cầm kiếm Embertrail quỳ thề ủng hộ Vua Thane."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Cuộc Đối Thoại Định Mệnh Với Vua Thane",
+      "start": 21.85,
+      "end": 34.7,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_th",
+          "cast_key": "thane",
+          "speaker": "Vua Thane",
+          "start": 22.23,
+          "duration": 6.95,
+          "mood": "Trầm ấm đầy lo lắng và trân trọng, muốn che chở cô gái trẻ trước bóng ma Arduin",
+          "text": "Astrid, em đã gánh vác đủ rồi… kẻ dẫn quân tới có cả Arduin. Để ta lo phần còn lại."
+        },
+        {
+          "id": "l05_as",
+          "cast_key": "astrid",
+          "speaker": "Astrid",
+          "start": 29.42,
+          "duration": 4.9,
+          "mood": "Ngẩng cao đầu kiên quyết sắc lạnh, nhấn mạnh lý tưởng bất khuất của kỵ sĩ nhà Hoa Hồng",
+          "text": "Công tước có thể ngồi lâu đài chờ tin thắng trận… nhưng Kỵ sĩ phải xung trận!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Cởi Áo Choàng Công Tước & Dẫn Quân Xung Trận",
+      "start": 34.7,
+      "end": 41.9,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "lines": [
+        {
+          "id": "l06_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 35.08,
+          "duration": 6.45,
+          "mood": "Hào hùng dồn dập khi Astrid mang tinh hoa kiếm thuật học từ Florentino lao ra chiến trường",
+          "text": "Mang kiếm pháp học từ Florentino nhưng rực lửa quyết liệt riêng, Nữ Công Tước dẫn quân lao thẳng tiền tuyến!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Chiêu 1: Bạt Kiếm (Chặn Lưỡi Hái Mina & Tiền Quân)",
+      "start": 41.9,
+      "end": 47.85,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_impact",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 24,
+      "face_lock": {
+        "max_frame": 24,
+        "ellipse": [0.405, 0.380, 0.062, 0.048],
+        "track_box": [0.32, 0.32, 0.48, 0.44]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 905,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO character turning around or walking away. Dramatic slow-motion dark epic fantasy AAA CGI continuation of the exact starting frame on a burning dusk battlefield: fierce Duchess Astrid in obsidian-silver and crimson-gold plate armor stays solidly anchored center-left swinging her blazing crimson-gold greatsword Embertrail cleanly forward. A blazing arc of crimson flame and golden sparks deflects dark-purple Abyssal scythe blades and knocks dark vanguard demons backward on the right in flying embers and ash.",
+      "lines": [
+        {
+          "id": "l07_as",
+          "cast_key": "astrid",
+          "speaker": "Astrid",
+          "start": 42.28,
+          "duration": 5.19,
+          "mood": "Rực lửa căm phẫn và quyết liệt khi trả mối thù máu cho cha và anh trai ở Arctica",
+          "text": "Máu cha và anh ta ở Arctica… hôm nay các ngươi phải trả bằng lửa!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Chiêu 2: Quả Cảm (Đấu Trực Diện Arduin Giáp Băng)",
+      "start": 47.85,
+      "end": 56.0,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 24,
+      "face_lock": {
+        "max_frame": 24,
+        "ellipse": [0.365, 0.352, 0.062, 0.048],
+        "track_box": [0.28, 0.29, 0.44, 0.41]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 906,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera zoom or characters walking off screen. Dramatic slow-motion dark epic fantasy AAA CGI continuation of the exact starting frame on a storm-lit battlefield: Duchess Astrid anchored center-left drives her blazing crimson-orange greatsword Embertrail head-on against corrupted spectral warrior Arduin's frosted rune battle axe on the right (hollow horned helm blazing with cyan-violet frost fire and glowing purple chest seal). Violent shockwave of crimson-gold flames clashes explosively against icy blue-violet frost fire sending glowing sparks and ash billowing outward.",
+      "lines": [
+        {
+          "id": "l08_ad",
+          "cast_key": "arduin",
+          "speaker": "Arduin",
+          "start": 48.23,
+          "duration": 7.38,
+          "mood": "Khàn trầm vang rợn người từ bên trong bộ giáp rỗng lạnh lẽo đầy khinh khi",
+          "text": "Tiểu thư nhà Hoa Hồng… sức mạnh của ngươi cũng chỉ như ngọn nến trước bão băng thôi!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào — Chiêu Cuối: Cự Kiếm Embertrail (Nhịp 1: Tụ Lửa Hoa Hồng)",
+      "start": 56.0,
+      "end": 61.3,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "embertrail_sweep_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l09_as",
+          "cast_key": "astrid",
+          "speaker": "Astrid",
+          "start": 56.38,
+          "duration": 4.53,
+          "mood": "Hô vang rực lửa uy nghiêm tối thượng lúc tích tụ toàn bộ sinh lực cho đòn Cự Kiếm Embertrail",
+          "text": "Cự Kiếm Embertrail — ý chí Hoa Hồng không bao giờ lay chuyển!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào — Chiêu Cuối: Cự Kiếm (Nhịp 2: Sóng Lửa 360° Đẩy Lùi Taara)",
+      "start": 61.3,
+      "end": 65.3,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_embertrail_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "max_frame": 14,
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "sfx_gain": 0.36,
+      "sfx_offset": 0.25,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 907,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation or zoom blur. Dramatic slow-motion dark epic fantasy AAA CGI continuation of the exact starting frame on a burning medieval dusk battlefield: a colossal 360-degree molten ring of blazing crimson-gold greatsword flame and glowing rose embers explodes violently outward across the earth, slamming the towering dark warhammer warlord Taara backward on her heels, shattering frost-fire shockwaves, and hurling armored Abyssal soldiers airborne amid erupting sparks, boulders, and ash.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào — Cờ Hoa Hồng Đứng Vững Trước Làn Sóng Bóng Tối",
+      "start": 65.3,
+      "end": 74.65,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "battlefield_breakout_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l10_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 65.68,
+          "duration": 8.57,
+          "mood": "Hào hùng trang trọng ca ngợi bản lĩnh Nữ Công Tước đầu tiên của Vương quốc Norman",
+          "text": "Nhát cự kiếm rực lửa chặn đứng làn sóng bóng tối — khẳng định danh xưng Nữ Công Tước đầu tiên của Norman."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Sắc Lệnh Thương Binh & Thư Tiến Cử Sang Rourke",
+      "start": 74.65,
+      "end": 84.65,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l11_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 75.03,
+          "duration": 9.23,
+          "mood": "Ấm áp sâu lắng khi chuyển sang sắc lệnh nhân văn tri ân thương binh mở đường cho lão tướng Rourke",
+          "text": "Sau trận chiến, Astrid lập luật tri ân thương binh — và ký thư tiến cử cho một lão tướng cụt tay pháo đài Casanova."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở — Lời Thề Thép Trên Tường Thành Rosenburg",
+      "start": 84.65,
+      "end": 88.7,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 909,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Epic crimson-gold sunset AAA dark fantasy CGI vertical close-up portrait atop Rosenburg castle battlements (solo character, no distant small people): fierce Duchess Astrid in ornate obsidian-silver and crimson-gold plate armor with fiery crimson hair in a high ponytail looks directly into camera with unbreakable royal resolve while resting her armored gauntlet on the glowing hilt of her upright blazing greatsword Embertrail. Crimson Flaming Rose banner flutters powerfully behind her in warm dusk wind amid drifting golden embers. Subtle intense breathing, natural blinking, iconic heroic presence.",
+      "lines": [
+        {
+          "id": "l12_as",
+          "cast_key": "astrid",
+          "speaker": "Astrid",
+          "start": 85.03,
+          "duration": 3.21,
+          "mood": "Trầm sắc đanh thép, ngẩng cao đầu đầy khí phách trước khi màn hình cắt đen đột ngột",
+          "text": "Ý chí của ta… sẽ không bao giờ lay chuyển!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 88.7,
+      "end": 93.5,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "ASTRID — NỮ KIẾM SƯ HOA HỒNG",
+    "question": "Khoảnh khắc Astrid chưa đầy 18 tuổi cởi áo choàng Công tước lao ra trận có làm bạn nổi da gà không?",
+    "cta": "Chốt hạ Season 1 Vương Quốc Norman: Tập cuối Rourke — Lão Tướng Nỏ Máy Casanova!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "HOA HỒNG",
+      "THÉP 18 TUỔI"
+    ],
+    "thumbnail_kicker": "SEASON 1 · VƯƠNG QUỐC NORMAN",
+    "summary": "Tập 6/7 cao trào của Season 1 Vương Quốc Norman! Mất cả cha lẫn anh trai sau thảm kịch Arctica (EP07), cô gái chưa đầy 18 tuổi Astrid mang nền tảng kiếm thuật từ sư phụ Florentino (EP08) cầm thanh cự kiếm Embertrail quỳ thề ủng hộ Vua Thane (EP06), cởi áo choàng Nữ Công Tước dẫn quân đối đầu Taara, Arduin sa ngã và Mina — đồng thời mở đường sang tập chốt hạ Season 1: Rourke!",
+    "alt_titles": [
+      "[Fan-Made] ASTRID — Nữ Công Tước 18 Tuổi & Cự Kiếm Hoa Hồng Thép #LienQuanMobile #Shorts",
+      "[Fan-Made] Công Tước Có Thể Ngồi Lâu Đài, Nhưng Kỵ Sĩ Phải Xung Trận! | Astrid — AOV Bình Nguyên Ký",
+      "[Fan-Made] Astrid Đối Đầu Arduin Sa Ngã & Đại Quân Taara | Season 1 Vương Quốc Norman"
+    ],
+    "pinned_comment": "Season 1 Vương Quốc Norman đã đi tới mảnh ghép thứ 6/7: Arthur (EP04) → Thane (EP06) → Nakroth (EP02) → Arduin (EP07) → Florentino (EP08) → Astrid (EP09)! Lá thư tiến cử dấu Hoa Hồng Đỏ sẽ mở thẳng sang tập cuối Season 1: Rourke — bạn hóng màn chốt hạ chưa?"
+  }
+}

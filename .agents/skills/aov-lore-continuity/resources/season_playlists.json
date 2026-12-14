@@ -301,8 +301,8 @@
     },
     "thane": {
       "name": "Thane",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP06",
+      "status": "gate6_done",
       "lore_status": "full_lore",
       "canon_anchor": "Lớn lên ẩn dật nhờ Tổng giám mục bảo vệ (và từng tị nạn ở Okka thuở nhỏ), rút thanh gươm trong đá (Excalibur) chấm dứt giải đấu tranh ngôi, lập Liên minh Thành Khởi Nguyên và bảo vệ độc lập vương quyền trước Tháp Quang Minh.",
       "incoming_clues": [
@@ -337,8 +337,8 @@
     },
     "arduin": {
       "name": "Arduin",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP07",
+      "status": "gate6_done",
       "lore_status": "full_lore",
       "canon_anchor": "Chiến tướng do Veda bồi dưỡng, từ đối thủ thành tri kỷ của Thane; bất đồng quan điểm ở trận cuối nên tự ý dẫn quân cùng đội hỗ trợ tiến vào vùng băng giá Arctica, dính bẫy băng hỏa của Veera, vung rìu mở đường cho lính sống sót còn mình bị thiêu thành tro và khắc ấn hắc ám vào bộ giáp.",
       "incoming_clues": [
@@ -356,8 +356,8 @@
     },
     "florentino": {
       "name": "Florentino",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP08",
+      "status": "gate6_done",
       "lore_status": "full_lore",
       "canon_anchor": "Người thừa kế độc nhất nhà Nước Hoa nổi tiếng ăn chơi ở Casanova/Rosenburg (dù thuế của gia tộc nuôi sống quân đội nhà Hoa Hồng); trong chuyến du thuyền ngắm rừng Elborne bị kỵ sĩ Okka sa đọa phục kích, anh lộ kiếm thuật siêu phàm cứu Astrid và nhận nàng làm đệ tử (gây chấn động 'Cơn điên của Astrid').",
       "incoming_clues": [
@@ -373,8 +373,8 @@
     },
     "astrid": {
       "name": "Astrid",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP09",
+      "status": "gate6_done",
       "lore_status": "full_lore",
       "canon_anchor": "Chưa đầy 18 tuổi, mất cả cha lẫn anh trai sau thảm họa Arctica; nàng cầm thanh kiếm Embertrail quỳ thề trước Thane giương cao cờ Hoa Hồng dẹp tan lời gièm pha của Tháp Quang Minh, trở thành Nữ Công Tước đầu tiên của Norman — rồi cởi áo choàng công tước dẫn quân xung trận khi Taara, Arduin và Mina kéo tới.",
       "incoming_clues": [
@@ -391,8 +391,8 @@
     },
     "rourke": {
       "name": "Rourke",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP10",
+      "status": "gate6_done",
       "lore_status": "full_lore",
       "canon_anchor": "Cung thủ bất khuất pháo đài Casanova mất sạch người thân, mất đồng đội ở trận Bashkir và phải tự chặt cánh tay phải trúng lời nguyền ác quỷ nhưng vẫn cười vang; anh lặng lẽ tặng lại dinh thự Nữ Công Tước Astrid ban thưởng cho thân nhân đồng đội, cầm thư tiến cử sang Tân Liên Hiệp làm Cảnh sát trưởng gắn nỏ máy, lập lại trật tự tuyến thương mại nối với rừng Verno.",
       "incoming_clues": [
@@ -628,7 +628,7 @@
     "helen": {
       "name": "Helen",
       "episode_id": "EP05",
-      "status": "gate5_staging",
+      "status": "gate6_done",
       "lore_status": "full_lore",
       "canon_anchor": "Tinh linh cuối cùng của Tổ Thụ Bình Minh do Payna và Y'bneth nuôi lớn; một lần tự ý bỏ vị trí khiến Veera lẻn tấn công rừng, Payna hy sinh phong ấn cửa rừng — Helen trưởng thành kế thừa sứ mệnh Tư tế Biển Hoa và mang giấc mơ Tổ Thụ bốc cháy.",
       "incoming_clues": [
@@ -639,7 +639,7 @@
         {"season": "S3", "to_hero": "veera", "clue": "Lời hăm dọa cuối EP05: 'Payna đã ngã xuống rồi… Tổ Thụ sẽ là kế tiếp.'"}
       ],
       "must_not_spoil_or_contradict": [
-        "Tập đã dựng xong Gate 5 Staging (EP05) — giữ làm chốt hạ cảm xúc của Season 3."
+        "Tập đã hoàn thành Gate 6 Production (EP05) — giữ làm chốt hạ cảm xúc của Season 3."
       ]
     },
     "darcy": {

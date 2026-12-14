@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP10",
+  "approved_by": "Chủ kênh",
+  "note": "Approved Staging",
+  "timestamp": "2026-12-14T14:52:37+0700",
+  "episode_json_sha256": "7eabb64a09c984dd3e338a416f1c7aff0d98e7d8c61cf6b790635926b944f004",
+  "staging_mp4_sha256": "e28b4b980fc07d1265e0ed7beadef09bcdc849adf94d77867d55ef17d09d0c1c",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP09",
+  "approved_by": "Chủ kênh",
+  "note": "Approved Staging",
+  "timestamp": "2026-12-14T13:24:57+0700",
+  "episode_json_sha256": "2d739660056bde655dd84f36537bd999ddd47a57c17b8b45f25470a347f4063e",
+  "staging_mp4_sha256": "55a7d32884a3f75c01ef6e3f4be791a7893e3a026eb45dcaa0d2b4ffc5f14d60",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

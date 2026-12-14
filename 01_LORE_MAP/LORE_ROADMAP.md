@@ -16,7 +16,12 @@ Kiến trúc vũ trụ **`VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ`**:
 | **EP02** | **Nakroth** *(Lưỡi Đao Phán Xét)* | `S1` `[3/7]` | ✅ **Gate 6 Production hoàn tất** *(9:16)* |
 | **EP03** | **Valhein** *(Thợ Săn Quỷ)* | `🔁 S6A` `[1/11]`, `S8A` `[1/4]` | ✅ **Gate 6 Production hoàn tất** *(9:16)* |
 | **EP04** | **Arthur** *(Thanh Gươm Chính Nghĩa)* | `S1` `[1/7]` | ✅ **Gate 6 Production hoàn tất** *(9:16)* |
-| **EP05** | **Helen** *(Thần Rừng Hộ Mệnh)* | `S3` `[8/8]` | 🟡 **Gate 5 Staging** *(chờ Sign-off Gate 6)* |
+| **EP05** | **Helen** *(Thần Rừng Hộ Mệnh)* | `S3` `[8/8]` | ✅ **Gate 6 Production hoàn tất** *(9:16)* |
+| **EP06** | **Thane** *(Thanh Gươm Anh Dũng)* | `S1` `[2/7]` | ✅ **Gate 6 Production hoàn tất** *(9:16)* |
+| **EP07** | **Arduin** *(Linh Hồn Phẫn Nộ)* | `S1` `[4/7]` | ✅ **Gate 6 Production hoàn tất** *(9:16)* |
+| **EP08** | **Florentino** *(Tay Kiếm Hào Hoa)* | `S1` `[5/7]` | ✅ **Gate 6 Production hoàn tất** *(9:16)* |
+| **EP09** | **Astrid** *(Nữ Kiếm Sư Hoa Hồng)* | `S1` `[6/7]` | ✅ **Gate 6 Production hoàn tất** *(9:16)* |
+| **EP10** | **Rourke** *(Lão Tướng Lạc Quan)* | `🔁 S1` `[7/7]`, `S5` `[3/6]` | ✅ **Gate 6 Production hoàn tất** *(9:16)* |
 
 ---
 
@@ -24,11 +29,11 @@ Kiến trúc vũ trụ **`VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ`**:
 
 | Ưu tiên | Mã | Tên Season Playlist | Thứ tự tập trong Playlist (`✅` đã làm · `🔁` add chung · `🆕` làm mới) | Tiến độ |
 | :-: | :-: | :--- | :--- | :-: |
-| **#1** | **`S1`** | **Vương Quốc Norman — Thanh Gươm & Hoa Hồng Thép** | `Arthur`✅ → `Thane`🆕 → `Nakroth`✅ → `Arduin`🆕 → `Florentino`🆕 → `Astrid`🆕 → `Rourke`🆕 | **2 / 7** *(🔜 Đề xuất: `Thane`)* |
+| **#1** | **`S1`** | **Vương Quốc Norman — Thanh Gươm & Hoa Hồng Thép** | `Arthur`✅ → `Thane`✅ → `Nakroth`✅ → `Arduin`✅ → `Florentino`✅ → `Astrid`✅ → `Rourke`✅ | **7 / 7** *(🎉 HOÀN TẤT 100% PRODUCTION!)* |
 | **#2** | **`S2`** | **Thần Ma Phân Ly — Tháp Quang Minh & Vực Hỗn Mang** | `Marja`🆕 → `Kahlii`🆕 → `Ilumia`🆕 → `Veera`🆕 → `Aleister`🆕 → `Maloch`🆕 → `Jinna`🆕 → `Ignis`🆕 | **0 / 8** |
-| **#3** | **`S3`** | **Rừng Nguyên Sinh Afata — Giấc Ngủ Ngàn Năm & Tổ Thụ** | `Maloch`🔁 → `Tel'Annas`🆕 → `Eland'orr`🆕 → `Krixi`✅ → `Baldum`🆕 → `Krizzix`🆕 → `Veera`🔁 → `Helen`🟡 | **2 / 8** *(chỉ còn 4 tập mới)* |
+| **#3** | **`S3`** | **Rừng Nguyên Sinh Afata — Giấc Ngủ Ngàn Năm & Tổ Thụ** | `Maloch`🔁 → `Tel'Annas`🆕 → `Eland'orr`🆕 → `Krixi`✅ → `Baldum`🆕 → `Krizzix`🆕 → `Veera`🔁 → `Helen`✅ | **2 / 8** *(chỉ còn 4 tập mới)* |
 | **#4** | **`S4`** | **Trường Thành Norman, Thợ Săn Quỷ Đời Đầu & Đêm Carano** | `D'Arcy`🆕 → `Keera`🆕 → `Errol`🆕 → `Richter`🆕 → `Eland'orr`🔁 → `Lorion`🆕 → `Iggy`🆕 → `Dirak`🆕 → `Paine`🆕 | **0 / 9** |
-| **#5** | **`S5`** | **Thành Phố Cơ Khí Mildar — Xưởng Rèn Moren** | `Skud`🆕 → `Elsu`🆕 → `Rourke`🔁 → `Celica`🆕 → `Roxie`🆕 → `Capheny`🆕 | **0 / 6** |
+| **#5** | **`S5`** | **Thành Phố Cơ Khí Mildar — Xưởng Rèn Moren** | `Skud`🆕 → `Elsu`🆕 → `Rourke`✅🔁 → `Celica`🆕 → `Roxie`🆕 → `Capheny`🆕 | **1 / 6** |
 | **#6** | **`S6A`** | **Hội Ám Hoàng & Mạng Lưới Kazell** | `Valhein`✅ → `Quillen`🆕 → `Amily`🆕 → `Veera`🔁 → `Lorion`🔁 → `Veres`🆕 → `Allain`🆕 → `Butterfly`🆕 → `Capheny`🔁 → `Bonnie`🆕 → `Ishar`🆕 | **1 / 11** |
 | **#7** | **`S6B`** | **Đêm Thảm Sát Trang Viên Kazell** | `Stuart`🆕 → `Kaine`🆕 → `Richter`🔁 → `Sinestrea`🆕 → `Dextra`🆕 | **0 / 5** |
 | **#8** | **`S7`** | **Tiểu Đội Ánh Sáng & Cơn Bão Cát Helios** | `Ilumia`🔁 → `Bright`🆕 → `Laville`🆕 → `Rouie`🆕 → `Zata`🆕 → `Teeri`🆕 → `Aleister`🔁 → `Yena`🆕 | **0 / 8** |
