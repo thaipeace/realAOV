@@ -2580,8 +2580,8 @@
     },
     "11596": {
       "name": "Edras",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP11",
+      "status": "gate6_done",
       "lore_status": "profile_and_cross_lore",
       "canon_anchor": "Thánh Quang Đạo Sư đời đầu của Tháp Quang Minh, sư phụ của Volkath, Ilumia, Marja và Kahlii; lập lời thề không sa đọa cùng Tamyn nhưng bị Volkath đánh chí mạng mất thân xác, hóa dạng năng lượng vừa truyền thần lực cho Bright vừa ngộ ra bản chất Quang Minh – Hắc Ám trước khi trở lại Điện Cloud.",
       "incoming_clues": [],

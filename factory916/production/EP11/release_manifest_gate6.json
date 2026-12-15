@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP11",
+  "packaged_at": "2026-12-15T17:18:14+0700",
+  "title": "[Fan-Made] EDRAS — Thánh Quang Đạo Sư Song Diện: Ánh Sáng Hay Bóng Tối? | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP11/EP11_Edras_ThanhQuangDaoSu_916_FanMade.mp4",
+      "sha256": "824f236a4da18f42f5e38c95e9784b332ef122f3e77f92447f53c1d4aa642861"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP11_Edras_ThanhQuangDaoSu_916_FanMade.mp4",
+      "sha256": "824f236a4da18f42f5e38c95e9784b332ef122f3e77f92447f53c1d4aa642861"
+    },
+    "srt": {
+      "path": "factory916/production/EP11/EP11_Edras_ThanhQuangDaoSu_916.srt",
+      "sha256": "d6f48b98e9c7628ef0fbd2f0188fdb877aef0acb5b92a08fde3c9ed2398882a1"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP11/EP11_cover_1080x1920.jpg",
+      "sha256": "4b4d35e8d507e8eec34803ddaf8a9effdef1f9fea5242f24ba03744d2c23d7de"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP11/PUBLISH_PACKAGE_EP11.md",
+      "sha256": "8a0a13cb82fd1b8aa8d98d9284f826a7e8030d35084b256b54e3c378d93ab444"
+    }
+  }
+}

@@ -161,7 +161,7 @@ def run_gate3(ep: Episode) -> Path:
                 _add(bgm, drum, ts, 0.28)
             _add(sfx, _riser(min(2.6, max(1.0, dur - 0.3)), 95.0, 480.0), max(st, en - 2.6), 0.22)
         elif bt == "climax":
-            is_high = preset in ("starfall_summon_1080p", "blade_storm_1080p", "bullet_storm_1080p", "holy_judgment_1080p", "sanctuary_bloom_1080p", "excalibur_summon_1080p", "frost_axe_1080p", "floral_blade_1080p", "embertrail_sweep_1080p", "scatter_bolt_1080p", "ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "battlefield_epic_zoomout", "battlefield_breakout_zoomout")
+            is_high = preset in ("starfall_summon_1080p", "blade_storm_1080p", "bullet_storm_1080p", "holy_judgment_1080p", "sanctuary_bloom_1080p", "excalibur_summon_1080p", "frost_axe_1080p", "floral_blade_1080p", "embertrail_sweep_1080p", "scatter_bolt_1080p", "dual_balance_1080p", "ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_impact", "battlefield_epic_zoomout", "battlefield_breakout_zoomout")
             ch = [98.0, 196.0, 293.66, 392.0, 587.33] if is_high else [73.42, 146.83, 220.0, 293.66, 349.23]
             _add(bgm, _pad(ch, dur + 0.15, 0.15, 0.35, shimmer=0.12 if is_high else 0.08), st, 0.45 if is_high else 0.40)
             for ts in np.arange(st + 0.1, en - 0.2, 0.625):
@@ -169,13 +169,19 @@ def run_gate3(ep: Episode) -> Path:
             arp = [587.33, 698.46, 880.0, 1174.66, 880.0, 698.46]
             for k, ts in enumerate(np.arange(st + 0.15, en - 0.2, 0.3125)):
                 _add(bgm, _note(arp[k % len(arp)], 0.32, 0.0), ts, 0.05, pan=0.25 if k % 2 else -0.25)
-            if preset in ("starfall_summon_1080p", "blade_storm_1080p", "bullet_storm_1080p", "holy_judgment_1080p", "sanctuary_bloom_1080p", "excalibur_summon_1080p", "frost_axe_1080p", "floral_blade_1080p", "embertrail_sweep_1080p", "scatter_bolt_1080p"):
+            if preset in ("starfall_summon_1080p", "blade_storm_1080p", "bullet_storm_1080p", "holy_judgment_1080p", "sanctuary_bloom_1080p", "excalibur_summon_1080p", "frost_axe_1080p", "floral_blade_1080p", "embertrail_sweep_1080p", "scatter_bolt_1080p", "dual_balance_1080p"):
                 _add(sfx, _riser(max(2.0, dur - 0.6), 120.0, 760.0), st + 0.5, 0.28)
-            elif preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact"):
+            elif preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_impact"):
                 _add(sfx, _whoosh(1.2, 91, 0.95), max(0.0, st - 0.25), 0.65)
                 if preset in ("ai_i2v_silver_impact", "ai_i2v_scatter_impact"):
                     for k in range(6):
                         _add(sfx, _boom(0.32, 340.0 + k * 25.0, 68.0), st + 0.16 + k * 0.085, 0.36, pan=-0.35 + k * 0.14)
+                elif preset == "ai_i2v_dual_impact":
+                    # Triple colossal sword-wave slashes + divine-abyssal chord
+                    for k in range(3):
+                        _add(sfx, _whoosh(0.55, 111 + k, 0.95), st + 0.12 + k * 0.24, 0.58, pan=-0.30 + k * 0.30)
+                        _add(sfx, _boom(1.8, 260.0 - k * 22.0, 26.0), st + 0.22 + k * 0.24, 0.52, pan=-0.25 + k * 0.25)
+                    _add(sfx, _pad([293.66, 440.0, 587.33, 880.0], 2.4, 0.08, 1.5, shimmer=0.20), st + 0.30, 0.34)
                 elif preset == "ai_i2v_floral_impact":
                     for k in range(5):
                         _add(sfx, _note(987.77 + k * 140.0, 0.28, 0.0), st + 0.14 + k * 0.10, 0.16, pan=-0.40 + k * 0.20)

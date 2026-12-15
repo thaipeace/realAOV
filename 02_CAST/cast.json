@@ -172,6 +172,24 @@
       "style": "Giọng nam chiến binh miền Nam Sài Gòn khoảng 38 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc vang ấm, sảng khoái, lạc quan hào sảng đầy tiếng cười phóng khoáng nhưng khi cần lại vô cùng đanh thép uy nghiêm của một vị Cảnh sát trưởng lão luyện; giữ cố định một tông giọng duy nhất, giàu năng lượng sống động.",
       "subtitle_rgb": [255, 224, 152],
       "af": "highpass=f=70,equalizer=f=160:width_type=o:width=1.2:g=2.0,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    },
+    "edras": {
+      "label": "Edras — Thánh Quang Đạo Sư (Nam cổ đại ~35t, trầm vang uy nghiêm siêu thoát, điềm tĩnh mà sắc lạnh)",
+      "label_short": "EDRAS",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Umbriel",
+      "style": "Giọng nam đạo sư cổ đại miền Nam Sài Gòn khoảng 35 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc trầm vang sâu lắng, uy nghiêm siêu thoát và điềm tĩnh sắc lạnh của bậc nguyên thủy thần nắm giữ cả Quang Minh lẫn Hắc Ám; giữ cố định một tông giọng duy nhất, ngắt nghỉ quyền uy giàu nội lực.",
+      "subtitle_rgb": [255, 238, 178],
+      "af": "highpass=f=68,equalizer=f=150:width_type=o:width=1.2:g=2.2,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=115:makeup=2dB,alimiter=limit=0.92"
+    },
+    "volkath": {
+      "label": "Volkath — Chúa Tể Hắc Ám (Nam ~36t, trầm dày khàn lạnh, ngạo mạn cuồng uy)",
+      "label_short": "VOLKATH",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Rasalgethi",
+      "style": "Giọng nam ma vương miền Nam Sài Gòn khoảng 36 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc trầm dày hơi khàn đầy uy áp tàn khốc, kiêu ngạo và sắc bén của Chúa Tể Hắc Ám nổi loạn chống lại Tháp Quang Minh; giữ cố định một tông giọng duy nhất, nhấn chữ quyết liệt đầy sức nặng.",
+      "subtitle_rgb": [238, 178, 255],
+      "af": "highpass=f=68,equalizer=f=145:width_type=o:width=1.2:g=2.2,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=115:makeup=2dB,alimiter=limit=0.92"
     }
   }
 }

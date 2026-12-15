@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP11",
+  "approved_by": "Chủ kênh",
+  "note": "Approved Staging",
+  "timestamp": "2026-12-15T17:18:10+0700",
+  "episode_json_sha256": "bc8329762ef6ef28223010a7a5b9bce88c4efe4c426f958c26e4e621601ee126",
+  "staging_mp4_sha256": "824f236a4da18f42f5e38c95e9784b332ef122f3e77f92447f53c1d4aa642861",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

@@ -1,0 +1,400 @@
+{
+  "episode_id": "EP11",
+  "slug": "Edras_ThanhQuangDaoSu_916",
+  "title": "[Fan-Made] EDRAS — Thánh Quang Đạo Sư Song Diện: Ánh Sáng Hay Bóng Tối? | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Edras (Thánh Quang Đạo Sư)",
+  "theme_accent_rgb": [
+    255,
+    214,
+    118
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 99.57,
+  "bgm": "assets/audio/bgm_dual_ascension_cinema.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Đỉnh Thánh Sơn Orphean & Đòn Chí Mạng Của Volkath",
+      "start": 0.0,
+      "end": 6.13,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "THÁNH SƠN ORPHEAN · KHỞI NGUYÊN THẦN MA",
+      "lines": [
+        {
+          "id": "l01_vk",
+          "cast_key": "volkath",
+          "speaker": "Volkath",
+          "start": 0.38,
+          "duration": 5.37,
+          "mood": "Ngạo mạn lạnh khốc, khinh miệt ánh sáng của sư phụ giữa bão sét trên đỉnh Thánh Sơn",
+          "text": "Thầy vẫn mù quáng bảo vệ thứ ánh sáng giả tạo này sao, Edras?!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Thân Xác Tan Biến, Ánh Sáng Bất Diệt",
+      "start": 6.13,
+      "end": 12.68,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1101,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Epic mythic dark-fantasy AAA CGI vertical close-up portrait atop storm-shattered marble clouds of Mount Orphean (solo character, strictly NO distant small people): majestic silver-haired divine archmage Edras in white-and-gold celestial armor with glowing fractures of golden light across his chest and shoulders looks forward with fierce unyielding pale-gold eyes as luminous golden light shards and white-gold energy mist rise upward from his armor. Subtle intense breathing, wind-whipped silver hair strands, dramatic divine rim light.",
+      "lines": [
+        {
+          "id": "l02_ed",
+          "cast_key": "edras",
+          "speaker": "Edras",
+          "start": 6.51,
+          "duration": 5.79,
+          "mood": "Trầm vang uy nghiêm, kiên định bất khuất ngay trong khoảnh khắc thân xác nứt vỡ",
+          "text": "Thân xác ta có thể tan biến… nhưng ánh sáng này không bao giờ tắt!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Lời Thề Cổ Đại Trên Thánh Sơn Cùng Tamyn",
+      "start": 12.68,
+      "end": 21.51,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 13.06,
+          "duration": 8.07,
+          "mood": "Trang nghiêm sử thi, gợi lại lời thề thiêng liêng ngàn năm trước giữa Edras và Chiến Thần Tamyn",
+          "text": "Ngàn năm trước, Thánh Quang Đạo Sư từng cùng Tamyn thề trước Thánh Sơn: tuyệt đối không sa đọa vào hắc ám!"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Tàn Hồn Bị Hắc Ám Ăn Mòn & Hành Trình Tìm Chân Lý",
+      "start": 21.51,
+      "end": 37.87,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 21.89,
+          "duration": 8.28,
+          "mood": "Trầm buồn đầy bi kịch khi kể về tàn hồn bị chính bóng tối xâm thực sau đại chiến Thần Ma",
+          "text": "Đòn chí mạng của Volkath đánh tan thân xác ông, để lại tàn hồn bị chính bản nguyên hắc ám ăn mòn."
+        },
+        {
+          "id": "l05_ed",
+          "cast_key": "edras",
+          "speaker": "Edras",
+          "start": 30.45,
+          "duration": 7.04,
+          "mood": "Điềm tĩnh sâu thẳm nhưng dứt khoát quyết tâm vượt lên mọi định kiến thần tộc",
+          "text": "Nếu thần tộc cũng chưa hiểu tận cùng bóng tối… ta sẽ tự mình đi tìm chân lý!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Truyền Quang Minh Thần Lực Giữa Mùa Đông",
+      "start": 37.87,
+      "end": 45.39,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l06_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 38.25,
+          "duration": 6.76,
+          "mood": "Ấm áp sâu lắng, tôn vinh khoảnh khắc truyền thừa ánh sáng cho thế hệ kế tiếp giữa mùa đông lạnh giá",
+          "text": "Giữa mùa đông giá rét, ông trao gần hết quang minh thần lực cho một thiếu niên có trái tim thuần khiết."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Giác Ngộ Vòng Luân Hồi Quang Minh & Hắc Ám",
+      "start": 45.39,
+      "end": 54.83,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 24,
+      "face_lock": {
+        "max_frame": 24,
+        "ellipse": [
+          0.5,
+          0.238,
+          0.098,
+          0.076
+        ],
+        "track_box": [
+          0.38,
+          0.14,
+          0.62,
+          0.33
+        ]
+      },
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1105,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Epic dark-fantasy AAA CGI vertical continuation of the exact starting frame: silver-haired Edras anchored solidly at center calmly clenches his raised gauntleted hand as swirling dark-violet abyssal chaos tendrils fuse smoothly with radiant golden holy light rings orbiting around his body and greatsword, his expression serene and transcendent amidst floating gold and violet embers.",
+      "lines": [
+        {
+          "id": "l07_ed",
+          "cast_key": "edras",
+          "speaker": "Edras",
+          "start": 45.77,
+          "duration": 8.68,
+          "mood": "Tỉnh thức siêu thoát đầy quyền uy khi thấu ngộ sự hòa hợp giữa ánh sáng và bóng tối",
+          "text": "Hóa ra bóng tối không phải kẻ thù của ánh sáng… cả hai vốn là một vòng luân hồi!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Hóa Thân Hắc Ám: Ám Dạ Cuồng Trảm Càn Quét Ma Tộc",
+      "start": 54.83,
+      "end": 60.52,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_impact",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 22,
+      "face_lock": {
+        "max_frame": 22,
+        "ellipse": [
+          0.515,
+          0.274,
+          0.068,
+          0.05
+        ],
+        "track_box": [
+          0.42,
+          0.2,
+          0.61,
+          0.35
+        ]
+      },
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1106,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dramatic slow-motion dark-fantasy AAA CGI continuation of the exact starting frame on a stormy rocky border ridge: Edras in obsidian-violet Dark Form armor with glowing crimson-violet eyes and wind-whipped silver hair stays anchored center-left sweeping his massive cursed dark-crimson greatsword forward in a ferocious arc of crackling purple-red shadow lightning, blasting armored abyssal demon vanguard soldiers backward in violet sparks and dust.",
+      "lines": [
+        {
+          "id": "l08_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Tướng Ma Tộc",
+          "start": 55.21,
+          "duration": 4.93,
+          "mood": "Kinh hoàng thất sắc khi chứng kiến Thánh Quang Đạo Sư mang cả ma khí Vực Thẳm quét nát tiền tuyến",
+          "text": "Không thể nào! Thánh Quang Đạo Sư đã chết rồi — sao hắn mang cả ma khí Vực Thẳm?!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào — Chuyển Dạng Hóa Thân Quang Minh: Thánh Quang Hủy Diệt (Nhịp 1)",
+      "start": 60.52,
+      "end": 69.12,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "dual_balance_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l09_ed",
+          "cast_key": "edras",
+          "speaker": "Edras",
+          "start": 60.9,
+          "duration": 7.84,
+          "mood": "Oai hùng tối thượng vang dội cả đất trời khi chuyển dạng Hóa Thân Quang Minh tung chiêu cuối",
+          "text": "Cả Quang Minh lẫn Hắc Ám đều quy phục dưới lưỡi kiếm này — Thánh Quang Hủy Diệt!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào — Ba Luồng Kiếm Khí Xé Toạc Bầu Trời (Im Lặng 4.0s)",
+      "start": 69.12,
+      "end": 73.12,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_dual_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "max_frame": 24,
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "sfx_gain": 0.36,
+      "sfx_offset": 0.25,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1107,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation or blur. Monumental slow-motion mythic AAA CGI continuation of the exact starting frame across a stormy canyon battlefield: three colossal blinding golden-white and violet-rimmed crescent sword energy waves surge forward from foreground-bottom straight through ranks of dark horned abyssal demon soldiers, blasting them violently skyward amid shattering stone, radiant golden shockwaves, and violet plasma smoke.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào — Vực Hỗn Mang Kinh Sợ Rút Lui",
+      "start": 73.12,
+      "end": 80.01,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "battlefield_breakout_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l10_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 73.5,
+          "duration": 6.13,
+          "mood": "Hào hùng vang vọng ca ngợi uy chấn kinh thiên khi Edras trở lại Athanor",
+          "text": "Chỉ một lần trở về, Edras đã khiến cả Vực Hỗn Mang kinh sợ không dám tổng tấn công!"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Điện Cloud Tái Ngộ Ilumia & Vết Rạn Khe Nứt Truy Nguyên",
+      "start": 80.01,
+      "end": 88.79,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l11_il",
+          "cast_key": "ilumia",
+          "speaker": "Ilumia",
+          "start": 80.39,
+          "duration": 8.02,
+          "mood": "Trang nghiêm kinh ngạc xen lẫn nghi ngại sâu kín khi đối diện vị sư phụ cổ đại trong Điện Cloud",
+          "text": "Thầy đã trở về… nhưng thứ sức mạnh trong người thầy giờ đây là thần hay ma?"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở Trung Tính — Kẻ Giữ Cân Bằng Song Diện",
+      "start": 88.79,
+      "end": 94.77,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1109,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic dramatic AAA CGI vertical close-up portrait atop celestial clouds of the Temple of Cloud (solo character, strictly NO distant small people): majestic silver-haired ancient god Edras looks straight into camera with calm razor-sharp transcendent authority, dramatic split lighting illuminating the left half of his face and armor in warm radiant golden holy light while the right half is bathed in deep violet-crimson abyssal chaos aura, subtle luminous motes and shadow wisps rising slowly, gentle natural breathing and blinking.",
+      "lines": [
+        {
+          "id": "l12_ed",
+          "cast_key": "edras",
+          "speaker": "Edras",
+          "start": 89.17,
+          "duration": 5.18,
+          "mood": "Trầm tĩnh uy nghiêm tuyệt đối như lời tuyên ngôn vĩnh cửu trước khi cắt đen đột ngột",
+          "text": "Ánh sáng hay bóng tối… ta mới là kẻ giữ cân bằng!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 94.77,
+      "end": 99.57,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "EDRAS — THÁNH QUANG ĐẠO SƯ",
+    "question": "Bạn thích hình thái Hóa Thân Quang Minh uy nghiêm hay Hóa Thân Hắc Ám cuồng nộ của Edras hơn?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ để khám phá trọn vẹn 124 tướng gốc đại lục Athanor!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "THẦN HAY MA?",
+      "EDRAS SONG DIỆN"
+    ],
+    "thumbnail_kicker": "AOV · BÌNH NGUYÊN KÝ",
+    "summary": "Khởi nguồn Thần Ma Phân Ly trên Thánh Sơn Orphean! Từ vị Thánh Quang Đạo Sư đời đầu bị chính học trò Volkath đánh tan thân xác, lang bạt truyền Quang Minh Thần Lực giữa mùa đông giá rét rồi giác ngộ vòng luân hồi Quang Minh – Hắc Ám, Edras trở lại Athanor với song diện Thần – Ma khiến cả Vực Hỗn Mang kinh sợ và Nữ Thần Ilumia phải sững sờ tại Điện Cloud.",
+    "alt_titles": [
+      "[Fan-Made] EDRAS — Thánh Quang Đạo Sư Song Diện: Ánh Sáng Hay Bóng Tối? #LienQuanMobile #Shorts",
+      "[Fan-Made] Vì Sao Cả Vực Hỗn Mang Khiếp Sợ Ngày Edras Trở Lại Athanor? | AOV Bình Nguyên Ký",
+      "[Fan-Made] Bị Volkath Đánh Tan Thân Xác, Edras Hóa Thân Quang Minh & Hắc Ám Càn Quét! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Một trong những vị thần bí ẩn và bá đạo nhất Athanor: nắm giữ cả Hóa Thân Quang Minh lẫn Hóa Thân Hắc Ám! Theo bạn, khoảnh khắc Edras tái ngộ Ilumia tại Điện Cloud ẩn chứa bí mật gì — và bạn thích dạng Thần hay dạng Ma hơn?"
+  }
+}

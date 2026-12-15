@@ -591,6 +591,68 @@ class ScatterBoltStormField:
         ).astype(np.uint8)
 
 
+class DualBalanceSlashField:
+    """Intertwined Holy Light triple sword beams (Thánh Quang Hủy Diệt) & Abyssal violet-crimson vortex arcs for Edras."""
+    def __init__(self, w: int, h: int, count: int = 24, seed: int = 1110):
+        self.w, self.h, self.count = w, h, count
+        rng = np.random.default_rng(seed)
+        self.ph = rng.uniform(0.0, 1.0, count).astype(np.float32)
+        self.rad = rng.uniform(0.18, 0.46, count).astype(np.float32)
+        self.spd = rng.uniform(1.2, 2.4, count).astype(np.float32)
+        self.is_dark = (np.arange(count) % 2 == 1)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        glow = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        core = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        cx, cy = int(self.w * 0.50), int(self.h * 0.48)
+
+        # Dual Yin-Yang balance halo: Left-gold Holy Light / Right-violet-crimson Abyssal Dark
+        for k in range(3):
+            cyc = (t * 0.95 + k * 0.333) % 1.0
+            rx = int(self.w * (0.24 + 0.32 * cyc))
+            ry = int(rx * 1.08)
+            al = math.sin(math.pi * cyc) * 0.92
+            ang0 = int((t * 75.0 + k * 120.0) % 360)
+            # Golden light half-arc (BGR: 95, 220, 255)
+            cv2.ellipse(glow, (cx, cy), (rx, ry), ang0, 0, 165, (80 * al, 210 * al, 255 * al), 10, cv2.LINE_AA)
+            cv2.ellipse(core, (cx, cy), (rx, ry), ang0, 0, 165, (215 * al, 248 * al, 255 * al), 2, cv2.LINE_AA)
+            # Violet-crimson abyss half-arc (BGR: 245, 70, 195)
+            cv2.ellipse(glow, (cx, cy), (rx, ry), ang0, 180, 345, (240 * al, 65 * al, 195 * al), 10, cv2.LINE_AA)
+            cv2.ellipse(core, (cx, cy), (rx, ry), ang0, 180, 345, (255 * al, 185 * al, 240 * al), 2, cv2.LINE_AA)
+
+        # Triple colossal golden Holy Sword waves (Thánh Quang Hủy Diệt) sweeping upward/diagonally
+        beam_angles = [-0.26, 0.0, 0.26]
+        for bi, bang in enumerate(beam_angles):
+            bcyc = (t * 1.45 + bi * 0.22) % 1.0
+            bal = math.sin(math.pi * bcyc) * 0.95
+            bx0 = int(cx + math.sin(bang) * self.w * 0.08)
+            by0 = int(cy + self.h * 0.14 - bcyc * self.h * 0.28)
+            bx1 = int(bx0 + math.sin(bang) * self.h * 0.56)
+            by1 = int(by0 - math.cos(bang) * self.h * 0.56)
+            cv2.line(glow, (bx0, by0), (bx1, by1), (90 * bal, 222 * bal, 255 * bal), 22, cv2.LINE_AA)
+            cv2.line(core, (bx0, by0), (bx1, by1), (235 * bal, 252 * bal, 255 * bal), 5, cv2.LINE_AA)
+
+        # Swirling dual-energy sparks (alternating gold & dark-violet slash streaks)
+        for i in range(self.count):
+            cyc = (t * self.spd[i] + self.ph[i]) % 1.0
+            ang = cyc * 2.0 * math.pi + i * 0.52
+            r0 = self.w * self.rad[i] * (0.7 + 0.5 * cyc)
+            x0, y0 = int(cx + math.cos(ang) * r0), int(cy + math.sin(ang) * r0 * 1.25)
+            x1, y1 = int(cx + math.cos(ang + 0.28) * (r0 + 70)), int(cy + math.sin(ang + 0.28) * (r0 + 70) * 1.25)
+            al = math.sin(math.pi * cyc) * 0.85
+            if self.is_dark[i]:
+                cv2.line(glow, (x0, y0), (x1, y1), (235 * al, 60 * al, 185 * al), 6, cv2.LINE_AA)
+                cv2.line(core, (x0, y0), (x1, y1), (255 * al, 190 * al, 245 * al), 2, cv2.LINE_AA)
+            else:
+                cv2.line(glow, (x0, y0), (x1, y1), (85 * al, 215 * al, 255 * al), 6, cv2.LINE_AA)
+                cv2.line(core, (x0, y0), (x1, y1), (230 * al, 250 * al, 255 * al), 2, cv2.LINE_AA)
+
+        return np.clip(
+            bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 10.0) * 0.72 + cv2.GaussianBlur(core, (0, 0), 1.5) * 0.90,
+            0, 255,
+        ).astype(np.uint8)
+
+
 def _wrap(draw: ImageDraw.ImageDraw, text: str, font, max_w: int, stroke: int = 4) -> list[str]:
     lines, cur = [], []
     for word in text.split():
@@ -726,6 +788,9 @@ class _SceneLoader:
         elif self.preset == "scatter_bolt_1080p":
             self.particles = ParticleField(self.w, self.h, 50, 1007, "ember")
             self.meteors = ScatterBoltStormField(self.w, self.h, 22, 1008)
+        elif self.preset == "dual_balance_1080p":
+            self.particles = ParticleField(self.w, self.h, 54, 1107, "ember")
+            self.meteors = DualBalanceSlashField(self.w, self.h, 24, 1108)
         elif self.preset == "lokheim_veera_reveal_1080p":
             self.particles = ParticleField(self.w, self.h, 36, 209, "ember")
             self.meteors = ParticleField(self.w, self.h, 18, 210, "violet_smoke")
@@ -754,7 +819,7 @@ class _SceneLoader:
             fr = _crop_cam(raw_fr, self.w, self.h, 1.0, px, 0.5)
             if self.preset == "ai_i2v_impact" and 0.85 <= t_rel <= 1.45:
                 fr = _chromatic_shake(fr, self.w, self.h, math.sin(math.pi * (t_rel - 0.85) / 0.60), t_rel)
-            elif self.preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact"):
+            elif self.preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_impact"):
                 if 0.25 <= t_rel <= 0.95:
                     fr = _chromatic_shake(fr, self.w, self.h, math.sin(math.pi * (t_rel - 0.25) / 0.70) * 1.25, t_rel)
                 if 0.28 <= t_rel <= 0.58:
@@ -777,6 +842,8 @@ class _SceneLoader:
                         flash_bgr = (115, 165, 255)
                     elif self.preset == "ai_i2v_scatter_impact":
                         flash_bgr = (135, 220, 255)
+                    elif self.preset == "ai_i2v_dual_impact":
+                        flash_bgr = (225, 210, 255)
                     else:
                         flash_bgr = (215, 255, 232)
                     fr = cv2.addWeighted(fr, 1.0 - fl, np.full_like(fr, flash_bgr), fl, 0)
@@ -869,6 +936,15 @@ class _SceneLoader:
             pu = 0.5 + 0.5 * math.sin(t_rel * 4.5)
             ys = np.linspace(0.0, 1.0, self.h, dtype=np.float32)[:, None, None] ** 1.5
             fr = np.clip(fr.astype(np.float32) + ys * (16.0 * pu) * np.array([0.35, 0.78, 1.0], dtype=np.float32), 0, 255).astype(np.uint8)
+            return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.20)
+        if self.preset == "dual_balance_1080p":
+            fr = _crop_cam(self.img_big, self.w, self.h, 1.02 + 0.085 * sp, px, 0.52 - 0.025 * sp)
+            pu = 0.5 + 0.5 * math.sin(t_rel * 4.4)
+            # Split atmospheric glow: golden top-left light + violet-crimson lower-right abyss
+            xg = np.linspace(1.0, 0.0, self.w, dtype=np.float32)[None, :, None] ** 1.4
+            rg = (1.0 - xg)
+            dual_tint = xg * np.array([0.35, 0.85, 1.0], dtype=np.float32) + rg * np.array([0.95, 0.28, 0.78], dtype=np.float32)
+            fr = np.clip(fr.astype(np.float32) + dual_tint * (18.0 * pu), 0, 255).astype(np.uint8)
             return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.20)
         if self.preset == "lokheim_veera_reveal_1080p":
             fr = _crop_cam(self.img_big, self.w, self.h, 1.00 + 0.10 * sp, 0.50 + 0.07 * sp, 0.50 - 0.07 * sp)
