@@ -1077,7 +1077,7 @@ def run_gate4(ep: Episode) -> Path:
                 (outro_cfg.get("title", ep.data.get("hero", "AOV LORE")), fonts["outro_t"], (*title_rgb, int(255 * oa)), 62, 40),
                 (outro_cfg.get("question", "Bình luận vị tướng bạn muốn xem tiếp theo!"), fonts["outro_q"], (255, 255, 255, int(255 * oa)), 46, 32),
                 (outro_cfg.get("cta", "Bình luận tên vị tướng bạn muốn xem ở Tập tiếp theo!"), fonts["outro_c"], (255, 224, 150, int(242 * oa)), 40, 56),
-                ("[AOV Fan-Made Project] · Tác phẩm hư cấu phi thương mại do người hâm mộ tạo bằng AI. Bản quyền nhân vật & cốt truyện gốc thuộc về Tencent Games, Timi Studio Group và Garena.", fonts["outro_l"], (195, 212, 206, int(215 * oa)), 32, 0),
+                ("[AOV Fan-Made · Dựa trên & Phóng tác] Tác phẩm AI phi thương mại dựa trên cốt truyện gốc và có phóng tác, xâu chuỗi tình tiết từ vũ trụ Liên Quân Mobile (Arena of Valor). Bản quyền gốc thuộc Tencent Games, TiMi Studio Group và Garena.", fonts["outro_l"], (195, 212, 206, int(215 * oa)), 32, 0),
             ]
             wrapped_blocks = [(_wrap(dr, txt, fnt, inner_w, stroke=0), fnt, col, step_y, gap_after) for txt, fnt, col, step_y, gap_after in blocks]
             content_h = sum(len(lns) * step_y + gap_after for lns, _, _, step_y, gap_after in wrapped_blocks)

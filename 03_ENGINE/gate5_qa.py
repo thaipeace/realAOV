@@ -68,13 +68,13 @@ def run_gate5(ep: Episode, skip_render: bool = False) -> dict[str, Any]:
     signed, sign_msg = _check_signoff(ep)
 
     points = [
-        {"id": 1, "name": "Bản quyền, chống mạo danh & âm thanh sạch (Gate 0 Compliance)", "pass": g0["status"] == "PASS", "detail": g0["status"]},
-        {"id": 2, "name": "Độ trung thực Lore gốc & Nhịp kể chuyện điện ảnh", "pass": signed, "detail": sign_msg},
+        {"id": 1, "name": "Bản quyền, chống mạo danh, cấm 5 Collab ngoài & âm thanh sạch (Gate 0)", "pass": g0["status"] == "PASS", "detail": g0["status"]},
+        {"id": 2, "name": "Nền tảng Lore gốc, Phóng tác liền mạch & Nhịp kể chuyện điện ảnh", "pass": signed, "detail": sign_msg},
         {"id": 3, "name": "Đồng nhất tạo hình & Face QC không méo mặt trên cảnh AI I2V", "pass": signed, "detail": sign_msg},
         {"id": 4, "name": "Giọng đọc Gemini TTS giàu tiết tấu & Hình vào trước tiếng", "pass": signed, "detail": sign_msg},
         {"id": 5, "name": "Phân bổ Hybrid Motion A/B/C/D & Chống lặp push_in", "pass": g0["status"] == "PASS", "detail": str(g0["level_counts"])},
         {"id": 6, "name": "Âm lượng Master đạt chuẩn (-23..-13 dB, peak <= -0.8 dB)", "pass": audio_ok, "detail": f"mean={mean_v}, peak={max_v}"},
-        {"id": 7, "name": "Phụ đề Boxless Safe Zone + Watermark VCH · AOV - BÌNH NGUYÊN KÝ · VẠN CHUYỆN & [Fan-Made] + Disclaimer", "pass": True, "detail": "PASS"},
+        {"id": 7, "name": "Phụ đề Boxless Safe Zone + Watermark VCH · AOV - BÌNH NGUYÊN KÝ & Outro [Dựa trên & Phóng tác]", "pass": True, "detail": "PASS"},
         {"id": 8, "name": "Hook < 2s + Thời lượng khớp WAV thật", "pass": abs(dur - float(ep.data["duration_sec"])) < 0.25, "detail": f"{dur:.2f}s"},
     ]
 

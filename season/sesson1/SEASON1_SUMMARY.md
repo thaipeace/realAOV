@@ -69,5 +69,5 @@ flowchart TD
 ---
 
 ## 5. Cầu Nối Sang Các Season Kế Tiếp
-- **Ưu tiên tiếp theo đề xuất (`Season 2 — Thần Ma Phân Ly`):** Mở màn bằng **`EP11 — Marja`** (`Marja → Kahlii → Ilumia → Veera → Aleister → Maloch → Jinna → Ignis`) để giải mã tận gốc những thế lực hắc ám và Tháp Quang Minh vừa lộ diện xuyên suốt Season 1 (`Maloch`, `Ilumia`, `Veera`).
-- **Đóng góp sẵn cho `Season 5 (Mildar)`:** `EP10 — Rourke` đã đạt chuẩn Kết mở trung tính — khi mở Playlist Season 5 chỉ cần **Add chung video EP10** vào vị trí `3/6`, không cần quay hay upload lại!
+- **Ưu tiên tiếp theo đề xuất (`Season 2A — Khởi Nguyên Thần Ma`, mở đầu cụm Season 2 `S2A`–`S2D`):** Mở màn bằng **`EP11 — Edras`** (`Edras → Tamyn → Volkath → Marja → Kahlii → Ilumia → Veera → Maloch`), tiếp nối ngay sang `S2B` (`Aleister → Tulen → Yorn → Alice → Lauriel → Xeniel → Jinna → Ignis`), `S2C` và `S2D` để giải mã tận gốc toàn bộ Tháp Quang Minh & Vực Hỗn Mang.
+- **Đóng góp sẵn cho `Season 5 (Mildar)`:** `EP10 — Rourke` đã đạt chuẩn Kết mở trung tính — khi mở Playlist Season 5 chỉ cần **Add chung video EP10** vào vị trí `5/12`, không cần quay hay upload lại!

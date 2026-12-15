@@ -14,7 +14,14 @@ def audit_episode(ep: Episode, require_i2v: bool = False) -> dict[str, Any]:
     comp = ep.channel["compliance"]
     fmt = ep.channel["format"]
 
-    # 1. Copyright & Anti-Impersonation check
+    # 1. Copyright, External-Collab Ban & Anti-Impersonation check
+    excluded_collabs = {"superman", "the-flash", "the flash", "wonder-woman", "wonder woman", "charlotte", "wiro"}
+    hero_low = str(data.get("hero", "")).strip().lower()
+    slug_low = str(data.get("slug", "")).strip().lower()
+    for banned in excluded_collabs:
+        if banned == hero_low or banned in slug_low:
+            errors.append(f"External third-party Collab character '{banned}' is FORBIDDEN (only 124 original AOV heroes allowed)")
+
     title = str(data.get("title", ""))
     if not any(tag.lower() in title.lower() for tag in comp["required_title_tags"]):
         errors.append(f"Title missing required Fan-Made tag ({comp['required_title_tags']}): '{title}'")

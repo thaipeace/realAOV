@@ -11,9 +11,9 @@ Whenever working in this workspace, the agent MUST strictly enforce these copyri
    - NEVER extract or use official 3D model rips or 2D splash arts from the official game.
    - NEVER add official logos (Garena, Tencent, Timi Studio) to video frames or thumbnails.
 
-3. **Anti-Impersonation & Fan-Made Labelling:**
+3. **Anti-Impersonation, Fan-Made Labelling & Creative Adaptation Disclosure:**
    - NEVER label any episode or project as "chính thức" or "official".
-   - ALL titles, video watermarks, thumbnails, and publish packages must state `[Fan-Made]` or `[AOV Fan-Made]`.
+   - ALL titles, video watermarks, thumbnails, Outro Cards, and publish packages must clearly state `[Fan-Made]` or `[AOV Fan-Made · Dựa trên & Phóng tác]`, informing viewers that episodes are **based on AOV lore foundations and creatively adapted/linked** (*dựa trên cốt truyện gốc và có phóng tác, xâu chuỗi tình tiết điện ảnh*) to showcase all 124 original AOV heroes (excluding 5 external IP collabs: DC, SNK, Wiro).
 
 4. **3-Tier × 6-Gate Factory Governance (AI Cinema Pipeline):**
    - Every episode MUST be produced via the unified factory engine (`factory169/_engine/run.py` or `factory916/_engine/run.py`) backed by `03_ENGINE/` and `00_HARNESS_GUIDELINES/`.

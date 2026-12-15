@@ -1,20 +1,71 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "architecture": {
-    "model": "1 Hero = 1 Canonical Short Video; 1 Season = 1 Complete Story Playlist; Shared Bridge Heroes appear in multiple Playlists",
-    "canon_rule": "Bám sát 100% nội dung canon trong 01_LORE_MAP/aov_heroes_master.json (đối chiếu thêm nguồn chính thức nếu lore rỗng), chỉ phóng tác tình tiết, nhịp cắt cảnh và thoại điện ảnh.",
+    "primary_goal": "Trình diễn tôn vinh trọn vẹn 100% 124/124 vị tướng gốc đại lục Athanor (1 Tướng = 1 Short AI Cinema độc lập, không bỏ sót tướng gốc nào; chỉ loại trừ 5 nhân vật Collab bản quyền ngoài DC/SNK/Wiro và 1 bản ghi trùng flowborn-2).",
+    "secondary_goal": "Xâu chuỗi toàn bộ 124 tướng thành 18 Season Playlist liền mạch theo dòng thời gian; các tập cầu nối dùng chung xuất hiện ở nhiều Playlist mà không cần quay trùng.",
+    "model": "1 Hero = 1 Canonical Showcase Short Video; 18 Named Chronological Season Playlists = 124/124 Original AOV Heroes",
+    "canon_and_adaptation_rule": "Dựa trên nền tảng cốt truyện gốc trong 01_LORE_MAP/aov_heroes_master.json (kết hợp profile, cross-lore và nguồn canon chính thức khi trường lore trống), đồng thời PHÓNG TÁC tình tiết, nhịp cắt cảnh, lời thoại điện ảnh và cầu nối kịch bản để tạo trải nghiệm xem liền mạch. Mọi video và gói xuất bản BẮT BUỘC công khai rõ tính chất [Fan-Made · Dựa trên & Phóng tác].",
     "shared_hero_outro_rule": "Mọi tướng nằm từ 2 Season Playlist trở lên BẮT BUỘC dùng Kết mở vũ trụ trung tính (Neutral Universe Cliffhanger): KHÔNG đọc tên hay hiển thị số thứ tự tập kế tiếp cố định của một playlist duy nhất, để video lắp mượt vào mọi playlist."
+  },
+  "excluded_non_original_entries": {
+    "superman": "Nhân vật Collab bản quyền ngoài (DC Comics) — loại trừ tuyệt đối để bảo vệ an toàn bản quyền.",
+    "the-flash": "Nhân vật Collab bản quyền ngoài (DC Comics) — loại trừ tuyệt đối để bảo vệ an toàn bản quyền.",
+    "wonder-woman": "Nhân vật Collab bản quyền ngoài (DC Comics) — loại trừ tuyệt đối để bảo vệ an toàn bản quyền.",
+    "charlotte": "Nhân vật Collab bản quyền ngoài (SNK Samurai Shodown) — loại trừ để bảo vệ an toàn bản quyền.",
+    "wiro": "Nhân vật Collab bản quyền ngoài (Wiro Sableng) — loại trừ để bảo vệ an toàn bản quyền.",
+    "flowborn-2": "Bản ghi trùng vai trò của tướng Flowborn (đã gộp chung vào tập showcase duy nhất 'flowborn')."
   },
   "data_quality_warnings": {
     "chaugnar": "Mục lore trong aov_heroes_master.json bị lỗi crawl dính hướng dẫn lên đồ (build guide). Phải đối chiếu lore chính thức trước khi viết kịch bản.",
     "kilgroth": "Nửa sau mục lore trong aov_heroes_master.json bị dính gameplay tip. Chỉ sử dụng phần truyện đầu (Biển Máu, Taara đóng băng, Cresht cứu).",
-    "annette": "Mục lore trong aov_heroes_master.json rất ngắn và lẫn tiếng Indonesia. Kết hợp profile + đối chiếu nguồn chính thức nếu làm tập riêng.",
+    "annette": "Mục lore trong aov_heroes_master.json rất ngắn và lẫn tiếng Indonesia. Kết hợp profile + đối chiếu nguồn chính thức trước khi viết kịch bản.",
     "empty_lore_key_heroes": [
-      "veera", "volkath", "11596", "lauriel", "tulen", "yorn", "violet",
-      "murad", "azzenka", "hayate", "tachi", "ybneth", "sephera", "liliana",
-      "mina", "taara", "zephys", "omen", "moren", "max", "wisp", "goverra",
-      "thorne", "raz", "preyta", "lindis", "gildur", "biron", "ryoma",
-      "tamyn", "evita", "zill", "cresht", "slimz", "natalya", "enzo"
+      "11596",
+      "ata",
+      "azzenka",
+      "bijan",
+      "biron",
+      "cresht",
+      "dyadia",
+      "enzo",
+      "evita",
+      "flowborn",
+      "gildur",
+      "goverra",
+      "grakk",
+      "hayate",
+      "heino",
+      "lauriel",
+      "liliana",
+      "lindis",
+      "max",
+      "mina",
+      "moren",
+      "murad",
+      "natalya",
+      "ngo-khong",
+      "omen",
+      "preyta",
+      "raz",
+      "ryoma",
+      "sephera",
+      "slimz",
+      "taara",
+      "tachi",
+      "tamyn",
+      "thorne",
+      "trieu-van",
+      "tulen",
+      "veera",
+      "violet",
+      "volkath",
+      "wisp",
+      "xeniel",
+      "ybneth",
+      "yorn",
+      "zephys",
+      "zill",
+      "zuka"
     ]
   },
   "seasons": [
@@ -24,95 +75,307 @@
       "era": "Kỷ nguyên 2 — Khởi dựng Vương quốc Nhân loại (Norman – Okka)",
       "title": "Season 1: Vương Quốc Norman — Thanh Gươm & Hoa Hồng Thép",
       "premise": "Từ ngọn đuốc nhân loại của Arthur đến ngai vàng Thane, mặt tối nội chiến Norman–Okka khiến Nakroth sa ngã, thảm kịch Arctica cướp đi Arduin cùng cha anh Astrid, và hành trình trưởng thành của Nữ Công Tước Hoa Hồng nối sang Tân Liên Hiệp qua Rourke.",
-      "playlist": ["arthur", "thane", "nakroth", "arduin", "florentino", "astrid", "rourke"]
+      "playlist": [
+        "arthur",
+        "thane",
+        "nakroth",
+        "arduin",
+        "florentino",
+        "astrid",
+        "rourke"
+      ]
     },
     {
-      "id": "S2",
+      "id": "S2A",
       "production_priority": 2,
-      "era": "Kỷ nguyên 1 — 1.000+ năm trước (Thần Ma Phân Ly)",
-      "title": "Season 2: Thần Ma Phân Ly — Tháp Quang Minh & Vực Hỗn Mang",
-      "premise": "Flashback giải mã nguồn gốc toàn vũ trụ: vì sao Marja, Kahlii, Veera, Aleister và Maloch từ Tháp Quang Minh rơi xuống Vực Hỗn Mang, mối thù truyền kiếp Ilumia – Volkath, và cuộc tử thủ bảo vệ Tháp Quang Minh của Jinna & Ignis.",
-      "playlist": ["marja", "kahlii", "ilumia", "veera", "aleister", "maloch", "jinna", "ignis"]
+      "era": "Kỷ nguyên 1 — 1.000+ năm trước (Khởi Nguyên Thần Ma Phân Ly)",
+      "title": "Season 2A: Khởi Nguyên Thần Ma — Edras, Volkath & Bốn Bóng Hồng Đọa Lạc",
+      "premise": "Giải mã cội nguồn toàn đại lục Athanor: lời thề của Thánh Quang Đạo Sư Edras cùng Tamyn, cú phản loạn long trời của Volkath, bi kịch tình yêu Marja & Kahlii, màn đăng quang lạnh lẽo của Ilumia, sự trỗi dậy của Nữ Hoàng Bóng Đêm Veera và Ma Vương Maloch.",
+      "playlist": [
+        "11596",
+        "tamyn",
+        "volkath",
+        "marja",
+        "kahlii",
+        "ilumia",
+        "veera",
+        "maloch"
+      ]
     },
     {
-      "id": "S3",
+      "id": "S2B",
       "production_priority": 3,
-      "era": "Kỷ nguyên 1 → 3 — Giấc ngủ ngàn năm & Hắc Ám Xâm Lăng Lần 2",
-      "title": "Season 3: Rừng Nguyên Sinh Afata — Giấc Ngủ Ngàn Năm & Tổ Thụ",
-      "premise": "Mũi tên xuyên tim Volkath khiến Tel'Annas tự phong ấn 1.000 năm, lỗi lầm Đèn Linh Hồn của Eland'orr, lời hứa giữ rừng của Krixi, nghìn năm canh Khe Nứt của Baldum bên rừng Verno của Y'bneth, và sự hy sinh của Payna đánh thức Helen.",
-      "playlist": ["maloch", "telannas", "elandorr", "krixi", "baldum", "krizzix", "veera", "helen"]
+      "era": "Kỷ nguyên 1 → 2 — Thánh Chiến Tháp Quang Minh",
+      "title": "Season 2B: Thánh Chiến Tháp Quang Minh — Lôi Thần, Thiên Sứ & Thánh Hỏa",
+      "premise": "Từ cú sa ngã của Aleister dưới tay Veera, Hoàng tử Lôi Quang Tulen cùng xạ thủ Yorn (và kỷ niệm êm đềm bên Tiểu thần Alice) sát cánh Đại Thiên Sứ Lauriel, Sứ Giả Xeniel, thiền sư Jinna và học giả Ignis tử thủ Tháp Quang Minh giữa biển lửa.",
+      "playlist": [
+        "veera",
+        "aleister",
+        "tulen",
+        "yorn",
+        "alice",
+        "lauriel",
+        "xeniel",
+        "jinna",
+        "ignis"
+      ]
     },
     {
-      "id": "S4",
+      "id": "S2C",
       "production_priority": 4,
-      "era": "Kỷ nguyên 2 → 3 — Trường Thành Norman & Đêm Carano Bốc Cháy",
-      "title": "Season 4: Trường Thành Norman, Thợ Săn Quỷ Đời Đầu & Đêm Carano Bốc Cháy",
-      "premise": "Cuộc chiến sư đồ D'Arcy – Lorion, bi kịch Thợ Săn Quỷ thế hệ đầu (Errol – Richter) dưới chân Trường Thành Norman, sự hồi sinh của Lorion cùng truyền nhân Iggy, và đỉnh cao hai góc nhìn khớp từng giây trong Đêm Carano Bốc Cháy (Dirak – Paine).",
-      "playlist": ["darcy", "keera", "errol", "richter", "elandorr", "lorion", "iggy", "dirak", "paine"]
+      "era": "Kỷ nguyên 2 — Chiến Tuyến Phương Bắc & Nội Bộ Vực Thẳm",
+      "title": "Season 2C: Quân Đoàn Vực Thẳm — Phẫn Nộ Phương Bắc & Điệp Viên Norman",
+      "premise": "Mặt tối tham vọng từ Vua Hoàng Kim Gildur châm ngòi cơn cuồng nộ phương Bắc của Taara đối đầu tộc Rìu Máu Ormarr; hàng ngũ đọa lạc giả Preyta, Natalya, Omen, Zephys trỗi dậy đối chọi Kẻ Hành Quyết Enzo và điệp viên nằm vùng trung thành với Vua Thane là Raz.",
+      "playlist": [
+        "gildur",
+        "taara",
+        "ormarr",
+        "preyta",
+        "natalya",
+        "omen",
+        "zephys",
+        "enzo",
+        "raz"
+      ]
+    },
+    {
+      "id": "S2D",
+      "production_priority": 5,
+      "era": "Kỷ nguyên 2 — Hậu Trường Vực Hỗn Mang",
+      "title": "Season 2D: Hậu Trường Vực Hỗn Mang — Trùng Độc, Vu Thuật & Ác Quỷ",
+      "premise": "Nhìn thẳng vào tầng sâu hỗn loạn nhất của Vực Thẳm: bọ báo tử Kriknak trung thành với ánh sáng Marja, tên hề vu độc Mganga gây thù khắp đại lục, Nữ Hoàng Lưỡi Hái Mina đầy uất hận, tiểu quỷ Zip và kẻ phàm ăn Grakk.",
+      "playlist": [
+        "marja",
+        "kriknak",
+        "mganga",
+        "mina",
+        "zip",
+        "grakk"
+      ]
+    },
+    {
+      "id": "S3A",
+      "production_priority": 6,
+      "era": "Kỷ nguyên 1 → 3 — Giấc Ngủ Ngàn Năm & Tổ Thụ Afata",
+      "title": "Season 3A: Rừng Nguyên Sinh Afata — Giấc Ngủ Ngàn Năm & Tổ Thụ Bình Minh",
+      "premise": "Mũi tên xuyên tim Volkath buộc Tel'Annas tự phong ấn 1.000 năm; thân vệ Zill tự trách bên đại địa Lumburr; lỗi lầm Đèn Linh Hồn của Eland'orr, lời hứa giữ rừng của Krixi, đại thụ Y'bneth bên Baldum–Krizzix, và vụ tập kích của Veera đánh thức Helen.",
+      "playlist": [
+        "maloch",
+        "telannas",
+        "zill",
+        "lumburr",
+        "elandorr",
+        "krixi",
+        "ybneth",
+        "baldum",
+        "krizzix",
+        "veera",
+        "helen"
+      ]
+    },
+    {
+      "id": "S3B",
+      "production_priority": 7,
+      "era": "Kỷ nguyên 2 → 3 — Hoang Dã Afata & Đại Chiến Biển Sâu",
+      "title": "Season 3B: Hoang Dã & Biển Sâu Afata — Linh Thú, Tinh Linh & Hải Quái",
+      "premise": "Từ mối huyết thù giữa Lindis với Mganga bên bạn thân Arum, khúc ca nghệ thuật của Aya–Erin và tiểu thần Dyadia, bộ đôi kỵ sĩ TeeMee cùng Đại sư Gấu Mèo Zuka, đến đại chiến Biển Máu – Biển Sôi của Kil'Groth, Cresht, Chaugnar và con buôn chợ đen Slimz nối sang Tân Liên Hiệp.",
+      "playlist": [
+        "mganga",
+        "lindis",
+        "arum",
+        "aya",
+        "erin",
+        "dyadia",
+        "teemee",
+        "zuka",
+        "kilgroth",
+        "cresht",
+        "chaugnar",
+        "slimz"
+      ]
+    },
+    {
+      "id": "S4A",
+      "production_priority": 8,
+      "era": "Kỷ nguyên 2 → 3 — Trường Thành Norman & Thợ Săn Quỷ Đời Đầu",
+      "title": "Season 4A: Trường Thành Norman — Phù Thủy Carano & Thợ Săn Quỷ Đời Đầu",
+      "premise": "Sau cuộc chiến sư đồ D'Arcy đánh bại Lorion, Thiên Mệnh Thủy Sư Sephera giải cứu Keera, cô học trò vụng về Annette khuấy đảo Carano, còn dưới chân Trường Thành Norman nổ ra bi kịch Thợ Săn Quỷ đời đầu giữa Errol, Richter và người tri kỷ Eland'orr.",
+      "playlist": [
+        "darcy",
+        "sephera",
+        "keera",
+        "annette",
+        "errol",
+        "richter",
+        "elandorr"
+      ]
+    },
+    {
+      "id": "S4B",
+      "production_priority": 9,
+      "era": "Kỷ nguyên 3 — Đêm Carano Bốc Cháy & Thiên Mệnh Học Viện",
+      "title": "Season 4B: Đêm Carano Bốc Cháy — Hắc Dạ Trỗi Dậy & Thiên Mệnh",
+      "premise": "Lorion hồi sinh thu nạp Iggy rồi giăng ảo trận đốt cháy Carano — nơi Dirak phá kết giới trùng giây Paine dẫn Chiến Hồn ứng cứu; giữa tàn tro học viện lộ diện Cửu Vĩ Yêu Hồ Liliana, Thiên Mệnh Thuật Sư Heino và cậu học trò hải tặc Ata hướng ra biển lớn.",
+      "playlist": [
+        "lorion",
+        "iggy",
+        "dirak",
+        "paine",
+        "liliana",
+        "heino",
+        "ata"
+      ]
     },
     {
       "id": "S5",
-      "production_priority": 5,
-      "era": "Kỷ nguyên 3 — Hậu Hắc Ám Xâm Lăng Lần 2 tại Mildar",
+      "production_priority": 10,
+      "era": "Kỷ nguyên 3 — Hậu Pháo Đài Giả Kim tại Thành Phố Cơ Khí Mildar",
       "title": "Season 5: Thành Phố Cơ Khí Mildar — Xưởng Rèn Moren & Những Kẻ Ở Lại",
-      "premise": "Sau thất bại Pháo Đài Giả Kim trước Skud, tông sư Moren trở về thành phố mỏ cạn kiệt Mildar — nơi Elsu thề giữ quê hương, Celica đưa băng Cú Đêm hoàn lương nhận lại em gái Wisp cùng Max, Roxie lên đường thám hiểm, và Capheny chạy trốn Hội Ám Hoàng quay về nhà.",
-      "playlist": ["skud", "elsu", "rourke", "celica", "roxie", "capheny"]
+      "premise": "Sau khi cỗ máy cổ đại Omega và Moren thất thủ trước Skud tại Pháo Đài Giả Kim, lão tông sư quay về Mildar hội tụ Elsu, Cảnh sát trưởng Rourke (cùng kỳ phùng địch thủ Fennik), Celica, hai nhóc thiên tài Wisp–Max, nhà thám hiểm Roxie, chiến binh Biron và màn bùng nổ về nhà của Capheny.",
+      "playlist": [
+        "omega",
+        "skud",
+        "moren",
+        "elsu",
+        "rourke",
+        "fennik",
+        "celica",
+        "wisp",
+        "max",
+        "roxie",
+        "biron",
+        "capheny"
+      ]
     },
     {
       "id": "S6A",
-      "production_priority": 6,
-      "era": "Kỷ nguyên 3 — Âm mưu chính trị tại Kazell & Tân Liên Hiệp",
-      "title": "Season 6A: Hội Ám Hoàng & Mạng Lưới Kazell",
-      "premise": "Bóng tối ẩn sau chiếc ghế Nghị sĩ của Quillen: lò luyện sát thủ tàn khốc khiến Amily đào tẩu, Veres ký khế ước máu với Veera dưới sự chỉ điểm của Lorion, Allain mất trí nhớ tái ngộ Butterfly, Capheny nổ tung Xưởng Videl kéo theo cuộc vượt ngục của Bonnie được Valhein cứu, và Ishar vén màn âm mưu sang Carano.",
-      "playlist": ["valhein", "quillen", "amily", "veera", "lorion", "veres", "allain", "butterfly", "capheny", "bonnie", "ishar"]
+      "production_priority": 11,
+      "era": "Kỷ nguyên 3 — Âm Mưu Chính Trị Kazell & Gia Tộc Videl",
+      "title": "Season 6A: Hội Ám Hoàng — Mạng Lưới Kazell & Bóng Ma Gia Tộc Videl",
+      "premise": "Bộ đôi lính đánh thuê Valhein – Violet đối mặt bóng tối sau chiếc ghế Nghị sĩ Quillen: Amily đào tẩu, Veres ký khế ước máu với Veera, Thorne toan tính thâu tóm Hội, Allain – Butterfly chạy trốn, Capheny nổ tung Xưởng Videl châm ngòi liên minh Bonnie – Goverra và manh mối Ishar.",
+      "playlist": [
+        "valhein",
+        "violet",
+        "quillen",
+        "amily",
+        "veera",
+        "lorion",
+        "veres",
+        "thorne",
+        "allain",
+        "butterfly",
+        "capheny",
+        "bonnie",
+        "goverra",
+        "ishar"
+      ]
     },
     {
       "id": "S6B",
-      "production_priority": 7,
-      "era": "Kỷ nguyên 3 — Song song Kazell & Khe Nứt Vực Thẳm",
+      "production_priority": 12,
+      "era": "Kỷ nguyên 3 — Song Song Kazell & Khe Nứt Vực Thẳm",
       "title": "Season 6B: Đêm Thảm Sát Trang Viên Kazell",
-      "premise": "Bốn mảnh ghép đẫm máu xoay quanh cùng một đêm thảm sát: kẻ sưu tầm bệnh hoạn Stuart, lá thư ngây thơ kéo họa của Kaine (được Richter cứu rỗi), và cuộc đào tẩu qua Khe Nứt Vực Thẳm gắn kết huyết thệ sinh tử giữa Sinestrea và bán-tinh linh Dextra.",
-      "playlist": ["stuart", "kaine", "richter", "sinestrea", "dextra"]
+      "premise": "Bốn mảnh ghép trinh thám đẫm máu xoay quanh cùng một đêm định mệnh: kẻ sưu tầm bệnh hoạn Stuart, lá thư ngây thơ kéo họa của Kaine (được Richter cứu rỗi), và cuộc đào tẩu qua Khe Nứt Vực Thẳm gắn kết huyết thệ sinh tử giữa Sinestrea và Dextra.",
+      "playlist": [
+        "stuart",
+        "kaine",
+        "richter",
+        "sinestrea",
+        "dextra"
+      ]
     },
     {
-      "id": "S7",
-      "production_priority": 8,
-      "era": "Kỷ nguyên 3+ — Chuyển giao sang Kỷ Nguyên Mới",
-      "title": "Season 7: Tiểu Đội Ánh Sáng & Cơn Bão Cát Helios",
-      "premise": "Thế hệ kế thừa ánh sáng gồm truyền nhân Edras là Bright và Tiểu Đội Ánh Sáng (Laville từ Mildar, Rouie, Zata, cùng đặc vụ Teeri phát hiện bí mật về Ilumia) điều tra biến động Khe Nứt — song song âm mưu của Azzen'Ka bắt tay Volkath & Aleister ở Sa Mạc Helios và ván cược phản gián của Yena đi tìm Murad.",
-      "playlist": ["ilumia", "bright", "laville", "rouie", "zata", "teeri", "aleister", "yena"]
+      "id": "S7A",
+      "production_priority": 13,
+      "era": "Kỷ nguyên 3+ — Thế Hệ Kế Thừa Ánh Sáng",
+      "title": "Season 7A: Tiểu Đội Ánh Sáng & Bí Mật Thánh Sơn",
+      "premise": "Tàn hồn Edras truyền quang minh thần lực cho truyền nhân Bright; dưới ánh nhìn khó đoán của Ilumia, Tiểu Đội Ánh Sáng gồm Laville, Rouie, Zata và đặc vụ Teeri điều tra biến động Khe Nứt và vén màn những bí mật chôn sâu trên Thánh Sơn.",
+      "playlist": [
+        "11596",
+        "ilumia",
+        "bright",
+        "laville",
+        "rouie",
+        "zata",
+        "teeri"
+      ]
+    },
+    {
+      "id": "S7B",
+      "production_priority": 14,
+      "era": "Kỷ nguyên 3+ — Đại Họa Sa Mạc Helios",
+      "title": "Season 7B: Cơn Bão Cát Đế Quốc Helios — Phục Quốc & Thần Địa",
+      "premise": "Mưu kế của Aleister kết hợp thế lực Volkath đẩy Ma Thần Tư Tế Azzen'Ka nhấn chìm đế quốc cát vàng; Hoàng tử Murad cầm Thần Khí Thời Gian phục quốc, Yena dấn thân ván cược phản gián tìm hoàng tử, còn mãnh tướng Bijan thức tỉnh dưới lòng đất Thần Địa Thụy Miên.",
+      "playlist": [
+        "aleister",
+        "azzenka",
+        "murad",
+        "yena",
+        "bijan"
+      ]
     },
     {
       "id": "S8A",
-      "production_priority": 9,
-      "era": "Kỷ nguyên 3+ — Dị tượng biển sâu (Sau khi Bonnie gia nhập Công hội)",
+      "production_priority": 15,
+      "era": "Kỷ nguyên 3+ — Dị Tượng Biển Sâu (Sau Khi Bonnie Gia Nhập Công Hội)",
       "title": "Season 8A: Dị Tượng Biển Sâu — Bờ Biển Norman & Thành Bang Losane",
       "premise": "Dị tượng đáy biển làm hải quái điên loạn: công chúa nhân ngư Dolia cứu giúp thủy thủ và dùng tiếng hát áp chế hồn hải quái trong người thích khách Billow sau bi kịch thảm sát Losane và cuộc tập kích Valhein – Bonnie.",
-      "playlist": ["valhein", "bonnie", "dolia", "billow"]
+      "playlist": [
+        "valhein",
+        "bonnie",
+        "dolia",
+        "billow"
+      ]
     },
     {
       "id": "S8B",
-      "production_priority": 10,
+      "production_priority": 16,
       "era": "Kỷ nguyên 2 → 3+ — Đảo Sương Mù",
-      "title": "Season 8B: Đảo Sương Mù — Long Ấn & Bóng Tối Phản Đồ",
-      "premise": "Hậu duệ Ninja Rồng Airi giải vây Tháp Quang Minh chém rách cánh Maloch, che chở cô bé con lai Aoi kế thừa Long Trảo, và cái bóng phản đồ Hayate kết nối thẳng về Errol hàng trăm năm sau.",
-      "playlist": ["maloch", "airi", "aoi", "errol"]
+      "title": "Season 8B: Đảo Sương Mù — Long Ấn, Phản Đồ & Kiếm Khách Lữ Hành",
+      "premise": "Giữa truyền thuyết Chiến Thần Tachi và vết chém rách cánh Maloch của Airi, phản đồ Ninja Tà Long Hayate rẽ bóng sang Vực Hỗn Mang, cô bé Aoi kế thừa Long Trảo, cái bóng hắc ám vươn tới Errol, còn kiếm khách Ryoma lần theo bức vẽ thần bí vượt biển sang Vương Quốc Rồng.",
+      "playlist": [
+        "maloch",
+        "tachi",
+        "airi",
+        "hayate",
+        "aoi",
+        "errol",
+        "ryoma"
+      ]
     },
     {
       "id": "S8C",
-      "production_priority": 11,
-      "era": "Kỷ nguyên 3+ — Dị tượng tại Vương Quốc Rồng",
-      "title": "Season 8C: Vương Quốc Rồng — Nội Chiến Ngai Vàng & Võ Lâm Giang Hồ",
-      "premise": "Cuộc đấu trí hoàng tộc nơi Thập Công Chúa Yue chiêu mộ lữ khách dị giới Bolt Baron đối đầu phe Nhị Hoàng Tử có mưu sĩ dị giới Ming, đan xen nhánh võ đạo giữa Qi (từng tu luyện cùng Yue) thách đấu Chiến Thần Lữ Bố bên giai nhân Điêu Thuyền.",
-      "playlist": ["yue", "bolt-baron", "ming", "qi", "lu-bo", "dieu-thuyen"]
+      "production_priority": 17,
+      "era": "Kỷ nguyên 3+ — Vương Quốc Rồng & Huyền Thoại Phương Đông",
+      "title": "Season 8C: Vương Quốc Rồng — Kiếm Họa, Ngai Vàng & Võ Lâm Thần Thoại",
+      "premise": "Từ dấu vết kiếm họa của Yan kết nối Ryoma, cuộc đấu trí hoàng tộc của Thập Công Chúa Yue cùng Bolt Baron và mưu sĩ Ming, nhánh võ đạo Qi – Lữ Bố – Điêu Thuyền – Triệu Vân, đến màn đại náo thần thoại giữa Tề Thiên Đại Thánh Ngộ Không và Ngưu Ma Vương Toro.",
+      "playlist": [
+        "ryoma",
+        "yan",
+        "yue",
+        "bolt-baron",
+        "ming",
+        "qi",
+        "lu-bo",
+        "dieu-thuyen",
+        "trieu-van",
+        "ngo-khong",
+        "toro"
+      ]
     },
     {
-      "id": "INTERLUDE",
-      "production_priority": 12,
-      "era": "Ngoại truyện / Tập đệm mở rộng giữa các Season",
-      "title": "Ngoại Truyện Hậu Trường (Vực Hỗn Mang, Rừng Nguyên Sinh & Giang Hồ)",
-      "premise": "Các tập mở rộng có liên kết phụ rất giàu cảm xúc, phù hợp chèn làm tập đệm giữa các mùa lớn: Hậu trường Vực Hỗn Mang (Mganga – Zip, Kriknak), Rừng Nguyên Sinh mở rộng (Aya – Erin, Kil'Groth, Arum – TeeMee), Tháp Quang Minh (Alice), Tân Liên Hiệp (Fennik), Kiếm Họa Vương Quốc Rồng (Yan).",
-      "playlist": ["kriknak", "mganga", "zip", "aya", "erin", "kilgroth", "arum", "teemee", "alice", "fennik", "yan"]
+      "id": "S9",
+      "production_priority": 18,
+      "era": "Kỷ nguyên Mới — Đại Kết Cục Khe Nứt Truy Nguyên",
+      "title": "Season 9: Khe Nứt Truy Nguyên & Hậu Duệ Khởi Nguyên",
+      "premise": "Vòng lặp toàn vũ trụ khép lại và mở sang kỷ nguyên mới: sự trở về của Edras và Chiến Thần Tamyn đối đầu Tạo Vật Hắc Ám cổ xưa Evita (kẻ từng dùng ảo ảnh hạo kiếp dụ dỗ Violet) khi Khe Nứt Truy Nguyên tái khởi động — đánh thức Hậu Duệ Khởi Nguyên Flowborn.",
+      "playlist": [
+        "11596",
+        "tamyn",
+        "violet",
+        "evita",
+        "flowborn"
+      ]
     }
   ],
   "causal_locks": [
@@ -280,6 +543,101 @@
       "before": "qi",
       "after": "lu-bo",
       "reason": "Sau khi cha mất và xin gia hạn nợ võ đường 3 năm, Qi xuất sơn tuyên bố mục tiêu đầu tiên là đi tìm Lữ Bố tỷ thí (Profile Lữ Bố xác nhận đang chờ Qi tái xuất)."
+    },
+    {
+      "before": "11596",
+      "after": "volkath",
+      "reason": "Edras là Thánh Quang Đạo Sư thế hệ cổ đại lập lời thề cùng Tamyn trước khi bị Volkath đánh đòn chí mạng mất thân xác."
+    },
+    {
+      "before": "volkath",
+      "after": "marja",
+      "reason": "Tình yêu và việc giúp tù nhân Volkath tiếp cận Khe Nứt Vực Thẳm là nguyên nhân trực tiếp đẩy Marja xuống Ngục U Ảnh."
+    },
+    {
+      "before": "11596",
+      "after": "bright",
+      "reason": "Edras sau khi mất thân xác truyền quang minh thần lực bồi dưỡng Bright thành truyền nhân ánh sáng."
+    },
+    {
+      "before": "gildur",
+      "after": "taara",
+      "reason": "Taara căm hận Gildur và sự giả dối của Tháp Quang Minh, góp phần đẩy nàng dẫn quân phương Bắc theo Vực Hỗn Mang."
+    },
+    {
+      "before": "marja",
+      "after": "kriknak",
+      "reason": "Kriknak coi Marja là ánh sáng dẫn lối duy nhất trong Ngục U Ảnh và Vực Hỗn Mang."
+    },
+    {
+      "before": "mganga",
+      "after": "lindis",
+      "reason": "Mganga sát hại chị gái của Lindis — nguồn cơn lời thề báo thù xuyên suốt của Ẩn Sĩ Ngân Nguyệt."
+    },
+    {
+      "before": "darcy",
+      "after": "sephera",
+      "reason": "D'Arcy đánh bại Lorion trước khi Sephera tiến vào hầm thí nghiệm cứu Keera."
+    },
+    {
+      "before": "sephera",
+      "after": "keera",
+      "reason": "Chính Sephera giải cứu Keera khỏi hầm thí nghiệm và đưa cô bé về chăm sóc tại Carano."
+    },
+    {
+      "before": "omega",
+      "after": "skud",
+      "reason": "Cỗ máy cổ đại Omega cùng Moren trấn giữ Pháo Đài Giả Kim trước khi bị Skud đánh phá phòng tuyến."
+    },
+    {
+      "before": "skud",
+      "after": "moren",
+      "reason": "Sau thất bại Pháo Đài Giả Kim trước Skud, Moren mới rút về thành phố mỏ Mildar mở xưởng rèn."
+    },
+    {
+      "before": "moren",
+      "after": "elsu",
+      "reason": "Moren trở về Mildar và trở thành chỗ dựa kỹ thuật tại quê hương mà Elsu thề bảo vệ."
+    },
+    {
+      "before": "moren",
+      "after": "max",
+      "reason": "Max trưởng thành và tranh tài nghiên cứu lõi năng lượng mới tại xưởng rèn của sư phụ Moren ở Mildar."
+    },
+    {
+      "before": "celica",
+      "after": "wisp",
+      "reason": "Celica đưa băng Cú Đêm hoàn lương về Mildar đoàn tụ cô em gái nhỏ Wisp tại nhà Moren."
+    },
+    {
+      "before": "bonnie",
+      "after": "goverra",
+      "reason": "Sau khi thoát nạn từ vụ nổ Videl và vào Công hội, Bonnie lập liên minh bí mật cùng Goverra nhắm vào gia tộc Videl."
+    },
+    {
+      "before": "azzenka",
+      "after": "murad",
+      "reason": "Azzen'Ka bắt tay Volkath và Aleister nhấn chìm Đế quốc Helios, đẩy Hoàng tử Murad lên đường cầm Thần Khí Thời Gian phục quốc."
+    },
+    {
+      "before": "airi",
+      "after": "hayate",
+      "reason": "Cuộc phản bội Đảo Sương Mù của Hayate mở ra màn truy sát đẫm máu với đồng môn cũ là thủ lĩnh Kunoichi Airi."
+    },
+    {
+      "before": "ngo-khong",
+      "after": "toro",
+      "reason": "Toro kết nghĩa huynh đệ rồi ôm hận truyền kiếp với Tề Thiên Đại Thánh Ngộ Không (lore gốc Toro)."
+    },
+    {
+      "before": "violet",
+      "after": "evita",
+      "reason": "Evita dùng ảo ảnh hạo kiếp tương lai để dụ dỗ Violet gia nhập Hắc Ám Cổ Đại."
+    },
+    {
+      "before": "evita",
+      "after": "flowborn",
+      "reason": "Âm mưu tái khởi động Khe Nứt Truy Nguyên của Evita tạo nên biến cố đánh thức Hậu Duệ Khởi Nguyên Flowborn."
     }
   ],
   "heroes": {
@@ -291,8 +649,16 @@
       "canon_anchor": "Hoàng tử Okka lập Hội Hiệp Sĩ giữa thời đại đức tin sụp đổ, đẩy lùi quân đoàn Maloch, nhận ân sủng Tháp Quang Minh (Ilumia) và truyền ngọn đuốc cho bạn thân Thane.",
       "incoming_clues": [],
       "outgoing_breadcrumbs": [
-        {"season": "S1", "to_hero": "thane", "clue": "Cảnh trao ngọn đuốc/lời hẹn cho người bạn tri kỷ Thane (quen nhau từ năm Thane 11 tuổi)."},
-        {"season": "S2", "to_hero": "maloch", "clue": "Lời hăm dọa bẻ gãy thanh gươm ánh sáng từ Ma Vương Maloch và ánh nhìn ban phúc của Nữ Thần Ilumia."}
+        {
+          "season": "S1",
+          "to_hero": "thane",
+          "clue": "Cảnh trao ngọn đuốc/lời hẹn cho người bạn tri kỷ Thane (quen nhau từ năm Thane 11 tuổi)."
+        },
+        {
+          "season": "S2",
+          "to_hero": "maloch",
+          "clue": "Lời hăm dọa bẻ gãy thanh gươm ánh sáng từ Ma Vương Maloch và ánh nhìn ban phúc của Nữ Thần Ilumia."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Không để Thane đã lên ngôi Vua Norman trong thời điểm Arthur mới lập Hội Hiệp Sĩ.",
@@ -306,12 +672,28 @@
       "lore_status": "full_lore",
       "canon_anchor": "Lớn lên ẩn dật nhờ Tổng giám mục bảo vệ (và từng tị nạn ở Okka thuở nhỏ), rút thanh gươm trong đá (Excalibur) chấm dứt giải đấu tranh ngôi, lập Liên minh Thành Khởi Nguyên và bảo vệ độc lập vương quyền trước Tháp Quang Minh.",
       "incoming_clues": [
-        {"season": "S1", "from_hero": "arthur", "clue": "Nhắc tới tinh thần hiệp sĩ & ngọn đuốc mà người bạn tri kỷ Arthur ở Okka đã thắp lên."}
+        {
+          "season": "S1",
+          "from_hero": "arthur",
+          "clue": "Nhắc tới tinh thần hiệp sĩ & ngọn đuốc mà người bạn tri kỷ Arthur ở Okka đã thắp lên."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S1", "to_hero": "nakroth", "clue": "Chiến tranh kéo dài giữa các thế lực nhân loại và tham vọng quý tộc âm ỉ dưới lớp áo hào quang vương quốc."},
-        {"season": "S1", "to_hero": "arduin", "clue": "Cái bắt tay đồng minh với vị chiến tướng kiêu hãnh do Tháp Quang Minh cử tới (Arduin) — gieo mầm bất đồng chiến lược sau này."},
-        {"season": "S2", "to_hero": "ilumia", "clue": "Sự căng thẳng ngầm giữa ngai vàng Norman và Tháp Quang Minh của Nữ Thần Ilumia."}
+        {
+          "season": "S1",
+          "to_hero": "nakroth",
+          "clue": "Chiến tranh kéo dài giữa các thế lực nhân loại và tham vọng quý tộc âm ỉ dưới lớp áo hào quang vương quốc."
+        },
+        {
+          "season": "S1",
+          "to_hero": "arduin",
+          "clue": "Cái bắt tay đồng minh với vị chiến tướng kiêu hãnh do Tháp Quang Minh cử tới (Arduin) — gieo mầm bất đồng chiến lược sau này."
+        },
+        {
+          "season": "S2",
+          "to_hero": "ilumia",
+          "clue": "Sự căng thẳng ngầm giữa ngai vàng Norman và Tháp Quang Minh của Nữ Thần Ilumia."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Không để Arduin đã chết hay Astrid đã trở thành Nữ Công Tước trong cảnh Thane mới rút gươm lên ngôi.",
@@ -325,11 +707,23 @@
       "lore_status": "full_lore",
       "canon_anchor": "Bất bại tướng quân vùng quê Norman lập đội Huyết Sắc Kỵ Sĩ hòng kết thúc trò hề chiến tranh cướp bóc Norman–Okka, bị cả hai phe hợp mưu xóa sổ (còn 7 người, 9 ngựa) rồi nhận chiếc móng tay đen lời mời từ Veera bước sang Vực Hỗn Mang.",
       "incoming_clues": [
-        {"season": "S1", "from_hero": "thane", "clue": "Mặt tối thối nát của cuộc chiến Norman – Okka và sự chia rẽ tầng lớp quý tộc."}
+        {
+          "season": "S1",
+          "from_hero": "thane",
+          "clue": "Mặt tối thối nát của cuộc chiến Norman – Okka và sự chia rẽ tầng lớp quý tộc."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S1", "to_hero": "arduin", "clue": "Chiếc móng tay đen và giọng nói mê hoặc của Veera — dấu hiệu ả đang thu thập linh hồn những tướng quân nhân loại ưu tú nhất."},
-        {"season": "S2", "to_hero": "veera", "clue": "Màn chiêu mộ lạnh gáy của Veera tại Ngai Bóng Tối Vực Hỗn Mang."}
+        {
+          "season": "S1",
+          "to_hero": "arduin",
+          "clue": "Chiếc móng tay đen và giọng nói mê hoặc của Veera — dấu hiệu ả đang thu thập linh hồn những tướng quân nhân loại ưu tú nhất."
+        },
+        {
+          "season": "S2",
+          "to_hero": "veera",
+          "clue": "Màn chiêu mộ lạnh gáy của Veera tại Ngai Bóng Tối Vực Hỗn Mang."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Tập đã hoàn thành Gate 6 (EP02) — giữ nguyên chi tiết 7 người 9 ngựa, thành Rosenburg, và móng tay đen của Veera làm chuẩn chiếu cho các tập S1 & S2."
@@ -342,12 +736,28 @@
       "lore_status": "full_lore",
       "canon_anchor": "Chiến tướng do Veda bồi dưỡng, từ đối thủ thành tri kỷ của Thane; bất đồng quan điểm ở trận cuối nên tự ý dẫn quân cùng đội hỗ trợ tiến vào vùng băng giá Arctica, dính bẫy băng hỏa của Veera, vung rìu mở đường cho lính sống sót còn mình bị thiêu thành tro và khắc ấn hắc ám vào bộ giáp.",
       "incoming_clues": [
-        {"season": "S1", "from_hero": "thane", "clue": "Mối tình bạn sinh tử với Thane và cuộc tranh cãi định mệnh: dừng lại giữ thành quả hay truy diệt tận gốc."},
-        {"season": "S1", "from_hero": "nakroth", "clue": "Sự xuất hiện đầy mưu mô của Veera — kẻ luôn rình rập bẻ gãy những tướng quân nhân loại bất bại."}
+        {
+          "season": "S1",
+          "from_hero": "thane",
+          "clue": "Mối tình bạn sinh tử với Thane và cuộc tranh cãi định mệnh: dừng lại giữ thành quả hay truy diệt tận gốc."
+        },
+        {
+          "season": "S1",
+          "from_hero": "nakroth",
+          "clue": "Sự xuất hiện đầy mưu mô của Veera — kẻ luôn rình rập bẻ gãy những tướng quân nhân loại bất bại."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S1", "to_hero": "astrid", "clue": "Biểu tượng cờ Hoa Hồng đổ xuống trong biển băng hỏa Arctica (dấu vết cha và anh trai Astrid tử trận trong chính chiến dịch này!)."},
-        {"season": "S1", "to_hero": "astrid", "clue": "Ánh mắt băng hỏa bừng cháy bên trong bộ giáp rỗng khi Veera khắc ấn hắc ám — báo hiệu ngày Arduin trở lại đối đầu Norman cùng Taara."}
+        {
+          "season": "S1",
+          "to_hero": "astrid",
+          "clue": "Biểu tượng cờ Hoa Hồng đổ xuống trong biển băng hỏa Arctica (dấu vết cha và anh trai Astrid tử trận trong chính chiến dịch này!)."
+        },
+        {
+          "season": "S1",
+          "to_hero": "astrid",
+          "clue": "Ánh mắt băng hỏa bừng cháy bên trong bộ giáp rỗng khi Veera khắc ấn hắc ám — báo hiệu ngày Arduin trở lại đối đầu Norman cùng Taara."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Không miêu tả Arduin là kẻ phản bội hèn nhát: anh liều chết vung rìu mở đường máu cho lính thoát thân rồi mới bị Veera thiêu xác ép sa ngã.",
@@ -361,10 +771,18 @@
       "lore_status": "full_lore",
       "canon_anchor": "Người thừa kế độc nhất nhà Nước Hoa nổi tiếng ăn chơi ở Casanova/Rosenburg (dù thuế của gia tộc nuôi sống quân đội nhà Hoa Hồng); trong chuyến du thuyền ngắm rừng Elborne bị kỵ sĩ Okka sa đọa phục kích, anh lộ kiếm thuật siêu phàm cứu Astrid và nhận nàng làm đệ tử (gây chấn động 'Cơn điên của Astrid').",
       "incoming_clues": [
-        {"season": "S1", "from_hero": "arduin", "clue": "Chiến tuyến phương xa đang căng thẳng, hậu phương Casanova cần dòng tiền thuế của Florentino để tiếp tế cho Kỵ sĩ Hoa Hồng."}
+        {
+          "season": "S1",
+          "from_hero": "arduin",
+          "clue": "Chiến tuyến phương xa đang căng thẳng, hậu phương Casanova cần dòng tiền thuế của Florentino để tiếp tế cho Kỵ sĩ Hoa Hồng."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S1", "to_hero": "astrid", "clue": "Tiểu thư Astrid sau biến cố trở nên điềm tĩnh, trưởng thành vượt tuổi và trịnh trọng hành lễ bái sư — gieo mầm kiếm thuật cho ngày nàng khoác giáp kế vị."}
+        {
+          "season": "S1",
+          "to_hero": "astrid",
+          "clue": "Tiểu thư Astrid sau biến cố trở nên điềm tĩnh, trưởng thành vượt tuổi và trịnh trọng hành lễ bái sư — gieo mầm kiếm thuật cho ngày nàng khoác giáp kế vị."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Trong tập này, Astrid VẪN LÀ cháu gái Công tước Hoa Hồng (chưa lên làm Nữ Công Tước!), cha/ông nàng vẫn còn tại vị.",
@@ -378,12 +796,28 @@
       "lore_status": "full_lore",
       "canon_anchor": "Chưa đầy 18 tuổi, mất cả cha lẫn anh trai sau thảm họa Arctica; nàng cầm thanh kiếm Embertrail quỳ thề trước Thane giương cao cờ Hoa Hồng dẹp tan lời gièm pha của Tháp Quang Minh, trở thành Nữ Công Tước đầu tiên của Norman — rồi cởi áo choàng công tước dẫn quân xung trận khi Taara, Arduin và Mina kéo tới.",
       "incoming_clues": [
-        {"season": "S1", "from_hero": "arduin", "clue": "Nỗi đau mất cha và anh trai trong thảm bại Arctica, cùng tin dữ Arduin nay xuất hiện trong hàng ngũ quân Hắc Ám!"},
-        {"season": "S1", "from_hero": "florentino", "clue": "Khí chất điềm tĩnh khác thường ở tuổi 18 và nền tảng kiếm thuật vững chắc được tôi luyện từ sư phụ Florentino (nhưng phong cách quyết liệt hoàn toàn riêng biệt)."},
-        {"season": "S1", "from_hero": "thane", "clue": "Lòng trung thành tuyệt đối dành cho Tân Vương Thane trước áp lực nghi kỵ từ Tháp Quang Minh."}
+        {
+          "season": "S1",
+          "from_hero": "arduin",
+          "clue": "Nỗi đau mất cha và anh trai trong thảm bại Arctica, cùng tin dữ Arduin nay xuất hiện trong hàng ngũ quân Hắc Ám!"
+        },
+        {
+          "season": "S1",
+          "from_hero": "florentino",
+          "clue": "Khí chất điềm tĩnh khác thường ở tuổi 18 và nền tảng kiếm thuật vững chắc được tôi luyện từ sư phụ Florentino (nhưng phong cách quyết liệt hoàn toàn riêng biệt)."
+        },
+        {
+          "season": "S1",
+          "from_hero": "thane",
+          "clue": "Lòng trung thành tuyệt đối dành cho Tân Vương Thane trước áp lực nghi kỵ từ Tháp Quang Minh."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S1", "to_hero": "rourke", "clue": "Sắc lệnh tri ân thương binh nhà Hoa Hồng (ban dinh thự cho chiến binh Casanova) và lá thư tiến cử có dấu ấn Hoa Hồng Đỏ mở đường sang biên giới Tân Liên Hiệp."}
+        {
+          "season": "S1",
+          "to_hero": "rourke",
+          "clue": "Sắc lệnh tri ân thương binh nhà Hoa Hồng (ban dinh thự cho chiến binh Casanova) và lá thư tiến cử có dấu ấn Hoa Hồng Đỏ mở đường sang biên giới Tân Liên Hiệp."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Thane muốn ngăn nàng ra trận vì lo lắng bảo vệ, không phải vì coi thường; câu thoại đinh bắt buộc giữ đúng tinh thần canon: 'Công tước có thể ngồi lâu đài chờ tin thắng trận, nhưng Kỵ sĩ phải xung trận!'."
@@ -396,11 +830,23 @@
       "lore_status": "full_lore",
       "canon_anchor": "Cung thủ bất khuất pháo đài Casanova mất sạch người thân, mất đồng đội ở trận Bashkir và phải tự chặt cánh tay phải trúng lời nguyền ác quỷ nhưng vẫn cười vang; anh lặng lẽ tặng lại dinh thự Nữ Công Tước Astrid ban thưởng cho thân nhân đồng đội, cầm thư tiến cử sang Tân Liên Hiệp làm Cảnh sát trưởng gắn nỏ máy, lập lại trật tự tuyến thương mại nối với rừng Verno.",
       "incoming_clues": [
-        {"season": "S1", "from_hero": "astrid", "clue": "Tấm sắc phong dinh thự và lá thư tiến cử từ Nữ Công Tước Hoa Hồng Astrid."}
+        {
+          "season": "S1",
+          "from_hero": "astrid",
+          "clue": "Tấm sắc phong dinh thự và lá thư tiến cử từ Nữ Công Tước Hoa Hồng Astrid."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S5", "to_hero": "celica", "clue": "Sự khoan dung đúng mực với một nhóm tội phạm trẻ biên giới (băng Cú Đêm) và xưởng bảo dưỡng cánh tay máy của lão thợ rèn Moren."},
-        {"season": "S3", "to_hero": "baldum", "clue": "Hình ảnh Rourke ngồi trò chuyện thâu đêm bên ranh giới tuyến thương mại rừng Verno cùng bóng dáng đại thụ Y'bneth."}
+        {
+          "season": "S5",
+          "to_hero": "celica",
+          "clue": "Sự khoan dung đúng mực với một nhóm tội phạm trẻ biên giới (băng Cú Đêm) và xưởng bảo dưỡng cánh tay máy của lão thợ rèn Moren."
+        },
+        {
+          "season": "S3",
+          "to_hero": "baldum",
+          "clue": "Hình ảnh Rourke ngồi trò chuyện thâu đêm bên ranh giới tuyến thương mại rừng Verno cùng bóng dáng đại thụ Y'bneth."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Vì là tướng dùng chung S1 & S5, Kết mở cuối tập PHẢI trung tính (cảnh Rourke vác nỏ máy cười sảng khoái tuần tra thị trấn biên giới nhìn về phía rừng Verno/Tân Liên Hiệp — không gọi tên 1 tập cố định)."
@@ -412,13 +858,32 @@
       "status": "planned",
       "lore_status": "full_lore",
       "canon_anchor": "Đệ tử đứng đầu của Thánh Quang Đạo Sư Edras, yêu tù nhân Volkath và giúp hắn tiếp cận Khe Nứt Vực Thẳm qua Ngục U Ảnh trước chiến tranh; khi Edras ngã xuống, Ilumia mượn cớ trả thù tình tước thần vị và ném Marja xuống Ngục U Ảnh cho trùng bóng tối gặm nhấm — nơi cô bình thản nuôi trùng bằng máu mình chờ ngày phán xét.",
-      "incoming_clues": [],
+      "incoming_clues": [
+        {
+          "season": "S2A",
+          "from_hero": "volkath",
+          "clue": "Sự đồng cảm và tình yêu cấm kỵ dành cho tù nhân Volkath bị thầy Edras giam giữ trên Thánh Sơn Orphean."
+        }
+      ],
       "outgoing_breadcrumbs": [
-        {"season": "S2", "to_hero": "kahlii", "clue": "Khung cảnh tù nhân Volkath bị giam trên Thánh Sơn Orphean vẫn âm thầm gieo hạt giống hoài nghi vào các bán thần khác của Veda."},
-        {"season": "S2", "to_hero": "ilumia", "clue": "Nụ cười ghen tuông lạnh lẽo của Tân Nữ Thần Ilumia — người từng yêu đơn phương Volkath suốt hàng thế kỷ."},
-        {"season": "INTERLUDE", "to_hero": "kriknak", "clue": "Lũ trùng bóng tối và linh hồn vực thẳm bắt đầu quy phục quanh Marja trong Ngục U Ảnh."}
+        {
+          "season": "S2A",
+          "to_hero": "kahlii",
+          "clue": "Khung cảnh tù nhân Volkath vẫn âm thầm gieo hạt giống hoài nghi vào các bán thần khác của Veda."
+        },
+        {
+          "season": "S2A",
+          "to_hero": "ilumia",
+          "clue": "Nụ cười ghen tuông lạnh lẽo của Tân Nữ Thần Ilumia — người từng yêu đơn phương Volkath suốt hàng thế kỷ."
+        },
+        {
+          "season": "S2D",
+          "to_hero": "kriknak",
+          "clue": "Lũ trùng bóng tối và bọ báo tử quy phục coi Marja là ánh sáng dẫn lối duy nhất trong Ngục U Ảnh."
+        }
       ],
       "must_not_spoil_or_contradict": [
+        "Tập cầu nối 2 Season (S2A, S2D): BẮT BUỘC dùng Kết mở vũ trụ trung tính (Marja bình thản nuôi trùng bóng tối bằng máu mình giữa Ngục U Ảnh chờ ngày phán xét).",
         "Bám sát canon: Marja khẳng định cô giúp Volkath TRƯỚC KHI chiến tranh nổ ra vì ủng hộ lý tưởng của hắn, KHÔNG hề phản bội tiếp tay lúc Volkath đấu với sư phụ Edras."
       ]
     },
@@ -429,10 +894,18 @@
       "lore_status": "full_lore",
       "canon_anchor": "Nữ Thần Chúc Phúc hiền từ nhất Tháp Quang Minh (1 trong Quang Minh Tứ Đại Mỹ Nhân), day dứt trước nỗi đau nhân loại và bất mãn với câu trả lời của thầy Edras; bị tù nhân Volkath thuyết phục bằng triết lý vượt lên trật tự thời-không bằng Ánh sáng & Bóng tối, cô tự nguyện nhảy xuống vực thẳm dựng Tháp Linh Hồn cứu rỗi linh hồn đau khổ.",
       "incoming_clues": [
-        {"season": "S2", "from_hero": "marja", "clue": "Thời điểm tù nhân Volkath vẫn đang bị Edras giam giữ tại Thánh Sơn Orphean và lên kế hoạch đào tẩu khởi loạn."}
+        {
+          "season": "S2",
+          "from_hero": "marja",
+          "clue": "Thời điểm tù nhân Volkath vẫn đang bị Edras giam giữ tại Thánh Sơn Orphean và lên kế hoạch đào tẩu khởi loạn."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S2", "to_hero": "ilumia", "clue": "Sự rạn nứt từ bên trong Tháp Quang Minh khi lần lượt những bán thần ưu tú nhất quay lưng với trật tự cũ."}
+        {
+          "season": "S2",
+          "to_hero": "ilumia",
+          "clue": "Sự rạn nứt từ bên trong Tháp Quang Minh khi lần lượt những bán thần ưu tú nhất quay lưng với trật tự cũ."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Không biến Kahlii thành ác quỷ tàn bạo vô nhân tính: bản chất cô rời Veda vì thương xót linh hồn nhân loại đau khổ và còn đe dọa 'nếu Volkath nói dối sẽ thổi bay đầu hắn'."
@@ -445,15 +918,31 @@
       "lore_status": "full_lore",
       "canon_anchor": "Hiện thân quyền lực tối cao của Ánh Sáng, không bao giờ để lộ con người thật sau chiếc mặt nạ Nữ Thần; xây dựng tôn giáo Veda chống quân xâm lược, khéo léo giật quyền tự chủ của Tháp khỏi ảnh hưởng của Vua Thane và sống chết nắm giữ ngai vị.",
       "incoming_clues": [
-        {"season": "S2", "from_hero": "marja", "clue": "Dư âm cuộc thanh trừng nội bộ và hận thù không đội trời chung với Volkath."},
-        {"season": "S1", "from_hero": "thane", "clue": "Cuộc đấu trí chính trị ngầm giữa Tháp Quang Minh và vương quyền đang ở đỉnh cao của Thane."}
+        {
+          "season": "S2A",
+          "from_hero": "marja",
+          "clue": "Dư âm cuộc thanh trừng nội bộ và hận thù không đội trời chung với Volkath."
+        },
+        {
+          "season": "S1",
+          "from_hero": "thane",
+          "clue": "Cuộc đấu trí chính trị ngầm giữa Tháp Quang Minh và vương quyền đang ở đỉnh cao của Thane."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S2", "to_hero": "veera", "clue": "Những kẻ từng thuộc Quang Minh Tứ Đại Mỹ Nhân nay đứng bên kia chiến tuyến bóng tối."},
-        {"season": "S7", "to_hero": "teeri", "clue": "Vầng hào quang chói lòa che kín hoàn toàn cảm xúc thật — không một đôi mắt phàm trần hay thấu thị nào nhìn thấu tâm can Ilumia."}
+        {
+          "season": "S2A",
+          "to_hero": "veera",
+          "clue": "Những kẻ từng thuộc Quang Minh Tứ Đại Mỹ Nhân nay đứng bên kia chiến tuyến bóng tối."
+        },
+        {
+          "season": "S7A",
+          "to_hero": "teeri",
+          "clue": "Vầng hào quang chói lòa che kín hoàn toàn cảm xúc thật — không một đôi mắt phàm trần hay thấu thị nào nhìn thấu tâm can Ilumia."
+        }
       ],
       "must_not_spoil_or_contradict": [
-        "Dùng chung cho S2 & S7: giữ Kết mở trung tính ở ngai vàng Điện Cloud nhìn xuống bàn cờ Athanor."
+        "Dùng chung cho S2A & S7A: giữ Kết mở trung tính ở ngai vàng Điện Cloud nhìn xuống bàn cờ Athanor."
       ]
     },
     "veera": {
@@ -463,16 +952,36 @@
       "lore_status": "profile_and_cross_lore",
       "canon_anchor": "Cựu bán thần Tháp Quang Minh (1 trong Quang Minh Tứ Đại Mỹ Nhân) hóa thành Nữ Hoàng Bóng Đêm — quân sư mưu lược đứng sau mọi cú sa ngã và âm mưu lớn của Vực Hỗn Mang (mê hoặc Aleister, bẫy băng hỏa Arduin, gửi móng tay mời Nakroth, tập kích rừng giết Payna, giao kèo máu với Veres, nuôi dưỡng trí tuệ cho Zip), chấp nhận để Volkath dùng Maloch kiềm chế mình.",
       "incoming_clues": [
-        {"season": "S2", "from_hero": "ilumia", "clue": "Vẻ đẹp và tư duy của Veera từng không tương thích với chuẩn mực khắc nghiệt của Tháp Quang Minh."}
+        {
+          "season": "S2A",
+          "from_hero": "ilumia",
+          "clue": "Vẻ đẹp và tư duy của Veera từng không tương thích với chuẩn mực khắc nghiệt của Tháp Quang Minh."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S2", "to_hero": "aleister", "clue": "Lời mê hoặc nhắm vào vị học giả thông tuệ nhưng yếu ý chí của Tháp Quang Minh."},
-        {"season": "S3", "to_hero": "helen", "clue": "Ánh mắt nhắm vào khe hở phòng tuyến Rừng Nguyên Sinh và Tổ Thụ Bình Minh."},
-        {"season": "S6A", "to_hero": "veres", "clue": "Dấu hiệu sẵn sàng lập khế ước máu với bất kỳ kẻ đầy tham vọng nào từ thế giới loài người."},
-        {"season": "S1", "to_hero": "arduin", "clue": "Bẫy băng hỏa và lời mời đen tối dành cho các chiến tướng nhân loại."}
+        {
+          "season": "S2A",
+          "to_hero": "maloch",
+          "clue": "Thế cân bằng quyền lực đầy nguy hiểm bên Ma Vương Maloch dưới sự sắp đặt của Volkath."
+        },
+        {
+          "season": "S2B",
+          "to_hero": "aleister",
+          "clue": "Lời mê hoặc nhắm vào vị học giả thông tuệ nhưng yếu ý chí của Tháp Quang Minh."
+        },
+        {
+          "season": "S3A",
+          "to_hero": "helen",
+          "clue": "Ánh mắt nhắm vào khe hở phòng tuyến Rừng Nguyên Sinh và Tổ Thụ Bình Minh."
+        },
+        {
+          "season": "S6A",
+          "to_hero": "veres",
+          "clue": "Dấu hiệu sẵn sàng lập khế ước máu với bất kỳ kẻ đầy tham vọng nào từ thế giới loài người."
+        }
       ],
       "must_not_spoil_or_contradict": [
-        "CỰC QUAN TRỌNG: Veera xuất hiện ở TẬN 4 PLAYLIST (S1, S2, S3, S6A)! Tuyệt đối dùng Kết mở vũ trụ trung tính (nụ cười mỉm che giấu cơn giận/tham vọng của kẻ giật dây sau hậu trường) và đối chiếu thêm nguồn lore chính thức vì mục lore trong JSON đang trống."
+        "CỰC QUAN TRỌNG: Veera xuất hiện ở 4 PLAYLIST (S2A, S2B, S3A, S6A; cameo S1)! Tuyệt đối dùng Kết mở vũ trụ trung tính (nụ cười mỉm che giấu tham vọng của kẻ giật dây sau hậu trường) và đối chiếu canon chính thức vì trường lore JSON trống."
       ]
     },
     "aleister": {
@@ -482,14 +991,31 @@
       "lore_status": "full_lore",
       "canon_anchor": "Từng cùng Yorn được tôn vinh là cặp 'Con của Ánh Sáng' triển vọng nhất Tháp Quang Minh, nhưng yếu ý chí nên sa ngã bởi sự mê hoặc của Veera; trở thành quân sư quỷ quyệt liên tục bày bẫy phá quân kháng chiến và suýt chôn sống đội tinh nhuệ của Yorn dưới vực thẳm.",
       "incoming_clues": [
-        {"season": "S2", "from_hero": "veera", "clue": "Chính sự mê hoặc của Veera đã kéo Aleister rời khỏi Tháp Quang Minh (dù sau này trí tuệ cả hai ngang ngửa và từng xung đột vì hắn dám lừa Maloch)."}
+        {
+          "season": "S2B",
+          "from_hero": "veera",
+          "clue": "Chính sự mê hoặc của Veera đã kéo Aleister rời khỏi Tháp Quang Minh."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S2", "to_hero": "maloch", "clue": "Những cái bẫy ma pháp của Aleister dọn đường cho quân đoàn quỷ Maloch nghiền nát phòng tuyến."},
-        {"season": "S7", "to_hero": "yena", "clue": "Bóng dáng Aleister cải trang trà trộn khắp Athanor — gieo dấu vết cho mưu kế hắn bán sang Sa Mạc Helios cho Azzen'Ka."}
+        {
+          "season": "S2B",
+          "to_hero": "tulen",
+          "clue": "Bóng ma thiên tài sa ngã trên Thánh Sơn — điều khiến Hoàng tử Lôi Quang Tulen khinh ghét khi bị đem ra so sánh."
+        },
+        {
+          "season": "S2B",
+          "to_hero": "yorn",
+          "clue": "Vết phản bội đau đớn giáng xuống người đồng đội cũ từng sánh vai mang danh 'Con của Ánh Sáng'."
+        },
+        {
+          "season": "S7B",
+          "to_hero": "azzenka",
+          "clue": "Bóng dáng Aleister cải trang bán mưu kế sang Sa Mạc Helios cho Ma Thần Tư Tế Azzen'Ka."
+        }
       ],
       "must_not_spoil_or_contradict": [
-        "Dùng chung cho S2 & S7: giữ câu thoại đặc trưng về đấu trí ('Ngươi đủ thông minh để đấu với ta sao?'), Kết mở trung tính."
+        "Dùng chung cho S2B & S7B: giữ câu thoại đặc trưng về đấu trí, Kết mở trung tính."
       ]
     },
     "maloch": {
@@ -499,15 +1025,31 @@
       "lore_status": "full_lore",
       "canon_anchor": "Cựu thành viên Tháp Quang Minh trỗi dậy từ tầng sâu địa ngục, cai trị lũ ác quỷ Ravenous bằng đau đớn và tra tấn, nắm thanh Quỷ Kiếm Volkath trao tặng, chưa từng thua bất kỳ thống lĩnh Vực Hỗn Mang nào — dẫn đại quân xâm lăng Athanor.",
       "incoming_clues": [
-        {"season": "S2", "from_hero": "veera", "clue": "Mối quan hệ phức tạp với Veera (Volkath dùng Maloch kiềm chế Veera, nhưng Maloch lại chỉ ngủ ngon khi dựa vào lòng nàng)."}
+        {
+          "season": "S2A",
+          "from_hero": "veera",
+          "clue": "Mối quan hệ phức tạp với Veera (Volkath dùng Maloch kiềm chế Veera, nhưng Maloch lại chỉ ngủ ngon khi dựa vào lòng nàng)."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S2", "to_hero": "jinna", "clue": "Mùi tà khí từ Linh Châu thu hút đội quân Maloch săn lùng trên đường tới Tháp."},
-        {"season": "S3", "to_hero": "telannas", "clue": "Dã tâm phá phong ấn giấc ngủ ngàn năm của Nữ Vương Tinh Linh để đoạt nguồn sức mạnh hắc ám trong người nàng."},
-        {"season": "S8B", "to_hero": "airi", "clue": "Đôi cánh ma vương kiêu hãnh bất khả xâm phạm — cài Setup cho vết chém kinh hoàng từ Long Ấn của Airi."}
+        {
+          "season": "S2B",
+          "to_hero": "jinna",
+          "clue": "Mùi tà khí từ Linh Châu thu hút đội quân Maloch săn lùng trên đường tới Tháp."
+        },
+        {
+          "season": "S3A",
+          "to_hero": "telannas",
+          "clue": "Dã tâm phá phong ấn giấc ngủ ngàn năm của Nữ Vương Tinh Linh để đoạt nguồn sức mạnh hắc ám trong người nàng."
+        },
+        {
+          "season": "S8B",
+          "to_hero": "airi",
+          "clue": "Đôi cánh ma vương kiêu hãnh bất khả xâm phạm — cài Setup cho vết chém kinh hoàng từ Long Ấn của Airi."
+        }
       ],
       "must_not_spoil_or_contradict": [
-        "Xuất hiện ở 4 PLAYLIST (S1, S2, S3, S8B)! Kết mở BẮT BUỘC trung tính (tiếng gầm Ma Vương dẫn quân trồi lên khỏi Vực Thẳm hướng về Athanor)."
+        "Xuất hiện ở 3 PLAYLIST (S2A, S3A, S8B; cameo S1)! Kết mở BẮT BUỘC trung tính (tiếng gầm Ma Vương dẫn quân trồi lên khỏi Vực Thẳm hướng về Athanor)."
       ]
     },
     "jinna": {
@@ -517,10 +1059,18 @@
       "lore_status": "full_lore",
       "canon_anchor": "Mang Linh Châu gia tộc bị tà khí ăn mòn lên Tháp Quang Minh thanh tẩy, bị thuộc hạ của Maloch phục kích trọng thương; trong giây phút tuyệt vọng, hồn tổ tiên trong Linh Châu thức tỉnh đánh lui địch, giúp anh đến được Tháp và chịu đựng khổ luyện Thiền tông cùng Lauriel.",
       "incoming_clues": [
-        {"season": "S2", "from_hero": "maloch", "clue": "Bầy quỷ do Maloch phái đi săn lùng tà khí phát ra từ Linh Châu."}
+        {
+          "season": "S2B",
+          "from_hero": "lauriel",
+          "clue": "Ánh sáng Điện Gospel nơi Đại Thiên Sứ Lauriel hướng dẫn Jinna khổ luyện Thiền tông thanh tẩy tà khí Linh Châu."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S2", "to_hero": "ignis", "clue": "Ánh sáng thanh tẩy của Tháp Quang Minh đang chuẩn bị đối mặt với cuộc tổng tiến công trực diện của quân đoàn Quỷ."}
+        {
+          "season": "S2B",
+          "to_hero": "ignis",
+          "clue": "Ánh sáng thanh tẩy của Tháp Quang Minh chuẩn bị đối mặt cuộc tổng tiến công hỏa ngục vào Tháp Trầm Tư."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Giữ chi tiết Jinna giao tiếp bằng âm thanh phát ra từ thần khí (Profile) và Lauriel là người hướng dẫn anh tu Thiền."
@@ -533,10 +1083,18 @@
       "lore_status": "full_lore",
       "canon_anchor": "Học giả Tháp Trầm Tư tìm ra cổ pháp điều khiển Thánh Hỏa đã tắt cả trăm năm; khi quân đoàn Chúa Tể Hắc Ám đốt cháy Tháp Trầm Tư, Ignis thà chết ôm cổ thư trong biển lửa — lòng thành chuyển hóa lửa địa ngục thành Thánh Hỏa trắng thiêu rụi quân xâm lược.",
       "incoming_clues": [
-        {"season": "S2", "from_hero": "maloch", "clue": "Đỉnh điểm chiến dịch quân đoàn Quỷ đánh thẳng vào Tháp Quang Minh."}
+        {
+          "season": "S2B",
+          "from_hero": "jinna",
+          "clue": "Cuộc tổng tiến công của quân đoàn Hắc Ám dồn thẳng vào trái tim tri thức của Tháp Quang Minh."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S2", "to_hero": "telannas", "clue": "Ngọn lửa chiến tranh lan rộng khắp đại lục — Tháp Quang Minh đứng vững, nhưng Rừng Nguyên Sinh đang đứng trước biển lửa."}
+        {
+          "season": "S3A",
+          "to_hero": "telannas",
+          "clue": "Tháp Quang Minh đứng vững trong Thánh Hỏa trắng, nhưng chiến hỏa Hắc Ám đang lan rộng về phía Rừng Nguyên Sinh Afata."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Bám đúng diễn biến: lửa đỏ địa ngục biến thành Thánh Hỏa trắng nhờ lời cầu nguyện bảo vệ tri thức, không phải Ignis sẵn có phép lửa từ đầu."
@@ -549,11 +1107,23 @@
       "lore_status": "full_lore",
       "canon_anchor": "Nữ Vương Tinh Linh bắn mũi tên định mệnh xuyên tim Chúa Tể Hắc Ám Volkath trong Hắc Ám Xâm Lăng lần 1, cứu vạn vật nhưng bị tà khí phản phệ buộc phải tự phong ấn ngủ 1.000 năm; 1.000 năm sau, cuộc thảm sát của Maloch buộc nàng phá phong ấn thức tỉnh với khả năng làm chủ hoàn toàn sức mạnh hắc ám.",
       "incoming_clues": [
-        {"season": "S3", "from_hero": "maloch", "clue": "Suốt 1.000 năm Maloch không ngừng tìm cách phá phong ấn cướp tà khí trong người Tel'Annas, đến cuộc xâm lăng lần 2 thì thảm sát rừng để ép nàng tỉnh giấc."}
+        {
+          "season": "S3",
+          "from_hero": "maloch",
+          "clue": "Suốt 1.000 năm Maloch không ngừng tìm cách phá phong ấn cướp tà khí trong người Tel'Annas, đến cuộc xâm lăng lần 2 thì thảm sát rừng để ép nàng tỉnh giấc."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S3", "to_hero": "elandorr", "clue": "Khoảnh khắc tà khí từ Volkath lan sang Tel'Annas và các hộ vệ, buộc khu rừng phải dùng tới Đèn Linh Hồn để thanh tẩy."},
-        {"season": "S3", "to_hero": "krixi", "clue": "Lời căn dặn trao lại nhịp thở Afata cho người bạn thuở nhỏ Krixi trước khi chìm vào giấc ngủ ngàn năm (khớp hoàn hảo cảnh s02 của EP01!)."}
+        {
+          "season": "S3",
+          "to_hero": "elandorr",
+          "clue": "Khoảnh khắc tà khí từ Volkath lan sang Tel'Annas và các hộ vệ, buộc khu rừng phải dùng tới Đèn Linh Hồn để thanh tẩy."
+        },
+        {
+          "season": "S3",
+          "to_hero": "krixi",
+          "clue": "Lời căn dặn trao lại nhịp thở Afata cho người bạn thuở nhỏ Krixi trước khi chìm vào giấc ngủ ngàn năm (khớp hoàn hảo cảnh s02 của EP01!)."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "BẮT BUỘC khớp lời thoại/tinh thần cảnh s02 của EP01 Krixi (Tel'Annas giao Afata cho Krixi trước khi ngủ)."
@@ -566,11 +1136,23 @@
       "lore_status": "full_lore",
       "canon_anchor": "Sau trận chiến lần 1, vì tò mò làm hỏng Đèn Linh Hồn khiến tà khí tràn ra cướp đi gia đình và bạn bè, Eland'orr chịu giam cầm hàng trăm năm; nhận ra linh hồn họ vẫn sống trong đèn, khi được thả anh rời rừng sang đất loài người đàn hát cứu rỗi linh hồn — và kết tri kỷ với Thợ Săn Quỷ Richter bên đống lửa trại.",
       "incoming_clues": [
-        {"season": "S3", "from_hero": "telannas", "clue": "Khúc ca 'Birth of the Queen' ca ngợi mũi tên xuyên tim Volkath của Nữ Vương Tel'Annas và hậu quả tà khí ngay sau trận chiến đó."}
+        {
+          "season": "S3",
+          "from_hero": "telannas",
+          "clue": "Khúc ca 'Birth of the Queen' ca ngợi mũi tên xuyên tim Volkath của Nữ Vương Tel'Annas và hậu quả tà khí ngay sau trận chiến đó."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S3", "to_hero": "krixi", "clue": "Hồi ức rừng Elborne với Krixi và lời hẹn làm Idol số 1 với cô học trò nhỏ Aya trước khi lên đường chuộc tội."},
-        {"season": "S4", "to_hero": "richter", "clue": "Cái bắt tay đồng cảm giữa hai kẻ cô độc mang bóng tối trong mình: Eland'orr và Richter hứa kề vai chiến đấu khi bóng tối ập tới."}
+        {
+          "season": "S3",
+          "to_hero": "krixi",
+          "clue": "Hồi ức rừng Elborne với Krixi và lời hẹn làm Idol số 1 với cô học trò nhỏ Aya trước khi lên đường chuộc tội."
+        },
+        {
+          "season": "S4",
+          "to_hero": "richter",
+          "clue": "Cái bắt tay đồng cảm giữa hai kẻ cô độc mang bóng tối trong mình: Eland'orr và Richter hứa kề vai chiến đấu khi bóng tối ập tới."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Dùng chung cho S3 & S4: cảnh kết mở là cái bắt tay trong đêm lửa trại và lời thề 'chia tay như bạn bè, gặp lại cũng là bạn bè' — hợp tự nhiên với cả S3 lẫn S4."
@@ -583,10 +1165,18 @@
       "lore_status": "full_lore",
       "canon_anchor": "Nàng tiên hồ Elborne đứng lên lãnh đạo sinh vật rừng đánh bại quân xâm lược loài người tham lam, ép ký hòa ước và rèn luyện đội quân thủ vệ Afata trong lúc Tel'Annas ngủ say.",
       "incoming_clues": [
-        {"season": "S3", "from_hero": "telannas", "clue": "Lời dặn của Nữ Vương Tel'Annas trước khi chìm vào giấc ngủ ngàn năm (đã có trong EP01 s02)."}
+        {
+          "season": "S3",
+          "from_hero": "telannas",
+          "clue": "Lời dặn của Nữ Vương Tel'Annas trước khi chìm vào giấc ngủ ngàn năm (đã có trong EP01 s02)."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S3", "to_hero": "veera", "clue": "Mảnh ấn ký khói tím Vực Hỗn Mang Krixi nhặt được cuối EP01 s11."}
+        {
+          "season": "S3",
+          "to_hero": "veera",
+          "clue": "Mảnh ấn ký khói tím Vực Hỗn Mang Krixi nhặt được cuối EP01 s11."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Tập đã hoàn thành Gate 6 (EP01 cả 16:9 & 9:16) — là mốc cố định cho S3."
@@ -599,11 +1189,23 @@
       "lore_status": "full_lore",
       "canon_anchor": "Chiến binh Nhân Mã bất tử cuối cùng nhờ Mảnh Andura (Cosmic Totem), phải đơn độc chôn cất người thân cuối cùng; đại thụ Y'bneth tặng nhánh rễ Tổ Thụ Bình Minh trồng trên mộ tộc nhân tạo nên rừng Verno và nhờ Baldum canh giữ Khe Nứt Vực Thẳm suốt 1.000 năm — cho đến ngày Volkath trở lại, ông tái xuất bảo vệ 'gia đình' hoa cỏ Verno.",
       "incoming_clues": [
-        {"season": "S3", "from_hero": "telannas", "clue": "Baldum là nhân chứng sống qua cả hai cuộc Hắc Ám Xâm Lăng và chiến tranh Nhân – Thú."}
+        {
+          "season": "S3",
+          "from_hero": "telannas",
+          "clue": "Baldum là nhân chứng sống qua cả hai cuộc Hắc Ám Xâm Lăng và chiến tranh Nhân – Thú."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S3", "to_hero": "krizzix", "clue": "Vai trò trụ cột của đại thụ Y'bneth đang gánh vác định mệnh bảo vệ rừng Verno."},
-        {"season": "S3", "to_hero": "helen", "clue": "Tổ Thụ Bình Minh và Khe Nứt Vực Thẳm bắt đầu rung chuyển báo hiệu Hắc Ám Xâm Lăng lần 2."}
+        {
+          "season": "S3",
+          "to_hero": "krizzix",
+          "clue": "Vai trò trụ cột của đại thụ Y'bneth đang gánh vác định mệnh bảo vệ rừng Verno."
+        },
+        {
+          "season": "S3",
+          "to_hero": "helen",
+          "clue": "Tổ Thụ Bình Minh và Khe Nứt Vực Thẳm bắt đầu rung chuyển báo hiệu Hắc Ám Xâm Lăng lần 2."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Nhấn đúng bi kịch cao đẹp: mỗi bông hoa, nhành cây rừng Verno mọc lên từ máu thịt tổ tiên Nhân Mã nên Baldum thề không cho quỷ bước qua."
@@ -616,10 +1218,18 @@
       "lore_status": "full_lore",
       "canon_anchor": "Kẻ lười biếng mang dòng máu cổ long bỏ trốn ngôi Đại Tư Tế sang ăn chực ngủ nhờ bạn thân Y'bneth; bị Y'bneth nói chưa đủ tầm gánh định mệnh nên tự ái thề khổ luyện — đến cuộc xâm lăng Vực Hỗn Mang, khả năng tàng hình của cậu cứu sống vô số đồng đội và đưa về tình báo sống còn.",
       "incoming_clues": [
-        {"season": "S3", "from_hero": "baldum", "clue": "Đại thụ Y'bneth chuẩn bị đối mặt kẻ thù khủng khiếp sắp ập tới rừng Verno."}
+        {
+          "season": "S3",
+          "from_hero": "baldum",
+          "clue": "Đại thụ Y'bneth chuẩn bị đối mặt kẻ thù khủng khiếp sắp ập tới rừng Verno."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S3", "to_hero": "helen", "clue": "Cuộc xâm lăng của Vực Hỗn Mang tràn tới cửa rừng — dẫn thẳng sang biến cố Payna & Helen."}
+        {
+          "season": "S3",
+          "to_hero": "helen",
+          "clue": "Cuộc xâm lăng của Vực Hỗn Mang tràn tới cửa rừng — dẫn thẳng sang biến cố Payna & Helen."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Giữ chất hài hước – trọng lời hứa của Krizzix: dù lười và mê ăn quả, đã hứa với Y'bneth là tuyệt đối không chạy trốn."
@@ -632,11 +1242,23 @@
       "lore_status": "full_lore",
       "canon_anchor": "Tinh linh cuối cùng của Tổ Thụ Bình Minh do Payna và Y'bneth nuôi lớn; một lần tự ý bỏ vị trí khiến Veera lẻn tấn công rừng, Payna hy sinh phong ấn cửa rừng — Helen trưởng thành kế thừa sứ mệnh Tư tế Biển Hoa và mang giấc mơ Tổ Thụ bốc cháy.",
       "incoming_clues": [
-        {"season": "S3", "from_hero": "veera", "clue": "Cuộc đột kích cửa rừng của Veera."},
-        {"season": "S3", "from_hero": "baldum", "clue": "Tổ Thụ Bình Minh và đại thụ Y'bneth đã xuất hiện suốt mạch S3."}
+        {
+          "season": "S3",
+          "from_hero": "veera",
+          "clue": "Cuộc đột kích cửa rừng của Veera."
+        },
+        {
+          "season": "S3",
+          "from_hero": "baldum",
+          "clue": "Tổ Thụ Bình Minh và đại thụ Y'bneth đã xuất hiện suốt mạch S3."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S3", "to_hero": "veera", "clue": "Lời hăm dọa cuối EP05: 'Payna đã ngã xuống rồi… Tổ Thụ sẽ là kế tiếp.'"}
+        {
+          "season": "S3",
+          "to_hero": "veera",
+          "clue": "Lời hăm dọa cuối EP05: 'Payna đã ngã xuống rồi… Tổ Thụ sẽ là kế tiếp.'"
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Tập đã hoàn thành Gate 6 Production (EP05) — giữ làm chốt hạ cảm xúc của Season 3."
@@ -650,9 +1272,21 @@
       "canon_anchor": "Trẻ mồ côi được hắc pháp sư Lorion nuôi dạy nhưng đứng lên chống lại hắc ma pháp; thua trận đầu, tìm ra Ma Pháp Thứ Nguyên, trận hai hút Lorion sang chiều không gian khác rồi dựng Trường Thành Norman chặn quái vật Vực Thẳm — nhưng mỗi nửa đêm cánh tay phải lại đau xé hồn (dịu đi kỳ lạ khi gặp chàng lính trẻ Errol).",
       "incoming_clues": [],
       "outgoing_breadcrumbs": [
-        {"season": "S4", "to_hero": "keera", "clue": "Vết sẹo thí nghiệm hắc ma pháp thuở nhỏ mà Lorion từng gây ra cho D'Arcy — đúng thứ khiến Sephera nhận ra khi gặp Keera!"},
-        {"season": "S4", "to_hero": "errol", "clue": "Khoảnh khắc chàng Thợ Săn Quỷ trẻ Errol (dưới trướng Tướng Edmond) tới báo tin và khiến cơn đau ám khí ở tay phải D'Arcy biến mất lạ thường!"},
-        {"season": "S4", "to_hero": "lorion", "clue": "Cảm giác bất an lúc nửa đêm: D'Arcy linh cảm Lorion vẫn còn sống dưới một hình thái nào đó."}
+        {
+          "season": "S4",
+          "to_hero": "keera",
+          "clue": "Vết sẹo thí nghiệm hắc ma pháp thuở nhỏ mà Lorion từng gây ra cho D'Arcy — đúng thứ khiến Sephera nhận ra khi gặp Keera!"
+        },
+        {
+          "season": "S4",
+          "to_hero": "errol",
+          "clue": "Khoảnh khắc chàng Thợ Săn Quỷ trẻ Errol (dưới trướng Tướng Edmond) tới báo tin và khiến cơn đau ám khí ở tay phải D'Arcy biến mất lạ thường!"
+        },
+        {
+          "season": "S4",
+          "to_hero": "lorion",
+          "clue": "Cảm giác bất an lúc nửa đêm: D'Arcy linh cảm Lorion vẫn còn sống dưới một hình thái nào đó."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Không để D'Arcy chia sẻ bí mật cánh tay đau với Sephera hay Dirak (canon ghi rõ anh giấu kín ngay cả với hai đồng minh thân nhất để giữ tinh thần quân đoàn Trường Thành)."
@@ -665,10 +1299,18 @@
       "lore_status": "full_lore",
       "canon_anchor": "Cô bé lai tinh linh bị Lorion nhốt dưới hầm tối thí nghiệm đầy sẹo, giăng bẫy kéo và đinh rỉ chờ 'lão già' về để được khen cho ra sông chơi — nhưng người mở cửa lại là Sephera, nhìn thấy vết sẹo giống hệt D'Arcy liền ôm cô bé về Học viện Carano ('về nhà với Mẹ').",
       "incoming_clues": [
-        {"season": "S4", "from_hero": "darcy", "clue": "Sephera nói 'Thầy con đã rời nơi này rồi' (sau trận thua D'Arcy) và nhớ ngay đến những vết sẹo thí nghiệm thuở nhỏ của D'Arcy."}
+        {
+          "season": "S4",
+          "from_hero": "darcy",
+          "clue": "Sephera nói 'Thầy con đã rời nơi này rồi' (sau trận thua D'Arcy) và nhớ ngay đến những vết sẹo thí nghiệm thuở nhỏ của D'Arcy."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S4", "to_hero": "iggy", "clue": "Sự thiên vị kỳ lạ của Lorion với Keera (từng khen cô khi bỏ độc rượu) — mầm mống khiến đệ tử sau này là Iggy ghen ghét Keera."}
+        {
+          "season": "S4",
+          "to_hero": "iggy",
+          "clue": "Sự thiên vị kỳ lạ của Lorion với Keera (từng khen cô khi bỏ độc rượu) — mầm mống khiến đệ tử sau này là Iggy ghen ghét Keera."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Đảm bảo Keera chưa biết nguồn gốc tai nhọn lai tinh linh của mình và giữ đúng sắc thái vừa ngây thơ vừa rợn người của cái bẫy kéo/đinh rỉ."
@@ -681,11 +1323,23 @@
       "lore_status": "full_lore",
       "canon_anchor": "Cậu bé nhút nhát cùng anh trai Kent vượt Thử Thách Ma Pháp làm Thợ Săn Quỷ đời đầu; chứng kiến anh trai hy sinh che móng vuốt quái vật rồi Tướng Edmond kiệt sức qua đời, nhân cách ác ma trong Errol thức tỉnh sát hại đám lính chế giễu — buộc đồng đội Richter truy bắt khiến cậu rơi xuống vực sâu, hàng thế kỷ sau được Hayate cứu sống.",
       "incoming_clues": [
-        {"season": "S4", "from_hero": "darcy", "clue": "Errol từng phục vụ dưới trướng Tướng Edmond ở Binh đoàn Phương Nam ngay tại chiến tuyến Trường Thành Norman."}
+        {
+          "season": "S4",
+          "from_hero": "darcy",
+          "clue": "Errol từng phục vụ dưới trướng Tướng Edmond ở Binh đoàn Phương Nam ngay tại chiến tuyến Trường Thành Norman."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S4", "to_hero": "richter", "clue": "Đội truy bắt do chính Richter dẫn đầu và cuộc chiến bi kịch bên mép vực — để lại vết sẹo tâm lý cho cả hai."},
-        {"season": "S8B", "to_hero": "airi", "clue": "Bóng dáng ninja phản đồ Hayate tìm thấy Errol bất tỉnh dưới đáy thung lũng hàng thế kỷ sau ('Ta là ta! Ta vẫn là ta!')."}
+        {
+          "season": "S4",
+          "to_hero": "richter",
+          "clue": "Đội truy bắt do chính Richter dẫn đầu và cuộc chiến bi kịch bên mép vực — để lại vết sẹo tâm lý cho cả hai."
+        },
+        {
+          "season": "S8B",
+          "to_hero": "airi",
+          "clue": "Bóng dáng ninja phản đồ Hayate tìm thấy Errol bất tỉnh dưới đáy thung lũng hàng thế kỷ sau ('Ta là ta! Ta vẫn là ta!')."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Dùng chung cho S4 & S8B: cảnh cuối là tiếng gào khẳng định bản ngã khi tỉnh dậy dưới đáy thung lũng trước bóng dáng mờ ảo của kẻ cứu mạng (không đọc tên tập sau cố định)."
@@ -698,12 +1352,28 @@
       "lore_status": "full_lore",
       "canon_anchor": "Cựu Thợ Săn Quỷ đời đầu (cấy Tinh Hoa Vực Thẳm) sống sót hiếm hoi sau Cuộc Chiến Thanh Trừng; mang theo hàng trăm quân bài của đồng đội đã khuất làm lính đánh thuê đơn độc, chấp nhận bị cười nhạo là 'gã khoác lác' nhưng luôn một mình đứng gác đêm diệt quái vật bảo vệ đoàn buôn.",
       "incoming_clues": [
-        {"season": "S4", "from_hero": "errol", "clue": "Gánh nặng quá khứ của Quân đoàn Thợ Săn Quỷ đời đầu bị nghi kỵ và đẩy ra tuyến đầu miền Nam tử trận."},
-        {"season": "S3", "from_hero": "elandorr", "clue": "Nỗi cô độc trầm mặc của gã lính đánh thuê bảo vệ đoàn buôn trong đêm."}
+        {
+          "season": "S4",
+          "from_hero": "errol",
+          "clue": "Gánh nặng quá khứ của Quân đoàn Thợ Săn Quỷ đời đầu bị nghi kỵ và đẩy ra tuyến đầu miền Nam tử trận."
+        },
+        {
+          "season": "S3",
+          "from_hero": "elandorr",
+          "clue": "Nỗi cô độc trầm mặc của gã lính đánh thuê bảo vệ đoàn buôn trong đêm."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S4", "to_hero": "elandorr", "clue": "Ánh lửa trại và lời thề 'Ta chiến đấu nơi bóng tối giáng xuống'."},
-        {"season": "S6B", "to_hero": "kaine", "clue": "Triết lý cứng rắn nhưng nhân hậu của người mang bóng tối nhưng vẫn bảo vệ ánh sáng — tiền đề cho câu nói cứu rỗi Kaine."}
+        {
+          "season": "S4",
+          "to_hero": "elandorr",
+          "clue": "Ánh lửa trại và lời thề 'Ta chiến đấu nơi bóng tối giáng xuống'."
+        },
+        {
+          "season": "S6B",
+          "to_hero": "kaine",
+          "clue": "Triết lý cứng rắn nhưng nhân hậu của người mang bóng tối nhưng vẫn bảo vệ ánh sáng — tiền đề cho câu nói cứu rỗi Kaine."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Xuất hiện ở 3 PLAYLIST (S3/S4/S6B)! Kết mở BẮT BUỘC trung tính ('Ta chiến đấu nơi bóng tối giáng xuống!')."
@@ -716,12 +1386,28 @@
       "lore_status": "full_lore",
       "canon_anchor": "Lorion thật đã chết vì vết thương sau trận đấu D'Arcy; kẻ hiện tại là tàn hồn hợp nhất cùng mảnh Hắc Ma Thạch kỳ dị tái sinh, dùng danh nghĩa thủ lĩnh tổ chức Hắc Dạ (Night Nest) liên kết đồng lõa khắp các thế lực nhân loại lập đại trận hắc ma pháp hiến tế cả Tân Liên Hiệp thành Vực Thẳm mới.",
       "incoming_clues": [
-        {"season": "S4", "from_hero": "darcy", "clue": "Hậu quả trận chiến thứ nguyên khiến Lorion cũ chết đi — giải thích cơn đau nửa đêm trên cánh tay D'Arcy."}
+        {
+          "season": "S4",
+          "from_hero": "darcy",
+          "clue": "Hậu quả trận chiến thứ nguyên khiến Lorion cũ chết đi — giải thích cơn đau nửa đêm trên cánh tay D'Arcy."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S4", "to_hero": "iggy", "clue": "Ánh mắt tìm kiếm một thiên tài hắc ma pháp mới để truyền thừa ngọn lửa cấm."},
-        {"season": "S4", "to_hero": "dirak", "clue": "Bàn tay nội gián trong Ma Pháp Nghị Viện chuẩn bị cho đêm tập kích Carano."},
-        {"season": "S6A", "to_hero": "veres", "clue": "Mạng lưới đồng lõa ẩn mình trong các thế lực nhân loại tại Tân Liên Hiệp."}
+        {
+          "season": "S4",
+          "to_hero": "iggy",
+          "clue": "Ánh mắt tìm kiếm một thiên tài hắc ma pháp mới để truyền thừa ngọn lửa cấm."
+        },
+        {
+          "season": "S4",
+          "to_hero": "dirak",
+          "clue": "Bàn tay nội gián trong Ma Pháp Nghị Viện chuẩn bị cho đêm tập kích Carano."
+        },
+        {
+          "season": "S6A",
+          "to_hero": "veres",
+          "clue": "Mạng lưới đồng lõa ẩn mình trong các thế lực nhân loại tại Tân Liên Hiệp."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Dùng chung cho S4 & S6A: giữ đúng bản chất canon rằng Lorion hiện tại KHÔNG còn là con người cũ mà là hiện thân của Hắc Ma Thạch + tàn hồn."
@@ -734,11 +1420,23 @@
       "lore_status": "full_lore",
       "canon_anchor": "Thiên tài Hắc Hỏa dòng dõi hắc pháp sư bị chính cha mẹ hoàn lương phong ấn sức mạnh năm 6 tuổi → sát hại cha mẹ gây ra 'Thảm sát Casanova', bị bắt khi lẻn vào thư viện Carano tìm cách giải ấn — đúng lúc Lorion xuất hiện phá ấn, thảm sát đội bắt giữ và trao sức mạnh làm 'con mắt thứ ba' cho truyền nhân.",
       "incoming_clues": [
-        {"season": "S4", "from_hero": "lorion", "clue": "Sự tái xuất của người đàn ông áo choàng đen Lorion giữa phố Carano."},
-        {"season": "S4", "from_hero": "keera", "clue": "Sự căm hận D'Arcy (kẻ làm Lorion bị thương) và ghen ghét Keera."}
+        {
+          "season": "S4",
+          "from_hero": "lorion",
+          "clue": "Sự tái xuất của người đàn ông áo choàng đen Lorion giữa phố Carano."
+        },
+        {
+          "season": "S4",
+          "from_hero": "keera",
+          "clue": "Sự căm hận D'Arcy (kẻ làm Lorion bị thương) và ghen ghét Keera."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S4", "to_hero": "dirak", "clue": "Ngọn hắc hỏa rực cháy hướng về thành phố phép thuật Carano trước đêm tổng tấn công."}
+        {
+          "season": "S4",
+          "to_hero": "dirak",
+          "clue": "Ngọn hắc hỏa rực cháy hướng về thành phố phép thuật Carano trước đêm tổng tấn công."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Chú ý giới tính & tạo hình canon: Iggy là THIẾU NIÊN NAM (boy) có vẻ ngoài xinh xắn ngây thơ đối lập với sự điên loạn tàn nhẫn."
@@ -751,10 +1449,18 @@
       "lore_status": "full_lore",
       "canon_anchor": "Nghị trưởng Ma Pháp Nghị Viện mang mảnh Hắc Ma Thạch từ Thung lũng Sunfall về tháp nghiên cứu; bị Lorion (nhờ nội gián lừa cả tháp linh Apu) giăng ảo trận nhốt kín để cầm chân → Dirak giải phóng ma pháp nguyên tố thuần khiết phá vỡ lồng tối, bước ra thấy cả Carano chìm trong biển lửa trước liên quân Lorion & Nerov.",
       "incoming_clues": [
-        {"season": "S4", "from_hero": "lorion", "clue": "Lời chế giễu Lorion là kẻ cũ kỹ dám ra tay với chính đệ tử D'Arcy của mình."}
+        {
+          "season": "S4",
+          "from_hero": "lorion",
+          "clue": "Lời chế giễu Lorion là kẻ cũ kỹ dám ra tay với chính đệ tử D'Arcy của mình."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S4", "to_hero": "paine", "clue": "Dirak nhận ra mình không phải nghị sĩ duy nhất bị đánh úp đêm nay — ngay giữa biển lửa, quân tiếp viện bất ngờ sắp xuất hiện!"}
+        {
+          "season": "S4",
+          "to_hero": "paine",
+          "clue": "Dirak nhận ra mình không phải nghị sĩ duy nhất bị đánh úp đêm nay — ngay giữa biển lửa, quân tiếp viện bất ngờ sắp xuất hiện!"
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Giữ chính xác bối cảnh Đêm Carano Bốc Cháy: Dirak bay lên bầu trời đơn độc đối đầu Lorion + Nerov + hải quái + quái một mắt — khớp từng phút với cảnh cuối tập Paine!"
@@ -767,10 +1473,18 @@
       "lore_status": "full_lore",
       "canon_anchor": "Đêm Carano bị tập kích, giáo sư tử linh Paine đang chỉ huy dàn nhạc xương thì nhận thư đóng dấu Dirak — bị Lorion cài lời nguyền nhảy ra lôi kéo về phe bóng tối; Paine dùng cấm thuật đánh tan ảo ảnh Lorion, đọc được lá thư thật Dirak tiến cử mình với Sephera vào Học viện Carano nên cảm động triệu hồi toàn bộ Chiến Hồn lao ra cứu Dirak.",
       "incoming_clues": [
-        {"season": "S4", "from_hero": "dirak", "clue": "Khớp từng giây với tập Dirak: ngoài cửa sổ Carano đang bốc cháy và Nghị trưởng Dirak đang một mình giao chiến!"}
+        {
+          "season": "S4",
+          "from_hero": "dirak",
+          "clue": "Khớp từng giây với tập Dirak: ngoài cửa sổ Carano đang bốc cháy và Nghị trưởng Dirak đang một mình giao chiến!"
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S4", "to_hero": "ishar", "clue": "Quyết tâm xóa bỏ định kiến bằng thế hệ học sinh mới tại Học viện Carano."}
+        {
+          "season": "S4",
+          "to_hero": "ishar",
+          "clue": "Quyết tâm xóa bỏ định kiến bằng thế hệ học sinh mới tại Học viện Carano."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Không miêu tả Paine là kẻ ác hay phản diện: mọi tin đồn hắn giết người là tin vịt; khoảnh khắc dàn nhạc xương đổi nhạc cụ thành vũ khí chiến đấu là đỉnh cao cảm xúc của Season 4!"
@@ -783,10 +1497,18 @@
       "lore_status": "full_lore",
       "canon_anchor": "Cỗ máy chiến tranh tiêm huyết quỷ do Mganga tạo ra dưới trướng Preyta; dẫn chưa đầy 100 quân phá nát phòng tuyến cơ khí Pháo Đài Giả Kim của Moren, đập tan 10 con rối giả kim, bẻ gãy cuộc phục kích của Omega khiến Omega phải ôm Moren tháo chạy — đoạt luôn đôi găng tay giả kim của Moren.",
       "incoming_clues": [
-        {"season": "INTERLUDE", "from_hero": "mganga", "clue": "Tạo vật kiêu hãnh nhất được Mganga độ lại đôi găng tay giả kim bằng huyết quỷ."}
+        {
+          "season": "S5",
+          "from_hero": "omega",
+          "clue": "Cú đấm kinh thiên xé toạc phòng tuyến Pháo Đài Giả Kim do Omega và Moren trấn thủ."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S5", "to_hero": "elsu", "clue": "Bóng lưng lão thợ rèn Moren phải bỏ lại Pháo Đài Giả Kim quay về quê hương Mildar."}
+        {
+          "season": "S5",
+          "to_hero": "moren",
+          "clue": "Pháo Đài Giả Kim sụp đổ buộc lão tông sư Moren phải quay về quê nhà Mildar."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Bắt buộc đi trước Elsu để giải thích câu nói trong lore Elsu: 'Sau trận Pháo Đài Giả Kim, Moren quay về Mildar'."
@@ -799,11 +1521,23 @@
       "lore_status": "full_lore",
       "canon_anchor": "Đứa trẻ mồ côi lớn lên nhờ phúc lợi thành phố thép Mildar, trở thành xạ thủ bắn tỉa bách phát bách trúng; khi mỏ cạn kiệt và chính quyền bỏ rơi Mildar điều đội đi mặt trận khác cuối Hắc Ám Xâm Lăng lần 2, Elsu chấp nhận mang tiếng hèn nhát đào ngũ để giữ lời thề bảo vệ thành phố đổ nát bên cạnh lão Moren.",
       "incoming_clues": [
-        {"season": "S5", "from_hero": "skud", "clue": "Cuộc đối thoại ngắn gọn mà thấm thía với lão thợ rèn Moren vừa từ Pháo Đài Giả Kim trở về."}
+        {
+          "season": "S5",
+          "from_hero": "moren",
+          "clue": "Sự trở về của tông sư Moren giúp chàng xạ thủ Mildar có thêm điểm tựa bảo vệ quê hương."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S5", "to_hero": "celica", "clue": "Những khu nhà xưởng bỏ hoang ở Mildar sắp đón những con người lạc lối quay về làm lại cuộc đời."},
-        {"season": "S5", "to_hero": "roxie", "clue": "Hàng xóm Elsu âm thầm giữ lời hứa với cha mẹ Roxie, năm nào cũng tổ chức sinh nhật cho cô bé."}
+        {
+          "season": "S5",
+          "to_hero": "celica",
+          "clue": "Những khu nhà xưởng bỏ hoang ở Mildar sắp đón những con người lạc lối quay về làm lại cuộc đời."
+        },
+        {
+          "season": "S5",
+          "to_hero": "roxie",
+          "clue": "Hàng xóm Elsu âm thầm giữ lời hứa với cha mẹ Roxie, năm nào cũng tổ chức sinh nhật cho cô bé."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Giữ tinh thần nhân văn của Elsu: anh không sợ chết, anh chọn bị đồng đội khinh miệt để không phản bội quê hương đã nuôi mình lớn."
@@ -816,11 +1550,23 @@
       "lore_status": "full_lore",
       "canon_anchor": "Chị ruột của Wisp (cả hai được gửi nhà Moren nuôi), từng bỏ nhà theo bạn trai cũ Negvar làm chị đại băng Cú Đêm; nhờ Cảnh sát trưởng Rourke nương tay, cô đưa băng về Mildar hoàn lương hợp tác với Max — khi Negvar quay lại bắt cóc Wisp uy hiếp, ba chị em Celica – Wisp – Max phối hợp hạ gục hắn và hai chị em chính thức nhận nhau.",
       "incoming_clues": [
-        {"season": "S5", "from_hero": "rourke", "clue": "Nhờ Cảnh sát trưởng Rourke nương tay mà băng Cú Đêm thoát cảnh tù tội để về Mildar làm lại cuộc đời."},
-        {"season": "S5", "from_hero": "elsu", "clue": "Khung cảnh các nhà xưởng bỏ hoang ở Mildar và xưởng rèn quen thuộc của lão Moren."}
+        {
+          "season": "S5",
+          "from_hero": "rourke",
+          "clue": "Nhờ Cảnh sát trưởng Rourke nương tay mà băng Cú Đêm thoát cảnh tù tội để về Mildar làm lại cuộc đời."
+        },
+        {
+          "season": "S5",
+          "from_hero": "elsu",
+          "clue": "Khung cảnh các nhà xưởng bỏ hoang ở Mildar và xưởng rèn quen thuộc của lão Moren."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S5", "to_hero": "roxie", "clue": "Không khí đại gia đình ấm áp ở xưởng Moren cùng Max và cô em tinh nghịch Wisp."}
+        {
+          "season": "S5",
+          "to_hero": "roxie",
+          "clue": "Không khí đại gia đình ấm áp ở xưởng Moren cùng Max và cô em tinh nghịch Wisp."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Lưu ý tên trong lore tiếng Anh của Celica là Brunhilda — khi viết kịch bản tiếng Việt thống nhất gọi là Celica."
@@ -833,10 +1579,18 @@
       "lore_status": "full_lore",
       "canon_anchor": "Con gái dòng họ thám hiểm từng phát hiện mạch quặng làm giàu Mildar, lớn lên qua những lá thư của cha mẹ và sự chăm sóc của nhà Moren – Max – Wisp cùng hàng xóm Elsu; đến tuổi trưởng thành nhận linh hồn lửa Agnie cùng bản đồ kho báu (vì cô mù đường thảm hại!) lên đường phiêu lưu.",
       "incoming_clues": [
-        {"season": "S5", "from_hero": "elsu", "clue": "Thị trấn Mildar thân thuộc, đôi giày do Max tặng và cái vẫy tay tạm biệt Moren, Max, Wisp."}
+        {
+          "season": "S5",
+          "from_hero": "elsu",
+          "clue": "Thị trấn Mildar thân thuộc, đôi giày do Max tặng và cái vẫy tay tạm biệt Moren, Max, Wisp."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S5", "to_hero": "capheny", "clue": "Trong khi Roxie rời Mildar đi khám phá thế giới, một người học trò khác của Moren đang liều mạng chạy từ Kazell trở về bảo vệ chính mảnh đất đầy nắng này."}
+        {
+          "season": "S5",
+          "to_hero": "capheny",
+          "clue": "Trong khi Roxie rời Mildar đi khám phá thế giới, một người học trò khác của Moren đang liều mạng chạy từ Kazell trở về bảo vệ chính mảnh đất đầy nắng này."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Giữ chất tươi sáng, duyên dáng làm nhịp nghỉ cảm xúc trước khi sang cao trào đen tối của Capheny và Hội Ám Hoàng."
@@ -849,12 +1603,28 @@
       "lore_status": "full_lore",
       "canon_anchor": "Học trò chế tạo súng của Moren ở Mildar, trở về Viện Videl tại Kazell hoàn thiện dự án OICW rồi bàng hoàng phát hiện Hội Ám Hoàng (và chính cha mẹ mình) định dùng vũ khí đó đánh chiếm Mildar; bị cha mẹ giam lỏng, cô trộm giáp mẫu nổ tung Xưởng Videl trốn về Mildar và bất ngờ được sát thủ Veres tha mạng một lần.",
       "incoming_clues": [
-        {"season": "S5", "from_hero": "celica", "clue": "Nỗi nhớ thầy Moren, cô bạn Wisp (từng đùa bảo lắp nút tự hủy) và thành phố Mildar đầy nắng."},
-        {"season": "S6A", "from_hero": "veres", "clue": "Mái tóc đỏ rực, chiếc roi xích như rắn hổ mang và dấu ấn Hội Ám Hoàng của Veres."}
+        {
+          "season": "S5",
+          "from_hero": "celica",
+          "clue": "Nỗi nhớ thầy Moren, cô bạn Wisp (từng đùa bảo lắp nút tự hủy) và thành phố Mildar đầy nắng."
+        },
+        {
+          "season": "S6A",
+          "from_hero": "veres",
+          "clue": "Mái tóc đỏ rực, chiếc roi xích như rắn hổ mang và dấu ấn Hội Ám Hoàng của Veres."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S6A", "to_hero": "bonnie", "clue": "Tiếng nổ rung trời và biển lửa bao trùm Xưởng Vũ Khí Videl — khởi phát trực tiếp thảm họa đổ sập cô nhi viện Ramboat!"},
-        {"season": "S5", "to_hero": "capheny", "clue": "Cảnh cuối chạy về phía bình minh Mildar — 'trở về thế giới ánh nắng không có bóng tối'."}
+        {
+          "season": "S6A",
+          "to_hero": "bonnie",
+          "clue": "Tiếng nổ rung trời và biển lửa bao trùm Xưởng Vũ Khí Videl — khởi phát trực tiếp thảm họa đổ sập cô nhi viện Ramboat!"
+        },
+        {
+          "season": "S5",
+          "to_hero": "capheny",
+          "clue": "Cảnh cuối chạy về phía bình minh Mildar — 'trở về thế giới ánh nắng không có bóng tối'."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Dùng chung cho S5 (tập chốt) & S6A (tập bản lề trước Bonnie)! KHÔNG tiết lộ Bonnie ở cuối tập Capheny — chỉ cần khung hình Xưởng Videl nổ tung rực trời và bóng lưng Capheny chạy về Mildar là khớp cả 2 Playlist 100%!"
@@ -868,8 +1638,16 @@
       "canon_anchor": "Vượt lên bi kịch Huyết Tộc để lập Quân đoàn Thợ Săn Quỷ thế hệ 2 cùng đồng đội Violet, phát hiện ấn ký Vực Hỗn Mang ẩn sau bóng tối Tân Liên Hiệp.",
       "incoming_clues": [],
       "outgoing_breadcrumbs": [
-        {"season": "S6A", "to_hero": "bonnie", "clue": "Valhein & Violet trở thành bộ đôi điều tra và giải cứu khắp Tân Liên Hiệp."},
-        {"season": "S8A", "to_hero": "billow", "clue": "Cuộc săn bóng tối không hồi kết cùng Violet và Công hội."}
+        {
+          "season": "S6A",
+          "to_hero": "bonnie",
+          "clue": "Valhein & Violet trở thành bộ đôi điều tra và giải cứu khắp Tân Liên Hiệp."
+        },
+        {
+          "season": "S8A",
+          "to_hero": "billow",
+          "clue": "Cuộc săn bóng tối không hồi kết cùng Violet và Công hội."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Tập đã hoàn thành Gate 6 (EP03) — là điểm mở đầu cho cả S6A và S8A."
@@ -882,11 +1660,23 @@
       "lore_status": "full_lore",
       "canon_anchor": "Ngôi sao chính trị trẻ trung cực đoan tuyên truyền 'Thuyết Hiểm Họa Dị Tộc' ở Tân Liên Hiệp; nhận lời mời gia nhập Hội Ám Hoàng, ban ngày là Nghị sĩ lập quỹ bảo hộ trẻ mồ côi, ban đêm biến cô nhi viện thành lò luyện sát thủ tàn khốc thanh trừng mọi giống loài phi nhân loại.",
       "incoming_clues": [
-        {"season": "S6A", "from_hero": "valhein", "clue": "Trong lúc Thợ Săn Quỷ đổ máu ngoài chiến tuyến, một bóng tối còn nguy hiểm hơn đang lớn mạnh ngay tại Nghị viện Kazell."}
+        {
+          "season": "S6A",
+          "from_hero": "valhein",
+          "clue": "Trong lúc Thợ Săn Quỷ đổ máu ngoài chiến tuyến, một bóng tối còn nguy hiểm hơn đang lớn mạnh ngay tại Nghị viện Kazell."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S6A", "to_hero": "amily", "clue": "Cảnh Quillen đích thân tuyển chọn và trao đôi giày lưỡi đao cho một cô bé mồ côi xuất sắc nhất trong lò luyện."},
-        {"season": "S6A", "to_hero": "ishar", "clue": "Bàn cờ chính trị ghế Thượng Nghị Sĩ tại Kazell với đối thủ Androl."}
+        {
+          "season": "S6A",
+          "to_hero": "amily",
+          "clue": "Cảnh Quillen đích thân tuyển chọn và trao đôi giày lưỡi đao cho một cô bé mồ côi xuất sắc nhất trong lò luyện."
+        },
+        {
+          "season": "S6A",
+          "to_hero": "ishar",
+          "clue": "Bàn cờ chính trị ghế Thượng Nghị Sĩ tại Kazell với đối thủ Androl."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Không để Quillen là kẻ phản diện ngu ngốc: hắn sắc sảo, kỷ luật cực đoan, thực sự tin rằng nhân loại chỉ sống sót nếu diệt sạch dị tộc."
@@ -899,11 +1689,23 @@
       "lore_status": "full_lore",
       "canon_anchor": "Học trò xuất sắc nhất từng được Quillen ưu ái hứa hẹn danh vọng, nhưng không bao giờ quên bông hoa bồ công anh và lời hứa trước cha mẹ lúc lâm chung phải tìm em gái thất lạc; trong kỳ khảo hạch cuối, cô cùng 3 ứng viên giết hơn 10 giám sát cùng giáo đầu rồi đào tẩu tìm tự do.",
       "incoming_clues": [
-        {"season": "S6A", "from_hero": "quillen", "clue": "Đôi lưỡi đao dưới giày do chính Quillen chọn lựa và chế độ khảo hạch tàn độc của Hội Ám Hoàng."}
+        {
+          "season": "S6A",
+          "from_hero": "quillen",
+          "clue": "Đôi lưỡi đao dưới giày do chính Quillen chọn lựa và chế độ khảo hạch tàn độc của Hội Ám Hoàng."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S6A", "to_hero": "veres", "clue": "Cuộc đào tẩu đẫm máu giáng đòn trí mạng vào uy tín Quillen — để lại cái bóng ám ảnh cho người kế vị sau này."},
-        {"season": "S6A", "to_hero": "allain", "clue": "Một thoáng ký ức về cậu bé ngây ngô cùng hội từng khiến Amily nhớ lại chính mình thuở nhỏ (Allain)."}
+        {
+          "season": "S6A",
+          "to_hero": "veres",
+          "clue": "Cuộc đào tẩu đẫm máu giáng đòn trí mạng vào uy tín Quillen — để lại cái bóng ám ảnh cho người kế vị sau này."
+        },
+        {
+          "season": "S6A",
+          "to_hero": "allain",
+          "clue": "Một thoáng ký ức về cậu bé ngây ngô cùng hội từng khiến Amily nhớ lại chính mình thuở nhỏ (Allain)."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Giữ chi tiết vết sẹo ngang hông (bị chính bạn mình đâm sau lưng ở kỳ thử thách đầu tiên) làm bước ngoặt tâm lý."
@@ -916,13 +1718,33 @@
       "lore_status": "full_lore",
       "canon_anchor": "Sát thủ thế hệ mới coi Quillen vừa là thầy vừa là cha, ghen tức điên cuồng khi luôn bị so sánh với phản đồ Amily (3 năm trước); bất chấp hiểm nguy, cô nghe theo lời chỉ điểm của 'Đại Pháp Sư giấu mặt' (Lorion) thực hiện tế lễ máu triệu hồi Veera ký khế ước đổi lấy sức mạnh huyết ma vực sâu.",
       "incoming_clues": [
-        {"season": "S6A", "from_hero": "amily", "clue": "Nỗi đau mất quyền lực của Quillen 3 năm sau cuộc phản loạn của Amily và câu nói vô tình 'Giống cô ta quá…'."},
-        {"season": "S6A", "from_hero": "veera", "clue": "Màn đối thoại sắc lạnh gọi Veera là 'bà già' giữa mật thất đá hắc diện thạch."},
-        {"season": "S6A", "from_hero": "lorion", "clue": "Mùi phép quen thuộc trên tờ khế ước từ tên 'Đại Pháp Sư' giấu mặt khiến cả Veera cũng chú ý."}
+        {
+          "season": "S6A",
+          "from_hero": "amily",
+          "clue": "Nỗi đau mất quyền lực của Quillen 3 năm sau cuộc phản loạn của Amily và câu nói vô tình 'Giống cô ta quá…'."
+        },
+        {
+          "season": "S6A",
+          "from_hero": "veera",
+          "clue": "Màn đối thoại sắc lạnh gọi Veera là 'bà già' giữa mật thất đá hắc diện thạch."
+        },
+        {
+          "season": "S6A",
+          "from_hero": "lorion",
+          "clue": "Mùi phép quen thuộc trên tờ khế ước từ tên 'Đại Pháp Sư' giấu mặt khiến cả Veera cũng chú ý."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S6A", "to_hero": "allain", "clue": "Sức mạnh huyết ma mới thức tỉnh giúp Veres trở thành đao phủ thanh trừng số 1 của Hội Ám Hoàng."},
-        {"season": "S6A", "to_hero": "ishar", "clue": "Màn cải trang bước ra ánh sáng làm 'thư ký mới' bên cạnh Nghị sĩ Quillen."}
+        {
+          "season": "S6A",
+          "to_hero": "allain",
+          "clue": "Sức mạnh huyết ma mới thức tỉnh giúp Veres trở thành đao phủ thanh trừng số 1 của Hội Ám Hoàng."
+        },
+        {
+          "season": "S6A",
+          "to_hero": "ishar",
+          "clue": "Màn cải trang bước ra ánh sáng làm 'thư ký mới' bên cạnh Nghị sĩ Quillen."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Giữ rõ mâu thuẫn nội tại: Veres không tin 'Đại Pháp Sư' giấu mặt, cô chỉ làm vì lòng trung thành với Quillen và khát khao vượt qua Amily."
@@ -935,11 +1757,23 @@
       "lore_status": "full_lore",
       "canon_anchor": "Lớn lên mồ côi ở hội lính đánh thuê Casanova cùng Butterfly, hy sinh lao ra che chắn cho cô trong một vụ phục kích nội gián rồi mất tích; nhiều năm sau tái xuất trong Hội Ám Hoàng với cơ thể cải tạo mất sạch ký ức, đào tẩu vì không chấp nhận tội ác, bị Veres truy sát và tái ngộ Butterfly ở Kazell.",
       "incoming_clues": [
-        {"season": "S6A", "from_hero": "veres", "clue": "Bầy sát thủ Hội Ám Hoàng do chính Veres dẫn đầu truy sát Allain."},
-        {"season": "S6A", "from_hero": "lorion", "clue": "Cảm giác khó chịu bản năng khi ký ức mơ hồ chạm phải bóng dáng Lorion."}
+        {
+          "season": "S6A",
+          "from_hero": "veres",
+          "clue": "Bầy sát thủ Hội Ám Hoàng do chính Veres dẫn đầu truy sát Allain."
+        },
+        {
+          "season": "S6A",
+          "from_hero": "lorion",
+          "clue": "Cảm giác khó chịu bản năng khi ký ức mơ hồ chạm phải bóng dáng Lorion."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S6A", "to_hero": "butterfly", "clue": "Khoảnh khắc song kiếm giao nhau với lưỡi dao của Butterfly ở Kazell — dù quên sạch quá khứ, trái tim cậu vẫn rung động trước lòng tốt của cô."}
+        {
+          "season": "S6A",
+          "to_hero": "butterfly",
+          "clue": "Khoảnh khắc song kiếm giao nhau với lưỡi dao của Butterfly ở Kazell — dù quên sạch quá khứ, trái tim cậu vẫn rung động trước lòng tốt của cô."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Allain KHÔNG nhớ ra Butterfly là bạn thuở nhỏ ở khoảnh khắc gặp lại tại Kazell — chính sự ngây ngô đó mới tạo nên chiều sâu cảm xúc."
@@ -952,10 +1786,18 @@
       "lore_status": "full_lore",
       "canon_anchor": "Nữ sát thủ lính đánh thuê bất bại chưa từng thất thủ một hợp đồng nào trong sổ ghi chép Công hội, mang trong mình nỗi đau nhiều năm mất Allain và một 'danh sách đen' những kẻ phải đền tội; hành trình điều tra hắc pháp sư tại Kazell dẫn cô gặp lại người bạn năm xưa.",
       "incoming_clues": [
-        {"season": "S6A", "from_hero": "allain", "clue": "Cuộc hội ngộ kỳ diệu với Allain mất trí nhớ tại Kazell và sự đồng hành thân thiết với Violet."}
+        {
+          "season": "S6A",
+          "from_hero": "allain",
+          "clue": "Cuộc hội ngộ kỳ diệu với Allain mất trí nhớ tại Kazell và sự đồng hành thân thiết với Violet."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S6A", "to_hero": "capheny", "clue": "Bóng tối hắc pháp sư và Hội Ám Hoàng đang siết chặt toàn bộ thành phố Kazell."}
+        {
+          "season": "S6A",
+          "to_hero": "capheny",
+          "clue": "Bóng tối hắc pháp sư và Hội Ám Hoàng đang siết chặt toàn bộ thành phố Kazell."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Kết hợp canon từ cả lore Butterfly (hợp đồng hành lang đèn bí ngô / kỹ năng dùng dao sắc lạnh) và lore Allain + Profile Butterfly (danh sách đen, bạn thân Violet)."
@@ -968,12 +1810,28 @@
       "lore_status": "full_lore",
       "canon_anchor": "Cô bé cô nhi viện Ramboat tự chế đồ chơi bầu bạn với đám trẻ; vụ nổ Xưởng Vũ Khí Videl kết hợp bão biển nhấn chìm cô nhi viện khiến đám trẻ bị ép lao động bất hợp pháp sửa tường nhà máy → Bonnie chế vũ khí từ lõi điện từ dẫn bạn vượt ngục, được Valhein cứu đưa về Công hội Lính Đánh Thuê Lausanne.",
       "incoming_clues": [
-        {"season": "S6A", "from_hero": "capheny", "clue": "Nhắc trực tiếp vụ nổ kinh hoàng tại Xưởng Vũ Khí Videl đẩy Ramboat vào thảm họa!"},
-        {"season": "S6A", "from_hero": "valhein", "clue": "Khoảnh khắc Valhein xuất hiện đúng lúc vũ khí điện từ mất kiểm soát, đánh gục lính gác cứu cả đám trẻ."}
+        {
+          "season": "S6A",
+          "from_hero": "capheny",
+          "clue": "Nhắc trực tiếp vụ nổ kinh hoàng tại Xưởng Vũ Khí Videl đẩy Ramboat vào thảm họa!"
+        },
+        {
+          "season": "S6A",
+          "from_hero": "valhein",
+          "clue": "Khoảnh khắc Valhein xuất hiện đúng lúc vũ khí điện từ mất kiểm soát, đánh gục lính gác cứu cả đám trẻ."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S6A", "to_hero": "ishar", "clue": "Thế lực ngầm phía sau các nhà máy công nghiệp Kazell – Ramboat vẫn chưa bị phơi bày (liên kết Profile Goverra)."},
-        {"season": "S8A", "to_hero": "billow", "clue": "Bonnie bắt đầu hành trình tập sự lính đánh thuê tại Lausanne bên cạnh Valhein (tiền đề cho cuộc tập kích của Billow ở S8A!)."}
+        {
+          "season": "S6A",
+          "to_hero": "goverra",
+          "clue": "Mối hận gia tộc Videl dẫn tới cái bắt tay bí mật với Bông Hồng Thiết Giáp Goverra."
+        },
+        {
+          "season": "S8A",
+          "to_hero": "dolia",
+          "clue": "Hành trình ra biển cùng Valhein khi dị tượng hải quái bắt đầu nổi lên ngoài khơi Norman."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Dùng chung cho S6A & S8A: Kết mở là hình ảnh Bonnie đội thử mũ Valhein/ôm rối thỏ bước vào Công hội Lausanne, thề đủ mạnh để xây lại Ramboat — trung tính, hợp cả hai Playlist!"
@@ -986,12 +1844,28 @@
       "lore_status": "full_lore",
       "canon_anchor": "Cô bé 13 tuổi con gái Thượng nghị sĩ Androl (đối thủ của Quillen) bị bắt cóc trên đường đi học rồi kỳ lạ tỉnh dậy trên giường cùng bé thú bông Furball; khi Quillen dẫn thư ký Veres đến thăm, Ishar nói thẳng đã nhìn thấy Veres đánh nhau với ả mặt sẹo qua đôi mắt Furball → hai người thỏa thuận đánh lạc hướng Valhein & Violet, còn cha Ishar cho cô học ma pháp mở đường tới Học viện Carano.",
       "incoming_clues": [
-        {"season": "S6A", "from_hero": "valhein", "clue": "Valhein và Violet trực tiếp đến dinh thự thẩm vấn vụ bắt cóc nhưng không khai thác được thông tin."},
-        {"season": "S6A", "from_hero": "quillen", "clue": "Cuộc đấu tranh ghế Thượng viện giữa Quillen và cha Ishar (Androl)."},
-        {"season": "S6A", "from_hero": "veres", "clue": "Veres xuất hiện dưới vỏ bọc thư ký mới và bất ngờ bị cô bé 13 tuổi nhìn thấu."}
+        {
+          "season": "S6A",
+          "from_hero": "valhein",
+          "clue": "Valhein và Violet trực tiếp đến dinh thự thẩm vấn vụ bắt cóc nhưng không khai thác được thông tin."
+        },
+        {
+          "season": "S6A",
+          "from_hero": "quillen",
+          "clue": "Cuộc đấu tranh ghế Thượng viện giữa Quillen và cha Ishar (Androl)."
+        },
+        {
+          "season": "S6A",
+          "from_hero": "veres",
+          "clue": "Veres xuất hiện dưới vỏ bọc thư ký mới và bất ngờ bị cô bé 13 tuổi nhìn thấu."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S4", "to_hero": "dirak", "clue": "Những buổi học ma pháp đầu tiên của Ishar mở cánh cửa vào Học viện Carano (nơi cô sùng bái Dirak và học cô Liliana)."}
+        {
+          "season": "S4",
+          "to_hero": "dirak",
+          "clue": "Những buổi học ma pháp đầu tiên của Ishar mở cánh cửa vào Học viện Carano (nơi cô sùng bái Dirak và học cô Liliana)."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Giữ sắc thái đấu trí lạnh người dưới vẻ ngoài ngây thơ của cô bé 13 tuổi xuất thân gia tộc chính trị."
@@ -1005,7 +1879,11 @@
       "canon_anchor": "Cậu bé ở Ramboat có mắt trái nhìn thấy dòng chảy nguyên năng trong cơ thể sống; khi chứng kiến cha nuôi hấp hối và ánh sáng nguyên năng bùng nổ rực rỡ ở giây phút lìa đời, hắn hóa điên trở thành kẻ sưu tầm bệnh hoạn, hợp tác với Hội Ám Hoàng và ám ảnh đặc biệt với huyết mạch của cậu em hàng xóm Kaine.",
       "incoming_clues": [],
       "outgoing_breadcrumbs": [
-        {"season": "S6B", "to_hero": "kaine", "clue": "Ánh nhìn bệnh hoạn nhắm vào 'món đồ sưu tầm tuyệt mỹ nhất' — cậu bé hàng xóm ở Ramboat mang dòng máu đặc biệt (Kaine)."}
+        {
+          "season": "S6B",
+          "to_hero": "kaine",
+          "clue": "Ánh nhìn bệnh hoạn nhắm vào 'món đồ sưu tầm tuyệt mỹ nhất' — cậu bé hàng xóm ở Ramboat mang dòng máu đặc biệt (Kaine)."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Trong phần mở đầu Stuart tại Ramboat, mắt trái hắn CHƯA bị thương/mù (mắt trái chỉ bị Kaine đánh hỏng trong đêm thảm sát trang viên Kazell ở tập tiếp theo!)."
@@ -1018,11 +1896,23 @@
       "lore_status": "full_lore",
       "canon_anchor": "Thiếu gia Ramboat bị cha mẹ đưa trốn trong đêm tới trang viên họ hàng ở Kazell (nơi có em họ Sinestrea) để tránh Stuart; vì nhớ 'anh hàng xóm', Kaine ngây thơ viết thư kể hết bí mật huyết mạch → kéo Stuart tới thảm sát cả trang viên → Kaine bùng phát huyết mạch làm mù mắt trái Stuart rồi bỏ chạy, được Richter cứu rỗi đưa vào Công hội Lính Đánh Thuê.",
       "incoming_clues": [
-        {"season": "S6B", "from_hero": "stuart", "clue": "Nụ cười mãn nguyện đẫm máu của Stuart đứng giữa xác người thân trong trang viên Kazell."}
+        {
+          "season": "S6B",
+          "from_hero": "stuart",
+          "clue": "Nụ cười mãn nguyện đẫm máu của Stuart đứng giữa xác người thân trong trang viên Kazell."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S6B", "to_hero": "richter", "clue": "Khoảnh khắc Kaine mất kiểm soát gặp Richter và nghe câu nói thay đổi cuộc đời: 'Thiện ác không nằm ở sức mạnh, mà ở lòng người'."},
-        {"season": "S6B", "to_hero": "sinestrea", "clue": "Nhắc tới người em họ ngoại Sinestrea mang cùng dòng máu bị cấm đoán trong trang viên Kazell đêm thảm sát!"}
+        {
+          "season": "S6B",
+          "to_hero": "richter",
+          "clue": "Khoảnh khắc Kaine mất kiểm soát gặp Richter và nghe câu nói thay đổi cuộc đời: 'Thiện ác không nằm ở sức mạnh, mà ở lòng người'."
+        },
+        {
+          "season": "S6B",
+          "to_hero": "sinestrea",
+          "clue": "Nhắc tới người em họ ngoại Sinestrea mang cùng dòng máu bị cấm đoán trong trang viên Kazell đêm thảm sát!"
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Kaine KHÔNG biết Sinestrea còn sống sau đêm thảm sát — giữ trọn bi kịch chia cắt giữa hai anh em họ."
@@ -1035,10 +1925,18 @@
       "lore_status": "full_lore",
       "canon_anchor": "Sống sót duy nhất bằng cách trốn trong chuồng chó đêm thảm sát trang viên ngoại ô Kazell, chạy chân trần vào rừng gặp bán-tinh linh Dextra; bị truy sát ép nhảy xuống Khe Nứt Vực Thẳm đánh thức dòng máu ác quỷ, rồi thức tỉnh lần 3 nhuộm máu phá tan phong ấn rễ Tổ Thụ và truyền máu hồi sinh Dextra.",
       "incoming_clues": [
-        {"season": "S6B", "from_hero": "kaine", "clue": "Cùng đúng đêm thảm sát trang viên Kazell (thêm dấu vết lạnh gáy trong Profile: có tàn dư ma pháp Tháp Quang Minh!)."}
+        {
+          "season": "S6B",
+          "from_hero": "kaine",
+          "clue": "Cùng đúng đêm thảm sát trang viên Kazell (thêm dấu vết lạnh gáy trong Profile: có tàn dư ma pháp Tháp Quang Minh!)."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S6B", "to_hero": "dextra", "clue": "Cái hôn máu lên trán Dextra và lời thề sinh tử: 'Từ nay, máu chị là máu em — mạng em là mạng chị!'."}
+        {
+          "season": "S6B",
+          "to_hero": "dextra",
+          "clue": "Cái hôn máu lên trán Dextra và lời thề sinh tử: 'Từ nay, máu chị là máu em — mạng em là mạng chị!'."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Giữ đúng 3 lần thức tỉnh canon: (1) đêm thảm sát, (2) khi nhảy xuống Khe Nứt Vực Thẳm, (3) khi phá phong ấn rễ Tổ Thụ cứu Dextra."
@@ -1051,10 +1949,18 @@
       "lore_status": "full_lore",
       "canon_anchor": "Bán-tinh linh đơn độc bị cả nhân loại lẫn tinh linh ruồng bỏ, cưu mang cô bé lạc loài Sinestrea vì yêu mùi hương trên người cô; sẵn sàng chiến đấu đến chết và tự rút cạn máu tinh linh của mình mở rễ Tổ Thụ cho Sinestrea trở về nhân giới, được Sinestrea truyền máu cứu sống và thề cùng cô diệt sạch kẻ thù rồi quay về rừng.",
       "incoming_clues": [
-        {"season": "S6B", "from_hero": "sinestrea", "clue": "Góc nhìn ngược lại của đêm rừng, cuộc rượt đuổi tới rễ Tổ Thụ và quyết định hy sinh thầm lặng của Dextra."}
+        {
+          "season": "S6B",
+          "from_hero": "sinestrea",
+          "clue": "Góc nhìn ngược lại của đêm rừng, cuộc rượt đuổi tới rễ Tổ Thụ và quyết định hy sinh thầm lặng của Dextra."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S6B", "to_hero": "quillen", "clue": "Cả hai bước vào hàng ngũ Hội Ám Hoàng với mục tiêu duy nhất: truy lùng kẻ đứng sau đêm thảm sát Kazell."}
+        {
+          "season": "S6B",
+          "to_hero": "quillen",
+          "clue": "Cả hai bước vào hàng ngũ Hội Ám Hoàng với mục tiêu duy nhất: truy lùng kẻ đứng sau đêm thảm sát Kazell."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Tôn trọng trọn vẹn tình cảm sâu sắc, thuần khiết và khốc liệt giữa Dextra – Sinestrea theo đúng tinh thần lore gốc."
@@ -1067,10 +1973,18 @@
       "lore_status": "full_lore",
       "canon_anchor": "Sinh ở Okka, năm 6 tuổi gặp linh hồn vị thần khởi nguyên Edras đang chu du tìm chân lý; theo thầy đi khắp đại lục chứng kiến toàn bộ lịch sử đau khổ của Athanor, nhận thần lực Quang Minh và rút ra tuyên ngôn gây chấn động: 'Không cần đi tìm chân lý — hãy tạo ra chân lý!'.",
       "incoming_clues": [
-        {"season": "S7", "from_hero": "ilumia", "clue": "Linh hồn Thánh Quang Đạo Sư Edras (từng mất xác trong trận chiến với Volkath ở S2) vẫn âm thầm đi tìm sự thật thế giới."}
+        {
+          "season": "S7A",
+          "from_hero": "11596",
+          "clue": "Dòng quang minh thần lực truyền thừa trực tiếp từ sư phụ Edras."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S7", "to_hero": "yena", "clue": "Sự trưởng thành của Bright và điềm báo Edras sắp trở lại Điện Cloud khi thần lực bị cướp đoạt ở phương Tây (Profile Edras & Azzen'Ka)."}
+        {
+          "season": "S7",
+          "to_hero": "yena",
+          "clue": "Sự trưởng thành của Bright và điềm báo Edras sắp trở lại Điện Cloud khi thần lực bị cướp đoạt ở phương Tây (Profile Edras & Azzen'Ka)."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Không để Edras còn nguyên thân xác phàm trần khi gặp Bright năm 6 tuổi: canon ghi rõ Edras lúc đó ở dạng linh hồn."
@@ -1083,10 +1997,18 @@
       "lore_status": "full_lore",
       "canon_anchor": "Chàng trai vô tư khu đông Mildar mê bắn súng, vì cứu con trai ông thợ bánh mì mà đập phá sòng bạc Monte Carlo của Gildur → bị Tháp Quang Minh ép gánh nợ 30 năm hoặc gia nhập làm Thánh đồ; học bắn dưới trướng Yorn, bị Enzo khinh, rồi bước vào Tiểu Đội Ánh Sáng nhận nhiệm vụ đầu tiên tại Khe Nứt Vực Thẳm.",
       "incoming_clues": [
-        {"season": "S5", "from_hero": "elsu", "clue": "Không khí nắng ấm, mùi bánh mì và lò luyện kim quen thuộc của thành phố Mildar."}
+        {
+          "season": "S5",
+          "from_hero": "elsu",
+          "clue": "Không khí nắng ấm, mùi bánh mì và lò luyện kim quen thuộc của thành phố Mildar."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S7", "to_hero": "rouie", "clue": "Lệnh tập hợp 'Tiểu Đội Ánh Sáng' gồm 3 thành viên trẻ nhất Tháp Quang Minh tiến xuống Khe Nứt Vực Thẳm giáp rừng Verno."}
+        {
+          "season": "S7",
+          "to_hero": "rouie",
+          "clue": "Lệnh tập hợp 'Tiểu Đội Ánh Sáng' gồm 3 thành viên trẻ nhất Tháp Quang Minh tiến xuống Khe Nứt Vực Thẳm giáp rừng Verno."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Giữ chất lạc quan, lém lỉnh, tửu lượng cực khủng đúng dân Mildar."
@@ -1099,11 +2021,23 @@
       "lore_status": "full_lore",
       "canon_anchor": "Sinh ra từ nguồn năng lượng dồi dào dưới chân núi Orphean, được Ilumia đặt tên đưa về Điện Cloud; bị Tulen chê bai nhưng được Xeniel phát hiện thiên phú không gian thứ nguyên siêu việt — vượt qua chứng sợ giao tiếp bằng cách ghi sổ chiến thuật và tưởng tượng đồng đội là bí ngô, khoai tây để bảo vệ họ.",
       "incoming_clues": [
-        {"season": "S7", "from_hero": "ilumia", "clue": "Ký ức đầu tiên khi mở mắt là khuôn mặt vô cảm của Nữ Thần Ilumia gọi tên 'Rouie'."},
-        {"season": "S7", "from_hero": "laville", "clue": "Vị trí thành viên đồng hành cùng Laville trong Tiểu Đội Ánh Sáng."}
+        {
+          "season": "S7",
+          "from_hero": "ilumia",
+          "clue": "Ký ức đầu tiên khi mở mắt là khuôn mặt vô cảm của Nữ Thần Ilumia gọi tên 'Rouie'."
+        },
+        {
+          "season": "S7",
+          "from_hero": "laville",
+          "clue": "Vị trí thành viên đồng hành cùng Laville trong Tiểu Đội Ánh Sáng."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S7", "to_hero": "zata", "clue": "Sự tập hợp đủ bộ ba Tiểu Đội Ánh Sáng trước nhiệm vụ tại Khe Nứt Vực Thẳm."}
+        {
+          "season": "S7",
+          "to_hero": "zata",
+          "clue": "Sự tập hợp đủ bộ ba Tiểu Đội Ánh Sáng trước nhiệm vụ tại Khe Nứt Vực Thẳm."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Giữ chi tiết sức mạnh thứ nguyên của Rouie có nét tương đồng với D'Arcy (Profile) và Lauriel từng mượn danh Rouie mời cơm giúp cô hòa nhập."
@@ -1116,10 +2050,18 @@
       "lore_status": "full_lore",
       "canon_anchor": "Hoàng tử tộc Dạ Ưng bị Tổ Thụ xua đuổi vì tổ tiên nhiễm tà khí khi bảo vệ Tổ Thụ, phải chấp nhận để Veda xiềng đôi cánh mới được tị nạn tại núi Orphean; Zata khổ luyện trong hội Kỵ sĩ Đền Thánh, rồi đứng thẳng lưng thương lượng sòng phẳng với Tulen: hoàn thành nhiệm vụ mật để tháo xiềng cho cả bộ tộc.",
       "incoming_clues": [
-        {"season": "S7", "from_hero": "rouie", "clue": "Sự ngạo nghễ lạnh lùng của Lôi Thần Tulen khi giao nhiệm vụ cho Tiểu Đội Ánh Sáng."}
+        {
+          "season": "S7",
+          "from_hero": "rouie",
+          "clue": "Sự ngạo nghễ lạnh lùng của Lôi Thần Tulen khi giao nhiệm vụ cho Tiểu Đội Ánh Sáng."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S7", "to_hero": "teeri", "clue": "Chuyến đi xuống Khe Nứt Vực Thẳm của Tiểu Đội Ánh Sáng — nơi đặc vụ Mắt Ánh Sáng Teeri cũng âm thầm đồng hành."}
+        {
+          "season": "S7",
+          "to_hero": "teeri",
+          "clue": "Chuyến đi xuống Khe Nứt Vực Thẳm của Tiểu Đội Ánh Sáng — nơi đặc vụ Mắt Ánh Sáng Teeri cũng âm thầm đồng hành."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Giữ khí phách bất khuất của Zata: chỉ cúi chào Tulen đúng một lần rồi đứng thẳng lưng đàm phán."
@@ -1132,10 +2074,18 @@
       "lore_status": "full_lore",
       "canon_anchor": "Đứa trẻ sinh ở Tân Liên Hiệp bị cha mẹ ruột hắt hủi và bán sang Okka vì đôi mắt sao thấu thị cảm xúc; lớn lên trong tình thương cha mẹ nuôi rồi được Lauriel phát hiện đưa về làm đặc vụ 'Mắt Ánh Sáng' của Veda — sát cánh cùng Tiểu Đội Ánh Sáng nhưng phát hiện một sự thật rợn người: cô không thể nhìn thấy màu cảm xúc của Ilumia.",
       "incoming_clues": [
-        {"season": "S7", "from_hero": "zata", "clue": "Những chuyến làm nhiệm vụ chung với Tiểu Đội Ánh Sáng (với tư cách đồng hành, không lộ thân phận gián điệp)."}
+        {
+          "season": "S7",
+          "from_hero": "zata",
+          "clue": "Những chuyến làm nhiệm vụ chung với Tiểu Đội Ánh Sáng (với tư cách đồng hành, không lộ thân phận gián điệp)."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S7", "to_hero": "yena", "clue": "Bí ẩn lạnh gáy phía sau Nữ Thần Ilumia ngay trước khi cơn bão chiến tranh từ Sa Mạc Helios ập về Tháp Quang Minh."}
+        {
+          "season": "S7",
+          "to_hero": "yena",
+          "clue": "Bí ẩn lạnh gáy phía sau Nữ Thần Ilumia ngay trước khi cơn bão chiến tranh từ Sa Mạc Helios ập về Tháp Quang Minh."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Đặt cú twist 'không nhìn thấu được cảm xúc của Ilumia' làm kết mở rùng mình cực sắc."
@@ -1148,10 +2098,18 @@
       "lore_status": "full_lore",
       "canon_anchor": "Thành viên Phái Cách Tân nằm vùng làm vũ nữ thần miếu sau khi Azzen'Ka dựng Ma Thần Quốc trên tro tàn Đế quốc Helios; phát hiện mảnh Andura và nhìn thấu hai điểm yếu của Azzen'Ka, cô đánh cược giả vờ quy phục để nhận lệnh vượt sa mạc tìm Hoàng tử lưu vong Murad và cặp thần khí — toan tính mượn tay Murad lật đổ Azzen'Ka trước rồi mới tính sổ hoàng tộc.",
       "incoming_clues": [
-        {"season": "S7", "from_hero": "aleister", "clue": "Dấu vết liên minh ngầm giữa Azzen'Ka, Volkath và mưu kế của Aleister hòng đánh thẳng vào Tháp Quang Minh."}
+        {
+          "season": "S7",
+          "from_hero": "aleister",
+          "clue": "Dấu vết liên minh ngầm giữa Azzen'Ka, Volkath và mưu kế của Aleister hòng đánh thẳng vào Tháp Quang Minh."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S7", "to_hero": "bright", "clue": "Cuộc săn tìm Hoàng tử Murad cùng cặp thần khí và nguồn thần lực bị cướp đoạt đánh thức sự trở về của Edras."}
+        {
+          "season": "S7",
+          "to_hero": "bright",
+          "clue": "Cuộc săn tìm Hoàng tử Murad cùng cặp thần khí và nguồn thần lực bị cướp đoạt đánh thức sự trở về của Edras."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Bám sát tâm lý sắc lạnh canon: Yena KHÔNG phải đồng minh ngọt ngào của Murad ngay từ đầu — câu đinh là 'Kẻ thù của kẻ thù vẫn là kẻ thù của ta'."
@@ -1165,7 +2123,11 @@
       "canon_anchor": "Công chúa nhân ngư du ngoạn dọc bờ biển Norman, dùng tiếng hát thiên thần bảo vệ sự bình yên đại dương; khi tìm kho báu tàu đắm cô phát hiện dị tượng (anomaly) dưới đáy biển làm hải quái điên loạn tấn công tàu bè và kiên cường cứu thủy thủ gặp nạn.",
       "incoming_clues": [],
       "outgoing_breadcrumbs": [
-        {"season": "S8A", "to_hero": "billow", "clue": "Dị tượng đáy biển lan tới Vịnh Tử Thần và một bóng người bị hải quái xâm thực sắp rơi xuống đại dương cần tiếng hát cứu rỗi."}
+        {
+          "season": "S8A",
+          "to_hero": "billow",
+          "clue": "Dị tượng đáy biển lan tới Vịnh Tử Thần và một bóng người bị hải quái xâm thực sắp rơi xuống đại dương cần tiếng hát cứu rỗi."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Giữ chất trong sáng, tò mò của Dolia nhưng vẫn cho thấy mối đe dọa thực sự của dị tượng đại dương."
@@ -1178,8 +2140,16 @@
       "lore_status": "full_lore",
       "canon_anchor": "Cậu em út bị hai anh coi thường ở thành bang Losane, liều mình vào Vịnh Tử Thần tìm kho báu chứng tỏ bản thân và bị ép ký khế ước với hồn hải quái trong song đao xương thú; mất kiểm soát tự tay sát hại lão thủy thủ nuôi mình cùng 2 người anh → chạy về Ramboat, từng tập kích Valhein & Bonnie, rơi xuống biển được Dolia cứu và lên đường tìm cách phá khế ước.",
       "incoming_clues": [
-        {"season": "S8A", "from_hero": "dolia", "clue": "Dị tượng đáy biển khiến bầy hải quái Vịnh Tử Thần điên cuồng và tiếng hát của nhân ngư Dolia tạm áp chế hồn hải quái."},
-        {"season": "S8A", "from_hero": "bonnie", "clue": "Cuộc đụng độ nhóm lính đánh thuê điều tra từ Lausanne (từng tập kích Valhein & Bonnie trong lúc mất kiểm soát)."}
+        {
+          "season": "S8A",
+          "from_hero": "dolia",
+          "clue": "Dị tượng đáy biển khiến bầy hải quái Vịnh Tử Thần điên cuồng và tiếng hát của nhân ngư Dolia tạm áp chế hồn hải quái."
+        },
+        {
+          "season": "S8A",
+          "from_hero": "bonnie",
+          "clue": "Cuộc đụng độ nhóm lính đánh thuê điều tra từ Lausanne (từng tập kích Valhein & Bonnie trong lúc mất kiểm soát)."
+        }
       ],
       "outgoing_breadcrumbs": [],
       "must_not_spoil_or_contradict": [
@@ -1193,10 +2163,18 @@
       "lore_status": "full_lore",
       "canon_anchor": "Kunoichi kế thừa Long Ấn tộc Ninja Rồng Đảo Sương Mù (chọn song kiếm theo góp ý của Tachi); dẫn đội tinh nhuệ xé toạc vòng vây hắc ma pháp giải cứu Tháp Quang Minh, mang 3 vết thương chí mạng vẫn kích hoạt Long Ấn chém rách đôi cánh và ngực Ma Vương Maloch buộc hắn rút về Vực Thẳm.",
       "incoming_clues": [
-        {"season": "S8B", "from_hero": "maloch", "clue": "Vòng vây ngàn quân Sa Đọa và đôi cánh bất khả xâm phạm của Maloch quanh Tháp Quang Minh."}
+        {
+          "season": "S8B",
+          "from_hero": "maloch",
+          "clue": "Vòng vây ngàn quân Sa Đọa và đôi cánh bất khả xâm phạm của Maloch quanh Tháp Quang Minh."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S8B", "to_hero": "aoi", "clue": "Đằng sau lưỡi kiếm khiến quỷ dữ khiếp sợ là trái tim dịu dàng của người chị cả trên Đảo Sương Mù."}
+        {
+          "season": "S8B",
+          "to_hero": "aoi",
+          "clue": "Đằng sau lưỡi kiếm khiến quỷ dữ khiếp sợ là trái tim dịu dàng của người chị cả trên Đảo Sương Mù."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Giữ chi tiết 3 vết thương chí mạng và máu nóng như dung nham phun ra từ ngực Maloch đúng như lore gốc."
@@ -1209,10 +2187,18 @@
       "lore_status": "full_lore",
       "canon_anchor": "Cô bé con lai tóc vàng (cha là ninja Đảo Sương Mù Yinya, mẹ là quý tộc Okka tên Yena); năm 7 tuổi mẹ bị khách bí ẩn bắt đi, hai cha con chìm trong mặc cảm nên xa cách — chỉ có Airi làm chỗ dựa để Aoi khóc, thôi thúc cô khổ luyện đạt được sự công nhận của Thái Cổ Long và kế thừa Long Trảo.",
       "incoming_clues": [
-        {"season": "S8B", "from_hero": "airi", "clue": "Vòng tay dịu dàng của Airi — nơi duy nhất Aoi chịu rơi nước mắt."}
+        {
+          "season": "S8B",
+          "from_hero": "airi",
+          "clue": "Vòng tay dịu dàng của Airi — nơi duy nhất Aoi chịu rơi nước mắt."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S8B", "to_hero": "errol", "clue": "Những bí mật và bóng tối phản đồ rình rập quanh Đảo Sương Mù."}
+        {
+          "season": "S8B",
+          "to_hero": "errol",
+          "clue": "Những bí mật và bóng tối phản đồ rình rập quanh Đảo Sương Mù."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "KHÔNG nhầm lẫn mẹ Aoi (Yena, quý tộc Okka trong lore Aoi) với Yena của Đế quốc Helios — hai nhân vật trùng tên nhưng khác gốc gác trong lore."
@@ -1226,9 +2212,21 @@
       "canon_anchor": "Thập Công Chúa Vương Quốc Rồng tinh thông mạch thuật, được vua cha ban báu vật Ngọc Phiến nên bị huynh đệ hoàng tộc âm mưu sát hại; dịu dàng như nước nhưng tàn nhẫn khi cần, nàng quyết tâm chơi ván cờ vương quyền để trở thành nữ vương kế tiếp.",
       "incoming_clues": [],
       "outgoing_breadcrumbs": [
-        {"season": "S8C", "to_hero": "bolt-baron", "clue": "Tuyên ngôn 'mọi anh hùng thiên hạ đều sẽ phụng sự ta' — mở đường chiêu mộ lữ khách sấm sét từ dị giới."},
-        {"season": "S8C", "to_hero": "ming", "clue": "Ánh nhìn dè chừng về phía Nhị Hoàng Tử (người từng thân thiết thuở nhỏ nay ở bên kia chiến tuyến ngai vàng)."},
-        {"season": "S8C", "to_hero": "qi", "clue": "Ký ức thanh thản hiếm hoi những ngày tu luyện cùng Qi."}
+        {
+          "season": "S8C",
+          "to_hero": "bolt-baron",
+          "clue": "Tuyên ngôn 'mọi anh hùng thiên hạ đều sẽ phụng sự ta' — mở đường chiêu mộ lữ khách sấm sét từ dị giới."
+        },
+        {
+          "season": "S8C",
+          "to_hero": "ming",
+          "clue": "Ánh nhìn dè chừng về phía Nhị Hoàng Tử (người từng thân thiết thuở nhỏ nay ở bên kia chiến tuyến ngai vàng)."
+        },
+        {
+          "season": "S8C",
+          "to_hero": "qi",
+          "clue": "Ký ức thanh thản hiếm hoi những ngày tu luyện cùng Qi."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Giữ khí chất vừa cao quý vừa lạnh lùng mưu lược — tuyệt đối không làm kiểu công chúa yếu đuối."
@@ -1241,10 +2239,18 @@
       "lore_status": "full_lore",
       "canon_anchor": "Lữ khách dị giới tỉnh dậy giữa ngôi làng Vương Quốc Rồng đang bị hỗn mang thú do dị tượng tấn công; không muốn lặp lại sai lầm quá khứ, anh dùng lôi điện cứu dân làng rồi ký giao kèo liên minh với Thập Công Chúa Yue: dẹp dị tượng lập công đổi lấy đường về quê hương.",
       "incoming_clues": [
-        {"season": "S8C", "from_hero": "yue", "clue": "Thập Công Chúa Yue đích thân tìm đến đề nghị liên minh và cảm nhận khí tức 'đồng loại' trên người anh."}
+        {
+          "season": "S8C",
+          "from_hero": "yue",
+          "clue": "Thập Công Chúa Yue đích thân tìm đến đề nghị liên minh và cảm nhận khí tức 'đồng loại' trên người anh."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S8C", "to_hero": "ming", "clue": "Sự cảnh giác sắc bén trước một lữ khách nguy hiểm khác đang ẩn mình trong hoàng cung (Ming)."}
+        {
+          "season": "S8C",
+          "to_hero": "ming",
+          "clue": "Sự cảnh giác sắc bén trước một lữ khách nguy hiểm khác đang ẩn mình trong hoàng cung (Ming)."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Giữ tinh thần đạo nghĩa bảo vệ dân thường bất kể không phải quê hương mình."
@@ -1257,10 +2263,18 @@
       "lore_status": "full_lore",
       "canon_anchor": "Lữ khách dị giới lưu lạc trên phố Vương Quốc Rồng bị Nhị Hoàng Tử đưa vào cung; giữ vẻ ung dung sắc sảo, hắn dùng tài mưu lược hoạch định ván cờ tranh quyền cho Nhị Hoàng Tử làm quân bài đổi lấy tự do và nhân lực điều tra dị tượng tìm đường về nhà.",
       "incoming_clues": [
-        {"season": "S8C", "from_hero": "bolt-baron", "clue": "Đối trọng trực diện của phe Thập Công Chúa Yue & Bolt Baron trong nội chiến hoàng tộc."}
+        {
+          "season": "S8C",
+          "from_hero": "bolt-baron",
+          "clue": "Đối trọng trực diện của phe Thập Công Chúa Yue & Bolt Baron trong nội chiến hoàng tộc."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S8C", "to_hero": "qi", "clue": "Cơn sóng ngầm Vương Quốc Rồng lan từ chốn cung đình ra khắp giang hồ võ lâm."}
+        {
+          "season": "S8C",
+          "to_hero": "qi",
+          "clue": "Cơn sóng ngầm Vương Quốc Rồng lan từ chốn cung đình ra khắp giang hồ võ lâm."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Ming là mưu sĩ thực dụng tìm đường về nhà, không phải tay sai trung thành mù quáng."
@@ -1273,10 +2287,18 @@
       "lore_status": "full_lore",
       "canon_anchor": "Truyền nhân cuối cùng của võ đường Sungming suy tàn, cầm cố giấy tờ võ đường mua thuốc cứu cha bệnh nặng đến ngày ông mất trong mưa; một chưởng gỡ bảng hiệu, giữ trọn kiêu hãnh võ sĩ xin gia hạn nợ 3 năm rồi xuất sơn tìm ăn no và đi thách đấu Lữ Bố.",
       "incoming_clues": [
-        {"season": "S8C", "from_hero": "yue", "clue": "Khung cảnh Vương Quốc Rồng là thánh địa võ đạo."}
+        {
+          "season": "S8C",
+          "from_hero": "yue",
+          "clue": "Khung cảnh Vương Quốc Rồng là thánh địa võ đạo."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S8C", "to_hero": "lu-bo", "clue": "Câu tuyên chiến cực chất ở cuối tập: 'Tìm gì ăn đã… rồi đi tìm tên Lữ Bố xem ai đánh giỏi hơn!'."}
+        {
+          "season": "S8C",
+          "to_hero": "lu-bo",
+          "clue": "Câu tuyên chiến cực chất ở cuối tập: 'Tìm gì ăn đã… rồi đi tìm tên Lữ Bố xem ai đánh giỏi hơn!'."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Giữ chi tiết giàu cảm xúc: 12 năm làm thầy trò nhiều hơn cha con, và lời hứa với người cha hấp hối sẽ khôi phục danh tiếng Sungming."
@@ -1289,10 +2311,18 @@
       "lore_status": "full_lore",
       "canon_anchor": "Chiến Thần vô địch cưỡi Xích Thố chán ngán kẻ địch hèn nhát đầu hàng, hồi tưởng trận Hổ Lao Quan và được Điêu Thuyền khẽ cười rút mảnh giấy khích đi khiêu chiến cả Thiên Đình (và trong Profile đang háo hức chờ Qi tái xuất!).",
       "incoming_clues": [
-        {"season": "S8C", "from_hero": "qi", "clue": "Nỗi khao khát một đối thủ xứng tầm trên giang hồ (và chờ màn tái đấu với võ sư Qi)."}
+        {
+          "season": "S8C",
+          "from_hero": "qi",
+          "clue": "Nỗi khao khát một đối thủ xứng tầm trên giang hồ (và chờ màn tái đấu với võ sư Qi)."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "S8C", "to_hero": "dieu-thuyen", "clue": "Nụ cười quyến rũ khó đoán của Điêu Thuyền — người duy nhất điều khiển được trái tim Chiến Thần."}
+        {
+          "season": "S8C",
+          "to_hero": "dieu-thuyen",
+          "clue": "Nụ cười quyến rũ khó đoán của Điêu Thuyền — người duy nhất điều khiển được trái tim Chiến Thần."
+        }
       ],
       "must_not_spoil_or_contradict": [
         "Giữ đúng nét tương phản canon: ngoài chiến trường tàn bạo vô song nhưng trước Điêu Thuyền lại thuần khiết hay đỏ mặt."
@@ -1305,7 +2335,11 @@
       "lore_status": "full_lore",
       "canon_anchor": "18 tuổi khuynh đảo đại lộ Trường An bằng điệu múa tay áo ('Đàn ông tưởng mình cai trị thế giới, nhưng ta cai trị đàn ông'); một cái cau mày khiến Lữ Bố giết nghĩa phụ Đổng Trác, nhưng khi thấy chiến ý và kẻ thù quanh Lữ Bố ngày càng chồng chất, nàng lặng lẽ rời đi trong một sáng mưa bão.",
       "incoming_clues": [
-        {"season": "S8C", "from_hero": "lu-bo", "clue": "Góc nhìn ngược lại về mối tình mãnh liệt nhưng đầy sóng gió với Lữ Bố."}
+        {
+          "season": "S8C",
+          "from_hero": "lu-bo",
+          "clue": "Góc nhìn ngược lại về mối tình mãnh liệt nhưng đầy sóng gió với Lữ Bố."
+        }
       ],
       "outgoing_breadcrumbs": [],
       "must_not_spoil_or_contradict": [
@@ -1318,9 +2352,17 @@
       "status": "planned",
       "lore_status": "full_lore",
       "canon_anchor": "Bọ tử thần trung thành tuyệt đối với chủ nhân (Marja/Searcy), dùng sừng chắn nhát kiếm Claves Sancti của Thane đến gãy nát và được chủ nhân bẻ sừng mình ghép lại, hợp nhất linh hồn cách ngàn dặm vẫn thấu hiểu ý chủ.",
-      "incoming_clues": [{"season": "S2", "from_hero": "marja", "clue": "Marja chính là ánh sáng dẫn lối duy nhất của Kriknak (ngay cả Volkath cũng không trực tiếp sai khiến được hắn)."}],
+      "incoming_clues": [
+        {
+          "season": "S2",
+          "from_hero": "marja",
+          "clue": "Marja chính là ánh sáng dẫn lối duy nhất của Kriknak (ngay cả Volkath cũng không trực tiếp sai khiến được hắn)."
+        }
+      ],
       "outgoing_breadcrumbs": [],
-      "must_not_spoil_or_contradict": ["Lưu ý bản dịch lore cũ ghi tên chủ nhân là Searcy the Banshee, còn Profile hiện đại xác nhận là Marja — thống nhất gọi Marja cho đồng bộ vũ trụ."]
+      "must_not_spoil_or_contradict": [
+        "Lưu ý bản dịch lore cũ ghi tên chủ nhân là Searcy the Banshee, còn Profile hiện đại xác nhận là Marja — thống nhất gọi Marja cho đồng bộ vũ trụ."
+      ]
     },
     "mganga": {
       "name": "Mganga",
@@ -1328,12 +2370,28 @@
       "status": "planned",
       "lore_status": "full_lore",
       "canon_anchor": "Kẻ cuồng quyền lực định buôn dã thú lấy hắc ma pháp bị tư tế bộ lạc ngăn cản → thảm sát tư tế (mối thù giết chị của Lindis), trốn vào rừng độc đào sâu vu thuật thành tri kỷ ma thuật của Veera và kẻ tạo ra Skud.",
-      "incoming_clues": [{"season": "S2", "from_hero": "veera", "clue": "Mganga học được không ít hắc ma pháp từ tri kỷ Veera."}],
-      "outgoing_breadcrumbs": [
-        {"season": "INTERLUDE", "to_hero": "zip", "clue": "Sự ám ảnh mổ xẻ thí nghiệm những sinh vật kỳ dị ở Vực Hỗn Mang."},
-        {"season": "S5", "to_hero": "skud", "clue": "Tạo vật kiêu hãnh nhất tiêm huyết quỷ: Skud."}
+      "incoming_clues": [
+        {
+          "season": "S2D",
+          "from_hero": "kriknak",
+          "clue": "Ánh mắt ghê tởm của Kriknak khi gã hề vu độc lảng vảng quanh Ngục U Ảnh truy tìm mẫu vật."
+        }
       ],
-      "must_not_spoil_or_contradict": []
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S2D",
+          "to_hero": "mina",
+          "clue": "Thứ tình cảm méo mó coi Nữ Hoàng Lưỡi Hái như con gái."
+        },
+        {
+          "season": "S3B",
+          "to_hero": "lindis",
+          "clue": "Vết máu vu độc rải vào Rừng Nguyên Sinh — mầm mống lời thề báo thù của Ẩn Sĩ Ngân Nguyệt."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Tập cầu nối 2 Season (S2D, S3B): BẮT BUỘC dùng Kết mở vũ trụ trung tính (tiếng cười ma quái trộn độc dược hướng về mọi sinh linh Athanor)."
+      ]
     },
     "zip": {
       "name": "Zip",
@@ -1342,8 +2400,16 @@
       "lore_status": "full_lore",
       "canon_anchor": "Sinh vật bản địa đầu tiên có trí tuệ và văn minh ở Vực Hỗn Mang, được Veera nhắm nhân giống đội quân quỷ thông minh và giao Mganga nghiên cứu; bị lừa cắt lông nên nuốt chửng Mganga vào không gian bỏ túi trong bụng rồi được Veera giao cho Mina bảo vệ.",
       "incoming_clues": [
-        {"season": "INTERLUDE", "from_hero": "mganga", "clue": "Nụ cười 'hiền lành' đáng sợ của Mganga dụ cắt vài sợi lông thí nghiệm."},
-        {"season": "S2", "from_hero": "veera", "clue": "Tầm nhìn chiến lược của Nữ Hoàng Bóng Đêm Veera muốn xây đội quân quỷ có trí tuệ."}
+        {
+          "season": "INTERLUDE",
+          "from_hero": "mganga",
+          "clue": "Nụ cười 'hiền lành' đáng sợ của Mganga dụ cắt vài sợi lông thí nghiệm."
+        },
+        {
+          "season": "S2",
+          "from_hero": "veera",
+          "clue": "Tầm nhìn chiến lược của Nữ Hoàng Bóng Đêm Veera muốn xây đội quân quỷ có trí tuệ."
+        }
       ],
       "outgoing_breadcrumbs": [],
       "must_not_spoil_or_contradict": []
@@ -1355,11 +2421,23 @@
       "lore_status": "full_lore",
       "canon_anchor": "Bé sóc tinh linh sinh từ Tổ Thụ, học đàn từ Eland'orr và học hát từ Krixi (không biết Krixi ép tinh linh đi xem show!); mang lời hẹn với Eland'orr rời rừng đi khắp Athanor để trở thành thần tượng số 1 chữa lành thế giới.",
       "incoming_clues": [
-        {"season": "S3", "from_hero": "elandorr", "clue": "Lời hẹn ước trước khi Eland'orr rời rừng chuộc tội."},
-        {"season": "S3", "from_hero": "krixi", "clue": "Sự bảo kê dễ thương của bà chị Krixi tại rừng Elborne."}
+        {
+          "season": "S3",
+          "from_hero": "elandorr",
+          "clue": "Lời hẹn ước trước khi Eland'orr rời rừng chuộc tội."
+        },
+        {
+          "season": "S3",
+          "from_hero": "krixi",
+          "clue": "Sự bảo kê dễ thương của bà chị Krixi tại rừng Elborne."
+        }
       ],
       "outgoing_breadcrumbs": [
-        {"season": "INTERLUDE", "to_hero": "erin", "clue": "Chuyến phiêu lưu ra ngoài thế giới và tiếng hát xua tan bóng tối cho những người bạn mới."}
+        {
+          "season": "INTERLUDE",
+          "to_hero": "erin",
+          "clue": "Chuyến phiêu lưu ra ngoài thế giới và tiếng hát xua tan bóng tối cho những người bạn mới."
+        }
       ],
       "must_not_spoil_or_contradict": []
     },
@@ -1369,7 +2447,13 @@
       "status": "planned",
       "lore_status": "full_lore",
       "canon_anchor": "Vũ giả tò mò lạc vào khu rừng có dị tượng quái vật vực sâu, được cô gái có giọng hát như chim họa mi (Aya) dẫn lối và cổ vũ dùng cung nguyệt quế vàng đẩy lui quái vật, bắt đầu hành trình mới.",
-      "incoming_clues": [{"season": "INTERLUDE", "from_hero": "aya", "clue": "Tiếng hát chữa lành của Aya và câu chuyện về Nữ Vương Tel'Annas khiến Erin sùng bái."}],
+      "incoming_clues": [
+        {
+          "season": "INTERLUDE",
+          "from_hero": "aya",
+          "clue": "Tiếng hát chữa lành của Aya và câu chuyện về Nữ Vương Tel'Annas khiến Erin sùng bái."
+        }
+      ],
       "outgoing_breadcrumbs": [],
       "must_not_spoil_or_contradict": []
     },
@@ -1379,9 +2463,17 @@
       "status": "planned",
       "lore_status": "lore_with_scrape_noise",
       "canon_anchor": "Lĩnh chủ Biển Máu cuồng bạo bị Taara đóng băng đại dương và nhấn chìm trong biển quân Sa Đọa; được Cresht dẫn quân thú biển cứu mạng nên gia nhập mặt trận Rừng Nguyên Sinh để trả ơn và báo thù.",
-      "incoming_clues": [{"season": "S3", "from_hero": "telannas", "clue": "Mặt trận biển của liên minh Rừng Nguyên Sinh chống quân Sa Đọa."}],
+      "incoming_clues": [
+        {
+          "season": "S3",
+          "from_hero": "telannas",
+          "clue": "Mặt trận biển của liên minh Rừng Nguyên Sinh chống quân Sa Đọa."
+        }
+      ],
       "outgoing_breadcrumbs": [],
-      "must_not_spoil_or_contradict": ["Bỏ qua hoàn toàn phần gameplay tip tiếng Anh dính ở cuối lore trong JSON."]
+      "must_not_spoil_or_contradict": [
+        "Bỏ qua hoàn toàn phần gameplay tip tiếng Anh dính ở cuối lore trong JSON."
+      ]
     },
     "arum": {
       "name": "Arum",
@@ -1391,7 +2483,11 @@
       "canon_anchor": "Cô gái loài người chạy trốn cuộc hôn nhân ép buộc từ thị trấn rìa Tân Liên Hiệp vào rừng Afata, gặp lại chú sư tử phát sáng xanh Leo cô từng cứu thuở nhỏ và đồng ý trở thành Tư tế Sư tử để đổi lấy sức mạnh tự do.",
       "incoming_clues": [],
       "outgoing_breadcrumbs": [
-        {"season": "INTERLUDE", "to_hero": "teemee", "clue": "Tình bạn thân thiết với anh em TeeMee và sự đón nhận của Nữ Vương Tel'Annas."}
+        {
+          "season": "INTERLUDE",
+          "to_hero": "teemee",
+          "clue": "Tình bạn thân thiết với anh em TeeMee và sự đón nhận của Nữ Vương Tel'Annas."
+        }
       ],
       "must_not_spoil_or_contradict": []
     },
@@ -1402,8 +2498,16 @@
       "lore_status": "full_lore",
       "canon_anchor": "Hai anh em vô tư đi dọn chiến trường kiếm thức ăn, nhặt được bộ giáp do Max chế tạo khắc ấn hồi sinh của Tháp Quang Minh; khi quân Vực Hỗn Mang bất ngờ quay lại đánh úp đội dọn xác, hai anh em liều mình bảo vệ đồng đội và trở thành Kỵ sĩ Thủ vệ quân.",
       "incoming_clues": [
-        {"season": "INTERLUDE", "from_hero": "arum", "clue": "Cuộc chiến ngày càng khốc liệt đẩy cạn kiệt nguồn lương thực Rừng Nguyên Sinh."},
-        {"season": "S5", "from_hero": "celica", "clue": "Bộ giáp kiệt tác mang dấu ấn cơ khí của thiên tài Max tại Mildar."}
+        {
+          "season": "INTERLUDE",
+          "from_hero": "arum",
+          "clue": "Cuộc chiến ngày càng khốc liệt đẩy cạn kiệt nguồn lương thực Rừng Nguyên Sinh."
+        },
+        {
+          "season": "S5",
+          "from_hero": "celica",
+          "clue": "Bộ giáp kiệt tác mang dấu ấn cơ khí của thiên tài Max tại Mildar."
+        }
       ],
       "outgoing_breadcrumbs": [],
       "must_not_spoil_or_contradict": []
@@ -1414,8 +2518,20 @@
       "status": "planned",
       "lore_status": "full_lore",
       "canon_anchor": "Thành viên hoàng tộc Norman và nữ tư tế nhỏ tuổi nhất Tháp Quang Minh; rời thánh đường tham gia kháng chiến chống quân Sa Đọa với quyền năng chấn động bất chấp vóc dáng nhỏ bé ('Không có dũng cảm nếu không có nỗi sợ').",
-      "incoming_clues": [{"season": "S2", "from_hero": "ilumia", "clue": "Đứa trẻ duy nhất không hề sợ hãi ngay cả trước mặt lãnh đạo Tháp Quang Minh (bạn thân của Yorn & Lauriel)."}],
-      "outgoing_breadcrumbs": [],
+      "incoming_clues": [
+        {
+          "season": "S2B",
+          "from_hero": "yorn",
+          "clue": "Tình bạn tuổi thơ trong sáng cùng Yorn trên Thánh Sơn giữa những ngày chiến sự căng thẳng."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S2B",
+          "to_hero": "lauriel",
+          "clue": "Tấm lòng nhân hậu của tiểu thần khiến Đại Thiên Sứ Lauriel là một trong số ít người được Alice mời dự tiệc."
+        }
+      ],
       "must_not_spoil_or_contradict": []
     },
     "fennik": {
@@ -1424,8 +2540,20 @@
       "status": "planned",
       "lore_status": "full_lore",
       "canon_anchor": "Siêu trộm cáo siêu thanh mang mức truy nã cao nhất đại lục, chuyên trộm của nhà giàu chia cho người nghèo và là đối thủ đau đầu nhất của Cảnh sát trưởng Rourke.",
-      "incoming_clues": [{"season": "S1", "from_hero": "rourke", "clue": "Rourke là người có khả năng bắt được Fennik cao nhất trên tuyến biên giới Tân Liên Hiệp."}],
-      "outgoing_breadcrumbs": [],
+      "incoming_clues": [
+        {
+          "season": "S5",
+          "from_hero": "rourke",
+          "clue": "Màn rượt đuổi tốc độ siêu thanh giữa tên đạo tặc khét tiếng nhất Tân Liên Hiệp và vị Cảnh sát trưởng duy nhất đủ sức bắt hắn — Rourke."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S5",
+          "to_hero": "celica",
+          "clue": "Tuyến thương mại biên giới nơi băng Cú Đêm đang tìm đường hoàn lương về Mildar."
+        }
+      ],
       "must_not_spoil_or_contradict": []
     },
     "yan": {
@@ -1434,9 +2562,1354 @@
       "status": "planned",
       "lore_status": "full_lore",
       "canon_anchor": "Đệ tử cuối cùng của Mộng Sơn Họa Phái nắm giữ Dream Scroll và nửa thanh kiếm bút Blade of Mercy; bị sư phụ khéo léo phái xuống núi tìm cách sửa bút nhưng thực chất là để chữa lành tâm hồn cầu toàn đang tuyệt vọng của chàng.",
-      "incoming_clues": [{"season": "S8C", "from_hero": "yue", "clue": "Thế giới nghệ thuật và võ học phồn hoa của Vương Quốc Rồng."}],
-      "outgoing_breadcrumbs": [],
+      "incoming_clues": [
+        {
+          "season": "S8C",
+          "from_hero": "ryoma",
+          "clue": "Danh tiếng nét bút Mộng Sơn Họa Phái truyền qua biển cả tới tai vị kiếm khách lữ hành đang tìm tung tích cha."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S8C",
+          "to_hero": "yue",
+          "clue": "Bức họa phong vân kinh thành Thương Kính mở ra vòng xoáy tranh quyền trong hoàng tộc Vương Quốc Rồng."
+        }
+      ],
       "must_not_spoil_or_contradict": []
+    },
+    "11596": {
+      "name": "Edras",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Thánh Quang Đạo Sư đời đầu của Tháp Quang Minh, sư phụ của Volkath, Ilumia, Marja và Kahlii; lập lời thề không sa đọa cùng Tamyn nhưng bị Volkath đánh chí mạng mất thân xác, hóa dạng năng lượng vừa truyền thần lực cho Bright vừa ngộ ra bản chất Quang Minh – Hắc Ám trước khi trở lại Điện Cloud.",
+      "incoming_clues": [],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S2A",
+          "to_hero": "tamyn",
+          "clue": "Lời thề cổ đại giữa Edras và Chiến Thần Tamyn không bao giờ khuất phục trước sự ăn mòn của hắc ám."
+        },
+        {
+          "season": "S2A",
+          "to_hero": "volkath",
+          "clue": "Ánh nhìn nặng trĩu về phía người học trò kiệt xuất nhất nhưng ngày càng cực đoan trên Thánh Sơn Orphean."
+        },
+        {
+          "season": "S7A",
+          "to_hero": "bright",
+          "clue": "Tia sáng năng lượng lặng lẽ gửi gắm niềm tin vào một thiếu niên truyền nhân ánh sáng ở kỷ nguyên sau."
+        },
+        {
+          "season": "S9",
+          "to_hero": "evita",
+          "clue": "Sự thật bị che giấu về Hồn Trụ cổ xưa và Khe Nứt Truy Nguyên đang rục rịch thức tỉnh."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Tập cầu nối 3 Season (S2A, S7A, S9): BẮT BUỘC dùng Kết mở vũ trụ trung tính (tàn hồn ánh sáng lặng lẽ dõi theo Athanor từ trên mây).",
+        "Đối chiếu thêm cross-lore từ Marja, Kahlii, Bright, Azzen'Ka, Tamyn và Evita vì trường lore JSON trống."
+      ]
+    },
+    "tamyn": {
+      "name": "Tamyn",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Chiến Thần Quang Minh từng chứng kiến đại chiến Thần–Ma cổ đại; lập lời thề cùng Edras tuyệt đối không sa đọa dù luôn phải áp chế bản nguyên hắc ám ăn mòn, khiến anh trở nên cực đoan, lo ngại triều đại Ilumia và căm ghét nghi thức cổ xưa của Evita.",
+      "incoming_clues": [
+        {
+          "season": "S2A",
+          "from_hero": "11596",
+          "clue": "Lời thề bất diệt khắc cùng sư huynh/chiến hữu Edras trước kỷ nguyên phân ly."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S2A",
+          "to_hero": "volkath",
+          "clue": "Sự cảnh giác cực độ trước tham vọng phá vỡ trật tự Thần tộc của Volkath."
+        },
+        {
+          "season": "S7A",
+          "to_hero": "teeri",
+          "clue": "Cấm địa Tháp Quang Minh được Tamyn canh giữ nghiêm ngặt — nơi sau này Teeri từng lỡ bước xông vào."
+        },
+        {
+          "season": "S9",
+          "to_hero": "evita",
+          "clue": "Vết hằn nghi thức hàng ngàn năm trước khiến Evita căm hận Tamyn đến tận xương tủy."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Tập cầu nối 2 Season (S2A, S9): BẮT BUỘC dùng Kết mở vũ trụ trung tính."
+      ]
+    },
+    "volkath": {
+      "name": "Volkath",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Từ vị thần được vạn người kính ngưỡng trên Tháp Quang Minh, Volkath phản kháng trật tự cổ hủ của Veda, bị Edras giam cầm trên Thánh Sơn Orphean rồi bứt phá châm ngòi chiến tranh Thần Ma Phân Ly; đánh ngã Edras, dựng Vực Hỗn Mang, giữ dục vọng chiếm hữu với Marja và dùng Maloch kìm chế Veera.",
+      "incoming_clues": [
+        {
+          "season": "S2A",
+          "from_hero": "11596",
+          "clue": "Sự rạn nứt lý tưởng không thể hàn gắn với Thánh Quang Đạo Sư Edras trên Thánh Sơn Orphean."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S2A",
+          "to_hero": "marja",
+          "clue": "Ánh nhìn chiếm hữu dành cho nữ đệ tử đứng đầu của Edras — người duy nhất thấu hiểu lý tưởng của hắn."
+        },
+        {
+          "season": "S2A",
+          "to_hero": "ilumia",
+          "clue": "Mối thù không đội trời chung với nữ thần từng yêu đơn phương hắn suốt hàng thế kỷ."
+        },
+        {
+          "season": "S3A",
+          "to_hero": "telannas",
+          "clue": "Lời tuyên chiến hướng thẳng về cánh rừng cổ đại Afata và mũi tên định mệnh của Nữ Vương Tinh Linh."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Không để Volkath đã chết hẳn trong S2A: hắn chỉ bị Tel'Annas bắn xuyên tim ngủ yên ở đầu S3A và chờ ngày hồi sinh."
+      ]
+    },
+    "tulen": {
+      "name": "Tulen",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Hoàng tử Lôi Quang kiêu ngạo bậc nhất Tháp Quang Minh, nắm quyền năng sấm sét hủy diệt, cực kỳ ghét bị đem ra so sánh với kẻ phản bội Aleister và luôn đứng tuyến đầu trừng phạt những kẻ phản giáo.",
+      "incoming_clues": [
+        {
+          "season": "S2B",
+          "from_hero": "aleister",
+          "clue": "Sự phản bội của Aleister khiến cái bóng so sánh trên Thánh Sơn trở thành điều Tulen khinh ghét nhất."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S2B",
+          "to_hero": "yorn",
+          "clue": "Lôi điện quét sạch tiền tuyến mở đường cho mũi tên mặt trời của thánh đồ Yorn."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ khí chất thiên tài kiêu hãnh lạnh lùng của Chúa Tể Sấm Sét (vòng tròn sau lưng là điểm nhấn quyền uy)."
+      ]
+    },
+    "yorn": {
+      "name": "Yorn",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Thánh đồ kiên định luyện bắn 10 tiếng mỗi ngày, từng cùng Aleister là cặp 'Con của Ánh Sáng', nhận cây cung do Ilumia ban tặng; đau đớn trước sự phản bội của người đồng đội cũ, trân quý ký ức thuở làm bạn cùng Alice trên Thánh Sơn và khiêm tốn trước danh hiệu Mũi Tên Mặt Trời mà Jinna gọi.",
+      "incoming_clues": [
+        {
+          "season": "S2B",
+          "from_hero": "aleister",
+          "clue": "Vết thương lòng từ cái bẫy suýt chôn sống đội tinh nhuệ của Yorn do chính Aleister giăng ra."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S2B",
+          "to_hero": "alice",
+          "clue": "Ký ức ấm áp hiếm hoi giữa chiến hỏa về cô tiểu thần nhỏ bé hay trốn khỏi đền đi phát kẹo trên Thánh Sơn."
+        },
+        {
+          "season": "S2B",
+          "to_hero": "jinna",
+          "clue": "Ánh nắng xuyên mây và lời ca ngợi từ vị thiền sư mang Linh Châu."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ hình ảnh Yorn kiên trì, chính trực, kỷ luật (không biến thành nhân vật hài hước lố bịch)."
+      ]
+    },
+    "lauriel": {
+      "name": "Lauriel",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Đại Thiên Sứ chủ điện Gospel — bán thần gần gũi nhất trên Thánh Sơn nhưng tuyệt đối nghiêm khắc trước kẻ phá luật; khác tính cách với Ilumia nhưng đồng lòng chống Vực Hỗn Mang, nâng đỡ Alice, dẫn dắt Jinna tu Thiền, chữa lành linh hồn cho Raz và từng giúp Rouie hòa nhập.",
+      "incoming_clues": [
+        {
+          "season": "S2B",
+          "from_hero": "alice",
+          "clue": "Tấm thiệp mời dự tiệc nhỏ bé của Alice — dấu hiệu hiếm hoi của sự ấm áp trên Thánh Sơn lạnh lẽo."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S2B",
+          "to_hero": "xeniel",
+          "clue": "Đôi cánh ánh sáng hợp nhất cùng Khiên Sứ Giả bảo vệ Tháp Quang Minh trước đại quân quỷ."
+        },
+        {
+          "season": "S2B",
+          "to_hero": "jinna",
+          "clue": "Lòng từ bi dang tay chỉ dẫn Thiền tông cho chiến binh mang Linh Châu nhuốm tà khí."
+        },
+        {
+          "season": "S2C",
+          "to_hero": "raz",
+          "clue": "Ánh sáng thanh tẩy từng chữa lành linh hồn đổ nát cho chàng điệp viên Norman."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ thần thái uy nghi, thánh khiết mà quyết liệt trên chiến trường của Đại Thiên Sứ."
+      ]
+    },
+    "xeniel": {
+      "name": "Xeniel",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Sứ Giả Thần Thánh canh giữ Thánh Điển và phòng tuyến Tháp Quang Minh, sẵn sàng giáng phàm từ bầu trời che chắn cho đồng minh bằng vòng hào quang Sứ Mệnh Cứu Thế.",
+      "incoming_clues": [
+        {
+          "season": "S2B",
+          "from_hero": "lauriel",
+          "clue": "Lời hiệu triệu bảo vệ Điện Gospel khi quân đoàn Vực Thẳm áp sát chân Thánh Sơn."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S2B",
+          "to_hero": "jinna",
+          "clue": "Tấm khiên ánh sáng che chắn con đường lên Thánh Sơn cho những người hành hương mang trọng trách."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Đối chiếu canon chính thức của Xeniel (Sứ giả thần thánh của Cung Điện Ánh Sáng) vì JSON trống lore/profile."
+      ]
+    },
+    "gildur": {
+      "name": "Gildur",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Cựu phú ông thành Bạch Xích mang toàn thân vàng ròng gia nhập Tháp Quang Minh để truy cầu quyền lực và bất tử; coi thường lời gièm pha mua chức, từng đem vàng cầu lời tiên tri nhưng bị Jinna từ chối, và trở thành cái gai bị Taara căm hận nhất.",
+      "incoming_clues": [
+        {
+          "season": "S2B",
+          "from_hero": "jinna",
+          "clue": "Nỗi bẽ bàng khi đống vàng ròng không mua nổi một lời tiên tri từ thiền sư Jinna."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S2C",
+          "to_hero": "taara",
+          "clue": "Lòng tham và sự cao ngạo của Thánh đồ dát vàng thổi bùng ngọn lửa căm thù ở dãy núi Thép phương Bắc."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ hình ảnh Gildur thực dụng, kiêu ngạo, khát khao quyền lực bất tử (không chỉ là gã hề tham tiền)."
+      ]
+    },
+    "taara": {
+      "name": "Taara",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Nữ chiến tướng gốc Vương quốc Okka từng liên quan Tháp Quang Minh rồi cùng tộc nhân rơi vào sa đọa; cầm đại chùy luyện từ thép đen dãy núi Thép, căm ghét Gildur nhất đời, kết thân với Natalya và luôn xung phong dẫn quân đánh chiếm phương Bắc (từng đóng băng Kil'Groth và tiến đánh nhà Hoa Hồng Astrid).",
+      "incoming_clues": [
+        {
+          "season": "S2C",
+          "from_hero": "gildur",
+          "clue": "Nỗi căm thù khôn nguôi nhắm vào Gildur và sự giả nhân giả nghĩa của Tháp Quang Minh."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S2C",
+          "to_hero": "ormarr",
+          "clue": "Tiếng gầm đại chùy thép đen rung chuyển phương Bắc — nơi các bộ tộc chiến binh Rìu Máu chuẩn bị tử chiến."
+        },
+        {
+          "season": "S2C",
+          "to_hero": "natalya",
+          "clue": "Đồng minh ăn ý hiếm hoi trong Vực Hỗn Mang cùng chung nỗi nhớ bộ tộc xưa."
+        },
+        {
+          "season": "S3B",
+          "to_hero": "kilgroth",
+          "clue": "Vết tích chiến dịch băng giá từng phong ấn Đồ Tể Đại Dương."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ tạo hình thống nhất với character sheet taara_master_9x16.jpg và giọng Gacrux đã xuất hiện ở EP09 Astrid."
+      ]
+    },
+    "ormarr": {
+      "name": "Ormarr",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "full_lore",
+      "canon_anchor": "Chiến binh cuồng chiến mang biệt danh 'The Frenzy' của bộ tộc Rìu Máu (Bloody Axe) phương Bắc — kẻ luôn xung phong đầu tiên và rút lui sau cùng với song khí búa–kiếm bất khuất dù gục ngã bao nhiêu lần vẫn đứng dậy.",
+      "incoming_clues": [
+        {
+          "season": "S2C",
+          "from_hero": "taara",
+          "clue": "Bão tuyết phương Bắc đỏ rực khói lửa khi binh đoàn thép đen tràn qua biên giới bộ tộc."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S2C",
+          "to_hero": "preyta",
+          "clue": "Bóng tối tai ương và dịch bệnh bắt đầu lan từ vùng đất chiến tranh tới các làng mạc nhân loại."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Bám sát tinh thần chiến binh Viking bất khuất trong lore gốc Ormarr ('Đánh gục ta đi rồi nhìn ta đứng dậy!')."
+      ]
+    },
+    "preyta": {
+      "name": "Preyta",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Kỵ Sĩ Tai Ương từng thuộc Tháp Quang Minh nhưng cam tâm sa đọa vì phẫn nộ trước thái độ xem nhẹ sinh mạng nhân loại của Thần tộc; để dịch bệnh hoại tử ăn mòn đổi lấy sức mạnh ngang hàng ma tộc và âm thầm hợp tác với cội nguồn hắc ám khiến cả Veera phải dè chừng thăm dò.",
+      "incoming_clues": [
+        {
+          "season": "S2C",
+          "from_hero": "ormarr",
+          "clue": "Cánh đồng xác lạnh sau những trận chiến không hồi kết nơi ánh sáng Tháp Quang Minh làm ngơ."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S2C",
+          "to_hero": "natalya",
+          "clue": "Những kẻ từng bị Tháp Quang Minh ruồng bỏ hoặc giam cầm lần lượt tụ hội dưới ngọn cờ Vực Thẳm."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ động cơ bi phẫn trước sự vô cảm của Tháp Quang Minh — không khắc họa Preyta như quái vật vô trí."
+      ]
+    },
+    "natalya": {
+      "name": "Natalya",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Nữ pháp sư Độc Nha Thú từng bị Tháp Quang Minh giam cầm và được Veera giải thoát; hòa hợp với môi trường Vực Hỗn Mang, thân với Taara và thường uống trà cùng Veera nhưng vẫn lặng lẽ ngân nga bài đồng dao ru con chờ tin bộ tộc cũ.",
+      "incoming_clues": [
+        {
+          "season": "S2C",
+          "from_hero": "preyta",
+          "clue": "Bàn tay giải thoát từ Veera mở cửa ngục cho những nguồn sức mạnh bị Tháp Quang Minh kết tội dị giáo."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S2C",
+          "to_hero": "omen",
+          "clue": "Sâu hơn vào lõi Vực Hỗn Mang là nơi ngay cả ma tộc cũng khiếp sợ — Hang Shadow."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ chi tiết giàu cảm xúc: bài đồng dao ru con của bộ tộc cũ ẩn dưới vỏ bọc hiểm họa địa ngục."
+      ]
+    },
+    "omen": {
+      "name": "Omen",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Thống lĩnh độc cư trong Hang Shadow tăm tối; bên ngoài là kẻ cuồng sát khao khát tiếng gào của con mồi nhưng nội tâm khi chém giết lại lạnh băng tỉnh táo, sở hữu trí tuệ sắc bén và từng tỷ thí bất phân thắng bại với Ma Vương Maloch.",
+      "incoming_clues": [
+        {
+          "season": "S2C",
+          "from_hero": "natalya",
+          "clue": "Lời cảnh báo trong Vực Hỗn Mang: đừng bao giờ bước nhầm vào lãnh địa Hang Shadow."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S2C",
+          "to_hero": "zephys",
+          "clue": "Một thống lĩnh đọa lạc khác của Vực Thẳm lại chọn kỷ luật quân đội lạnh lẽo thay vì cuồng bạo."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Khắc họa sự tương phản rợn người: cuồng bạo bên ngoài nhưng nội tâm cực kỳ bình tĩnh và ngang cơ Maloch."
+      ]
+    },
+    "zephys": {
+      "name": "Zephys",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Lãnh Chúa Bất Tử xuất thân từ thành bang tiền triều; sau khi mất người tình nhân thì trở nên thờ ơ lạnh lẽo với cả thế giới, giữ kỷ luật tập luyện nghiêm ngặt nhất Vực Hỗn Mang và đặc biệt bị thu hút bởi huyết mạch của Nakroth.",
+      "incoming_clues": [
+        {
+          "season": "S2C",
+          "from_hero": "omen",
+          "clue": "Giữa đám ma tộc hỗn loạn, chỉ có ngọn thương kỷ luật lạnh ngắt của Zephys không khuất phục bất kỳ ai."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S2C",
+          "to_hero": "enzo",
+          "clue": "Mùi máu của những đọa lạc giả đánh động lưỡi xích thanh trừng không dung thứ từ Tháp Quang Minh."
+        },
+        {
+          "season": "S1",
+          "to_hero": "nakroth",
+          "clue": "Ánh mắt hứng thú dõi theo dấu vết huyết mạch của vị Phán Quan địa ngục."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ khí chất cô độc, tự kỷ luật cao và nỗi đau mất người yêu chôn chặt sau lớp giáp."
+      ]
+    },
+    "enzo": {
+      "name": "Enzo",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Kẻ Hành Quyết dậy sớm nhất trên Tháp Quang Minh, ghét ngày mưa vì che khuất ánh sáng, coi việc thi hành án là nghệ thuật tối thượng để dập tắt mọi kẻ dị giáo (bức tranh máu của hắn còn được Florentino giấu riêng trong phòng).",
+      "incoming_clues": [
+        {
+          "season": "S2C",
+          "from_hero": "zephys",
+          "clue": "Những bước chân sa đọa từ Vực Thẳm lọt vào tầm ngắm thanh trừng của Tháp Quang Minh."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S2C",
+          "to_hero": "raz",
+          "clue": "Ranh giới mong manh giữa ánh sáng và bóng tối khiến ngay cả người của Norman nằm vùng Vực Thẳm cũng suýt bị nuốt chửng."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ thần thái cuồng tín nghệ thuật lạnh lùng, ít cười, tôn sùng quang minh tuyệt đối."
+      ]
+    },
+    "raz": {
+      "name": "Raz",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Quyền Vương Vương quốc Norman từng chấp nhận đôi tay bị ăn mòn để nằm vùng làm gián điệp ngay giữa lòng Vực Hỗn Mang; trung thành tuyệt đối với Vua Thane và sùng bái Đại Thiên Sứ Lauriel vì nàng đã chữa lành linh hồn đổ nát của anh.",
+      "incoming_clues": [
+        {
+          "season": "S2C",
+          "from_hero": "enzo",
+          "clue": "Cuộc truy quét gắt gao giữa hai bờ Tháp – Vực trong đêm điệp viên Norman rút về với tin tình báo sống còn."
+        },
+        {
+          "season": "S1",
+          "from_hero": "thane",
+          "clue": "Lòng biết ơn sâu nặng với Vua Thane và nỗi nhớ bầu trời trong xanh của Norman."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S2D",
+          "to_hero": "kriknak",
+          "clue": "Những bí mật hãi hùng nơi tầng sâu Vực Hỗn Mang mà Raz mang theo trong ký ức khi rời ổ quỷ."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ chi tiết đắt giá: Raz chăm chút đôi tay rất kỹ và ghét mùi thối vì gợi nhớ nỗi đau đôi tay cũ bị ăn mòn lúc nằm vùng."
+      ]
+    },
+    "mina": {
+      "name": "Mina",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Nữ Hoàng Lưỡi Hái xuất thân Tân Liên Hiệp mang vết thương lòng không thể chạm tới về cha mẹ; căm ghét Lorion vì từng săn đuổi mình như con mồi, khó chịu khi Mganga tự nhận như cha, nhưng lại rất dịu dàng với động vật nhỏ (từng cùng Taara và Arduin đánh Norman ở EP09).",
+      "incoming_clues": [
+        {
+          "season": "S2D",
+          "from_hero": "mganga",
+          "clue": "Sự quan tâm bệnh hoạn kiểu 'cha con' của tên hề vu độc Mganga khiến Mina chỉ muốn vung lưỡi hái."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S2D",
+          "to_hero": "zip",
+          "clue": "Tiếng gót giày cao gót lạnh lẽo khiến con tiểu quỷ hay đem 'đồ ăn ngon' tới nịnh nọt phải co rúm bỏ chạy."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Khắc họa chiều sâu nội tâm: vẻ ngoài băng giá khát máu che giấu nỗi đau mất gia đình và sự dịu dàng với sinh vật bé nhỏ."
+      ]
+    },
+    "grakk": {
+      "name": "Grakk",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Kẻ Phàm Ăn mang cơn đói linh hồn bất tận nơi đáy Vực Hỗn Mang, dùng móc xích địa ngục kéo gọn mọi kẻ thù vào vòng xoáy Nuốt Chửng để nuôi lớn cơn đói không bao giờ lấp đầy.",
+      "incoming_clues": [
+        {
+          "season": "S2D",
+          "from_hero": "zip",
+          "clue": "Sự hỗn loạn ồn ào nơi đáy Vực Thẳm đánh thức tiếng gầm đói khát kinh hoàng của gã khổng lồ mang xích."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S3A",
+          "to_hero": "telannas",
+          "clue": "Cơn đói linh hồn của Vực Thẳm không dừng ở đáy địa ngục — nó hướng thẳng tới sinh khí dồi dào của Rừng Nguyên Sinh Afata."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Đối chiếu canon chính thức của Grakk (kẻ canh gác/kẻ phàm ăn linh hồn Vực Hỗn Mang) vì JSON trống lore/profile."
+      ]
+    },
+    "zill": {
+      "name": "Zill",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Thân vệ nguyên tố gió tuyệt đối trung thành với Nữ Vương Tel'Annas (trong mắt Zill chỉ có Nữ Vương là quan trọng nhất); luôn dằn vặt tự trách kể từ khi nàng chìm vào giấc ngủ ngàn năm, và thường chê phong cách chiến đấu của đại địa Lumburr quá cồng kềnh.",
+      "incoming_clues": [
+        {
+          "season": "S3A",
+          "from_hero": "telannas",
+          "clue": "Khoảnh khắc Tel'Annas phong ấn giấc ngủ ngàn năm để lại nỗi day dứt khôn nguôi trong lòng người thân vệ gió."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S3A",
+          "to_hero": "lumburr",
+          "clue": "Cơn gió sắc bén quét qua núi đá, khẽ chế giễu dáng vẻ đồ sộ nhưng kiên cố của hóa thân Đại Địa."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ khí chất nguyên tố gió lạnh lùng, tốc độ cả trên không lẫn mặt đất và lòng trung thành tuyệt đối với Tel'Annas."
+      ]
+    },
+    "lumburr": {
+      "name": "Lumburr",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "full_lore",
+      "canon_anchor": "Hóa thân ý chí của Đất Mẹ sở hữu quyền năng nguyên tố Thổ, trầm lặng canh giữ mặt đất và muôn loài hàng nghìn năm, sẵn sàng chấn động sơn hà ngăn bước quân xâm lược khi sự cân bằng tự nhiên bị phá vỡ.",
+      "incoming_clues": [
+        {
+          "season": "S3A",
+          "from_hero": "zill",
+          "clue": "Khi cơn gió của Zill lướt qua báo tin chiến hỏa lan tới rừng sâu, thân đá ngàn năm của Lumburr chậm rãi chuyển mình."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S3A",
+          "to_hero": "elandorr",
+          "clue": "Mặt đất rung chuyển sau đại chiến lần 1 để lại những vết nứt tà khí mà các tinh linh phải dốc sức thanh tẩy."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Bám sát lore gốc Lumburr: trung lập bảo vệ Đất Mẹ và sự cân bằng vạn vật, không đánh vì hận thù cá nhân."
+      ]
+    },
+    "ybneth": {
+      "name": "Y’bneth",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Thần cây Elborne nhận truyền thừa từ Tổ Thụ Bình Minh, mang cái tên cổ Athanor nghĩa là 'Bảo Vệ'; vị thủ hộ sôi nổi của cả rừng Verno, thích nghe tiếng đàn mới của Eland'orr và trò chuyện thâu đêm cùng Rourke nơi ranh giới thương mại.",
+      "incoming_clues": [
+        {
+          "season": "S3A",
+          "from_hero": "krixi",
+          "clue": "Nhịp thở rừng Elborne mà Krixi gìn giữ vang xa tới những tán cây cổ thụ của rừng Verno."
+        },
+        {
+          "season": "S3A",
+          "from_hero": "elandorr",
+          "clue": "Nỗi mong ngóng tiếng đàn tinh linh mới từ vị nhạc sĩ lãng du Eland'orr."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S3A",
+          "to_hero": "baldum",
+          "clue": "Bóng tán cây cổ thụ Verno che chở ranh giới sát Khe Nứt — nơi nhân mã đá Baldum đã đứng gác cả nghìn năm."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Không miêu tả Y'bneth trầm lặng cứng nhắc như cây thường: profile nhấn mạnh ông khá sôi nổi, giàu tình cảm và ấm áp."
+      ]
+    },
+    "lindis": {
+      "name": "Lindis",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Tư tế Bộ lạc Ngân Nguyệt từng cùng Arum chăm sóc muôn thú rừng sâu; luôn trò chuyện cùng linh hồn người chị gái quá cố, ghét cay ghét đắng kẻ dối trá và thề dùng mũi tên ánh trăng báo thù tên hề vu độc Mganga.",
+      "incoming_clues": [
+        {
+          "season": "S3B",
+          "from_hero": "mganga",
+          "clue": "Tội ác vu độc của Mganga cướp đi chị gái Lindis — nỗi đau khắc sâu dưới ánh trăng bạc Afata."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S3B",
+          "to_hero": "arum",
+          "clue": "Ký ức bình yên ngày trước khi hai cô gái trẻ cùng nhau chữa thương cho muôn thú giữa rừng sâu."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ chi tiết cảm động: cảnh Lindis nói chuyện một mình thực chất là đang đối thoại cùng linh hồn chị gái."
+      ]
+    },
+    "dyadia": {
+      "name": "Dyadia",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Tiểu thần Chúc Duyên lữ hành lạc lối rất lâu trong Rừng Nguyên Sinh nhưng lại tìm thấy cảm giác thơ ấu ấm áp; làm việc hết lòng tôn trọng khách hàng bên cặp Tiểu Lương Duyên – Tiểu Ác Duyên, từng nhận ủy thác nối duyên cho một tinh linh tới Eland'orr.",
+      "incoming_clues": [
+        {
+          "season": "S3B",
+          "from_hero": "erin",
+          "clue": "Những bước chân lữ khách nghệ sĩ băng qua khu rừng kỳ diệu nơi các tiểu thần ghé chân."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S3B",
+          "to_hero": "teemee",
+          "clue": "Cuộc dạo chơi nối duyên ngang qua chòi gác ồn ào của hai anh em kỵ sĩ thủ vệ rừng."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ tông màu thần thoại tươi sáng nhưng có chiều sâu điện ảnh, giữ nguyên vai trò Tiểu thần trao duyên."
+      ]
+    },
+    "zuka": {
+      "name": "Zuka",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Đại Sư Gấu Mèo sinh trưởng vùng biên giới Vương Quốc Rồng rồi trở thành Thân Vệ Rừng Nguyên Sinh; mang bầu rượu kỷ vật sư phụ, vẻ ngoài phóng khoáng mê thịt nhưng ẩn dưới lớp lông mượt là chi chít vết sẹo khổ luyện võ đạo sẵn sàng xả thân bảo vệ cánh rừng.",
+      "incoming_clues": [
+        {
+          "season": "S3B",
+          "from_hero": "teemee",
+          "clue": "Lời khen ngợi về vị sư phụ thân vệ võ nghệ cao cường trấn giữ cửa ngõ rừng giáp biên giới phương Đông."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S3B",
+          "to_hero": "kilgroth",
+          "clue": "Từ đất liền yên bình, tiếng sóng đỏ rực mùi máu vọng lên từ vùng biển ngoài khơi Afata."
+        },
+        {
+          "season": "S8C",
+          "to_hero": "qi",
+          "clue": "Bầu rượu võ sư và võ phong phương Đông gợi nhớ quê hương biên giới Vương Quốc Rồng."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Tránh biến Zuka thành nhân vật tấu hài thuần túy: nhấn mạnh những vết sẹo khổ luyện ẩn dưới vẻ ngoài hào sảng."
+      ]
+    },
+    "cresht": {
+      "name": "Cresht",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Lĩnh chủ biển Boiling cầm báu vật Tam Xoa Kích bị đánh thức bởi ma tộc xâm lăng; thực lực ngang ngửa Kil'Groth (từng cứu Kil'Groth khỏi băng phong của Taara dù ghét biển máu), và sau cuộc trò chuyện với Tel'Annas đã bước vào cuộc chiến bảo vệ Afata.",
+      "incoming_clues": [
+        {
+          "season": "S3B",
+          "from_hero": "kilgroth",
+          "clue": "Mối duyên kỳ phùng địch thủ giữa hai vị lĩnh chủ đại dương sau màn giải cứu khỏi băng giá."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S3B",
+          "to_hero": "chaugnar",
+          "clue": "Dưới tầng đáy sâu thẳm hơn cả biển Boiling là nơi Sứ Giả Hư Vô cổ xưa khuấy động dòng chảy hỗn mang."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ chi tiết Cresht ghét vùng khô ráo nhưng vẫn vượt cạn chiến đấu vì lời hứa với Tel'Annas."
+      ]
+    },
+    "chaugnar": {
+      "name": "Chaugnar",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "corrupted_json_verify_canon",
+      "canon_anchor": "Sứ Giả Hư Vô cổ xưa — sinh vật siêu nhiên tồn tại từ thuở hỗn mang nguyên thủy ẩn mình dưới vực biển sâu, có quyền năng thanh tẩy mọi xiềng xích khống chế và mang thông điệp cân bằng đáng sợ vượt ngoài thiện–ác thông thường.",
+      "incoming_clues": [
+        {
+          "season": "S3B",
+          "from_hero": "cresht",
+          "clue": "Những cơn địa chấn đáy biển khiến ngay cả Lĩnh chủ biển Boiling cũng phải dè chừng."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S3B",
+          "to_hero": "slimz",
+          "clue": "Rời khỏi vực thẳm huyền bí trở lại bờ thương mại nhộn nhịp — nơi đồng tiền vận hành giữa Afata và Tân Liên Hiệp."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "CẢNH BÁO DỮ LIỆU: Trường lore của Chaugnar trong JSON bị lỗi crawl build guide — TUYỆT ĐỐI không dùng text đó; phải tra nguồn canon chính thức trước khi viết kịch bản!"
+      ]
+    },
+    "slimz": {
+      "name": "Slimz",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Hội trưởng thương hội Thỏ Tài Phiệt cai quản chợ đen gần Bình Nguyên Ánh Trăng, chỉ đứng về phe có lợi nhuận; từng bán vũ khí loài người cho Afata, giữ danh tiếng lớn tại Tân Liên Hiệp, cất kho báu trong thành Cơ Giới và là bạn làm ăn cũ của Moren.",
+      "incoming_clues": [
+        {
+          "season": "S3B",
+          "from_hero": "chaugnar",
+          "clue": "Mọi biến động chiến tranh từ rừng sâu tới biển cả trong mắt tay thương nhân cáo già đều là cơ hội làm ăn."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S5",
+          "to_hero": "moren",
+          "clue": "Kho báu gửi trong Thành phố Cơ Giới và mối làm ăn quân khí với lão tông sư Moren."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ nét thông minh thực dụng sắc sảo của một ông trùm thương hội, không làm kiểu thỏ ngây thơ."
+      ]
+    },
+    "sephera": {
+      "name": "Sephera",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Thiên Mệnh Thủy Sư đầy quyền uy trong Ma Pháp Nghị Viện Carano; bề ngoài hay ngủ nướng trễ họp, thích làm đồ ngọt chia cho Dirak (2 phần!) và thầm thấy D'Arcy đáng yêu khi nghiêm túc, nhưng chính nàng đã bước vào căn hầm thí nghiệm của Lorion để cứu rỗi và bao bọc cô bé Keera ngỗ ngược.",
+      "incoming_clues": [
+        {
+          "season": "S4A",
+          "from_hero": "darcy",
+          "clue": "Ngay khi D'Arcy đánh bại Lorion, Sephera tiến vào căn hầm bóng tối nơi còn sót lại một hơi thở trẻ thơ."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S4A",
+          "to_hero": "keera",
+          "clue": "Bàn tay dịu dàng kéo cô bé đầy sát khí ra khỏi địa ngục thí nghiệm về dưới mái nhà hồ nước Carano."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Bắt buộc xảy ra SAU khi D'Arcy đánh lui Lorion và TRƯỚC khi Keera trưởng thành ở Carano."
+      ]
+    },
+    "annette": {
+      "name": "Annette",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "corrupted_json_verify_canon",
+      "canon_anchor": "Nàng phù thủy hệ gió đeo kính cận hay thức khuya trong thư viện Carano và nổi tiếng hay quên; lần đầu thi triển phong ma pháp từng bị gió thổi bay thẳng vào phòng ngủ của D'Arcy, nhưng khi học viện lâm nguy lại sẵn sàng dựng cơn lốc bảo vệ bạn bè.",
+      "incoming_clues": [
+        {
+          "season": "S4A",
+          "from_hero": "keera",
+          "clue": "Nhịp sống học đường Carano đầy sắc màu ma pháp đan xen giữa những bí mật đen tối."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S4A",
+          "to_hero": "errol",
+          "clue": "Cơn gió từ thư viện Carano thổi tới Trường Thành Norman — nơi một lá thư cầu viện khẩn cấp đang được gửi tới D'Arcy."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "CẢNH BÁO DỮ LIỆU: Lore JSON lẫn tiếng Indonesia ngắn — kết hợp profile + canon chính thức Carano."
+      ]
+    },
+    "liliana": {
+      "name": "Liliana",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Cửu Vĩ Yêu Hồ sống qua nghìn năm lịch sử, giữ vai trò giảng viên uyên bác tại Carano đồng thời có liên hệ sâu với Tháp Quang Minh; luôn mang ô che nắng mưa, viết dã sử bán chạy và âm thầm quan sát vận mệnh nhân loại biến chuyển (khiến cả Thorne cũng thèm khát tri thức của nàng).",
+      "incoming_clues": [
+        {
+          "season": "S4B",
+          "from_hero": "paine",
+          "clue": "Sau Đêm Carano Bốc Cháy, đôi mắt hồ ly nghìn năm lặng lẽ ghi lại từng trang sử mới của học viện."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S4B",
+          "to_hero": "heino",
+          "clue": "Một học trò mang huyết mạch Thiên Mệnh cứng cỏi không chịu cúi đầu trước số phận lọt vào tầm mắt vị giảng viên."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ khí chất vừa tao nhã, bí ẩn vừa sắc sảo của yêu hồ nghìn năm tuổi."
+      ]
+    },
+    "heino": {
+      "name": "Heino",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Thiên Mệnh Thuật Sư tại Học viện Carano luôn khao khát tự nắm giữ vận mệnh trong tay, không bao giờ khuất phục trước số mệnh đã định và âm thầm chờ đợi một người quan trọng tại học viện.",
+      "incoming_clues": [
+        {
+          "season": "S4B",
+          "from_hero": "liliana",
+          "clue": "Những trang sách tiên tri trong thư viện Carano không thể trói buộc kẻ dám đảo ngược vòng quay định mệnh."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S4B",
+          "to_hero": "ata",
+          "clue": "Giữa những sinh viên ưu tú Carano lại có một cậu học trò hải tặc chẳng chịu đọc sách quá 10 phút mà chỉ hướng ra đại dương."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ trọng tâm triết lý 'Tự định đoạt vận mệnh' và bí ẩn người mà Heino đang chờ ở Carano."
+      ]
+    },
+    "ata": {
+      "name": "Ata",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Mèo Hải Tặc xuất thân Tân Liên Hiệp theo học tại Carano, mỗi ngày khổ luyện thể lực 5 tiếng và tinh thông nguyên tố Thủy đến mức nghe được lời thì thầm của đại dương — chiếc mỏ neo tung hoành nối học viện ma pháp ra vùng biển Tân Liên Hiệp.",
+      "incoming_clues": [
+        {
+          "season": "S4B",
+          "from_hero": "heino",
+          "clue": "Rời những giảng đường nặng nề sách vở của Carano, tiếng sóng biển gọi tên chàng thủy thủ gan dạ."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S5",
+          "to_hero": "omega",
+          "clue": "Con tàu rời bến học viện hướng về vùng đất tự do Tân Liên Hiệp — nơi phế tích Pháo Đài Giả Kim vừa rung chuyển."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ tinh thần phóng khoáng, khỏe khoắn và tài điều khiển sóng nước của Ata."
+      ]
+    },
+    "omega": {
+      "name": "Omega",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "full_lore",
+      "canon_anchor": "Hiền Giả Cơ Khí cổ đại bất hoại sinh ra để chấm dứt mọi cuộc chiến tranh ('Hòa bình hay chiến tranh? Đó là câu hỏi'); kề vai cùng Moren trấn giữ Pháo Đài Giả Kim trước cơn cuồng nộ của Skud.",
+      "incoming_clues": [],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S5",
+          "to_hero": "skud",
+          "clue": "Cánh cổng Pháo Đài Giả Kim rung chuyển trước cú đấm hủy diệt của cỗ máy sinh học Skud."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Bắt buộc xảy ra TRƯỚC thất bại Pháo Đài Giả Kim khiến Moren rút về Mildar."
+      ]
+    },
+    "moren": {
+      "name": "Moren",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Tông sư quân khí nắm giữ nguyên lý cổ đại tạo ra vô số thần binh trên Athanor; từng là bạn làm ăn của Slimz, sau thất bại Pháo Đài Giả Kim trở về thành phố mỏ Mildar mở xưởng rèn, làm mái ấm cho Max, Wisp và Celica, đồng thời chê lõi năng lượng mới của Goverra quá điên rồ.",
+      "incoming_clues": [
+        {
+          "season": "S5",
+          "from_hero": "skud",
+          "clue": "Tro tàn Pháo Đài Giả Kim buộc lão tông sư quân khí trở lại quê nhà Mildar gây dựng thế hệ mới."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S5",
+          "to_hero": "elsu",
+          "clue": "Ánh lửa xưởng rèn Mildar thắp lại hy vọng cho chàng xạ thủ thề bảo vệ thành phố mỏ cạn kiệt."
+        },
+        {
+          "season": "S5",
+          "to_hero": "wisp",
+          "clue": "Nỗi đau đầu ngọt ngào khi quản lý đám nhóc tinh nghịch trong xưởng rèn."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Bắt buộc xảy ra SAU trận Pháo Đài Giả Kim (Skud) và TRƯỚC khi Elsu/Max/Wisp trưởng thành dưới xưởng rèn."
+      ]
+    },
+    "wisp": {
+      "name": "Wisp",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Cô bé kỹ sư nghịch ngợm từng cùng chị gái Celica được gửi nuôi tại nhà Moren; phá tung cả phòng thí nghiệm khiến Max phát khiếp, bị Moren cấm ăn kẹo vì sâu răng, và luôn nâng niu đôi găng tay quý giá mà Capheny mang về từ Kazell tặng mình.",
+      "incoming_clues": [
+        {
+          "season": "S5",
+          "from_hero": "celica",
+          "clue": "Ngày chị gái Celica hoàn lương trở về xưởng rèn Mildar đón lấy tiếng cười rộn ràng của Wisp."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S5",
+          "to_hero": "max",
+          "clue": "Chiếc máy móc mới chế vừa nổ khói làm cậu anh thần đồng cơ giới đứng cạnh không dám chạm tay vào!"
+        },
+        {
+          "season": "S5",
+          "to_hero": "capheny",
+          "clue": "Đôi găng tay quý giá mang dấu ấn Kazell do người chị Capheny từng tặng."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ đúng quan hệ chị em thân thiết Celica–Wisp tại nhà Moren và món quà găng tay từ Capheny."
+      ]
+    },
+    "max": {
+      "name": "Max",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Thần đồng cơ giới có thể biến mọi phế liệu thành thiết bị hiệu năng cao; về Mildar thường làm đồ chơi tặng trẻ lang thang, tranh tài phát triển lõi năng lượng mới với sư phụ Moren, chế tạo bộ giáp cho anh em TeeMee nhưng luôn dè chừng các phát minh nổ tung của Wisp.",
+      "incoming_clues": [
+        {
+          "season": "S5",
+          "from_hero": "wisp",
+          "clue": "Khói đen từ bàn thí nghiệm của Wisp vừa bay qua thì Max đã lập tức chế ra lõi cơ giới cứu nguy."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S5",
+          "to_hero": "roxie",
+          "clue": "Khát vọng đưa công nghệ Mildar bước ra ngoài bầu trời rộng lớn truyền cảm hứng cho cô nhà thám hiểm trẻ."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ hình ảnh thiên tài cơ khí giàu lòng nhân ái với trẻ em nghèo Mildar."
+      ]
+    },
+    "biron": {
+      "name": "Biron",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Chiến binh Cuồng Thiết phiêu lưu tại thành bang Bodrene với tinh thần chính nghĩa và tình yêu thú nhỏ lông mượt; nhận linh kiện cơ giới giá rẻ từ Celica, thích giao đấu kết bạn cùng Valhein và được Bonnie rủ gia nhập Công hội lính đánh thuê.",
+      "incoming_clues": [
+        {
+          "season": "S5",
+          "from_hero": "roxie",
+          "clue": "Hành trình phiêu lưu vùng biên Tân Liên Hiệp mở sang thành bang Bodrene sục sôi cơ giới."
+        },
+        {
+          "season": "S5",
+          "from_hero": "celica",
+          "clue": "Bộ linh kiện cánh tay cuồng thiết được nâng cấp nhờ nguồn hàng giá rẻ từ Celica ở Mildar."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S5",
+          "to_hero": "capheny",
+          "clue": "Tin tức về cơn bão vũ khí từ gia tộc Videl và cuộc đào tẩu của tiểu thư pháo liên thanh sắp rung chuyển cả Mildar lẫn Kazell."
+        },
+        {
+          "season": "S6A",
+          "to_hero": "valhein",
+          "clue": "Lời hẹn tái đấu kết giao với tay thợ săn quỷ khét tiếng Valhein."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ tinh thần chính nghĩa nóng bỏng nhưng có nét ấm áp yêu động vật nhỏ."
+      ]
+    },
+    "violet": {
+      "name": "Violet",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Nữ xạ thủ lính đánh thuê quả cảm của Tân Liên Hiệp, đồng đội chí cốt của Valhein và bạn thân Butterfly; thường dùng tiền thưởng giúp đồng đội già khó khăn nên hay cháy túi, từng bị Murad kể chuyện trả tiền nhậu, nhận thư từ Thorne và về sau bị Evita dùng ảo ảnh hạo kiếp tương lai dụ dỗ gia nhập Hắc Ám Cổ Đại.",
+      "incoming_clues": [
+        {
+          "season": "S6A",
+          "from_hero": "valhein",
+          "clue": "Cặp bài trùng xạ thủ lính đánh thuê cùng nhau nhận nhiệm vụ điều tra bóng tối đang phủ xuống Kazell."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S6A",
+          "to_hero": "quillen",
+          "clue": "Dấu vết tổ chức sát thủ bí mật đứng sau hàng loạt vụ ám sát quan chức Tân Liên Hiệp."
+        },
+        {
+          "season": "S6A",
+          "to_hero": "thorne",
+          "clue": "Những lá thư ẩn ý từ gã ma súng quý tộc ở Kazell mà Violet hiếm khi thèm hồi âm."
+        },
+        {
+          "season": "S9",
+          "to_hero": "evita",
+          "clue": "Cơn ác mộng thoáng qua về một hạo kiếp đen tối vượt xa mọi thế lực trần gian."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Tập cầu nối 2 Season (S6A, S9): BẮT BUỘC dùng Kết mở vũ trụ trung tính.",
+        "Giữ tạo hình khớp character sheet violet_master_9x16.jpg và giọng Kore đã khóa từ EP03 Valhein."
+      ]
+    },
+    "thorne": {
+      "name": "Thorne",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Ma Súng Khế Ước quý tộc trong Hội Ám Hoàng mê sưu tập quân cờ vua và socola thủ công Kazell; hay viết thư cho Violet, hứng thú với tri thức của Liliana và nuôi dã tâm hạ bệ Quillen để tự mình thâu tóm Hội Ám Hoàng.",
+      "incoming_clues": [
+        {
+          "season": "S6A",
+          "from_hero": "veres",
+          "clue": "Khi Veres trở thành lưỡi dao khát máu nhất dưới trướng Quillen, một bàn cờ ngầm khác đã được bày sẵn bên trong Hội Ám Hoàng."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S6A",
+          "to_hero": "allain",
+          "clue": "Sự hỗn loạn quyền lực nội bộ mở ra kẽ hở để những vật thí nghiệm sát thủ vùng dậy đào tẩu."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ phong thái quý tộc lạnh lùng đầy tính toán như một kỳ thủ cờ vua."
+      ]
+    },
+    "goverra": {
+      "name": "Goverra",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Bông Hồng Thiết Giáp phụ trách viện nghiên cứu gia tộc Videl bị định kiến nam quyền kìm hãm; từng bị Veres cải trang dụ dỗ và trọng thương trong trận chiến mang dấu vết Hội Ám Hoàng, chế tạo lõi năng lượng điên rồ khiến Moren kinh hãi và lập liên minh bí mật với Bonnie nhắm thẳng vào gia tộc Videl.",
+      "incoming_clues": [
+        {
+          "season": "S6A",
+          "from_hero": "bonnie",
+          "clue": "Sau vụ nổ Xưởng Videl, cô bé Bonnie tìm thấy một đồng minh bí mật mang chung mối hận với gia tộc Videl."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S6A",
+          "to_hero": "ishar",
+          "clue": "Dấu vết Hội Ám Hoàng tại hiện trường Videl dẫn thẳng về mạng lưới bắt cóc tinh vi tại Kazell."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ rõ liên minh bí mật Goverra – Bonnie chống gia tộc Videl và vết tích phục kích của Hội Ám Hoàng."
+      ]
+    },
+    "azzenka": {
+      "name": "Azzen’Ka",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Ma Thần Tư Tế — Tân Thần Quốc Chủ của Helios bị gián đoạn nghi thức buộc cộng sinh cùng thần khí tổn hại; khôn ngoan lợi dụng mưu kế Aleister và bắt tay Volkath (đổi lấy đường vượt Trường Thành Ma Pháp) nhưng thần lực nàng cướp đoạt vô tình gọi tàn hồn Edras trở về Athanor.",
+      "incoming_clues": [
+        {
+          "season": "S7B",
+          "from_hero": "aleister",
+          "clue": "Mưu kế độc hiểm từ quân sư Vực Hỗn Mang dọn đường cho nghi thức nhấn chìm Đế quốc cát vàng."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S7B",
+          "to_hero": "murad",
+          "clue": "Cơn bão cát hủy diệt chôn vùi kinh đô Helios, chỉ còn một hoàng tử mang Thần Khí Thời Gian sống sót thề báo thù."
+        },
+        {
+          "season": "S9",
+          "to_hero": "11596",
+          "clue": "Chấn động thần lực bị cướp đoạt xé toạc bầu trời, đánh thức năng lượng cổ xưa của Edras quay về Athanor."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Lưu ý canon mới trong profile: Azzen'Ka là phiên bản Tân Thần Quốc Chủ nữ cộng sinh thần khí tổn hại (cát rơi từ vết nứt cơ thể khi nổi giận)."
+      ]
+    },
+    "murad": {
+      "name": "Murad",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Hoàng tử kiêu hãnh của Đế quốc Helios từng khiến bao thiếu nữ say mê phải bịt mặt tránh rắc rối; sau ngày quê hương bị Azzen'Ka chôn vùi dưới bão cát, anh vung Thần Khí Thời Gian dấn thân hành trình cô độc báo thù và phục quốc (từng có kỷ niệm bị Violet bắt trả tiền nhậu).",
+      "incoming_clues": [
+        {
+          "season": "S7B",
+          "from_hero": "azzenka",
+          "clue": "Đống đổ nát cát vàng của Đế quốc Helios và cơn thịnh nộ thề đòi lại quê hương từ tay Ma Thần Tư Tế."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S7B",
+          "to_hero": "yena",
+          "clue": "Lời thề phục quốc để lại dấu vết giữa sa mạc, dẫn bước nữ chiến binh đang dấn thân ván cược phản gián đi tìm vị hoàng tử."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ phong thái lãng tử ngạo nghễ mà bi tráng của Hoàng tử cầm Thần Khí Thời Gian."
+      ]
+    },
+    "bijan": {
+      "name": "Bijan",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Mãnh tướng xuất thân từ Thần Địa Thụy Miên dưới lòng đất Đế quốc Helios, hóa thân nghệ sĩ đường phố cầm chùy sáo đặc biệt và triệu hồi bản thể Sa Thú linh hồn kết tụ cát đá xung quanh để bảo vệ quê hương sa mạc.",
+      "incoming_clues": [
+        {
+          "season": "S7B",
+          "from_hero": "yena",
+          "clue": "Giữa bão cát chiến loạn Helios, tiếng sáo vang lên từ tầng đất sâu đánh thức vị mãnh tướng của Thần Địa."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S8A",
+          "to_hero": "dolia",
+          "clue": "Không chỉ sa mạc rung chuyển — những dị tượng cổ xưa đang lan từ đất liền ra tận đáy biển sâu."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ đặc trưng Sa Thú linh hồn hút cát đá tạo thực thể và vũ khí chùy sáo."
+      ]
+    },
+    "tachi": {
+      "name": "Tachi",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Chiến Thần bất tử của Đảo Sương Mù mang ba phần khí chất của ninja đời đầu, cầm thanh đao Toái Long Nha rèn từ răng Thái Cổ Long và hồ lô rượu đồng môn tặng; nói chuyện hay trích thơ ca và kết bạn tri âm cùng kiếm khách Ryoma.",
+      "incoming_clues": [
+        {
+          "season": "S8B",
+          "from_hero": "maloch",
+          "clue": "Hơi thở ma tộc Vực Thẳm vươn tới ngoài khơi Đảo Sương Mù đánh thức thanh đao Toái Long Nha."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S8B",
+          "to_hero": "airi",
+          "clue": "Long Ấn cổ đại truyền xuống thế hệ thủ lĩnh Kunoichi — người sắp lao thẳng tới Tháp Quang Minh chém rách cánh Maloch."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ khí chất kiếm thần trầm mặc, cổ điển, hay ngâm thơ và quý trọng bằng hữu."
+      ]
+    },
+    "hayate": {
+      "name": "Hayate",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Ninja Tà Long phản bội gia tộc Đảo Sương Mù bước sang Vực Hỗn Mang làm điệp viên thu thập tình báo; tính tình bảo thủ cứng nhắc, ghét bị phụ nữ như Veera trêu chọc, thường nằm mái nhà ngắm sao đêm và đối đầu đẫm máu với đồng môn cũ Airi.",
+      "incoming_clues": [
+        {
+          "season": "S8B",
+          "from_hero": "airi",
+          "clue": "Lưỡi phi tiêu hắc ám cắt ngang màn mưa Đảo Sương Mù — kẻ đồng môn phản bội mà Airi buộc phải truy sát."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S8B",
+          "to_hero": "aoi",
+          "clue": "Biến cố phản đồ để lại vết sẹo nặng nề lên thế hệ kế thừa Long Trảo trên hòn đảo."
+        },
+        {
+          "season": "S8B",
+          "to_hero": "errol",
+          "clue": "Bóng tối tình báo của Hayate âm thầm dẫn dắt cánh tay ác ma của Errol nhiều năm sau."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ chiều sâu bi kịch và tính kỷ luật lạnh lùng của một ninja phản đồ biết quá nhiều bí mật."
+      ]
+    },
+    "ryoma": {
+      "name": "Ryoma",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Kiếm khách lữ hành xuất thân Vương Quốc Rồng nhưng tránh xa hoàng tộc, mang phong thái lãng nhân Đảo Sương Mù; yêu thích thơ của Tachi, hợp cạ với Aoi, và lần theo một bức vẽ của họa sĩ thần bí để tìm tung tích người cha mất tích.",
+      "incoming_clues": [
+        {
+          "season": "S8B",
+          "from_hero": "aoi",
+          "clue": "Cuộc trò chuyện thân tình trên Đảo Sương Mù cùng những vần thơ của Tachi trước khi vị lãng khách nhổ neo rời đảo."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S8C",
+          "to_hero": "yan",
+          "clue": "Bức vẽ đầy manh mối về người cha dẫn lưỡi đao Ryoma bước thẳng vào giới họa phái Vương Quốc Rồng."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Tập cầu nối 2 Season (S8B, S8C): BẮT BUỘC dùng Kết mở vũ trụ trung tính (bóng kiếm khách cầm bức họa đứng nhìn ranh giới biển sương mù và núi non Vương Quốc Rồng)."
+      ]
+    },
+    "trieu-van": {
+      "name": "Triệu Vân",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Kỵ Sĩ Rồng uy dũng của Vương Quốc Rồng — vị tướng cầm Long Thương tung hoành giữa thiên quân vạn mã với tinh thần trung nghĩa bất khuất, không bao giờ lùi bước trước bất kỳ kẻ địch nào.",
+      "incoming_clues": [
+        {
+          "season": "S8C",
+          "from_hero": "dieu-thuyen",
+          "clue": "Giữa thời loạn võ lâm nơi Chiến Thần Lữ Bố khuấy đảo, một ngọn thương chính nghĩa mang khí phách rồng thiêng tiến vào chiến trường."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S8C",
+          "to_hero": "ngo-khong",
+          "clue": "Vượt trên võ đạo nhân gian là những truyền thuyết thần thoại cổ xưa làm rung chuyển cả đất trời."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Bám tinh thần Kỵ Sĩ Rồng anh dũng, chính trực (dựa trên & phóng tác điện ảnh từ hình tượng Triệu Vân trong AOV)."
+      ]
+    },
+    "ngo-khong": {
+      "name": "Ngộ Không",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Tề Thiên Đại Thánh cầm gậy Như Ý bất khuất, kẻ từng thách thức cả mười vạn thiên binh thần tướng (được nhắc trực tiếp trong lore Toro) và mang sức mạnh hỗn thế khuấy đảo trời đất.",
+      "incoming_clues": [
+        {
+          "season": "S8C",
+          "from_hero": "trieu-van",
+          "clue": "Khi đỉnh cao võ đạo nhân gian chạm giới hạn, mây trời cuộn xoáy đón vị Đại Thánh phá vỡ mọi quy tắc."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S8C",
+          "to_hero": "toro",
+          "clue": "Mối ân oán dở khóc dở cười với vị kết nghĩa huynh đệ năm xưa nơi núi Thúy Vân – Lôi Sơn."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ phong thái ngạo nghễ, bất cần, biến hóa khôn lường của Tề Thiên Đại Thánh."
+      ]
+    },
+    "toro": {
+      "name": "Toro",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "full_lore",
+      "canon_anchor": "Ngưu Ma Vương thống trị Thúy Vân Sơn và Lôi Sơn, một trong số rất ít cường giả đủ sức đấu ngang cơ với Tề Thiên Đại Thánh Ngộ Không; mang mối thù truyền kiếp vì coi Ngộ Không là anh em nhưng lại bị hắn đòi cắt đùi hầm canh!",
+      "incoming_clues": [
+        {
+          "season": "S8C",
+          "from_hero": "ngo-khong",
+          "clue": "Lời kết oán kinh điển sau những năm tháng kết nghĩa huynh đệ rồi trở mặt với Tề Thiên Đại Thánh."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S9",
+          "to_hero": "11596",
+          "clue": "Dư chấn các cuộc đại chiến cổ kim đánh thức rạn nứt sâu nhất của đại lục: Khe Nứt Truy Nguyên."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ đúng câu mở đầu kinh điển và khí phách ngang tàng của Ngưu Ma Vương trong lore gốc Toro."
+      ]
+    },
+    "evita": {
+      "name": "Evita",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Tạo Vật Hắc Ám của Oru từng trải qua Chiến Tranh Hồn Trụ cổ xưa và chứng kiến Thời Đại Chư Thần sụp đổ; căm hận Tamyn vì ký ức nghi thức ngàn năm, coi nhẹ nỗ lực của Edras, dùng ảo ảnh hạo kiếp dụ dỗ Violet và tái khởi động Khe Nứt Truy Nguyên để đánh thức Chủ Thần Hắc Ám.",
+      "incoming_clues": [
+        {
+          "season": "S9",
+          "from_hero": "violet",
+          "clue": "Ảo ảnh ngày tận thế giáng xuống trước mắt Violet — lời mời bước vào Hắc Ám Cổ Đại."
+        },
+        {
+          "season": "S9",
+          "from_hero": "tamyn",
+          "clue": "Mối hận hàng nghìn năm kể từ nghi thức cổ xưa giữa Tạo Vật Hắc Ám và Chiến Thần Quang Minh."
+        }
+      ],
+      "outgoing_breadcrumbs": [
+        {
+          "season": "S9",
+          "to_hero": "flowborn",
+          "clue": "Khoảnh khắc Khe Nứt Truy Nguyên mở toang, một dòng huyết mạch Khởi Nguyên chưa từng xuất hiện trên bàn cờ cũ lặng lẽ thức tỉnh."
+        }
+      ],
+      "must_not_spoil_or_contradict": [
+        "Giữ tầm vóc cổ thần uy nghiêm, bi kịch và siêu việt của Tạo Vật Hắc Ám trải qua Thời Đại Chư Thần."
+      ]
+    },
+    "flowborn": {
+      "name": "Flowborn",
+      "episode_id": null,
+      "status": "planned",
+      "lore_status": "profile_and_cross_lore",
+      "canon_anchor": "Hậu Duệ Khởi Nguyên mang dòng chảy năng lượng nguyên thủy có thể biến hóa đa dạng hình thái chiến đấu; thức tỉnh giữa biến cố Khe Nứt Truy Nguyên để viết tiếp tương lai mở cho toàn đại lục Athanor.",
+      "incoming_clues": [
+        {
+          "season": "S9",
+          "from_hero": "evita",
+          "clue": "Khi Khe Nứt Truy Nguyên mở ra đe dọa nhấn chìm thế giới vào hạo kiếp, ánh sáng dòng chảy Khởi Nguyên đáp lời."
+        }
+      ],
+      "outgoing_breadcrumbs": [],
+      "must_not_spoil_or_contradict": [
+        "Gộp 2 biến thể flowborn & flowborn-2 thành 1 tập showcase duy nhất đại diện trọn vẹn Hậu Duệ Khởi Nguyên (tập chốt đại kết cục 124/124 tướng)."
+      ]
     }
   }
 }

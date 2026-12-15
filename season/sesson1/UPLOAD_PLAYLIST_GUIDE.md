@@ -19,14 +19,18 @@ Tài liệu này là **cẩm nang vận hành đăng tải trực tiếp** cho t
 
 ## 2. Thiết Lập Danh Sách Phát (Playlist / Series)
 
-### Tên Playlist chuẩn
-- **YouTube Playlist:** `AOV - BÌNH NGUYÊN KÝ | Season 1: Vương Quốc Norman — Thanh Gươm & Hoa Hồng Thép [Fan-Made]`
-- **TikTok Playlist:** `AOV Bình Nguyên Ký - Season 1: Vương Quốc Norman`
-- **Facebook Reels Series / Album:** `AOV - BÌNH NGUYÊN KÝ | Season 1: Vương Quốc Norman`
+### Tên Playlist chuẩn (Kênh AOV TALES)
+- **YouTube Playlist:** `AOV TALES | Season 1: Vương Quốc Norman — Thanh Gươm & Hoa Hồng Thép [Fan-Made]`
+- **TikTok Playlist:** `AOV TALES - Season 1: Vương Quốc Norman`
+- **Facebook Reels Series / Album:** `AOV TALES | Season 1: Vương Quốc Norman — Thanh Gươm & Hoa Hồng Thép`
 
-### Mô tả Playlist (copy-paste)
+### Mô tả Playlist (copy-paste thẳng vào YouTube / Facebook)
 ```text
-Trọn bộ 7 tập Season 1 [Fan-Made AI Cinema] thuộc series VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — kể lại biên niên sử Vương Quốc Norman bám sát cốt truyện gốc Athanor theo đúng trình tự thời gian:
+⚔️ AOV TALES — SEASON 1: VƯƠNG QUỐC NORMAN — THANH GƯƠM & HOA HỒNG THÉP [Fan-Made AI Cinema]
+
+Từ khoảnh khắc Arthur dựng ngọn cờ mở ra kỷ nguyên nhân loại, Vua Thane rút thanh Excalibur lập nên Liên Minh Thành Khởi Nguyên, cho đến bi kịch phản bội của Nakroth, thảm họa băng nguyên Arctica đẩy chiến tướng Arduin vào bóng tối, màn múa hoa cứu mỹ nhân của kiếm thánh Florentino, lời thề máu của Nữ Công Tước 18 tuổi Astrid và tinh thần bất khuất của lão tướng biên giới Rourke.
+
+Trọn bộ 7 tập phim ngắn AI Cinema được xây dựng dựa trên nền tảng cốt truyện gốc đại lục Athanor và có phóng tác, xâu chuỗi tình tiết điện ảnh theo dòng thời gian — xem từ Tập 1 đến Tập 7 để không bỏ lỡ bất kỳ dấu vết kết nối nào:
 
 1. Arthur — Vị Vua Mở Kỷ Nguyên Nhân Loại
 2. Thane — Thanh Gươm Trong Đá & Vị Vua Khởi Nguyên
@@ -36,7 +40,9 @@ Trọn bộ 7 tập Season 1 [Fan-Made AI Cinema] thuộc series VẠN CHUYỆN 
 6. Astrid — Nữ Công Tước 18 Tuổi & Cự Kiếm Hoa Hồng Thép
 7. Rourke — Tự Chặt Tay Cười Vang & Lão Tướng Nỏ Máy Biên Giới
 
-* Tác phẩm hư cấu phi thương mại do người hâm mộ tạo bằng AI (Fan-Made). Bản quyền nhân vật & thế giới gốc thuộc về Tencent Games, Timi Studio Group và Garena.
+⚠️ Cam kết nội dung & Miễn trừ trách nhiệm (Disclaimer): Danh sách phát này gồm các tác phẩm điện ảnh AI phi thương mại do cộng đồng người hâm mộ (Fan-Made) sáng tạo, DỰA TRÊN nền tảng cốt truyện gốc và có PHÓNG TÁC, xâu chuỗi tình tiết điện ảnh trong vũ trụ Liên Quân Mobile (Arena of Valor). Đây là dự án độc lập nhằm giải trí và tôn vinh từng vị tướng, không đại diện hay liên kết với nhà phát hành. Bản quyền nhân vật, tên gọi & cốt truyện gốc thuộc về Tencent Games, TiMi Studio Group và Garena.
+
+#AOVTales #AOVFanMade #LienQuanMobile #BinhNguyenKy #Season1 #VuongQuocNorman #AICinema
 ```
 
 ---
@@ -57,11 +63,11 @@ Trọn bộ 7 tập Season 1 [Fan-Made AI Cinema] thuộc series VẠN CHUYỆN 
 
 ## 4. Bộ Copy-Paste Đăng Tải Chi Tiết Từng Tập (`1/7` → `7/7`)
 
-### Mẫu Disclaimer Chuẩn (Dán ở cuối phần Mô tả của MỌI tập)
+### Mẫu Cam Kết & Disclaimer Chuẩn (Dán ở cuối phần Mô tả của MỌI tập)
 ```text
 ---
-[AOV FAN-MADE AI CINEMA PROJECT]
-Tuyên bố miễn trừ trách nhiệm (Disclaimer): Video này là tác phẩm hư cấu phi thương mại do cộng đồng người hâm mộ (Fan-made) sáng tạo bằng công nghệ AI dựa trên vũ trụ Liên Quân Mobile (Arena of Valor). Toàn bộ bản quyền gốc về nhân vật, tên gọi, cốt truyện và nhãn hiệu thuộc về Tencent Games, Timi Studio Group và Garena. Dự án nhằm mục đích giải trí và tôn vinh cốt truyện game, không thương mại hóa hay mạo danh nhà phát hành.
+[AOV FAN-MADE · DỰA TRÊN & PHÓNG TÁC]
+Cam kết nội dung & Miễn trừ trách nhiệm (Disclaimer): Video này là tác phẩm điện ảnh AI phi thương mại do cộng đồng người hâm mộ (Fan-Made) sáng tạo, được xây dựng DỰA TRÊN nền tảng cốt truyện gốc và có PHÓNG TÁC tình tiết, lời thoại cùng mạch kết nối giữa các tập trong vũ trụ Liên Quân Mobile (Arena of Valor). Sản phẩm độc lập nhằm giải trí và tôn vinh từng vị tướng, không đại diện hay liên kết với nhà phát hành. Toàn bộ bản quyền nhân vật, tên gọi, bối cảnh và nhãn hiệu gốc thuộc về Tencent Games, TiMi Studio Group và Garena.
 ```
 
 ---

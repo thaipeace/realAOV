@@ -189,6 +189,7 @@ def run_gate6(ep: Episode) -> dict[str, Any]:
 
 ## 4. Checklist Khai Báo Nền Tảng Trước Khi Đăng
 - [x] Watermark chuẩn hệ sinh thái **`VCH` · `AOV - BÌNH NGUYÊN KÝ` · `VẠN CHUYỆN`** + nhãn **`[Fan-Made]`**
+- [x] Đã công khai cam kết **`[AOV Fan-Made · Dựa trên & Phóng tác]`** trên Outro Card & Mô tả xuất bản
 - [x] 100% âm thanh sạch bản quyền (BGM tự tổng hợp + SFX Mixkit + Gemini TTS)
 - [ ] Bật cờ **"Nội dung do AI tạo / chỉnh sửa (AI-generated content)"** trên TikTok / YouTube Studio / Meta Reels
 """

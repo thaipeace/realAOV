@@ -1,14 +1,15 @@
-# Cẩm Nang Tính Liên Hoàn Season Playlist & Dấu Vết Thứ Tự (`SEASON_PLAYLISTS_CONTINUITY.md`)
+# Cẩm Nang Tính Liên Hoàn 18 Season Playlist & Dấu Vết Thứ Tự (`SEASON_PLAYLISTS_CONTINUITY.md`)
 
-Tài liệu tham chiếu chi tiết cho skill `aov-lore-continuity`. Nguồn dữ liệu cấu trúc nằm tại [`resources/season_playlists.json`](../resources/season_playlists.json) và được tra cứu tự động bằng [`scripts/continuity_check.py`](../scripts/continuity_check.py).
+Tài liệu tham chiếu chi tiết cho skill `aov-lore-continuity` (Schema v2.0 — phủ trọn **124 / 124 tướng gốc AOV**). Nguồn dữ liệu cấu trúc nằm tại [`resources/season_playlists.json`](../resources/season_playlists.json) và được tra cứu tự động bằng [`scripts/continuity_check.py`](../scripts/continuity_check.py).
 
 ---
 
-## 1. Kiến Trúc Cốt Lõi: 1 Tướng = 1 Short Gốc | 1 Season = 1 Playlist
+## 1. Kiến Trúc Cốt Lõi & Cam Kết Dựa Trên – Phóng Tác
 
-- **Mỗi tướng chỉ sản xuất 1 tập Short Lore chuẩn duy nhất** (ví dụ: `EP01 Krixi`, `EP02 Nakroth`, `EP03 Valhein`, `EP04 Arthur`, `EP05 Helen`, `EP06 Thane`...).
-- **Mỗi Season là một Playlist hoàn chỉnh** kể trọn vẹn một tuyến truyện có Mở đầu → Phát triển → Cao trào → Kết cục/Chuyển giao.
-- **Tập Cầu Nối Dùng Chung (`🔁 Shared Bridge Hero`):** Nếu 2 hoặc nhiều Season chia sẻ cùng một nhân vật (vd: `Veera`, `Maloch`, `Richter`, `Rourke`, `Capheny`, `Valhein`, `Bonnie`, `Lorion`, `Eland'orr`, `Ilumia`, `Aleister`, `Errol`), **chính video gốc đó sẽ được thêm vào tất cả các Season Playlist liên quan** — tuyệt đối không quay 2 tập trùng lặp.
+- **Mục tiêu #1 — Trình diễn trọn vẹn `124/124` tướng gốc AOV:** Mỗi vị tướng gốc đại lục Athanor có **1 tập Short AI Cinema showcase duy nhất** (không bỏ sót bất kỳ tướng gốc nào; chỉ loại trừ 5 tướng Collab bản quyền ngoài là `Superman`, `The Flash`, `Wonder Woman`, `Charlotte`, `Wiro` và gộp bản ghi trùng `flowborn-2` vào `flowborn`).
+- **Mục tiêu #2 — Xâu chuỗi liền mạch thành 18 Season Playlist chính danh (`S1` → `S9`):** Toàn bộ 124 tướng đều có vị trí rõ ràng trong mạch truyện xuyên suốt đại lục — không còn nhóm "tướng dư / ngoại truyện ẩn".
+- **Cam kết Dựa Trên & Phóng Tác:** Các tập phim **dựa trên nền tảng tiểu sử gốc của Liên Quân Mobile (Arena of Valor)** nhưng **chủ động phóng tác tình tiết, thoại điện ảnh và cầu nối kịch bản** để kết nối 124 vị tướng thành trải nghiệm xem liền lạc. Mọi video, Outro Card và Mô tả đăng tải BẮT BUỘC công khai rõ tinh thần **`[Fan-Made · Dựa trên & Phóng tác]`**.
+- **Tập Cầu Nối Dùng Chung (`🔁 Shared Bridge Hero` — 18 tướng):** Khi 2+ Season chia sẻ cùng một nhân vật, **chính video gốc đó sẽ được thêm vào tất cả các Season Playlist liên quan** — tiết kiệm 22 lần quay trùng.
 
 ---
 
@@ -16,8 +17,6 @@ Tài liệu tham chiếu chi tiết cho skill `aov-lore-continuity`. Nguồn d�
 
 ### 2.1. Đối với Tập Đơn Tuyến *(chỉ nằm trong 1 Season Playlist chính)*
 1. **Dấu vết hồi đáp (`Incoming Clues`) ở Hook / Hồi 1:** Nhắc tinh tế (qua đạo cụ, địa danh, 1 câu thoại ≤ 12 từ hoặc khung hình lướt qua) tới hệ quả trực tiếp từ tập đứng trước trong Playlist — **không giải thích kiểu Wikipedia**.
-   - *Ví dụ (`Astrid` sau `Arduin` & `Florentino` trong S1):* Mở cảnh bằng tin báo thảm bại Arctica và cờ Hoa Hồng đẫm máu (trả dấu vết từ `Arduin`), còn cách nàng xoay cổ tay rút kiếm *Embertrail* mang dáng dấp kiếm thuật tinh chuẩn từ `Florentino` nhưng dứt khoát và rực lửa hơn.
-   - *Ví dụ (`Bonnie` sau `Capheny` trong S6A):* Mở đầu bằng ánh lửa cháy rực trên đường chân trời từ vụ nổ Xưởng Vũ Khí Videl (khớp đúng cảnh nổ cuối tập `Capheny`).
 2. **Dấu vết dự báo (`Outgoing Breadcrumbs`) ở Hồi 4 / Kết mở (`s09/s11`):** Thả đúng 1 tín hiệu thị giác hoặc câu thoại sắc lạnh mở thẳng sang tập đứng ngay sau trong Playlist.
 
 ### 2.2. Đối với Tập Cầu Nối Dùng Chung (`🔁` — nằm trong ≥ 2 Season Playlist)
@@ -28,45 +27,62 @@ Tài liệu tham chiếu chi tiết cho skill `aov-lore-continuity`. Nguồn d�
 2. **BẮT BUỘC làm:**
    - **Khóa trục tâm điểm vào chính biến cố canon của tướng đó.**
    - **Cài dấu vết đa tuyến tinh tế (`Multi-Arc Motifs`):** Mỗi chi tiết nhỏ đều có thật trong canon của nhân vật, và khán giả ở từng Playlist sẽ tự nhận ra ý nghĩa riêng:
-     - `Veera` *(S2, S3, S6A; cameo ở S1)*: Khói tím bướm đêm + nụ cười mỉm lạnh lẽo nhìn về bản đồ Athanor (ở S1 khán giả nghĩ tới bẫy băng hỏa Arduin & móng tay Nakroth; ở S2 nghĩ tới Aleister & Maloch; ở S3 nghĩ tới vụ tập kích Payna; ở S6A nghĩ tới khế ước máu với Veres!).
-     - `Richter` *(S4, S6B; cameo ở S3 qua Eland'orr)*: Hình ảnh gã lính đánh thuê cầm chùm quân bài đồng đội bên đống lửa trại với lời thề *"Ta chiến đấu nơi bóng tối giáng xuống"* (khớp hoàn hảo cả khi nối sang `Eland'orr` ở S4 lẫn khi nối sang cứu `Kaine` ở S6B!).
-     - `Capheny` *(S5, S6A)*: Kết bằng cảnh Xưởng Videl bốc cháy phía sau lưng và Capheny phóng về phía bình minh Mildar (ở S5 là cái kết trọn vẹn "về nhà"; ở S6A là phát súng mở màn thẳng sang thảm họa cô nhi viện của `Bonnie`!).
-     - `Rourke` *(S1, S5)*: Kết bằng cảnh lão tướng vác nỏ máy cười vang bảo vệ thị trấn biên giới bên tuyến thương mại rừng Verno (ở S1 chốt hành trình từ Norman sang Tân Liên Hiệp; ở S5 dẫn tự nhiên sang việc tha cho băng Cú Đêm của `Celica`!).
+     - `Edras (11596)` *(S2A, S7A, S9)*: Tàn hồn ánh sáng–hắc ám lặng lẽ dõi theo Athanor (mở S2A, trao thần lực cho Bright ở S7A, trở lại đối đầu Evita ở S9).
+     - `Veera` *(S2A, S2B, S3A, S6A; cameo S1)*: Khói tím bướm đêm + nụ cười mỉm lạnh lẽo nhìn bản đồ Athanor.
+     - `Maloch` *(S2A, S3A, S8B; cameo S1)*: Tiếng gầm Ma Vương giương đôi cánh kiêu hãnh dẫn quân trồi lên từ Vực Thẳm.
+     - `Marja` *(S2A, S2D)*: Bình thản nuôi trùng bóng tối bằng máu mình trong Ngục U Ảnh chờ ngày phán xét.
+     - `Ilumia` *(S2A, S7A)*: Ngai vàng Điện Cloud lạnh lẽo nhìn xuống bàn cờ Athanor.
+     - `Aleister` *(S2B, S7B)*: Nụ cười mưu sĩ thách thức trí tuệ cả Athanor.
+     - `Mganga` *(S2D, S3B)*: Tiếng cười vu độc rải bóng tối khắp đại lục.
+     - `Eland'orr` *(S3A, S4A)* · `Richter` *(S4A, S6B)* · `Errol` *(S4A, S8B)* · `Lorion` *(S4B, S6A)* · `Rourke` *(S1, S5)* · `Capheny` *(S5, S6A)* · `Valhein` *(S6A, S8A)* · `Violet` *(S6A, S9)* · `Bonnie` *(S6A, S8A)* · `Ryoma` *(S8B, S8C)* · `Tamyn` *(S2A, S9)*.
    - **Kết mở Vũ trụ Trung tính (`Neutral Universe Cliffhanger`):** Chỉ dùng 1 câu thoại ngắn (≤ 12 từ) mang tuyên ngôn bản chất nhân vật → Cắt đen đột ngột!
 
 ---
 
-## 3. Bảng 11 Season Playlist & Ma Trận Tập Dùng Chung
+## 3. Bảng 18 Season Playlist Phủ Trọn `124 / 124` Tướng Gốc AOV
 
 | Ưu tiên | Mã | Tên Season Playlist | Thứ tự tập chuẩn *(✅ đã làm · 🔁 add chung · 🆕 làm mới)* | Mới / Tổng |
 | :-: | :-: | :--- | :--- | :-: |
-| **#1** | `S1` | **Vương Quốc Norman: Thanh Gươm & Hoa Hồng Thép** | `Arthur`✅ → `Thane`🆕 → `Nakroth`✅ → `Arduin`🆕 → `Florentino`🆕 → `Astrid`🆕 → `Rourke`🆕 | 5 / 7 |
-| **#2** | `S2` | **Thần Ma Phân Ly: Tháp Quang Minh & Vực Hỗn Mang** | `Marja`🆕 → `Kahlii`🆕 → `Ilumia`🆕 → `Veera`🆕 → `Aleister`🆕 → `Maloch`🆕 → `Jinna`🆕 → `Ignis`🆕 | 8 / 8 |
-| **#3** | `S3` | **Rừng Nguyên Sinh Afata: Giấc Ngủ Ngàn Năm & Tổ Thụ** | `Maloch`🔁 → `Tel'Annas`🆕 → `Eland'orr`🆕 → `Krixi`✅ → `Baldum`🆕 → `Krizzix`🆕 → `Veera`🔁 → `Helen`✅ | 4 / 8 |
-| **#4** | `S4` | **Trường Thành Norman, Thợ Săn Quỷ Đời Đầu & Đêm Carano** | `D'Arcy`🆕 → `Keera`🆕 → `Errol`🆕 → `Richter`🆕 → `Eland'orr`🔁 → `Lorion`🆕 → `Iggy`🆕 → `Dirak`🆕 → `Paine`🆕 | 8 / 9 |
-| **#5** | `S5` | **Thành Phố Cơ Khí Mildar: Xưởng Rèn Moren** | `Skud`🆕 → `Elsu`🆕 → `Rourke`🔁 → `Celica`🆕 → `Roxie`🆕 → `Capheny`🆕 | 5 / 6 |
-| **#6** | `S6A` | **Hội Ám Hoàng & Mạng Lưới Kazell** | `Valhein`✅ → `Quillen`🆕 → `Amily`🆕 → `Veera`🔁 → `Lorion`🔁 → `Veres`🆕 → `Allain`🆕 → `Butterfly`🆕 → `Capheny`🔁 → `Bonnie`🆕 → `Ishar`🆕 | 7 / 11 |
-| **#7** | `S6B` | **Đêm Thảm Sát Trang Viên Kazell** | `Stuart`🆕 → `Kaine`🆕 → `Richter`🔁 → `Sinestrea`🆕 → `Dextra`🆕 | 4 / 5 |
-| **#8** | `S7` | **Tiểu Đội Ánh Sáng & Cơn Bão Cát Helios** | `Ilumia`🔁 → `Bright`🆕 → `Laville`🆕 → `Rouie`🆕 → `Zata`🆕 → `Teeri`🆕 → `Aleister`🔁 → `Yena`🆕 | 6 / 8 |
-| **#9** | `S8A` | **Dị Tượng Biển Sâu: Norman & Losane** | `Valhein`✅🔁 → `Bonnie`🔁 → `Dolia`🆕 → `Billow`🆕 | 2 / 4 |
-| **#10** | `S8B` | **Đảo Sương Mù: Long Ấn & Phản Đồ** | `Maloch`🔁 → `Airi`🆕 → `Aoi`🆕 → `Errol`🔁 | 2 / 4 |
-| **#11** | `S8C` | **Vương Quốc Rồng: Ngai Vàng & Võ Lâm** | `Yue`🆕 → `Bolt Baron`🆕 → `Ming`🆕 → `Qi`🆕 → `Lữ Bố`🆕 → `Điêu Thuyền`🆕 | 6 / 6 |
-| **#12** | `INTERLUDE` | **Ngoại Truyện & Tập Đệm Hậu Trường** | `Kriknak`, `Mganga`, `Zip`, `Aya`, `Erin`, `Kil'Groth`, `Arum`, `TeeMee`, `Alice`, `Fennik`, `Yan` | 11 |
+| **#1** | `S1` | **Vương Quốc Norman: Thanh Gươm & Hoa Hồng Thép** | `Arthur`✅ → `Thane`✅ → `Nakroth`✅ → `Arduin`✅ → `Florentino`✅ → `Astrid`✅ → `Rourke`✅ | 0 / 7 *(100% ✅)* |
+| **#2** | `S2A` | **Khởi Nguyên Thần Ma: Edras, Volkath & Bốn Bóng Hồng Đọa Lạc** | `Edras`🆕 → `Tamyn`🆕 → `Volkath`🆕 → `Marja`🆕 → `Kahlii`🆕 → `Ilumia`🆕 → `Veera`🆕 → `Maloch`🆕 | 8 / 8 |
+| **#3** | `S2B` | **Thánh Chiến Tháp Quang Minh: Lôi Thần, Thiên Sứ & Thánh Hỏa** | `Veera`🔁 → `Aleister`🆕 → `Tulen`🆕 → `Yorn`🆕 → `Alice`🆕 → `Lauriel`🆕 → `Xeniel`🆕 → `Jinna`🆕 → `Ignis`🆕 | 8 / 9 |
+| **#4** | `S2C` | **Quân Đoàn Vực Thẳm: Phẫn Nộ Phương Bắc & Điệp Viên Norman** | `Gildur`🆕 → `Taara`🆕 → `Ormarr`🆕 → `Preyta`🆕 → `Natalya`🆕 → `Omen`🆕 → `Zephys`🆕 → `Enzo`🆕 → `Raz`🆕 | 9 / 9 |
+| **#5** | `S2D` | **Hậu Trường Vực Hỗn Mang: Trùng Độc, Vu Thuật & Ác Quỷ** | `Marja`🔁 → `Kriknak`🆕 → `Mganga`🆕 → `Mina`🆕 → `Zip`🆕 → `Grakk`🆕 | 5 / 6 |
+| **#6** | `S3A` | **Rừng Nguyên Sinh Afata: Giấc Ngủ Ngàn Năm & Tổ Thụ Bình Minh** | `Maloch`🔁 → `Tel'Annas`🆕 → `Zill`🆕 → `Lumburr`🆕 → `Eland'orr`🆕 → `Krixi`✅ → `Y'bneth`🆕 → `Baldum`🆕 → `Krizzix`🆕 → `Veera`🔁 → `Helen`✅ | 7 / 11 |
+| **#7** | `S3B` | **Hoang Dã & Biển Sâu Afata: Linh Thú, Tinh Linh & Hải Quái** | `Mganga`🔁 → `Lindis`🆕 → `Arum`🆕 → `Aya`🆕 → `Erin`🆕 → `Dyadia`🆕 → `TeeMee`🆕 → `Zuka`🆕 → `Kil'Groth`🆕 → `Cresht`🆕 → `Chaugnar`🆕 → `Slimz`🆕 | 11 / 12 |
+| **#8** | `S4A` | **Trường Thành Norman: Phù Thủy Carano & Thợ Săn Quỷ Đời Đầu** | `D'Arcy`🆕 → `Sephera`🆕 → `Keera`🆕 → `Annette`🆕 → `Errol`🆕 → `Richter`🆕 → `Eland'orr`🔁 | 6 / 7 |
+| **#9** | `S4B` | **Đêm Carano Bốc Cháy: Hắc Dạ Trỗi Dậy & Thiên Mệnh** | `Lorion`🆕 → `Iggy`🆕 → `Dirak`🆕 → `Paine`🆕 → `Liliana`🆕 → `Heino`🆕 → `Ata`🆕 | 7 / 7 |
+| **#10** | `S5` | **Thành Phố Cơ Khí Mildar: Xưởng Rèn Moren & Những Kẻ Ở Lại** | `Omega`🆕 → `Skud`🆕 → `Moren`🆕 → `Elsu`🆕 → `Rourke`✅🔁 → `Fennik`🆕 → `Celica`🆕 → `Wisp`🆕 → `Max`🆕 → `Roxie`🆕 → `Biron`🆕 → `Capheny`🆕 | 11 / 12 |
+| **#11** | `S6A` | **Hội Ám Hoàng: Mạng Lưới Kazell & Bóng Ma Gia Tộc Videl** | `Valhein`✅ → `Violet`🆕 → `Quillen`🆕 → `Amily`🆕 → `Veera`🔁 → `Lorion`🔁 → `Veres`🆕 → `Thorne`🆕 → `Allain`🆕 → `Butterfly`🆕 → `Capheny`🔁 → `Bonnie`🆕 → `Goverra`🆕 → `Ishar`🆕 | 10 / 14 |
+| **#12** | `S6B` | **Đêm Thảm Sát Trang Viên Kazell** | `Stuart`🆕 → `Kaine`🆕 → `Richter`🔁 → `Sinestrea`🆕 → `Dextra`🆕 | 4 / 5 |
+| **#13** | `S7A` | **Tiểu Đội Ánh Sáng & Bí Mật Thánh Sơn** | `Edras`🔁 → `Ilumia`🔁 → `Bright`🆕 → `Laville`🆕 → `Rouie`🆕 → `Zata`🆕 → `Teeri`🆕 | 5 / 7 |
+| **#14** | `S7B` | **Cơn Bão Cát Đế Quốc Helios: Phục Quốc & Thần Địa** | `Aleister`🔁 → `Azzen'Ka`🆕 → `Murad`🆕 → `Yena`🆕 → `Bijan`🆕 | 4 / 5 |
+| **#15** | `S8A` | **Dị Tượng Biển Sâu: Bờ Biển Norman & Thành Bang Losane** | `Valhein`✅🔁 → `Bonnie`🔁 → `Dolia`🆕 → `Billow`🆕 | 2 / 4 |
+| **#16** | `S8B` | **Đảo Sương Mù: Long Ấn, Phản Đồ & Kiếm Khách Lữ Hành** | `Maloch`🔁 → `Tachi`🆕 → `Airi`🆕 → `Hayate`🆕 → `Aoi`🆕 → `Errol`🔁 → `Ryoma`🆕 | 5 / 7 |
+| **#17** | `S8C` | **Vương Quốc Rồng: Kiếm Họa, Ngai Vàng & Võ Lâm Thần Thoại** | `Ryoma`🔁 → `Yan`🆕 → `Yue`🆕 → `Bolt Baron`🆕 → `Ming`🆕 → `Qi`🆕 → `Lữ Bố`🆕 → `Điêu Thuyền`🆕 → `Triệu Vân`🆕 → `Ngộ Không`🆕 → `Toro`🆕 | 10 / 11 |
+| **#18** | `S9` | **Khe Nứt Truy Nguyên & Hậu Duệ Khởi Nguyên (Đại Kết Cục)** | `Edras`🔁 → `Tamyn`🔁 → `Violet`🔁 → `Evita`🆕 → `Flowborn`🆕 | 2 / 5 |
+
+- **Tổng hợp:** **18 Season chính danh** · **146 slot phát** · **124 tập video độc lập (`10` đã xong, `114` tập mới)** · **18 tập cầu nối `🔁`** (tiết kiệm 22 lần quay trùng).
+- **6 mục loại trừ rõ ràng:** 5 tướng Collab bản quyền ngoài (`Superman`, `The Flash`, `Wonder Woman`, `Charlotte`, `Wiro`) + 1 bản ghi trùng (`flowborn-2` gộp vào `flowborn`).
 
 ---
 
-## 4. Các Khóa Thứ Tự Thời Gian Tuyệt Đối (Không Được Vi Phạm Trong Kịch Bản)
+## 4. Các Khóa Thứ Tự Thời Gian Tuyệt Đối (`52` Khóa Nhân – Quả)
 
-1. **`Florentino` → `Astrid`:** Trong tập `Florentino`, Astrid VẪN LÀ cháu gái Công tước (chưa kế vị, cha & anh trai còn sống).
-2. **`Arduin` → `Astrid` → `Rourke`:** Arduin tử trận ở Arctica kéo theo cha anh Astrid hy sinh → Astrid lên Nữ Công Tước → Rourke cầm thư tiến cử của Nữ Công Tước Astrid sang Tân Liên Hiệp.
-3. **`Tel'Annas` → `Eland'orr` & `Krixi`:** Phát tên xuyên tim Volkath tạo ra tà khí → Eland'orr hỏng Đèn Linh Hồn khi thanh tẩy tà khí đó; còn Krixi giữ rừng trong giấc ngủ 1.000 năm của Nữ Vương.
-4. **`D'Arcy` → `Keera` & `Errol` → `Richter`:** D'Arcy đánh bại Lorion trước khi Sephera cứu Keera; Errol gặp D'Arcy khi Tướng Edmond còn sống, rồi Edmond mất mới khiến Errol hóa điên và bị Richter truy bắt.
-5. **`Lorion` → `Iggy` → `Dirak` → `Paine`:** Lorion hồi sinh → thu nạp Iggy → Đêm Carano Bốc Cháy (Dirak bị nhốt rồi phá trận trùng giờ Paine phá lời nguyền dẫn Chiến Hồn ra cứu).
-6. **`Skud` → `Elsu` & `Rourke` → `Celica`:** Skud phá Pháo Đài Giả Kim buộc Moren về Mildar trước khi gặp Elsu; Rourke tha băng Cú Đêm trước khi Celica về Mildar.
-7. **`Quillen` → `Amily` → `Veres` → `Allain`:** Amily đào tẩu 3 năm trước là nỗi ám ảnh đẩy Veres ký khế ước máu với Veera, sau đó Veres mới dẫn quân truy sát Allain.
-8. **`Capheny` → `Bonnie` → `Billow`:** Capheny nổ tung Xưởng Videl → bão & vụ nổ đánh sập cô nhi viện Ramboat của Bonnie → Valhein cứu Bonnie về Công hội → SAU ĐÓ Billow mất kiểm soát mới tập kích Valhein & Bonnie!
-9. **`Stuart` → `Kaine` → `Sinestrea` → `Dextra`:** Mắt trái Stuart chỉ bị thương khi Kaine đấm trúng đêm thảm sát trang viên Kazell; Kaine không biết Sinestrea còn sống.
-10. **Cảnh báo nhầm tên canon:** Mẹ của `Aoi` (quý tộc Okka tên Yena trong lore `aoi`) là nhân vật **khác** với `Yena` của Đế quốc Helios — tuyệt đối không trộn hai nhân vật này!
+1. **`Arthur` → `Thane` → `Arduin` / `Florentino` → `Astrid` → `Rourke`** (`S1` — đã hoàn tất 100%).
+2. **`Edras` → `Volkath` → `Marja` → `Ilumia`** (`S2A`): Edras là đạo sư đời đầu, bị Volkath đánh ngã; Marja giúp Volkath *trước* chiến tranh rồi bị Ilumia trả thù tình khi lên ngôi.
+3. **`Veera` → `Aleister`** (`S2B`): Chính sự mê hoặc của Veera kéo Aleister rời Tháp Quang Minh.
+4. **`Gildur` → `Taara`**, **`Marja` → `Kriknak`**, **`Mganga` → `Lindis`** (`S2C`/`S2D`/`S3B`).
+5. **`Tel'Annas` → `Eland'orr` & `Krixi`**, **`Veera` → `Helen`** (`S3A`).
+6. **`D'Arcy` → `Sephera` → `Keera`** & **`D'Arcy` → `Errol` → `Richter`** (`S4A`).
+7. **`Lorion` → `Iggy` → `Dirak` → `Paine`** (`S4B`).
+8. **`Omega` → `Skud` → `Moren` → `Elsu` / `Max`** & **`Rourke` → `Celica` → `Wisp`** (`S5`).
+9. **`Quillen` → `Amily` → `Veres` → `Allain`** & **`Capheny` → `Bonnie` → `Goverra` / `Billow`** (`S6A`/`S8A`).
+10. **`Stuart` → `Kaine` → `Sinestrea` → `Dextra`** (`S6B`).
+11. **`Edras` → `Bright`** (`S7A`) & **`Azzen'Ka` → `Murad`** (`S7B`).
+12. **`Maloch` → `Airi` → `Hayate` / `Aoi`** (`S8B`) & **`Yue` → `Bolt Baron`**, **`Qi` → `Lữ Bố`**, **`Ngộ Không` → `Toro`** (`S8C`).
+13. **`Violet` → `Evita` → `Flowborn`** (`S9`).
+14. **Cảnh báo nhầm tên canon:** Mẹ của `Aoi` (quý tộc Okka tên Yena trong lore `aoi`) là nhân vật **khác** với `Yena` của Đế quốc Helios — tuyệt đối không trộn hai nhân vật này!
 
 ---
 
@@ -74,6 +90,6 @@ Tài liệu tham chiếu chi tiết cho skill `aov-lore-continuity`. Nguồn d�
 
 - **Lỗi crawl dữ liệu:**
   - `chaugnar`: Mục `lore` dính bài hướng dẫn lên đồ (build guide) → bắt buộc tra nguồn canon gốc.
-  - `kilgroth`: Nửa sau mục `lore` dính gameplay tip tiếng Anh → chỉ dùng phần truyện đầu (Biển Máu, Taara, Cresht).
-  - `annette`: Mục `lore` chỉ có 2 dòng và dính tiếng Indonesia → dùng `profile` + tra thêm nguồn gốc.
-- **Nhóm tướng quan trọng bị trống `lore` (mới có `profile`):** `veera`, `volkath`, `11596` (Edras), `lauriel`, `tulen`, `yorn`, `violet`, `murad`, `azzenka`, `hayate`, `tachi`, `ybneth`, `sephera`, `liliana`, `mina`, `taara`, `zephys`, `omen`, `moren`, `max`, `wisp`, `goverra`, `thorne`, `raz`, `preyta`, `lindis`, `gildur`, `biron`, `ryoma`, `tamyn`, `evita`, `zill`, `cresht`, `slimz`, `natalya`, `enzo`. Khi viết tập chính cho bất kỳ tướng nào trong nhóm này, bắt buộc tổng hợp từ `profile` + các đoạn họ xuất hiện trong lore tướng khác + đối chiếu canon chính thức trước khi chốt kịch bản.
+  - `kilgroth`: Nửa sau mục `lore` dính gameplay tip tiếng Anh → chỉ dùng phần truyện đầu (Biển Máu, Taara đóng băng, Cresht cứu).
+  - `annette`: Mục `lore` rất ngắn và lẫn tiếng Indonesia → kết hợp `profile` + tra thêm nguồn canon gốc.
+- **Nhóm 46 tướng có `lore` trống trong JSON (chỉ có `profile`):** Khi viết tập chính cho bất kỳ tướng nào trong nhóm này (vd: `Edras`, `Tamyn`, `Volkath`, `Veera`, `Tulen`, `Yorn`, `Lauriel`, `Xeniel`, `Taara`, `Zuka`, `Moren`, `Violet`, `Murad`, `Azzen'Ka`, `Hayate`, `Evita`, `Flowborn`...), bắt buộc tổng hợp từ `profile` + cross-lore các tướng liên quan + đối chiếu canon chính thức, sau đó **phóng tác tình tiết điện ảnh** nhất quán với cam kết `[Fan-Made · Dựa trên & Phóng tác]`.
