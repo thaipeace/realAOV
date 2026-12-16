@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP15",
+  "packaged_at": "2026-12-16T17:56:07+0700",
+  "title": "[Fan-Made] KAHLII — Nữ Thần Nghiệp Chướng: Bỏ Ngai Ánh Sáng Dựng Tháp Linh Hồn | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP15/EP15_Kahlii_NuThanNghiepChuong_916_FanMade.mp4",
+      "sha256": "4aef5fac8728e624a5116486873a75d805cd5fb5d3f4bb7c3c55480df50cb653"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP15_Kahlii_NuThanNghiepChuong_916_FanMade.mp4",
+      "sha256": "4aef5fac8728e624a5116486873a75d805cd5fb5d3f4bb7c3c55480df50cb653"
+    },
+    "srt": {
+      "path": "factory916/production/EP15/EP15_Kahlii_NuThanNghiepChuong_916.srt",
+      "sha256": "bb5cf6956935b5f3be5185f756f893679efe85ab9f54b2db50d7d74fdd6e5cbf"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP15/EP15_cover_1080x1920.jpg",
+      "sha256": "4ebd3badfc597d12f988c1456e1bc99d2af6e16241b23487ea19d641b668508e"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP15/PUBLISH_PACKAGE_EP15.md",
+      "sha256": "38f60eebfab7edd7d8faa098ce4a4395807410568a77ff859268a3840bf13050"
+    }
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "episode_id": "EP14",
+  "slug": "Marja_OanHonVucTham_916",
+  "title": "[Fan-Made] MARJA — Oán Hồn Vực Thẳm: Từ Đáy Ngục U Ảnh Đến Ngày Phán Xét | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Marja (Oán Hồn Vực Thẳm)",
+  "theme_accent_rgb": [
+    214,
+    152,
+    255
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 95.9,
+  "bgm": "assets/audio/bgm_shadow_wraith_cinema.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Đại Điện Phán Quyết & Bản Án Ngục U Ảnh Của Ilumia",
+      "start": 0.0,
+      "end": 10.59,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "ĐẠI ĐIỆN PHÁN QUYẾT · NGỤC U ẢNH THÁP QUANG MINH",
+      "lines": [
+        {
+          "id": "l01_il",
+          "cast_key": "ilumia",
+          "speaker": "Ilumia",
+          "start": 0.38,
+          "duration": 9.83,
+          "mood": "Lạnh lẽo mỉa mai tràn đầy ghen tuông và đắc thắng khi tuyên án đày Marja xuống Ngục U Ảnh",
+          "text": "Tước thần vị, ném xuống Ngục U Ảnh cho trùng gặm nhấm — cái giá của tình yêu ngọt ngào lắm nhỉ, Marja?!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Lời Biện Hộ Bất Khuất Của Đệ Tử Đệ Nhất Veda",
+      "start": 10.59,
+      "end": 17.03,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1401,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dramatic dark-fantasy AAA CGI vertical close-up portrait in Veda's cold marble Judgment Hall (solo character, strictly NO distant small people): proud noble Marja in ivory-and-gold Veda collar with dark-violet hair lifts her chin defiantly toward camera with piercing luminous violet eyes and zero tears as golden chain reflections shimmer across her cheekbones. Subtle intense breathing and floating hair strands.",
+      "lines": [
+        {
+          "id": "l02_mj",
+          "cast_key": "marja",
+          "speaker": "Marja",
+          "start": 10.97,
+          "duration": 5.68,
+          "mood": "Điềm tĩnh đanh thép, kiêu hãnh minh oan trước toàn thể Tháp Quang Minh",
+          "text": "Ta giúp Volkath trước khi chiến tranh nổ ra — chưa từng một lần phản bội sư phụ Edras!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức Tháp Quang Minh & Hạt Giống Hoài Nghi",
+      "start": 17.03,
+      "end": 25.79,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 17.41,
+          "duration": 8.0,
+          "mood": "Trầm ấm bi thương kể về bước ngoặt từ thánh nữ Veda thành tội đồ vì tình yêu cấm kỵ",
+          "text": "Từng là đệ tử đệ nhất của Edras, nhưng tình yêu cấm kỵ với Volkath đã đẩy nàng vào vòng xoáy thù hận."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Món Quà Hắc Lực Bên Khe Nứt Vực Thẳm (Nối EP13)",
+      "start": 25.79,
+      "end": 35.52,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_vk",
+          "cast_key": "volkath",
+          "speaker": "Volkath",
+          "start": 26.17,
+          "duration": 8.97,
+          "mood": "Trầm ấm đầy mê hoặc và chiếm hữu khi gửi gắm mảnh hắc lực cho Marja trước cuộc chiến",
+          "text": "Giữ lấy mảnh hắc lực này, Marja… nếu ánh sáng ruồng bỏ nàng, bóng tối sẽ đón nàng trở lại!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Đáy Ngục U Ảnh Lạnh Lẽo Không Gương Soi",
+      "start": 35.52,
+      "end": 44.16,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l05_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 35.9,
+          "duration": 7.88,
+          "mood": "U tối rợn người khi tả cảnh đáy Ngục U Ảnh nơi bầy ảnh trùng cũng phải e dè khí chất Marja",
+          "text": "Mất hết thần lực nơi đáy Ngục U Ảnh, Ilumia ngỡ nàng sẽ chết mòn dưới nanh vuốt lũ ảnh trùng."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Nuôi Ảnh Trùng Bằng Máu & Lột Xác Oán Hồn Vực Thẳm",
+      "start": 44.16,
+      "end": 52.4,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 24,
+      "face_lock": {
+        "max_frame": 24,
+        "ellipse": [
+          0.54,
+          0.238,
+          0.085,
+          0.062
+        ],
+        "track_box": [
+          0.4,
+          0.14,
+          0.68,
+          0.34
+        ]
+      },
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1405,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dark gothic AAA CGI vertical continuation of the exact starting frame inside the cavernous Shadow Prison: Marja anchored solidly at center extends her wrist calmly as glowing dark-crimson blood energy feeds a swirling ring of luminous violet-emerald Shadow Worms coiling up her arms, transforming her tattered Veda robes into dark-violet Abyssal Wraith sorceress armor amidst rising purple mist.",
+      "lines": [
+        {
+          "id": "l06_mj",
+          "cast_key": "marja",
+          "speaker": "Marja",
+          "start": 44.54,
+          "duration": 7.48,
+          "mood": "Bình thản lạnh lùng đến đáng sợ khi mời bầy ảnh trùng uống máu mình để trỗi dậy",
+          "text": "Cứ ăn đi, ăn cho thật no vào… các ngươi không mạnh lên thì sao ta thoát khỏi ngục tù này?"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Pháp Sư Tầm Xa 10m: Sóng Thống Khổ & Phệ Hồn Trùng",
+      "start": 52.4,
+      "end": 58.03,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_impact",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 22,
+      "face_lock": {
+        "max_frame": 22,
+        "ellipse": [
+          0.335,
+          0.328,
+          0.048,
+          0.036
+        ],
+        "track_box": [
+          0.23,
+          0.27,
+          0.43,
+          0.41
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1406,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Ranged dark-fantasy AAA CGI continuation of the exact starting frame across the Shadow Prison hall (10m ranged battle): levitating Marja anchored center-left sweeps both hands forward unleashing a blazing dark-violet energy wave and glowing spectral-emerald soul-drain tether straight across the hall into stunned golden-armored Veda guards on the far right.",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Cai Ngục Veda",
+          "start": 52.78,
+          "duration": 4.87,
+          "mood": "Hoảng loạn kinh hãi khi bị Marja rút sinh lực từ xa bằng bầy ảnh trùng",
+          "text": "Không thể nào! Thần lực đã bị tước sạch — sao ả lại điều khiển được cả bầy ảnh trùng?!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào — Hồn Chú & Hóa Thân Ác Hồn (Nhịp 1)",
+      "start": 58.03,
+      "end": 64.67,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "shadow_swarm_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "lines": [
+        {
+          "id": "l08_mj",
+          "cast_key": "marja",
+          "speaker": "Marja",
+          "start": 58.41,
+          "duration": 5.88,
+          "mood": "Uy quyền ma mị tối thượng khi bùng nổ Hồn Chú hóa thân thành Ác Hồn bất khả xâm phạm",
+          "text": "Thứ không giết chết được ta… chỉ khiến ta mạnh hơn gấp bội — Ác Hồn!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào — Cơn Lốc Ác Hồn Phá Tan Phong Ấn Ngục U Ảnh (Im Lặng 4.0s)",
+      "start": 64.67,
+      "end": 68.67,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_wraith_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "max_frame": 24,
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "sfx_gain": 0.36,
+      "sfx_offset": 0.25,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1407,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation or blur. Cataclysmic slow-motion gothic AAA CGI continuation of the exact starting frame at the Shadow Prison gate: a blinding dark-violet and spectral-emerald wraith cyclone surges straight through falling golden Veda spears and explodes in a massive ghostly shockwave shattering the stone seal gate and blasting armored prison guards backward amid violet lightning and rubble.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào — Biển Ảnh Trùng Cuộn Trào Khỏi Ngục U Ảnh",
+      "start": 68.67,
+      "end": 76.67,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "battlefield_breakout_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 69.05,
+          "duration": 7.24,
+          "mood": "Hùng tráng rợn ngợp khi Oán Hồn Vực Thẳm phá ngục hồi sinh giữa biển ảnh trùng",
+          "text": "Từ nơi tăm tối nhất của Tháp Quang Minh, Oán Hồn Vực Thẳm đã hồi sinh giữa biển ảnh trùng!"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Cỏ Héo Dưới Chân & Ánh Sáng Dẫn Lối Của Kriknak",
+      "start": 76.67,
+      "end": 85.08,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 77.05,
+          "duration": 7.65,
+          "mood": "Trầm lắng uy nghiêm mở ra vị thế của Marja với bầy trùng độc và linh hồn lạc lối Vực Hỗn Mang",
+          "text": "Giữa bóng tối Vực Hỗn Mang, cả bầy trùng độc lẫn những linh hồn lạc lối đều quy phục trước nàng."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở Trung Tính — Lời Hẹn Ngày Phán Xét",
+      "start": 85.08,
+      "end": 91.1,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1409,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic dramatic AAA CGI vertical close-up portrait in dark purple abyssal mist (solo character, strictly NO distant small people): transformed Shadow Wraith Marja with floating obsidian-violet hair and blazing luminous violet eyes stares straight into camera with chilling calm superiority as two glowing spectral violet-emerald Shadow Worms coil slowly near her gothic silver-violet armor collar. Gentle natural breathing and drifting mist.",
+      "lines": [
+        {
+          "id": "l11_mj",
+          "cast_key": "marja",
+          "speaker": "Marja",
+          "start": 85.46,
+          "duration": 5.22,
+          "mood": "Lạnh băng thâm trầm như lời tuyên án vĩnh cửu trước khi cắt đen đột ngột",
+          "text": "Cứ chờ đấy… ngày ta trở về chính là ngày phán xét!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 91.1,
+      "end": 95.9,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "MARJA — OÁN HỒN VỰC THẲM",
+    "question": "Theo bạn, bi kịch Ngục U Ảnh là lỗi do tình yêu cấm kỵ của Marja hay lòng đố kỵ lạnh lẽo của Ilumia?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ để khám phá trọn vẹn 124 tướng gốc đại lục Athanor!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "NGỤC U ẢNH",
+      "OÁN HỒN TRỞ VỀ"
+    ],
+    "thumbnail_kicker": "AOV · BÌNH NGUYÊN KÝ",
+    "summary": "Từ đệ tử đệ nhất của Edras đến Oán Hồn Vực Thẳm khiến Tháp Quang Minh khiếp sợ! Bị Tân Nữ Thần Ilumia mượn cớ trả thù tình tước sạch thần vị và ném xuống Ngục U Ảnh cho trùng bóng tối gặm nhấm, Marja bình thản nuôi bầy Ảnh Trùng bằng chính dòng máu pha hắc lực từ Volkath — lột xác tung Sóng Thống Khổ, Phệ Hồn Trùng và Ác Hồn phá tan phong ấn chờ ngày phán xét.",
+    "alt_titles": [
+      "[Fan-Made] MARJA — Oán Hồn Vực Thẳm: Từ Đáy Ngục U Ảnh Đến Ngày Phán Xét #LienQuanMobile #Shorts",
+      "[Fan-Made] Bị Ilumia Đày Xuống Ngục U Ảnh, Marja Nuôi Ảnh Trùng Phá Ngục Thế Nào? | AOV Bình Nguyên Ký",
+      "[Fan-Made] Ác Hồn Bất Tử! Marja Phá Tan Ngục U Ảnh Trở Về Báo Thù! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Nàng giúp Volkath trước khi chiến tranh nổ ra vì tin vào lý tưởng của hắn — để rồi phải trả giá bằng chính Ngục U Ảnh dưới tay Ilumia! Theo bạn, khoảnh khắc Marja thuần phục cả bầy Ảnh Trùng lẫn Kriknak đánh dấu sự trỗi dậy đáng sợ nhất nào của Vực Hỗn Mang?"
+  }
+}

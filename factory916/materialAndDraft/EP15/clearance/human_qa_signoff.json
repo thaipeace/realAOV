@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP15",
+  "approved_by": "Owner",
+  "note": "Approved EP15 Kahlii Staging after s07b Face-Lock fix",
+  "timestamp": "2026-12-16T17:56:05+0700",
+  "episode_json_sha256": "9c283ad16620da9688a5712ee290bf9d86b3aa8fca47fb3109efacf5ffd88a5b",
+  "staging_mp4_sha256": "4aef5fac8728e624a5116486873a75d805cd5fb5d3f4bb7c3c55480df50cb653",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP13",
+  "packaged_at": "2026-12-16T12:07:25+0700",
+  "title": "[Fan-Made] VOLKATH — Chúa Tể Hắc Ám: Bẻ Xiềng Thánh Sơn, Dựng Vực Hỗn Mang | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP13/EP13_Volkath_ChuaTeHacAm_916_FanMade.mp4",
+      "sha256": "dcd5f04daa8fe139fda8661a150c782c436ed2d9081be0a8cbf1f280bb5c694a"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP13_Volkath_ChuaTeHacAm_916_FanMade.mp4",
+      "sha256": "dcd5f04daa8fe139fda8661a150c782c436ed2d9081be0a8cbf1f280bb5c694a"
+    },
+    "srt": {
+      "path": "factory916/production/EP13/EP13_Volkath_ChuaTeHacAm_916.srt",
+      "sha256": "91c9e427efad1918900f998c01ae024160f2ba347d43dfb492366554e4053177"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP13/EP13_cover_1080x1920.jpg",
+      "sha256": "980671d7d532a16b1063a69df454ebc42c0b1d77475ad17d4902ca37088da9bd"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP13/PUBLISH_PACKAGE_EP13.md",
+      "sha256": "cefe465db01bdb687bd64f029ce3a645cdf4ea86e3669fb1f1612debf506bb0a"
+    }
+  }
+}

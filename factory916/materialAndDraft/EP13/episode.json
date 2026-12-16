@@ -1,0 +1,391 @@
+{
+  "episode_id": "EP13",
+  "slug": "Volkath_ChuaTeHacAm_916",
+  "title": "[Fan-Made] VOLKATH — Chúa Tể Hắc Ám: Bẻ Xiềng Thánh Sơn, Dựng Vực Hỗn Mang | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Volkath (Chúa Tể Hắc Ám)",
+  "theme_accent_rgb": [
+    235,
+    118,
+    255
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 93.19,
+  "bgm": "assets/audio/bgm_immortal_dark_lord_cinema.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Đỉnh Thánh Sơn Orphean & Chúa Tể Hắc Ám Bẻ Xiềng",
+      "start": 0.0,
+      "end": 6.68,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "THÁNH SƠN ORPHEAN · CHÚA TỂ HẮC ÁM BỨT XIỀNG",
+      "lines": [
+        {
+          "id": "l01_vk",
+          "cast_key": "volkath",
+          "speaker": "Volkath",
+          "start": 0.38,
+          "duration": 5.92,
+          "mood": "Ngạo mạn lạnh khốc bùng nổ uy áp khi bẻ gãy xiềng xích của Tháp Quang Minh giữa bão sét",
+          "text": "Xiềng xích của Tháp Quang Minh… mà đòi trói được ý chí của Chúa Tể Hắc Ám sao?!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Cuộc Đối Thoại Định Mệnh Với Sư Phụ Edras",
+      "start": 6.68,
+      "end": 14.23,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1301,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Intense mythic dark-fantasy AAA CGI vertical close-up portrait at storm-lit Mount Orphean (solo character, strictly NO distant small people): horned Dark Lord Volkath in cracked obsidian-lava armor with windswept long black hair glares forward with icy pride and blazing orange-crimson eyes as crimson-violet hellfire embers drift upward and storm lightning flashes across his sharp jawline. Subtle intense breathing and wind-whipped hair.",
+      "lines": [
+        {
+          "id": "l02_ed",
+          "cast_key": "edras",
+          "speaker": "Edras",
+          "start": 7.06,
+          "duration": 6.79,
+          "mood": "Trầm vang đau đáu xen lẫn uy nghiêm chất vấn người học trò kiệt xuất nhất",
+          "text": "Volkath! Từ kẻ được vạn người kính ngưỡng… vì sao con lại tự bước vào Vực Thẳm?!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức Tháp Quang Minh Cổ Đại",
+      "start": 14.23,
+      "end": 22.34,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 14.61,
+          "duration": 7.35,
+          "mood": "Trầm ấm sử thi gợi lại quá khứ huy hoàng nhưng rạn nứt lý tưởng tại Tháp Quang Minh",
+          "text": "Từng là chiến thần được vạn người kính ngưỡng, nhưng Volkath khinh bỉ trật tự giả tạo của Veda."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Đêm Bí Mật Bên Khe Nứt Vực Thẳm Cùng Marja",
+      "start": 22.34,
+      "end": 29.76,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_mj",
+          "cast_key": "marja",
+          "speaker": "Marja",
+          "start": 22.72,
+          "duration": 6.66,
+          "mood": "Trầm ấm sâu lắng đầy tin tưởng và thủy chung giữa bóng tối Khe Nứt Vực Thẳm",
+          "text": "Cả Tháp Quang Minh quay lưng với chàng… nhưng chỉ mình thiếp hiểu lý tưởng của chàng, Volkath!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Dựng Vực Hỗn Mang, Trao Quỷ Kiếm Cho Maloch",
+      "start": 29.76,
+      "end": 39.29,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l05_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 30.14,
+          "duration": 8.77,
+          "mood": "Hùng tráng lạnh lùng mô tả bước ngoặt thành lập đế chế Vực Hỗn Mang",
+          "text": "Bứt khỏi Thánh Sơn, Volkath dựng Vực Hỗn Mang — dùng Maloch kìm chế Veera, châm ngòi Thần Ma Phân Ly!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Chạm Trán Mối Thù Hàng Thế Kỷ Của Ilumia",
+      "start": 39.29,
+      "end": 48.39,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 24,
+      "face_lock": {
+        "max_frame": 24,
+        "ellipse": [
+          0.52,
+          0.345,
+          0.078,
+          0.062
+        ],
+        "track_box": [
+          0.4,
+          0.23,
+          0.64,
+          0.42
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1305,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dramatic dark-fantasy AAA CGI vertical continuation of the exact starting frame on a burning rocky Mount Orphean ridge: Volkath anchored solidly at center grips his jagged abyssal halberd with fierce defiance as blazing golden holy light beams crash downward around him from the celestial magic circle overhead, throwing embers and golden dust while his tattered red cape whips in storm wind.",
+      "lines": [
+        {
+          "id": "l06_il",
+          "cast_key": "ilumia",
+          "speaker": "Ilumia",
+          "start": 39.67,
+          "duration": 8.34,
+          "mood": "Cao quý lạnh lẽo dồn nén uất hận tình thù hàng thế kỷ trước kẻ phản đồ Veda",
+          "text": "Hàng thế kỷ qua ta từng dõi theo ngươi… để rồi hôm nay phải tự tay nghiền nát kẻ phản đồ!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Bá Vương Trảo & Bá Vương Trảm Kích Nổ Ấn Ký Ma Quân",
+      "start": 48.39,
+      "end": 53.48,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_impact",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 22,
+      "face_lock": {
+        "max_frame": 22,
+        "ellipse": [
+          0.465,
+          0.352,
+          0.064,
+          0.056
+        ],
+        "track_box": [
+          0.37,
+          0.25,
+          0.56,
+          0.42
+        ]
+      },
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1306,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Explosive slow-motion dark-fantasy AAA CGI continuation of the exact starting frame on a burning marble battlefield: Volkath anchored center-left sweeps his jagged abyssal halberd in a blazing crimson-violet 360-degree arc along his glowing purple claw tether, detonating dark-crimson rune bursts across staggered golden-armored Temple of Light knights on the right amid sparks and shattered marble.",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Tướng Tháp Quang Minh",
+          "start": 48.77,
+          "duration": 4.33,
+          "mood": "Hoảng hốt thúc quân giữ đội hình khi Ấn Ký Ma Quân phát nổ",
+          "text": "Ấn ký Ma Quân đã kích nổ — giữ chặt đội hình, đừng để hắn hóa thân kỵ sĩ!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào — Bất Tử Ma Thân & Chiến Mã Hắc Ám (Nhịp 1)",
+      "start": 53.48,
+      "end": 60.75,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "immortal_steed_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "lines": [
+        {
+          "id": "l08_vk",
+          "cast_key": "volkath",
+          "speaker": "Volkath",
+          "start": 53.86,
+          "duration": 6.51,
+          "mood": "Cuồng uy bá đạo tối thượng khi hiệu triệu chiến mã hắc ám kích hoạt Bất Tử Ma Thân",
+          "text": "Mọi luật lệ Thần tộc đều phải quỳ gối — Bất Tử Ma Thân!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào — Giáng Đại Kích Sóng Xung Kích Huyết Sắc (Im Lặng 4.0s)",
+      "start": 60.75,
+      "end": 64.75,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_abyss_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "max_frame": 24,
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "sfx_gain": 0.36,
+      "sfx_offset": 0.25,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1307,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation or blur. Monumental slow-motion dark-fantasy AAA CGI continuation of the exact starting frame across the Temple of Light marble battle line: blazing crimson-violet Immortal Dark Lord Volkath slams his massive abyssal halberd deep into cracked marble as a colossal blood-crimson magma shockwave explodes outward beneath his rearing flaming shadow steed, blasting golden-armored knights skyward in hellfire sparks and stone debris.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào — Đại Quân Vực Hỗn Mang Tràn Về Hướng Afata",
+      "start": 64.75,
+      "end": 73.48,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "battlefield_breakout_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 65.13,
+          "duration": 7.97,
+          "mood": "Hào sảng bi tráng mô tả bước tiến áp đảo của quân đoàn Vực Hỗn Mang hướng về cánh rừng Afata",
+          "text": "Từ tro tàn Thánh Sơn, đại quân Vực Hỗn Mang tràn khắp Athanor — hướng thẳng về cánh rừng cổ Afata!"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Ánh Sét Giáng Xuống Ngục U Ảnh & Bi Kịch Marja",
+      "start": 73.48,
+      "end": 80.87,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 73.86,
+          "duration": 6.63,
+          "mood": "Trầm lắng u tối mở ra nỗi đau sắp giáng xuống người con gái từng mở lối cho Volkath",
+          "text": "Nhưng ngọn lửa chiến tranh lại biến người con gái duy nhất thấu hiểu hắn thành tội đồ của Veda."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở Đơn Tuyến Dẫn Sang Marja — Dục Vọng Chiếm Hữu Của Ma Vương",
+      "start": 80.87,
+      "end": 88.39,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1309,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic dramatic AAA CGI vertical close-up portrait against storm-lit dark sky (solo character, strictly NO distant small people): horned Dark Lord Volkath looks straight into camera with blazing orange-crimson eyes and an arrogant fiercely possessive half-smirk as warm crimson-violet hellfire embers rise slowly across his obsidian armor and jagged dark-purple halberd blade, gentle natural breathing and wind-tousled hair.",
+      "lines": [
+        {
+          "id": "l11_vk",
+          "cast_key": "volkath",
+          "speaker": "Volkath",
+          "start": 81.25,
+          "duration": 6.72,
+          "mood": "Trầm khàn sắc lạnh tràn đầy dục vọng chiếm hữu trước khi cắt đen đột ngột",
+          "text": "Giam nàng xuống Ngục U Ảnh sao? Marja… vẫn thuộc về ta!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 88.39,
+      "end": 93.19,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "VOLKATH — CHÚA TỂ HẮC ÁM",
+    "question": "Theo bạn, Volkath là kẻ phản đồ tàn nhẫn hay vị vua dám phá bỏ luật lệ cổ hủ của Tháp Quang Minh?",
+    "cta": "Đón xem bi kịch của Marja ở chặng tiếp theo trên VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "BẤT TỬ MA THÂN",
+      "CHÚA TỂ HẮC ÁM"
+    ],
+    "thumbnail_kicker": "AOV · BÌNH NGUYÊN KÝ",
+    "summary": "Từ vị thần được vạn người kính ngưỡng trên Tháp Quang Minh đến Chúa Tể Hắc Ám dựng nên Vực Hỗn Mang! Sau đêm bẻ gãy xiềng xích Thánh Sơn Orphean và nhận lấy niềm tin của Marja bên Khe Nứt Vực Thẳm, Volkath tung trọn Bá Vương Trảo, Bá Vương Trảm và Bất Tử Ma Thân xé nát đội hình Veda — mở màn cuộc chiến Thần Ma Phân Ly và đẩy Marja vào bi kịch Ngục U Ảnh.",
+    "alt_titles": [
+      "[Fan-Made] VOLKATH — Chúa Tể Hắc Ám: Bẻ Xiềng Thánh Sơn, Dựng Vực Hỗn Mang #LienQuanMobile #Shorts",
+      "[Fan-Made] Vì Sao Volkath Phản Bội Tháp Quang Minh Và Mối Tình Bi Kịch Với Marja? | AOV Bình Nguyên Ký",
+      "[Fan-Made] Bất Tử Ma Thân! Volkath Cưỡi Chiến Mã Hắc Ám Càn Quét Thánh Sơn! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Từng là học trò kiệt xuất nhất của Edras và là người khiến cả Ilumia lẫn Marja vướng vào vòng xoáy yêu hận — bạn nghĩ Volkath phản bội ánh sáng vì tham vọng hay vì trật tự giả tạo của Veda? Đón xem tập kế tiếp về Marja ngay trong Season 2A nhé!"
+  }
+}

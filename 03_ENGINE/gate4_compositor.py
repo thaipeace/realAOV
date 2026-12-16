@@ -653,6 +653,267 @@ class DualBalanceSlashField:
         ).astype(np.uint8)
 
 
+class HolySpearConvergenceField:
+    """Radiant golden-platinum converging holy spears & sunset aura rings for Tamyn's Thánh Thương Quy Tụ."""
+    def __init__(self, w: int, h: int, count: int = 24, seed: int = 1208):
+        self.w, self.h, self.count = w, h, count
+        rng = np.random.default_rng(seed)
+        self.ang = np.linspace(0.0, 2.0 * math.pi, count, endpoint=False, dtype=np.float32) + rng.uniform(-0.08, 0.08, count).astype(np.float32)
+        self.ph = rng.uniform(0.0, 1.0, count).astype(np.float32)
+        self.spd = rng.uniform(1.35, 2.15, count).astype(np.float32)
+        self.tail = rng.uniform(135.0, 260.0, count).astype(np.float32)
+        self.thick = rng.uniform(2.6, 5.2, count).astype(np.float32)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        glow = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        core = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        cx, cy = int(self.w * 0.50), int(self.h * 0.48)
+        r_outer = 0.68 * max(self.w, self.h)
+
+        # 3 pulsing sunset golden-amber rings + subtle suppressed dark-violet inner crackle ring
+        for k in range(3):
+            cyc = (t * 1.15 + k * 0.333) % 1.0
+            rx = int(self.w * (0.20 + 0.38 * (1.0 - cyc)))
+            ry = int(rx * 1.06)
+            al = math.sin(math.pi * cyc) * 0.90
+            cv2.ellipse(glow, (cx, cy), (rx, ry), 0, 0, 360, (85 * al, 205 * al, 255 * al), 9, cv2.LINE_AA)
+            cv2.ellipse(core, (cx, cy), (rx, ry), 0, 0, 360, (225 * al, 248 * al, 255 * al), 2, cv2.LINE_AA)
+        v_pulse = 0.45 + 0.35 * math.sin(t * 7.2)
+        v_ang = int((t * 125.0) % 360)
+        cv2.ellipse(glow, (cx, cy), (int(self.w * 0.17), int(self.w * 0.19)), v_ang, 0, 140, (215 * v_pulse, 55 * v_pulse, 165 * v_pulse), 5, cv2.LINE_AA)
+
+        # 24 radiant golden-platinum throwing spears converging sharply inward toward (cx, cy)
+        for i in range(self.count):
+            cyc = (t * self.spd[i] + self.ph[i]) % 1.0
+            r_head = max(24.0, r_outer * (1.0 - cyc))
+            r_tail = min(r_outer + 80.0, r_head + self.tail[i] * (0.65 + 0.35 * cyc))
+            dx, dy = math.cos(self.ang[i]), math.sin(self.ang[i])
+            hx, hy = int(cx + dx * r_head), int(cy + dy * r_head)
+            tx, ty = int(cx + dx * r_tail), int(cy + dy * r_tail)
+            al = math.sin(math.pi * cyc) * 0.95
+            th = max(2, int(self.thick[i] * (0.65 + 0.35 * al)))
+            cv2.line(glow, (tx, ty), (hx, hy), (85 * al, 215 * al, 255 * al), th * 3, cv2.LINE_AA)
+            cv2.circle(glow, (hx, hy), th * 2 + 2, (115 * al, 228 * al, 255 * al), -1, cv2.LINE_AA)
+            cv2.line(core, (tx, ty), (hx, hy), (230 * al, 252 * al, 255 * al), max(1, th - 1), cv2.LINE_AA)
+            cv2.circle(core, (hx, hy), max(2, th), (248 * al, 254 * al, 255 * al), -1, cv2.LINE_AA)
+
+        return np.clip(
+            bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 10.0) * 0.72 + cv2.GaussianBlur(core, (0, 0), 1.5) * 0.90,
+            0, 255,
+        ).astype(np.uint8)
+
+
+class ImmortalDarkLordField:
+    """Crimson-violet immortal blood-seal rings & abyssal halberd lightning arcs for Volkath's Bất Tử Ma Thân."""
+    def __init__(self, w: int, h: int, count: int = 24, seed: int = 1308):
+        self.w, self.h, self.count = w, h, count
+        rng = np.random.default_rng(seed)
+        self.ang = np.linspace(0.0, 2.0 * math.pi, count, endpoint=False, dtype=np.float32) + rng.uniform(-0.10, 0.10, count).astype(np.float32)
+        self.ph = rng.uniform(0.0, 1.0, count).astype(np.float32)
+        self.spd = rng.uniform(1.30, 2.20, count).astype(np.float32)
+        self.tail = rng.uniform(120.0, 240.0, count).astype(np.float32)
+        self.thick = rng.uniform(2.6, 5.4, count).astype(np.float32)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        glow = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        core = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        cx, cy = int(self.w * 0.50), int(self.h * 0.48)
+        r_outer = 0.62 * max(self.w, self.h)
+
+        # 3 pulsing concentric crimson-violet immortal blood-seal rings
+        for k in range(3):
+            cyc = (t * 1.12 + k * 0.333) % 1.0
+            rx = int(self.w * (0.20 + 0.38 * cyc))
+            ry = int(rx * 1.08)
+            al = math.sin(math.pi * cyc) * 0.92
+            col = (85 * al, 45 * al, 255 * al) if k % 2 == 0 else (235 * al, 60 * al, 185 * al)
+            cv2.ellipse(glow, (cx, cy), (rx, ry), 0, 0, 360, col, 10, cv2.LINE_AA)
+            cv2.ellipse(core, (cx, cy), (rx, ry), 0, 0, 360, (225 * al, 195 * al, 255 * al), 2, cv2.LINE_AA)
+
+        # 24 sweeping jagged crimson-violet halberd energy streaks & dark lightning arcs spiraling/bursting outward
+        for i in range(self.count):
+            cyc = (t * self.spd[i] + self.ph[i]) % 1.0
+            r0 = 36.0 + cyc * r_outer * 0.72
+            r1 = r0 + self.tail[i] * (0.6 + 0.4 * cyc)
+            ang0 = self.ang[i] + 0.22 * math.sin(t * 3.4 + i)
+            ang_m = ang0 + (0.14 if i % 2 == 0 else -0.14)
+            rm = 0.5 * (r0 + r1)
+            p0 = (int(cx + math.cos(ang0) * r0), int(cy + math.sin(ang0) * r0))
+            pm = (int(cx + math.cos(ang_m) * rm), int(cy + math.sin(ang_m) * rm))
+            p1 = (int(cx + math.cos(ang0) * r1), int(cy + math.sin(ang0) * r1))
+            al = math.sin(math.pi * cyc) * 0.92
+            th = max(2, int(self.thick[i] * (0.65 + 0.35 * al)))
+            col = (85 * al, 45 * al, 255 * al) if i % 2 == 0 else (235 * al, 60 * al, 185 * al)
+            cv2.line(glow, p0, pm, col, th * 3, cv2.LINE_AA)
+            cv2.line(glow, pm, p1, col, th * 3, cv2.LINE_AA)
+            cv2.line(core, p0, pm, (225 * al, 195 * al, 255 * al), max(1, th - 1), cv2.LINE_AA)
+            cv2.line(core, pm, p1, (225 * al, 195 * al, 255 * al), max(1, th - 1), cv2.LINE_AA)
+
+        return np.clip(
+            bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 10.0) * 0.74 + cv2.GaussianBlur(core, (0, 0), 1.5) * 0.90,
+            0, 255,
+        ).astype(np.uint8)
+
+
+class SoulLegionField:
+    """Swirling translucent cyan-turquoise & violet radiant soul streaks and spirit halos for Kahlii's Binh Đoàn Linh Hồn."""
+    def __init__(self, w: int, h: int, count: int = 30, seed: int = 1508):
+        self.w, self.h, self.count = w, h, count
+        rng = np.random.default_rng(seed)
+        self.ph = rng.uniform(0.0, 1.0, count).astype(np.float32)
+        self.rad = rng.uniform(0.14, 0.44, count).astype(np.float32)
+        self.spd = rng.uniform(0.95, 1.75, count).astype(np.float32)
+        self.y0 = rng.uniform(0.14 * h, 0.88 * h, count).astype(np.float32)
+        self.thick = rng.uniform(2.5, 4.8, count).astype(np.float32)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        glow = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        core = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        cx, cy = int(self.w * 0.50), int(self.h * 0.46)
+
+        # Concentric glowing spirit halos expanding behind Kahlii
+        for k in range(3):
+            cyc = (t * 0.92 + k * 0.333) % 1.0
+            rx = int(self.w * (0.16 + 0.36 * cyc))
+            ry = int(rx * 1.08)
+            al = math.sin(math.pi * cyc) * 0.86
+            col = (245 * al, 225 * al, 110 * al) if k % 2 == 0 else (230 * al, 120 * al, 195 * al)
+            cv2.ellipse(glow, (cx, cy), (rx, ry), int((t * 48 + k * 50) % 360), 0, 280, col, 9, cv2.LINE_AA)
+            cv2.ellipse(core, (cx, cy), (rx, ry), int((t * 48 + k * 50) % 360), 0, 280, (250 * al, 245 * al, 255 * al), 2, cv2.LINE_AA)
+
+        # 30 translucent cyan-turquoise and violet radiant soul streaks rising & converging
+        for i in range(self.count):
+            cyc = (t * self.spd[i] + self.ph[i]) % 1.0
+            ang = cyc * 2.0 * math.pi + i * 0.42
+            r = self.w * self.rad[i] * (0.70 + 0.35 * math.sin(math.pi * cyc))
+            y_cur = self.y0[i] - cyc * self.h * 0.34
+            pts = []
+            for s in range(4):
+                a_s = ang - s * 0.18
+                ys = y_cur + s * 20.0
+                pts.append((int(cx + math.cos(a_s) * r), int((ys + math.sin(a_s) * 24.0) % self.h)))
+            al = math.sin(math.pi * cyc) * 0.90
+            th = max(2, int(self.thick[i] * (0.7 + 0.3 * al)))
+            col = (245 * al, 225 * al, 110 * al) if i % 2 == 0 else (230 * al, 120 * al, 195 * al)
+            head_col = (255 * al, 248 * al, 220 * al) if i % 2 == 0 else (248 * al, 220 * al, 255 * al)
+            for j in range(len(pts) - 1):
+                cv2.line(glow, pts[j], pts[j + 1], col, th * 2 + 2, cv2.LINE_AA)
+                cv2.line(core, pts[j], pts[j + 1], head_col, max(1, th - 1), cv2.LINE_AA)
+            cv2.circle(glow, pts[0], th + 4, col, -1, cv2.LINE_AA)
+            cv2.circle(core, pts[0], max(2, th), head_col, -1, cv2.LINE_AA)
+
+        return np.clip(
+            bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 10.0) * 0.72 + cv2.GaussianBlur(core, (0, 0), 1.5) * 0.88,
+            0, 255,
+        ).astype(np.uint8)
+
+
+class ShadowSwarmWraithField:
+    """Spiraling violet-emerald Shadow Worms (Ảnh Trùng Hồn Chú) & ghostly wraith rings for Marja's Ác Hồn."""
+    def __init__(self, w: int, h: int, count: int = 28, seed: int = 1408):
+        self.w, self.h, self.count = w, h, count
+        rng = np.random.default_rng(seed)
+        self.ph = rng.uniform(0.0, 1.0, count).astype(np.float32)
+        self.rad = rng.uniform(0.16, 0.44, count).astype(np.float32)
+        self.spd = rng.uniform(1.1, 2.0, count).astype(np.float32)
+        self.y0 = rng.uniform(0.15 * h, 0.90 * h, count).astype(np.float32)
+        self.thick = rng.uniform(2.8, 5.2, count).astype(np.float32)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        glow = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        core = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        cx, cy = int(self.w * 0.50), int(self.h * 0.48)
+
+        # 3 pulsing ghostly dark-violet & eerie emerald-cyan spectral wraith rings
+        for k in range(3):
+            cyc = (t * 1.05 + k * 0.333) % 1.0
+            rx = int(self.w * (0.18 + 0.36 * cyc))
+            ry = int(rx * 1.10)
+            al = math.sin(math.pi * cyc) * 0.88
+            col = (225 * al, 55 * al, 195 * al) if k % 2 == 0 else (165 * al, 245 * al, 95 * al)
+            cv2.ellipse(glow, (cx, cy), (rx, ry), int((t * 60 + k * 45) % 360), 0, 260, col, 9, cv2.LINE_AA)
+            cv2.ellipse(core, (cx, cy), (rx, ry), int((t * 60 + k * 45) % 360), 0, 260, (240 * al, 220 * al, 255 * al), 2, cv2.LINE_AA)
+
+        # 28 undulating glowing Shadow Worms spiraling upward around Marja
+        for i in range(self.count):
+            cyc = (t * self.spd[i] + self.ph[i]) % 1.0
+            ang = cyc * 2.2 * math.pi + i * 0.45
+            r = self.w * self.rad[i] * (0.65 + 0.45 * math.sin(math.pi * cyc))
+            y_cur = self.y0[i] - cyc * self.h * 0.32
+            pts = []
+            for s in range(4):
+                a_s = ang - s * 0.22
+                ys = y_cur + s * 22.0
+                pts.append((int(cx + math.cos(a_s) * r), int((ys + math.sin(a_s) * 28.0) % self.h)))
+            al = math.sin(math.pi * cyc) * 0.90
+            th = max(2, int(self.thick[i] * (0.7 + 0.3 * al)))
+            col = (225 * al, 65 * al, 195 * al) if i % 2 == 0 else (165 * al, 245 * al, 105 * al)
+            head_col = (245 * al, 215 * al, 255 * al) if i % 2 == 0 else (215 * al, 255 * al, 235 * al)
+            for j in range(len(pts) - 1):
+                cv2.line(glow, pts[j], pts[j + 1], col, th * 2 + 2, cv2.LINE_AA)
+                cv2.line(core, pts[j], pts[j + 1], head_col, max(1, th - 1), cv2.LINE_AA)
+            cv2.circle(glow, pts[0], th + 4, col, -1, cv2.LINE_AA)
+            cv2.circle(core, pts[0], max(2, th), head_col, -1, cv2.LINE_AA)
+
+        return np.clip(
+            bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 10.0) * 0.74 + cv2.GaussianBlur(core, (0, 0), 1.5) * 0.90,
+            0, 255,
+        ).astype(np.uint8)
+
+
+class SoulLegionField:
+    """Swirling translucent cyan-turquoise & violet radiant soul streaks and spirit halos for Kahlii's Binh Đoàn Linh Hồn."""
+    def __init__(self, w: int, h: int, count: int = 30, seed: int = 1508):
+        self.w, self.h, self.count = w, h, count
+        rng = np.random.default_rng(seed)
+        self.ph = rng.uniform(0.0, 1.0, count).astype(np.float32)
+        self.rad = rng.uniform(0.14, 0.44, count).astype(np.float32)
+        self.spd = rng.uniform(0.95, 1.75, count).astype(np.float32)
+        self.y0 = rng.uniform(0.14 * h, 0.88 * h, count).astype(np.float32)
+        self.thick = rng.uniform(2.5, 4.8, count).astype(np.float32)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        glow = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        core = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        cx, cy = int(self.w * 0.50), int(self.h * 0.46)
+
+        # Concentric glowing spirit halos expanding behind Kahlii
+        for k in range(3):
+            cyc = (t * 0.92 + k * 0.333) % 1.0
+            rx = int(self.w * (0.16 + 0.36 * cyc))
+            ry = int(rx * 1.08)
+            al = math.sin(math.pi * cyc) * 0.86
+            col = (245 * al, 225 * al, 110 * al) if k % 2 == 0 else (230 * al, 120 * al, 195 * al)
+            cv2.ellipse(glow, (cx, cy), (rx, ry), int((t * 48 + k * 50) % 360), 0, 280, col, 9, cv2.LINE_AA)
+            cv2.ellipse(core, (cx, cy), (rx, ry), int((t * 48 + k * 50) % 360), 0, 280, (250 * al, 245 * al, 255 * al), 2, cv2.LINE_AA)
+
+        # 30 translucent cyan-turquoise and violet radiant soul streaks rising & converging
+        for i in range(self.count):
+            cyc = (t * self.spd[i] + self.ph[i]) % 1.0
+            ang = cyc * 2.0 * math.pi + i * 0.42
+            r = self.w * self.rad[i] * (0.70 + 0.35 * math.sin(math.pi * cyc))
+            y_cur = self.y0[i] - cyc * self.h * 0.34
+            pts = []
+            for s in range(4):
+                a_s = ang - s * 0.18
+                ys = y_cur + s * 20.0
+                pts.append((int(cx + math.cos(a_s) * r), int((ys + math.sin(a_s) * 24.0) % self.h)))
+            al = math.sin(math.pi * cyc) * 0.90
+            th = max(2, int(self.thick[i] * (0.7 + 0.3 * al)))
+            col = (245 * al, 225 * al, 110 * al) if i % 2 == 0 else (230 * al, 120 * al, 195 * al)
+            head_col = (255 * al, 248 * al, 220 * al) if i % 2 == 0 else (248 * al, 220 * al, 255 * al)
+            for j in range(len(pts) - 1):
+                cv2.line(glow, pts[j], pts[j + 1], col, th * 2 + 2, cv2.LINE_AA)
+                cv2.line(core, pts[j], pts[j + 1], head_col, max(1, th - 1), cv2.LINE_AA)
+            cv2.circle(glow, pts[0], th + 4, col, -1, cv2.LINE_AA)
+            cv2.circle(core, pts[0], max(2, th), head_col, -1, cv2.LINE_AA)
+
+        return np.clip(
+            bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 10.0) * 0.72 + cv2.GaussianBlur(core, (0, 0), 1.5) * 0.88,
+            0, 255,
+        ).astype(np.uint8)
+
+
 def _wrap(draw: ImageDraw.ImageDraw, text: str, font, max_w: int, stroke: int = 4) -> list[str]:
     lines, cur = [], []
     for word in text.split():
@@ -791,6 +1052,18 @@ class _SceneLoader:
         elif self.preset == "dual_balance_1080p":
             self.particles = ParticleField(self.w, self.h, 54, 1107, "ember")
             self.meteors = DualBalanceSlashField(self.w, self.h, 24, 1108)
+        elif self.preset == "holy_spear_convergence_1080p":
+            self.particles = ParticleField(self.w, self.h, 52, 1207, "ember")
+            self.meteors = HolySpearConvergenceField(self.w, self.h, 24, 1208)
+        elif self.preset == "immortal_steed_1080p":
+            self.particles = ParticleField(self.w, self.h, 54, 1307, "ember")
+            self.meteors = ImmortalDarkLordField(self.w, self.h, 24, 1308)
+        elif self.preset == "shadow_swarm_1080p":
+            self.particles = ParticleField(self.w, self.h, 24, 1407, "violet_smoke")
+            self.meteors = ShadowSwarmWraithField(self.w, self.h, 28, 1408)
+        elif self.preset == "soul_legion_1080p":
+            self.particles = ParticleField(self.w, self.h, 30, 1507, "firefly")
+            self.meteors = SoulLegionField(self.w, self.h, 30, 1508)
         elif self.preset == "lokheim_veera_reveal_1080p":
             self.particles = ParticleField(self.w, self.h, 36, 209, "ember")
             self.meteors = ParticleField(self.w, self.h, 18, 210, "violet_smoke")
@@ -819,7 +1092,7 @@ class _SceneLoader:
             fr = _crop_cam(raw_fr, self.w, self.h, 1.0, px, 0.5)
             if self.preset == "ai_i2v_impact" and 0.85 <= t_rel <= 1.45:
                 fr = _chromatic_shake(fr, self.w, self.h, math.sin(math.pi * (t_rel - 0.85) / 0.60), t_rel)
-            elif self.preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_impact"):
+            elif self.preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact"):
                 if 0.25 <= t_rel <= 0.95:
                     fr = _chromatic_shake(fr, self.w, self.h, math.sin(math.pi * (t_rel - 0.25) / 0.70) * 1.25, t_rel)
                 if 0.28 <= t_rel <= 0.58:
@@ -844,6 +1117,14 @@ class _SceneLoader:
                         flash_bgr = (135, 220, 255)
                     elif self.preset == "ai_i2v_dual_impact":
                         flash_bgr = (225, 210, 255)
+                    elif self.preset == "ai_i2v_spear_impact":
+                        flash_bgr = (165, 232, 255)
+                    elif self.preset == "ai_i2v_abyss_impact":
+                        flash_bgr = (185, 110, 255)
+                    elif self.preset == "ai_i2v_wraith_impact":
+                        flash_bgr = (215, 155, 245)
+                    elif self.preset == "ai_i2v_soul_impact":
+                        flash_bgr = (245, 232, 165)
                     else:
                         flash_bgr = (215, 255, 232)
                     fr = cv2.addWeighted(fr, 1.0 - fl, np.full_like(fr, flash_bgr), fl, 0)
@@ -946,6 +1227,30 @@ class _SceneLoader:
             dual_tint = xg * np.array([0.35, 0.85, 1.0], dtype=np.float32) + rg * np.array([0.95, 0.28, 0.78], dtype=np.float32)
             fr = np.clip(fr.astype(np.float32) + dual_tint * (18.0 * pu), 0, 255).astype(np.uint8)
             return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.20)
+        if self.preset == "holy_spear_convergence_1080p":
+            fr = _crop_cam(self.img_big, self.w, self.h, 1.02 + 0.085 * sp, px, 0.52 - 0.025 * sp)
+            pu = 0.5 + 0.5 * math.sin(t_rel * 4.6)
+            ys = np.linspace(1.0, 0.0, self.h, dtype=np.float32)[:, None, None] ** 1.45
+            fr = np.clip(fr.astype(np.float32) + ys * (18.0 * pu) * np.array([0.32, 0.80, 1.0], dtype=np.float32), 0, 255).astype(np.uint8)
+            return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.20)
+        if self.preset == "immortal_steed_1080p":
+            fr = _crop_cam(self.img_big, self.w, self.h, 1.02 + 0.085 * sp, px, 0.52 - 0.025 * sp)
+            pu = 0.5 + 0.5 * math.sin(t_rel * 4.8)
+            ys = np.linspace(0.0, 1.0, self.h, dtype=np.float32)[:, None, None] ** 1.45
+            fr = np.clip(fr.astype(np.float32) + ys * (18.0 * pu) * np.array([0.85, 0.22, 1.0], dtype=np.float32), 0, 255).astype(np.uint8)
+            return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.22)
+        if self.preset == "shadow_swarm_1080p":
+            fr = _crop_cam(self.img_big, self.w, self.h, 1.02 + 0.085 * sp, px, 0.52 - 0.025 * sp)
+            pu = 0.5 + 0.5 * math.sin(t_rel * 4.5)
+            ys = np.linspace(0.0, 1.0, self.h, dtype=np.float32)[:, None, None] ** 1.45
+            fr = np.clip(fr.astype(np.float32) + ys * (18.0 * pu) * np.array([0.88, 0.42, 0.78], dtype=np.float32), 0, 255).astype(np.uint8)
+            return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.24)
+        if self.preset == "soul_legion_1080p":
+            fr = _crop_cam(self.img_big, self.w, self.h, 1.02 + 0.085 * sp, px, 0.52 - 0.025 * sp)
+            pu = 0.5 + 0.5 * math.sin(t_rel * 4.4)
+            ys = np.linspace(0.0, 1.0, self.h, dtype=np.float32)[:, None, None] ** 1.45
+            fr = np.clip(fr.astype(np.float32) + ys * (18.0 * pu) * np.array([0.95, 0.78, 0.55], dtype=np.float32), 0, 255).astype(np.uint8)
+            return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.22)
         if self.preset == "lokheim_veera_reveal_1080p":
             fr = _crop_cam(self.img_big, self.w, self.h, 1.00 + 0.10 * sp, 0.50 + 0.07 * sp, 0.50 - 0.07 * sp)
             pu = 0.55 + 0.45 * math.sin(t_rel * 3.2)

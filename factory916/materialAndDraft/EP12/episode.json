@@ -1,0 +1,391 @@
+{
+  "episode_id": "EP12",
+  "slug": "Tamyn_ChienThanQuangMinh_916",
+  "title": "[Fan-Made] TAMYN — Chiến Thần Quang Minh: Nén Hắc Ám, Một Thương Giữ Cấm Địa | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Tamyn (Chiến Thần Quang Minh)",
+  "theme_accent_rgb": [
+    255,
+    224,
+    122
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 86.63,
+  "bgm": "assets/audio/bgm_holy_spear_cinema.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Cấm Địa Tháp Quang Minh & Đạo Quân Tiên Phong Vực Thẳm",
+      "start": 0.0,
+      "end": 6.92,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "CẤM ĐỊA THÁP QUANG MINH · CHIẾN THẦN ĐỘC THỦ",
+      "lines": [
+        {
+          "id": "l01_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Tướng Ma Tộc",
+          "start": 0.38,
+          "duration": 6.16,
+          "mood": "Ngạo mạn khinh miệt khi thấy một mình Tamyn dám đứng cản cả đội tiên phong Vực Thẳm giữa bão sét",
+          "text": "Bán thần bị hắc ám ăn mòn như ngươi… mà đòi một mình cản quân Vực Thẳm sao?!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Lời Cảnh Cáo Của Chiến Thần Quang Minh",
+      "start": 6.92,
+      "end": 12.13,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1201,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Epic mythic dark-fantasy AAA CGI vertical close-up portrait in storm rain at Veda's Forbidden Sanctum (solo character, strictly NO distant small people): sharp proud Tamyn in ivory-and-gold celestial armor with silver-streaked dark hair raises his fierce glowing golden eyes straight forward as the faint dark-violet vein on his right cheek dims under golden holy light while his radiant golden-platinum short spear blazes with warm sparks. Subtle intense breathing, rain droplets gliding down armor, wind-whipped hair strands.",
+      "lines": [
+        {
+          "id": "l02_tm",
+          "cast_key": "tamyn",
+          "speaker": "Tamyn",
+          "start": 7.3,
+          "duration": 4.45,
+          "mood": "Đanh thép, lạnh lùng uy áp tuyệt đối khi cảnh cáo kẻ dám xâm phạm Cấm Địa",
+          "text": "Bước qua bậc thềm Cấm Địa này… các ngươi chỉ có một kết cục duy nhất!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Lời Thề Cổ Đại Trên Thánh Sơn Cùng Edras",
+      "start": 12.13,
+      "end": 20.29,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_ed",
+          "cast_key": "edras",
+          "speaker": "Edras",
+          "start": 12.51,
+          "duration": 7.4,
+          "mood": "Trầm vang trang nghiêm đầy khí phách cổ đại khi khắc lời thề bất diệt cùng chiến hữu Tamyn",
+          "text": "Tamyn, dù chiến tranh kéo dài ngàn năm… tuyệt đối đừng bao giờ sa đọa vào hắc ám!"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Vết Hằn Nghi Thức Cổ Xưa & Bản Nguyên Hắc Ám",
+      "start": 20.29,
+      "end": 28.07,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 20.67,
+          "duration": 7.02,
+          "mood": "Trầm lắng u tối đầy bi kịch khi nhắc tới nghi thức cổ xưa ngàn năm trước gặm nhấm linh hồn Tamyn",
+          "text": "Từ nghi thức cổ xưa ngàn năm trước, bản nguyên hắc ám đã gặm nhấm linh hồn Chiến Thần Quang Minh."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Nỗi Bất An Trước Triều Đại Ilumia & Bão Vực Hỗn Mang",
+      "start": 28.07,
+      "end": 35.64,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l05_tm",
+          "cast_key": "tamyn",
+          "speaker": "Tamyn",
+          "start": 28.45,
+          "duration": 6.81,
+          "mood": "Căng thẳng, cố chấp và lo âu sâu sắc trước sự mềm mỏng của Điện Cloud giữa hiểm họa Volkath",
+          "text": "Triều đại Ilumia quá nhân từ… chỉ một khoảnh khắc yếu mềm, Vực Hỗn Mang sẽ nuốt trọn Tháp Quang Minh!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Áp Chế Bóng Tối & Ý Chí Cực Đoan Độc Thủ Cấm Địa",
+      "start": 35.64,
+      "end": 45.75,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 24,
+      "face_lock": {
+        "max_frame": 24,
+        "ellipse": [
+          0.525,
+          0.3,
+          0.088,
+          0.068
+        ],
+        "track_box": [
+          0.4,
+          0.2,
+          0.65,
+          0.39
+        ]
+      },
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1205,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dramatic dark-fantasy AAA CGI vertical continuation of the exact starting frame on stormy cracked marble stones: kneeling Tamyn anchored solidly at center grips his blazing golden short spear planted into the stone as violent dark-violet corruption wisps flare along his right arm while golden seal runes tighten and crush the darkness with radiant sparks, shadowy demon soldiers stirring faintly in storm fog behind.",
+      "lines": [
+        {
+          "id": "l06_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 36.02,
+          "duration": 9.35,
+          "mood": "Mạnh mẽ sắc lạnh khắc họa sự cực đoan cố chấp của vị bán thần canh giữ Cấm Địa",
+          "text": "Áp chế bóng tối suốt ngàn năm khiến Tamyn trở nên cực đoan — kẻ xâm nhập Cấm Địa tuyệt không được tha!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Thánh Thương Quang Minh & Thương Phá Tầng Không",
+      "start": 45.75,
+      "end": 50.69,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_impact",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 22,
+      "face_lock": {
+        "max_frame": 22,
+        "ellipse": [
+          0.495,
+          0.338,
+          0.06,
+          0.048
+        ],
+        "track_box": [
+          0.41,
+          0.26,
+          0.58,
+          0.41
+        ]
+      },
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1206,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. High-speed slow-motion dark-fantasy AAA CGI continuation of the exact starting frame on storm-swept temple steps: Tamyn anchored center-left drives his radiant golden-platinum short spear forward with crackling golden-white lightning arcs bursting straight into the staggered obsidian-armored demon vanguard on the right, throwing sparks, shattered stone chips, and shockwave mist outward.",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Tướng Ma Tộc",
+          "start": 46.13,
+          "duration": 4.18,
+          "mood": "Kinh hoàng bàng hoàng trước tốc độ chớp giật phi thường của Tamyn",
+          "text": "Nhanh quá! Hắn nén hắc ám trong người để hóa thành tốc độ ánh sáng sao?!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào — Thương Chiếu Hoàng Hôn & Thánh Thương Quy Tụ (Nhịp 1)",
+      "start": 50.69,
+      "end": 55.95,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "holy_spear_convergence_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l08_tm",
+          "cast_key": "tamyn",
+          "speaker": "Tamyn",
+          "start": 51.07,
+          "duration": 4.5,
+          "mood": "Kiêu hãnh đanh thép vang dội chiến trường khi triệu hồi hàng chục thánh thương quy tụ",
+          "text": "Bóng tối trong ta chỉ làm ngọn thương này sắc thêm — Thánh Thương Quy Tụ!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào — Mưa Thánh Thương Quy Tụ Xuyên Nát Quân Đoàn Vực Thẳm (Im Lặng 4.0s)",
+      "start": 55.95,
+      "end": 59.95,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_spear_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "max_frame": 24,
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "sfx_gain": 0.36,
+      "sfx_offset": 0.25,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1207,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation or blur. Monumental slow-motion mythic AAA CGI continuation of the exact starting frame across the Forbidden Sanctum marble steps: dozens of blinding golden-platinum throwing spears converge inward from all edges at blinding speed straight through ranks of horned abyssal demon warriors, blasting them violently skyward amid shattering stone, sunset-gold shockwave rings, and radiant golden-white sparks.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào — Vết Thương Hoàng Hôn Rạch Ngang Cấm Địa",
+      "start": 59.95,
+      "end": 67.19,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "battlefield_breakout_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 60.33,
+          "duration": 6.48,
+          "mood": "Hào hùng sảng khoái tôn vinh uy thế độc thủ Cấm Địa của Chiến Thần Quang Minh",
+          "text": "Chỉ một thân một thương, Chiến Thần Quang Minh đã giữ sạch ngưỡng cửa Cấm Địa trước cơn sóng Vực Thẳm."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Lời Cảnh Tỉnh Từ Điện Cloud & Chân Trời Rạn Nứt",
+      "start": 67.19,
+      "end": 76.5,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_il",
+          "cast_key": "ilumia",
+          "speaker": "Ilumia",
+          "start": 67.57,
+          "duration": 8.55,
+          "mood": "Trang nghiêm trầm tư vọng xuống từ Điện Cloud, vừa ghi nhận vừa lo ngại sự cực đoan của Tamyn",
+          "text": "Ngươi giữ vững Cấm Địa, Tamyn… nhưng sự cực đoan ấy sớm muộn sẽ thiêu rụi chính ngươi."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở Trung Tính — Nén Hắc Ám, Thương Không Khuất Phục",
+      "start": 76.5,
+      "end": 81.83,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1209,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic dramatic AAA CGI vertical close-up portrait against a dark storm-lit sky (solo character, strictly NO distant small people): proud silver-streaked dark-haired Tamyn looks straight into camera with razor-sharp unyielding golden eyes as blazing golden holy light from his armor collar vaporizes and crushes a retreating wisp of dark-violet smoke while golden sparks rise past his radiant spearhead, gentle natural breathing and wind-tousled hair.",
+      "lines": [
+        {
+          "id": "l11_tm",
+          "cast_key": "tamyn",
+          "speaker": "Tamyn",
+          "start": 76.88,
+          "duration": 4.53,
+          "mood": "Đanh thép bất khuất như lời tuyên ngôn vĩnh cửu trước khi cắt đen đột ngột",
+          "text": "Hắc ám có nuốt trọn bầu trời… thương ta vẫn không khuất phục!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 81.83,
+      "end": 86.63,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "TAMYN — CHIẾN THẦN QUANG MINH",
+    "question": "Theo bạn, sự cực đoan của Tamyn là lá chắn bảo vệ Tháp Quang Minh hay ngòi nổ tự hủy?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ để khám phá trọn vẹn 124 tướng gốc đại lục Athanor!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "NÉN HẮC ÁM",
+      "THÁNH THƯƠNG"
+    ],
+    "thumbnail_kicker": "AOV · BÌNH NGUYÊN KÝ",
+    "summary": "Một thân một thương giữ sạch ngưỡng cửa Cấm Địa Tháp Quang Minh! Bị bản nguyên hắc ám từ nghi thức cổ xưa gặm nhấm suốt ngàn năm kể từ lời thề bên Edras trên Thánh Sơn, Chiến Thần Tamyn chọn áp chế bóng tối bằng ý chí cực đoan đến tàn nhẫn — tung bộ chiêu thức Thánh Thương Quang Minh, Thương Phá Tầng Không và Thánh Thương Quy Tụ xé nát đội tiên phong Vực Thẳm.",
+    "alt_titles": [
+      "[Fan-Made] TAMYN — Chiến Thần Quang Minh: Nén Hắc Ám, Một Thương Giữ Cấm Địa #LienQuanMobile #Shorts",
+      "[Fan-Made] Vì Sao Chiến Thần Tamyn Áp Chế Hắc Ám Để Độc Thủ Cấm Địa Tháp Quang Minh? | AOV Bình Nguyên Ký",
+      "[Fan-Made] Thánh Thương Quy Tụ! Tamyn Một Mình Càn Quét Quân Đoàn Vực Thẳm! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Áp chế bản nguyên hắc ám suốt ngàn năm kể từ lời thề cùng Edras, Tamyn trở thành lá chắn cực đoan nhất trước cổng Cấm Địa Tháp Quang Minh! Theo bạn, sự cố chấp của Chiến Thần Quang Minh sẽ bảo vệ hay tự thiêu rụi chính ngài?"
+  }
+}

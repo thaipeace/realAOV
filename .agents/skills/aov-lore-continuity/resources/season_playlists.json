@@ -854,8 +854,8 @@
     },
     "marja": {
       "name": "Marja",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP14",
+      "status": "gate6_done",
       "lore_status": "full_lore",
       "canon_anchor": "Đệ tử đứng đầu của Thánh Quang Đạo Sư Edras, yêu tù nhân Volkath và giúp hắn tiếp cận Khe Nứt Vực Thẳm qua Ngục U Ảnh trước chiến tranh; khi Edras ngã xuống, Ilumia mượn cớ trả thù tình tước thần vị và ném Marja xuống Ngục U Ảnh cho trùng bóng tối gặm nhấm — nơi cô bình thản nuôi trùng bằng máu mình chờ ngày phán xét.",
       "incoming_clues": [
@@ -889,8 +889,8 @@
     },
     "kahlii": {
       "name": "Kahlii",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP15",
+      "status": "gate6_done",
       "lore_status": "full_lore",
       "canon_anchor": "Nữ Thần Chúc Phúc hiền từ nhất Tháp Quang Minh (1 trong Quang Minh Tứ Đại Mỹ Nhân), day dứt trước nỗi đau nhân loại và bất mãn với câu trả lời của thầy Edras; bị tù nhân Volkath thuyết phục bằng triết lý vượt lên trật tự thời-không bằng Ánh sáng & Bóng tối, cô tự nguyện nhảy xuống vực thẳm dựng Tháp Linh Hồn cứu rỗi linh hồn đau khổ.",
       "incoming_clues": [
@@ -2614,8 +2614,8 @@
     },
     "tamyn": {
       "name": "Tamyn",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP12",
+      "status": "gate6_done",
       "lore_status": "profile_and_cross_lore",
       "canon_anchor": "Chiến Thần Quang Minh từng chứng kiến đại chiến Thần–Ma cổ đại; lập lời thề cùng Edras tuyệt đối không sa đọa dù luôn phải áp chế bản nguyên hắc ám ăn mòn, khiến anh trở nên cực đoan, lo ngại triều đại Ilumia và căm ghét nghi thức cổ xưa của Evita.",
       "incoming_clues": [
@@ -2648,8 +2648,8 @@
     },
     "volkath": {
       "name": "Volkath",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP13",
+      "status": "gate6_done",
       "lore_status": "profile_and_cross_lore",
       "canon_anchor": "Từ vị thần được vạn người kính ngưỡng trên Tháp Quang Minh, Volkath phản kháng trật tự cổ hủ của Veda, bị Edras giam cầm trên Thánh Sơn Orphean rồi bứt phá châm ngòi chiến tranh Thần Ma Phân Ly; đánh ngã Edras, dựng Vực Hỗn Mang, giữ dục vọng chiếm hữu với Marja và dùng Maloch kìm chế Veera.",
       "incoming_clues": [

@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP13",
+  "approved_by": "Chủ kênh",
+  "note": "Approved EP13 Staging for Gate 6 Production",
+  "timestamp": "2026-12-16T12:07:22+0700",
+  "episode_json_sha256": "2e40305589f88f8e00340e7aa714af6a7ef92208bf2aa7c80258bc0a378af129",
+  "staging_mp4_sha256": "dcd5f04daa8fe139fda8661a150c782c436ed2d9081be0a8cbf1f280bb5c694a",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

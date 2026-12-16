@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP12",
+  "packaged_at": "2026-12-16T11:01:53+0700",
+  "title": "[Fan-Made] TAMYN — Chiến Thần Quang Minh: Nén Hắc Ám, Một Thương Giữ Cấm Địa | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP12/EP12_Tamyn_ChienThanQuangMinh_916_FanMade.mp4",
+      "sha256": "3344425a640b0a689d6e58ab70b7beef400020d2e0d4c111fe67768936f336d6"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP12_Tamyn_ChienThanQuangMinh_916_FanMade.mp4",
+      "sha256": "3344425a640b0a689d6e58ab70b7beef400020d2e0d4c111fe67768936f336d6"
+    },
+    "srt": {
+      "path": "factory916/production/EP12/EP12_Tamyn_ChienThanQuangMinh_916.srt",
+      "sha256": "c8f488f536ba6b84d36bc78b516785144e46649114838a9fa888eda7deb1c2aa"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP12/EP12_cover_1080x1920.jpg",
+      "sha256": "fc3d0e38b2343a68ca95a550d14e664fa5a7e3777bce4edecac0f23f23cebe3d"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP12/PUBLISH_PACKAGE_EP12.md",
+      "sha256": "77bd54cf350363fbb5a99b1bbe267e3634e7ef8323fbc8ebd52167c78be2ef0d"
+    }
+  }
+}

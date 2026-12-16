@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP14",
+  "packaged_at": "2026-12-16T16:05:42+0700",
+  "title": "[Fan-Made] MARJA — Oán Hồn Vực Thẳm: Từ Đáy Ngục U Ảnh Đến Ngày Phán Xét | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP14/EP14_Marja_OanHonVucTham_916_FanMade.mp4",
+      "sha256": "9de151d1e847c2b97d320e16d1406c4783cd3c448223b3396773f9fe4def8fe0"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP14_Marja_OanHonVucTham_916_FanMade.mp4",
+      "sha256": "9de151d1e847c2b97d320e16d1406c4783cd3c448223b3396773f9fe4def8fe0"
+    },
+    "srt": {
+      "path": "factory916/production/EP14/EP14_Marja_OanHonVucTham_916.srt",
+      "sha256": "97a967a73944a6a26194e8050b041dbe58bfe964d8419f911d0f7af585f4a4db"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP14/EP14_cover_1080x1920.jpg",
+      "sha256": "669fdcb1d842cab31959f1ef76117f702d864b4610ce01c463f33b11ec191633"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP14/PUBLISH_PACKAGE_EP14.md",
+      "sha256": "5354e37a6ddffb75abfc9a41e84a1748fc3490853f95aa50bacaae60bca1f703"
+    }
+  }
+}

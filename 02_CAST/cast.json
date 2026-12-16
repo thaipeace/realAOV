@@ -190,6 +190,33 @@
       "style": "Giọng nam ma vương miền Nam Sài Gòn khoảng 36 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc trầm dày hơi khàn đầy uy áp tàn khốc, kiêu ngạo và sắc bén của Chúa Tể Hắc Ám nổi loạn chống lại Tháp Quang Minh; giữ cố định một tông giọng duy nhất, nhấn chữ quyết liệt đầy sức nặng.",
       "subtitle_rgb": [238, 178, 255],
       "af": "highpass=f=68,equalizer=f=145:width_type=o:width=1.2:g=2.2,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=115:makeup=2dB,alimiter=limit=0.92"
+    },
+    "tamyn": {
+      "label": "Tamyn — Chiến Thần Quang Minh (Nam bán thần ~30t, đanh thép sắc lạnh, kiêu hãnh cực đoan)",
+      "label_short": "TAMYN",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zubenelgenubi",
+      "style": "Giọng nam bán thần chiến binh miền Nam Sài Gòn khoảng 30 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc đanh thép, sắc lạnh, kiêu hãnh và dồn nén sự cực đoan quyết liệt của Chiến Thần Quang Minh gồng mình áp chế hắc ám; giữ cố định một tông giọng duy nhất, ngắt nghỉ sắc bén đầy uy lực.",
+      "subtitle_rgb": [255, 240, 172],
+      "af": "highpass=f=70,equalizer=f=155:width_type=o:width=1.2:g=2.1,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=115:makeup=2dB,alimiter=limit=0.92"
+    },
+    "marja": {
+      "label": "Marja — Oan Hồn Vực Thẳm / Nữ Đệ Tử Veda (Nữ ~28t, trầm ấm quyến rũ, sâu lắng u uẩn mà kiên cường)",
+      "label_short": "MARJA",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Despina",
+      "style": "Giọng nữ miền Nam Sài Gòn khoảng 28 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc trầm ấm mượt mà, quyến rũ, sâu lắng pha chút u uẩn kiên định của nữ đệ tử đứng đầu Tháp Quang Minh dành trọn niềm tin cho Volkath; giữ cố định một tông giọng duy nhất, ngắt nghỉ giàu cảm xúc.",
+      "subtitle_rgb": [224, 198, 255],
+      "af": "highpass=f=75,equalizer=f=185:width_type=o:width=1.2:g=1.8,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    },
+    "kahlii": {
+      "label": "Kahlii — Nữ Thần Nghiệp Chướng / Nữ Thần Chúc Phúc (Nữ ~27t, dịu dàng sâu lắng nhưng kiên định uy nghiêm)",
+      "label_short": "KAHLII",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Vindemiatrix",
+      "style": "Giọng nữ miền Nam Sài Gòn khoảng 27 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc dịu dàng ấm áp đầy lòng trắc ẩn nhưng sâu lắng, kiên quyết và có uy lực trầm tĩnh của Nữ Thần Chúc Phúc hóa thân thành Nữ Thần Nghiệp Chướng; giữ cố định một tông giọng duy nhất, ngắt nghỉ giàu cảm xúc.",
+      "subtitle_rgb": [186, 238, 255],
+      "af": "highpass=f=75,equalizer=f=185:width_type=o:width=1.2:g=1.8,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
     }
   }
 }

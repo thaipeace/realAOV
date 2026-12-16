@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP14",
+  "approved_by": "Owner",
+  "note": "Approved EP14 Marja Staging for Production",
+  "timestamp": "2026-12-16T16:05:38+0700",
+  "episode_json_sha256": "5d3a280b1b71963d488dea079b84cb3a17754e5b60d49b55ff43c08297c0c3b5",
+  "staging_mp4_sha256": "9de151d1e847c2b97d320e16d1406c4783cd3c448223b3396773f9fe4def8fe0",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}
