@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP16",
+  "approved_by": "Chủ kênh",
+  "note": "Approved Staging — Lên production",
+  "timestamp": "2026-12-17T15:27:32+0700",
+  "episode_json_sha256": "d66ed8d6db3313e515242515ee38b77b21bc563fe4b32c25adb4cd10c063ca05",
+  "staging_mp4_sha256": "33d23839fff6218fd445e77a0dedfb7357ea706681e6a5d24dd714346b138cb3",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

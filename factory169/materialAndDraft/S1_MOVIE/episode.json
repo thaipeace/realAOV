@@ -1,0 +1,1061 @@
+{
+  "episode_id": "S1_MOVIE",
+  "slug": "Season1_VuongQuocNorman_ThanhGuomVaHoaHongThep_169",
+  "title": "[Fan-Made] SEASON 1 MOVIE — Vương Quốc Norman: Thanh Gươm & Hoa Hồng Thép | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Arthur · Thane · Nakroth · Arduin · Florentino · Astrid · Rourke",
+  "theme_accent_rgb": [
+    238,
+    178,
+    72
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ · SEASON 1 MOVIE"
+  },
+  "duration_sec": 307.23,
+  "bgm": "assets/audio/bgm_s1_movie_cinema.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Cờ Hoa Hồng Gãy Giữa Tuyết Đỏ",
+      "start": 0.0,
+      "end": 9.52,
+      "beat_type": "establishing",
+      "music_theme": "prologue_omen",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "hook_banner": "SEASON 1 MOVIE · THANH GƯƠM & HOA HỒNG THÉP",
+      "lines": [
+        {
+          "id": "l01_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 0.4,
+          "duration": 8.57,
+          "mood": "Trầm hùng đầy điềm gở như mở đầu thiên sử thi thần thoại về ngày ngai vàng nhân loại bị thử thách",
+          "text": "Khi loài người dựng lên ngai vàng giữa bình nguyên lửa khói… bóng tối đã âm thầm đặt quân cờ đầu tiên."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Chiếc Móng Tay Đen Của Veera",
+      "start": 9.52,
+      "end": 22.73,
+      "beat_type": "anomaly",
+      "music_theme": "prologue_omen",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 1101,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dark gothic epic fantasy AAA CGI horizontal 16:9 close-up portrait of Veera, Queen of the Night: pale aristocratic demoness with dark crimson-violet hair, curved obsidian horns, glowing violet-pink eyes, ornate dark violet-crimson corset armor and bat-like shoulders, smiling seductively and dangerously in swirling purple mist as she slowly drops a glowing black obsidian nail onto an ancient war map of Norman and Okka lit by violet fire. Subtle breathing, natural blinking, swirling violet embers, hyper-detailed cinema lighting.",
+      "lines": [
+        {
+          "id": "l02_ve",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 9.92,
+          "duration": 12.26,
+          "mood": "Chậm rãi ma mị, cười khẽ đầy khinh miệt và thao túng khi nhìn bản đồ vương quốc loài người",
+          "text": "Họ tin thanh gươm ánh sáng sẽ giữ được vương quốc… nhưng lòng người mới là vết nứt dễ xé toạc nhất."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Chương I — Ngọn Đuốc Nhân Loại Của Arthur",
+      "start": 22.73,
+      "end": 30.12,
+      "beat_type": "climax",
+      "music_theme": "heroic_gold",
+      "motion_level": "B",
+      "motion_preset": "holy_judgment_1080p",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s02.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "sfx_gain": 0.2,
+      "chapter_card": {
+        "eyebrow": "CHƯƠNG I",
+        "title": "NGỌN ĐUỐC NORMAN",
+        "subtitle": "Khởi Nguyên Nhân Loại · Okka — Thành Khởi Nguyên"
+      },
+      "lines": [
+        {
+          "id": "l03_ar",
+          "cast_key": "arthur",
+          "speaker": "Arthur",
+          "start": 23.28,
+          "duration": 6.29,
+          "mood": "Hào sảng dõng dạc, rực lửa chính nghĩa giữa trận đánh tiên phong chống quân đoàn ác quỷ",
+          "text": "Hội Hiệp Sĩ, tiến lên! Chừng nào thanh gươm này còn cháy sáng, loài người sẽ không bao giờ quỳ gối!"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Chương I — Lời Hẹn Giữa Arthur Và Thane",
+      "start": 30.12,
+      "end": 42.62,
+      "beat_type": "normal",
+      "music_theme": "heroic_gold",
+      "motion_level": "B",
+      "motion_preset": "cinematic_pan_right",
+      "particles": "ember",
+      "mood": "golden_dawn",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 30.52,
+          "duration": 5.91,
+          "mood": "Trang trọng ấm áp khi kể về tình tri kỷ giữa vị tiền bối Arthur và Thane",
+          "text": "Giữa thời đại hỗn loạn, Hoàng tử Arthur đã thắp lên ngọn đuốc đầu tiên cho nhân loại."
+        },
+        {
+          "id": "l05_ar",
+          "cast_key": "arthur",
+          "speaker": "Arthur",
+          "start": 36.79,
+          "duration": 5.28,
+          "mood": "Chân thành sâu lắng, trao trọn niềm tin và sứ mệnh cho người bạn tri kỷ Thane",
+          "text": "Thane, ta đã mở con đường này… nhưng người dựng nên vương quốc vững bền phải là đệ."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Chương I — Thane Rút Thanh Gươm Excalibur",
+      "start": 42.62,
+      "end": 51.33,
+      "beat_type": "climax",
+      "music_theme": "heroic_gold",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s04.jpg",
+      "video": "assets/i2v_facelock/s04.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "location_tag": "ĐẤU TRƯỜNG THÀNH KHỞI NGUYÊN",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 1104,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Epic medieval dark fantasy AAA CGI horizontal 16:9 medium close-up shot inside a stone tournament arena: noble King Thane with short trimmed brown-gold hair, golden circlet crown, short beard, ornate silver and sapphire-blue royal paladin plate armor and flowing white-blue royal cape grips and pulls the massive glowing sapphire-gold greatsword Excalibur upward out of an ancient carved stone pedestal. Blinding golden-blue holy shockwave, light beams and glowing embers erupt skyward as wind whips his royal cape backward.",
+      "lines": [
+        {
+          "id": "l06_th",
+          "cast_key": "thane",
+          "speaker": "Vua Thane",
+          "start": 43.02,
+          "duration": 7.76,
+          "mood": "Uy nghi trầm ấm, vang vọng khí chất đế vương khi chấm dứt cuộc chiến tranh ngôi bằng Excalibur",
+          "text": "Cuộc tranh ngôi chấm dứt tại đây! Từ hôm nay, Thanh Gươm Anh Dũng sẽ bảo vệ mọi người dân Norman!"
+        }
+      ],
+      "max_frame": 26,
+      "face_lock": {
+        "max_frame": 26,
+        "ellipse": [
+          0.58,
+          0.228,
+          0.044,
+          0.088
+        ],
+        "track_box": [
+          0.515,
+          0.11,
+          0.65,
+          0.345
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Chương I — Vương Quyền, Tháp Quang Minh & Đồng Minh Arduin",
+      "start": 51.33,
+      "end": 68.05,
+      "beat_type": "suspicion",
+      "music_theme": "heroic_gold",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s05.jpg",
+      "location_tag": "LÂU ĐÀI KHỞI NGUYÊN",
+      "lines": [
+        {
+          "id": "l07_il",
+          "cast_key": "ilumia",
+          "speaker": "Nữ Thần Ilumia",
+          "start": 51.73,
+          "duration": 9.198,
+          "mood": "Cao quý lạnh lẽo vang vọng từ trên cao, ẩn ý cảnh cáo vương quyền nhân loại đừng vượt quá giới hạn",
+          "text": "Ánh sáng chúc phúc cho ngai vàng của ngươi, Thane… miễn là loài người đừng quên ai mới là chúa tể."
+        },
+        {
+          "id": "l08_ad",
+          "cast_key": "arduin",
+          "speaker": "Arduin",
+          "start": 61.29,
+          "duration": 6.21,
+          "mood": "Khí khái, trung trực và đầy nhiệt huyết chiến tướng khi bắt tay kết giao đồng minh cùng Thane",
+          "text": "Mặc kệ lời bóng gió của các vị thần! Chỉ cần bệ hạ cầm kiếm, rìu chiến của Arduin sẽ mở đường!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Chương I — Mặt Tối Quý Tộc Norman & Okka",
+      "start": 68.05,
+      "end": 78.84,
+      "beat_type": "suspicion",
+      "music_theme": "abyss_betrayal",
+      "motion_level": "B",
+      "motion_preset": "slow_dolly_in",
+      "particles": "violet_smoke",
+      "mood": "dark_abyss",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s06.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 68.45,
+          "duration": 9.84,
+          "mood": "Trầm u tối đầy phẫn nộ ngầm khi vạch trần mặt tối của tầng lớp quý tộc gây chiến tranh vô nghĩa",
+          "text": "Nhưng sau hào quang vương quốc, giới quý tộc Norman và Okka vẫn ngầm thổi bùng nội chiến biên giới — biến danh dự chiến binh thành trò hề."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07",
+      "act": "Chương II — Hẻm Núi Rosenburg & Sự Phản Bội Nakroth",
+      "start": 78.84,
+      "end": 90.44,
+      "beat_type": "normal",
+      "music_theme": "abyss_betrayal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s07.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "chapter_card": {
+        "eyebrow": "CHƯƠNG II",
+        "title": "BÀN CỜ BÓNG TỐI",
+        "subtitle": "Phản Bội · Hoa Hồng · Bẫy Băng Hỏa Arctica"
+      },
+      "location_tag": "HẺM NÚI ROSENBURG",
+      "lines": [
+        {
+          "id": "l10_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 79.39,
+          "duration": 10.5,
+          "mood": "Bi tráng lạnh sống lưng khi kể về cái bẫy xóa sổ đội Huyết Sắc Kỵ Sĩ của tướng quân Nakroth",
+          "text": "Tướng quân bất bại Nakroth muốn chấm dứt cuộc chiến dơ bẩn đó — để rồi bị cả hai phe hợp mưu xóa sổ, chỉ còn bảy người và chín chiến mã."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s08",
+      "act": "Chương II — Nakroth Nhận Móng Tay Đen & Hóa Phán Quan",
+      "start": 90.44,
+      "end": 98.39,
+      "beat_type": "anomaly",
+      "music_theme": "abyss_betrayal",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s08.jpg",
+      "video": "assets/i2v/s08.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 1108,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dark epic fantasy AAA CGI horizontal 16:9 close-up shot in a burning night gorge: fierce dark-armored warrior Nakroth with spiked obsidian-blue demon-knight armor, sharp masked lower jaw and piercing glowing electric-blue eyes lifts his clawed gauntlet holding a glowing black obsidian nail floating in purple-blue abyssal mist. Glowing embers and dark violet smoke curl rapidly around his dual judgment blades behind his shoulder, cold ruthless expression.",
+      "lines": [
+        {
+          "id": "l11_nk",
+          "cast_key": "nakroth",
+          "speaker": "Nakroth",
+          "start": 90.84,
+          "duration": 7.0,
+          "mood": "Lạnh băng sắc lẹm, dứt khoát từ bỏ lòng trung thành với thế giới mục nát để bước sang Vực Hỗn Mang",
+          "text": "Nếu ánh sáng cũng biết phản bội… vậy ta sẽ bước vào bóng tối, trở thành Lưỡi Đao Phán Xét của Địa Ngục!"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "id": "s09",
+      "act": "Chương II — Cuộc Phục Kích Trên Sông Okka",
+      "start": 98.39,
+      "end": 110.79,
+      "beat_type": "suspicion",
+      "music_theme": "rose_elegance",
+      "motion_level": "B",
+      "motion_preset": "cinematic_pan_left",
+      "particles": "rose_petals",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "location_tag": "SÔNG BIÊN GIỚI OKKA",
+      "lines": [
+        {
+          "id": "l12_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 98.79,
+          "duration": 7.25,
+          "mood": "Nhịp kể lôi cuốn chuyển tuyến sang hậu phương Casanova nơi mầm Hoa Hồng sắp nảy nở",
+          "text": "Trong khi chiến tuyến rạn nứt, trên chuyến du thuyền của gia tộc Nước Hoa, kẻ địch lại nhắm thẳng vào tiểu thư nhà Hoa Hồng."
+        },
+        {
+          "id": "l13_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Thích khách Okka",
+          "start": 106.4,
+          "duration": 3.84,
+          "mood": "Gằn giọng độc ác khi bao vây tiểu thư Astrid trên boong du thuyền đêm trăng",
+          "text": "Bắt sống tiểu thư Astrid! Hủy diệt hậu phương nhà Hoa Hồng!"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s10",
+      "act": "Chương II — Kiếm Vũ Hoa Hồng Của Florentino",
+      "start": 110.79,
+      "end": 119.07,
+      "beat_type": "climax",
+      "music_theme": "rose_elegance",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s10.jpg",
+      "video": "assets/i2v_facelock/s10.mp4",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 1110,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Stylish dark epic fantasy AAA CGI horizontal 16:9 slow-motion action shot on a moonlit ornate river yacht deck: handsome aristocratic master swordsman Florentino with dark wavy brown hair, charming confident smirk, ornate burgundy-and-navy gold-embroidered velvet duelist coat gracefully lunges forward thrusting his gleaming golden rapier through a swirling storm of glowing crimson rose petals and golden blade arcs, effortlessly knocking armored dark raiders backward while young crimson-haired noble Astrid watches in awe from the left background.",
+      "lines": [
+        {
+          "id": "l14_fl",
+          "cast_key": "florentino",
+          "speaker": "Florentino",
+          "start": 111.19,
+          "duration": 7.33,
+          "mood": "Ung dung lịch lãm pha chút trêu đùa kiêu ngạo nhưng sắc lạnh chết người giữa cơn mưa cánh hoa hồng",
+          "text": "Chà… làm hỏng buổi thưởng rượu của ta rồi. Các ngươi chưa đủ tư cách chạm vào đóa hồng này đâu."
+        }
+      ],
+      "max_frame": 24,
+      "face_lock": {
+        "max_frame": 24,
+        "ellipse": [
+          0.55,
+          0.215,
+          0.028,
+          0.056
+        ],
+        "track_box": [
+          0.495,
+          0.14,
+          0.595,
+          0.31
+        ],
+        "extra_faces": [
+          {
+            "label": "astrid",
+            "ellipse": [
+              0.252,
+              0.242,
+              0.024,
+              0.048
+            ],
+            "track_box": [
+              0.205,
+              0.17,
+              0.295,
+              0.32
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "id": "s11",
+      "act": "Chương II — Astrid Bái Sư Florentino (Cài Cắm Kiếm Ý)",
+      "start": 119.07,
+      "end": 133.98,
+      "beat_type": "normal",
+      "music_theme": "rose_elegance",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s11.jpg",
+      "lines": [
+        {
+          "id": "l15_as",
+          "cast_key": "astrid",
+          "speaker": "Astrid",
+          "start": 119.47,
+          "duration": 5.75,
+          "mood": "Trịnh trọng, điềm tĩnh và bừng sáng ý chí trưởng thành vượt tuổi khi quỳ gối xin bái sư",
+          "text": "Xin công tử Florentino nhận tôi làm đệ tử! Tôi cần đủ mạnh để bảo vệ gia tộc Hoa Hồng!"
+        },
+        {
+          "id": "l16_fl",
+          "cast_key": "florentino",
+          "speaker": "Florentino",
+          "start": 125.58,
+          "duration": 7.85,
+          "mood": "Ấm áp sâu sắc, ẩn chứa bài học kiếm thuật sẽ cứu mạng Astrid trong trận đại chiến tương lai",
+          "text": "Hãy nhớ kỹ, Astrid: kiếm thuật không phải để chém mạnh nhất… mà để nhìn thấy khe hở giữa cơn bão."
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s12",
+      "act": "Chương II — Rạn Nứt Giữa Thane Và Arduin",
+      "start": 133.98,
+      "end": 149.64,
+      "beat_type": "suspicion",
+      "music_theme": "arctica_tragedy",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s12.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "sfx_offset": 0.6,
+      "location_tag": "TRẠI QUÂN PHƯƠNG BẮC",
+      "lines": [
+        {
+          "id": "l17_th",
+          "cast_key": "thane",
+          "speaker": "Vua Thane",
+          "start": 134.38,
+          "duration": 7.94,
+          "mood": "Trầm trọng dứt khoát nhưng nặng lòng lo cho tính mạng binh sĩ và người anh em thân thiết",
+          "text": "Arduin, dừng lại đi! Băng nguyên Arctica là cái bẫy của Vực Hỗn Mang — ta phải giữ vững phòng tuyến!"
+        },
+        {
+          "id": "l18_ad",
+          "cast_key": "arduin",
+          "speaker": "Arduin",
+          "start": 142.68,
+          "duration": 6.41,
+          "mood": "Giận dữ bi tráng, khát khao diệt tận gốc ác quỷ để kết thúc chiến tranh một lần và mãi mãi",
+          "text": "Ngài chọn co cụm sau tường thành, còn ta chọn chém đứt đầu lũ quỷ! Đội Hoa Hồng sẽ cùng ta tiến quân!"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "id": "s13",
+      "act": "Chương II — Bẫy Băng Hỏa Arctica",
+      "start": 149.64,
+      "end": 160.19,
+      "beat_type": "normal",
+      "music_theme": "arctica_tragedy",
+      "motion_level": "B",
+      "motion_preset": "snowstorm_pullout",
+      "mood": "icy_arctica",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s13.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "location_tag": "BĂNG NGUYÊN ARCTICA",
+      "lines": [
+        {
+          "id": "l19_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 150.04,
+          "duration": 9.6,
+          "mood": "Đầy dự cảm tang thương khi đoàn quân Arduin và nhà Hoa Hồng bước vào tử địa băng tuyết",
+          "text": "Arduin cùng cha và anh trai Astrid tiến sâu vào băng nguyên Arctica — ngay giữa vòng trận băng hỏa mà Veera đã giăng sẵn."
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "id": "s14",
+      "act": "Chương II — Trận Chiến Cuối Cùng Của Arduin & Cờ Hoa Hồng Đổ Gục",
+      "start": 160.19,
+      "end": 167.64,
+      "beat_type": "climax",
+      "music_theme": "arctica_tragedy",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_impact",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s14.jpg",
+      "video": "assets/i2v_facelock/s14.mp4",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 1114,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Tragic epic dark fantasy AAA CGI horizontal 16:9 slow-motion battlefield shot in a howling Arctica blizzard lit by violet-orange demonic flames: massive heroic armored general Arduin swings his colossal battle axe in a blazing fiery arc cleaving back lunging abyssal shadow demons so wounded Norman soldiers can retreat left, while a torn crimson Flaming Rose banner collapses into blood-stained snow in the stormy background amid exploding sparks and flying snow.",
+      "lines": [
+        {
+          "id": "l20_ad",
+          "cast_key": "arduin",
+          "speaker": "Arduin",
+          "start": 160.59,
+          "duration": 6.5,
+          "mood": "Gầm thét bi tráng quên mình, dốc chút sức tàn mở đường sống cho đồng đội giữa biển lửa băng",
+          "text": "Chạy về báo cho Thane! Ta sẽ chặn lũ súc sinh này lại — đừng để ai chết vô ích ở đây!"
+        }
+      ],
+      "max_frame": 15,
+      "face_lock": {
+        "max_frame": 15,
+        "ellipse": [
+          0.59,
+          0.248,
+          0.025,
+          0.052
+        ],
+        "track_box": [
+          0.53,
+          0.145,
+          0.645,
+          0.355
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "id": "s15",
+      "act": "Chương II — Veera Khắc Ấn Biến Arduin Thành Giáp Hồn",
+      "start": 167.64,
+      "end": 178.76,
+      "beat_type": "anomaly",
+      "music_theme": "arctica_tragedy",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s15.jpg",
+      "video": "assets/i2v_facelock/s15.mp4",
+      "sfx": "game sound/mixkit-player-losing-or-failing-2042.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 1115,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Haunting dark gothic epic fantasy AAA CGI horizontal 16:9 close-up shot inside an icy fiery blizzard: towering corrupted dark steel horned armor of Arduin with hollow shadowy helm stands surrounded by violet hellfire as glowing cyan-violet spectral frost flames erupt from his empty eye slits and a radiant purple abyssal rune burns into his breastplate, while Veera's shadowed silhouette smiles eerily through swirling purple mist behind him.",
+      "lines": [
+        {
+          "id": "l21_ve",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 168.04,
+          "duration": 10.17,
+          "mood": "Ma mị tàn nhẫn, thì thầm độc địa khi ép linh hồn oán hận của Arduin vào bộ giáp hắc ám",
+          "text": "Họ bỏ mặc ngươi chết cóng ở đây đấy, Arduin… hãy sống dậy trong bộ giáp này, và đốt cháy cả Norman!"
+        }
+      ],
+      "max_frame": 34,
+      "face_lock": {
+        "max_frame": 34,
+        "ellipse": [
+          0.247,
+          0.335,
+          0.026,
+          0.054
+        ],
+        "track_box": [
+          0.185,
+          0.21,
+          0.31,
+          0.44
+        ]
+      }
+    },
+    {
+      "index": 16,
+      "id": "s16",
+      "act": "Chương II — Khoảng Lặng Tang Thương Tại Rosenburg",
+      "start": 178.76,
+      "end": 190.62,
+      "beat_type": "aftermath",
+      "music_theme": "quiet_grief",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "mood": "tragic_rain",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s16.jpg",
+      "location_tag": "PHÁO ĐÀI ROSENBURG",
+      "lines": [
+        {
+          "id": "l22_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 179.16,
+          "duration": 10.36,
+          "mood": "Chậm rãi, trầm lắng nghẹn ngào trong khoảng lặng sau thảm kịch khi cờ Hoa Hồng cháy xém trở về",
+          "text": "Thảm kịch Arctica cướp đi Arduin cùng cả cha lẫn anh trai Astrid. Trong màn mưa lạnh lẽo, người ta tưởng nhà Hoa Hồng đã lụi tàn."
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "id": "s17",
+      "act": "Chương III — Lời Thề Tuổi 18 Của Nữ Công Tước Astrid",
+      "start": 190.62,
+      "end": 204.55,
+      "beat_type": "normal",
+      "music_theme": "heroic_gold",
+      "motion_level": "B",
+      "motion_preset": "slow_dolly_in",
+      "particles": "ember",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s17.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "sfx_gain": 0.18,
+      "chapter_card": {
+        "eyebrow": "CHƯƠNG III",
+        "title": "HOA HỒNG THÉP",
+        "subtitle": "Lời Thề Tuổi 18 & Đại Chiến Bảo Vệ Norman"
+      },
+      "lines": [
+        {
+          "id": "l23_as",
+          "cast_key": "astrid",
+          "speaker": "Astrid",
+          "start": 191.17,
+          "duration": 6.68,
+          "mood": "Đanh thép, kiêu hãnh và rực cháy ý chí bất khuất khi nâng thanh cự kiếm Embertrail tuyên thệ trước ngai vàng",
+          "text": "Chưa đầy mười tám tuổi thì sao? Bằng thanh Embertrail này, tôi thề giữ trọn cờ Hoa Hồng bên cạnh Vua Thane!"
+        },
+        {
+          "id": "l24_th",
+          "cast_key": "thane",
+          "speaker": "Vua Thane",
+          "start": 198.21,
+          "duration": 5.79,
+          "mood": "Trầm ấm đầy xúc động và kính trọng khi phong tước Nữ Công Tước đầu tiên của vương quốc",
+          "text": "Đứng dậy đi, Astrid… Nữ Công Tước Hoa Hồng đầu tiên của Vương quốc Norman."
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "id": "s18",
+      "act": "Chương III — Đại Quân Taara & Arduin Giáp Băng Tràn Tới",
+      "start": 204.55,
+      "end": 212.41,
+      "beat_type": "climax",
+      "music_theme": "final_war",
+      "motion_level": "B",
+      "motion_preset": "slow_dolly_out",
+      "particles": "war_ash",
+      "mood": "dark_abyss",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s18.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "location_tag": "ĐỒNG BẰNG TRƯỚC THÀNH ROSENBURG",
+      "lines": [
+        {
+          "id": "l25_ta",
+          "cast_key": "taara",
+          "speaker": "Taara",
+          "start": 204.95,
+          "duration": 6.91,
+          "mood": "Cuồng ngạo khát máu, gầm vang dẫn đầu biển quân Hắc Ám cùng bóng ma Arduin tiến đánh thành trì",
+          "text": "Hôm nay, Norman sẽ chìm trong tro tàn! Arduin, xé nát kẻ đã bỏ rơi ngươi đi!"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "id": "s19",
+      "act": "Chương III — Lão Tướng Rourke Chặn Đứng Cánh Quân Quỷ",
+      "start": 212.41,
+      "end": 217.55,
+      "beat_type": "climax",
+      "music_theme": "final_war",
+      "motion_level": "B",
+      "motion_preset": "scatter_bolt_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s19.jpg",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "lines": [
+        {
+          "id": "l26_rk",
+          "cast_key": "rourke",
+          "speaker": "Rourke",
+          "start": 212.81,
+          "duration": 4.19,
+          "text": "Càng chiến càng hăng — nếm thử loạt nỏ liên thanh Casanova đi!"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "id": "s20",
+      "act": "Chương III — Quyết Đấu Huynh Đệ: Thane Đối Đầu Arduin",
+      "start": 217.55,
+      "end": 228.47,
+      "beat_type": "climax",
+      "music_theme": "final_war",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s20.jpg",
+      "video": "assets/i2v_facelock/s20.mp4",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 1120,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dramatic slow-motion dark epic fantasy AAA CGI horizontal 16:9 duel on a burning storm battlefield: King Thane on the left in silver-sapphire royal plate armor braces his lion tower shield and locks his blazing sapphire-gold greatsword Excalibur head-on against corrupted spectral warrior Arduin's massive frosted rune battle axe on the right (hollow horned steel helm blazing with cyan-violet frost fire). Violent shockwave of golden-blue holy sparks collides explosively with icy cyan-violet flames, billowing embers and dark smoke.",
+      "lines": [
+        {
+          "id": "l27_ad",
+          "cast_key": "arduin",
+          "speaker": "Arduin",
+          "start": 217.95,
+          "duration": 5.37,
+          "text": "Kẻ khóc thương Arduin… sẽ không ngờ ta trở lại thế này!"
+        },
+        {
+          "id": "l28_th",
+          "cast_key": "thane",
+          "speaker": "Vua Thane",
+          "start": 223.68,
+          "duration": 4.24,
+          "text": "Một bước qua cổng thành… các ngươi đều phải trả giá!"
+        }
+      ],
+      "max_frame": 44,
+      "face_lock": {
+        "max_frame": 44,
+        "ellipse": [
+          0.33,
+          0.265,
+          0.03,
+          0.062
+        ],
+        "track_box": [
+          0.27,
+          0.18,
+          0.395,
+          0.36
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "id": "s21",
+      "act": "Chương III — Astrid Đáp Trả Taara Bằng Kiếm Ý Hoa Hồng",
+      "start": 228.47,
+      "end": 234.61,
+      "beat_type": "climax",
+      "music_theme": "final_war",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_impact",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s21.jpg",
+      "video": "assets/i2v_facelock/s21.mp4",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 1121,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dramatic slow-motion dark epic fantasy AAA CGI horizontal 16:9 combat shot on a burning dusk battlefield: fierce 18-year-old Duchess Astrid on the left in obsidian-silver and crimson-gold plate armor with fiery red ponytail gracefully sidesteps and drives her blazing crimson-gold greatsword Embertrail cleanly forward through a swirl of glowing rose petals, deflecting towering dark warlord Taara's colossal iron warhammer slam on the right in an eruption of fiery orange sparks and shattered rock.",
+      "lines": [
+        {
+          "id": "l29_as",
+          "cast_key": "astrid",
+          "speaker": "Astrid",
+          "start": 228.87,
+          "duration": 5.19,
+          "text": "Máu cha và anh ta ở Arctica… hôm nay các ngươi phải trả bằng lửa!"
+        }
+      ],
+      "max_frame": 26,
+      "face_lock": {
+        "max_frame": 26,
+        "ellipse": [
+          0.408,
+          0.258,
+          0.028,
+          0.055
+        ],
+        "track_box": [
+          0.345,
+          0.175,
+          0.455,
+          0.35
+        ],
+        "extra_faces": [
+          {
+            "label": "taara",
+            "ellipse": [
+              0.658,
+              0.205,
+              0.032,
+              0.062
+            ],
+            "track_box": [
+              0.6,
+              0.115,
+              0.72,
+              0.31
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "index": 22,
+      "id": "s22",
+      "act": "Đại Cao Trào — Nhịp 1: Hợp Kích Excalibur & Embertrail",
+      "start": 234.61,
+      "end": 243.93,
+      "beat_type": "climax",
+      "music_theme": "final_war",
+      "motion_level": "B",
+      "motion_preset": "dual_rose_excalibur_1080p",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s22.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l30_th",
+          "cast_key": "thane",
+          "speaker": "Vua Thane",
+          "start": 235.01,
+          "duration": 3.48,
+          "text": "Excalibur — Vinh Quang Của Vua!"
+        },
+        {
+          "id": "l31_as",
+          "cast_key": "astrid",
+          "speaker": "Astrid",
+          "start": 238.85,
+          "duration": 4.53,
+          "text": "Cự Kiếm Embertrail — ý chí Hoa Hồng không bao giờ lay chuyển!"
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "id": "s23",
+      "act": "Đại Cao Trào — Nhịp 2: Sóng Thánh Quang & Bão Lửa Hoa Hồng Quét Sạch Tiền Tuyến",
+      "start": 243.93,
+      "end": 247.73,
+      "beat_type": "climax",
+      "music_theme": "final_war",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_dual_rose_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s23.jpg",
+      "video": "assets/i2v/s23.mp4",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "sfx_gain": 0.36,
+      "sfx_offset": 0.22,
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 1123,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Colossal dark epic fantasy AAA CGI horizontal 16:9 slow-motion ultimate shockwave impact on a storm-torn battlefield: an enormous sapphire-gold cross beam of holy light intertwined with a raging 360-degree molten crimson-orange tornado of fiery rose embers explodes violently across the battlefield, blasting massive dark warlord Taara backward, shattering Arduin's icy blue-violet shockwave, hurling dark demons airborne and tearing open the purple storm clouds with blazing golden light.",
+      "lines": []
+    },
+    {
+      "index": 24,
+      "id": "s24",
+      "act": "Đại Cao Trào — Nhịp 3: Bình Minh Xé Mây Trên Thành Rosenburg",
+      "start": 247.73,
+      "end": 257.25,
+      "beat_type": "climax",
+      "music_theme": "final_war",
+      "motion_level": "B",
+      "motion_preset": "battlefield_breakout_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s24.jpg",
+      "lines": [
+        {
+          "id": "l32_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 248.13,
+          "duration": 8.57,
+          "text": "Nhát cự kiếm rực lửa chặn đứng làn sóng bóng tối — khẳng định danh xưng Nữ Công Tước đầu tiên của Norman."
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "id": "s25",
+      "act": "Hồi Kết — Dấu Sáp Hoa Hồng Đỏ Trao Lão Tướng Rourke",
+      "start": 257.25,
+      "end": 272.21,
+      "beat_type": "aftermath",
+      "music_theme": "dawn_hope",
+      "motion_level": "B",
+      "motion_preset": "cinematic_pan_right",
+      "particles": "rose_petals",
+      "mood": "golden_dawn",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s25.jpg",
+      "chapter_card": {
+        "eyebrow": "HỒI KẾT",
+        "title": "BÌNH MINH & BÓNG TỐI MỚI",
+        "subtitle": "Di Sản Norman · Mở Lối Sang Kỷ Nguyên Thần Ma"
+      },
+      "lines": [
+        {
+          "id": "l33_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 257.8,
+          "duration": 9.23,
+          "text": "Sau trận chiến, Astrid lập luật tri ân thương binh — và ký thư tiến cử cho một lão tướng cụt tay pháo đài Casanova."
+        },
+        {
+          "id": "l34_rk",
+          "cast_key": "rourke",
+          "speaker": "Rourke",
+          "start": 267.39,
+          "duration": 4.27,
+          "text": "Ít nhất chúng ta đã thắng trận rồi! Đến lúc mở ra cuộc đời mới thôi!"
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "id": "s26",
+      "act": "Hồi Kết — Rourke Sang Tân Liên Hiệp & Nụ Cười Của Florentino",
+      "start": 272.21,
+      "end": 286.93,
+      "beat_type": "aftermath",
+      "music_theme": "dawn_hope",
+      "motion_level": "B",
+      "motion_preset": "slow_dolly_out",
+      "particles": "rose_petals",
+      "mood": "golden_dawn",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s26.jpg",
+      "location_tag": "BIÊN GIỚI TÂN LIÊN HIỆP",
+      "lines": [
+        {
+          "id": "l35_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 272.61,
+          "duration": 9.34,
+          "text": "Anh lặng lẽ tặng lại dinh thự Nữ Công Tước Astrid ban thưởng cho nhà đồng đội, rồi cầm thư tiến cử sang Tân Liên Hiệp."
+        },
+        {
+          "id": "l36_rk",
+          "cast_key": "rourke",
+          "speaker": "Rourke",
+          "start": 282.31,
+          "duration": 4.07,
+          "text": "Thế giới không đổi nổi nụ cười ta… chính ta sẽ đổi nó!"
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "id": "s27",
+      "act": "Post-Credit — Ngai Bóng Tối Lokheim & Mở Màn Season 2",
+      "start": 286.93,
+      "end": 300.73,
+      "beat_type": "anomaly",
+      "music_theme": "s2_cliffhanger",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s27.jpg",
+      "video": "assets/i2v/s27.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "location_tag": "VỰC HỖN MANG · LOKHEIM",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 1127,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Ominous dark gothic epic fantasy AAA CGI horizontal 16:9 finale close-up shot inside the volcanic obsidian throne hall of Lokheim: pale crimson-violet haired demon queen Veera turns slowly toward camera with a chilling victorious smirk and glowing violet eyes as colossal burning demonic wings of Demon Lord Maloch unfurl dramatically in molten lava mist behind her, while armored Nakroth's glowing blue eyes watch silently from the shadowed left pillar. Rising lava embers and violet smoke, sinister epic finale lighting.",
+      "lines": [
+        {
+          "id": "l37_ve",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 287.33,
+          "duration": 6.51,
+          "text": "Khi ta còn mỉm cười… cả đại lục đều là quân cờ!"
+        },
+        {
+          "id": "l38_ml",
+          "cast_key": "maloch",
+          "speaker": "Maloch",
+          "start": 294.2,
+          "duration": 6.08,
+          "text": "Đôi cánh này bất bại… Athanor sẽ nếm mùi đau khổ!"
+        }
+      ],
+      "max_frame": 36
+    },
+    {
+      "index": 28,
+      "id": "s28",
+      "act": "Outro",
+      "start": 300.73,
+      "end": 307.23,
+      "beat_type": "ending",
+      "music_theme": "dawn_hope",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s24.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "SEASON 1 MOVIE — VƯƠNG QUỐC NORMAN",
+    "question": "Khoảnh khắc nào khiến bạn nổi da gà nhất: Arduin mở đường ở Arctica hay màn hợp kích của Thane & Astrid?",
+    "cta": "Đón xem tiếp SEASON 2: KHỞI NGUYÊN THẦN MA — Edras, Volkath, Ilumia, Veera & Maloch!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s22.jpg",
+    "thumbnail_lines": [
+      "SEASON 1 MOVIE",
+      "THANH GƯƠM & HOA HỒNG"
+    ],
+    "thumbnail_kicker": "VƯƠNG QUỐC NORMAN · 16:9 FULL HD",
+    "summary": "Bộ phim điện ảnh AI 16:9 trọn vẹn của Season 1 — Vương Quốc Norman: Thanh Gươm & Hoa Hồng Thép! Dựng lại theo cấu trúc sử thi 3 Hồi đa tuyến: từ ngọn đuốc nhân loại của Arthur, ngai vàng Excalibur của Vua Thane, bi kịch bán đứng khiến Nakroth nhận chiếc móng tay đen của Veera, bài học kiếm hoa của Florentino cho tiểu thư Astrid, bẫy băng hỏa Arctica cướp đi Arduin — dẫn tới đại cao trào hợp kích Excalibur & Embertrail cùng lão tướng Rourke đẩy lùi Taara và Arduin Giáp Băng!",
+    "alt_titles": [
+      "[Fan-Made] SEASON 1 MOVIE — Vương Quốc Norman: Thanh Gươm & Hoa Hồng Thép | AOV Bình Nguyên Ký (16:9)",
+      "[Fan-Made] Toàn Cảnh Vương Quốc Norman: Arthur, Thane, Nakroth, Arduin, Florentino, Astrid & Rourke | AOV AI Cinema",
+      "[Fan-Made] Bẫy Băng Hỏa Arctica & Trận Đại Chiến Bảo Vệ Norman | AOV Season 1 Movie 16:9"
+    ],
+    "pinned_comment": "Bạn thích nhân vật nào nhất trong bản Movie 16:9 của Season 1: Arthur, Thane, Nakroth, Arduin, Florentino, Astrid hay Rourke? Comment ngay để tiếp lửa cho bản Movie Season 2: Khởi Nguyên Thần Ma nhé!"
+  }
+}

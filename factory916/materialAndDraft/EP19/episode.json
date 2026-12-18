@@ -1,0 +1,423 @@
+{
+  "episode_id": "EP19",
+  "slug": "Aleister_AcThanXaoQuyet_916",
+  "title": "[Fan-Made] ALEISTER — Ác Thần Xảo Quyệt: Mưu Bẫy Đoạn Hồn & Ngục Tù Vĩnh Hằng | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Aleister (Ác Thần Xảo Quyệt)",
+  "theme_accent_rgb": [
+    180,
+    240,
+    120
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 94.62,
+  "bgm": "assets/audio/bgm_trickster_prison_cinema.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Phục Kích Hẻm Đá Đoạn Hồn & Lời Phán Quyết Của Yorn",
+      "start": 0.0,
+      "end": 6.06,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "BIÊN GIỚI VỰC HỖN MANG · HẺM ĐÁ ĐOẠN HỒN",
+      "lines": [
+        {
+          "id": "l01_yn",
+          "cast_key": "yorn",
+          "speaker": "Yorn",
+          "start": 0.36,
+          "duration": 5.34,
+          "mood": "Kiên định, đanh thép xen lẫn nỗi đau bị phản bội khi dẫn đội tinh nhuệ giương Cung Ánh Sáng khóa mục tiêu vào đồng đội cũ",
+          "text": "Bỏ lại mọi vinh quang Tháp Quang Minh, ta đích thân tới đây kết liễu kẻ phản bội, Aleister!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Tuyên Ngôn Của Ác Thần Xảo Quyệt",
+      "start": 6.06,
+      "end": 17.12,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1901,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dramatic dark-fantasy AAA CGI vertical close-up portrait inside swirling dark-violet mist and crackling golden-violet lightning sparks (solo character, strictly NO distant small people): cunning sorcerer Aleister with sleek dark swept-back hair, ornate twin-spired gold-and-obsidian crown, sharp pale aristocratic features, luminous glowing violet-gold eyes, lowered dark traveler hood over high-collared midnight-black, deep teal-indigo, and gold sorcerer robes looks straight into the camera with a sly confident smirk as the glowing golden-violet triangular spell prism floating above his gloved hand in the lower-right pulses and tiny electric sparks drift calmly past his face. Subtle confident breathing.",
+      "lines": [
+        {
+          "id": "l02_al",
+          "cast_key": "aleister",
+          "speaker": "Aleister",
+          "start": 6.42,
+          "duration": 10.34,
+          "mood": "Trầm mượt mỉa mai, ranh mãnh ung dung đầy tự tin khi lật ngược kế hoạch ám sát của Yorn",
+          "text": "Không giải quyết được vấn đề… thì ta giải quyết kẻ tạo ra vấn đề! Bẫy giăng xong rồi, Yorn!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức Cặp Con Của Ánh Sáng Nơi Tháp Quang Minh (S2B → Yorn & Tulen)",
+      "start": 17.12,
+      "end": 25.62,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 17.48,
+          "duration": 7.78,
+          "mood": "Trầm ấm sử thi đầy hoài niệm khi nhắc về quá khứ vinh quang thuở Aleister và Yorn cùng mang danh Con của Ánh Sáng",
+          "text": "Từng sánh vai cùng Yorn mang danh Con của Ánh Sáng, dùng sấm sét tiên tri nơi Thánh Điện…"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Lời Mê Hoặc Của Veera Kéo Thiên Tài Sa Ngã (S2B ← Veera)",
+      "start": 25.62,
+      "end": 35.61,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 25.98,
+          "duration": 9.27,
+          "mood": "Trầm mượt ma mị, chậm rãi đầy cám dỗ thao túng khi thì thầm bên tai kéo Aleister rời khỏi Tháp Quang Minh",
+          "text": "Trí tuệ như ngươi mà chịu làm tôi tớ ánh sáng sao? Theo ta, cả đại lục là ván cờ!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Quân Sư Hắc Ám & Vòng Vây Bẫy Ma Pháp Dưới Hẻm Đá",
+      "start": 35.61,
+      "end": 43.51,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "lines": [
+        {
+          "id": "l05_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 35.97,
+          "duration": 7.18,
+          "mood": "Trầm sâu kịch tính khi vạch trần sức nguy hiểm trí tuệ của Aleister khiến quân kháng chiến liên tục thảm bại",
+          "text": "Ý chí yếu mềm khiến thiên tài sa ngã — đổi lại, hàng loạt mưu bẫy xé nát quân kháng chiến!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Showcase Pháp Sư Tầm Xa 12m: Vách Ngăn Hắc Ám",
+      "start": 43.51,
+      "end": 52.19,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 24,
+      "face_lock": {
+        "max_frame": 24,
+        "ellipse": [
+          0.292,
+          0.286,
+          0.042,
+          0.034
+        ],
+        "track_box": [
+          0.19,
+          0.23,
+          0.4,
+          0.4
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1905,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dark-fantasy AAA CGI ranged mage combat continuation of the exact starting frame on the misty obsidian canyon stone bridge: slender horned sorcerer Aleister anchored calmly upper-left at 12 meters range holds his outstretched gloved left hand glowing with violet energy as the blazing golden-violet high-voltage lightning barrier between the two glowing geometric rune obelisks surges fiercely brighter, violently electrocuting and jolting the two white-and-gold armored Temple spear-knights in the lower-right foreground amid flying stone sparks and crackling electric arcs.",
+      "lines": [
+        {
+          "id": "l06_al",
+          "cast_key": "aleister",
+          "speaker": "Aleister",
+          "start": 43.87,
+          "duration": 7.96,
+          "mood": "Lịch lãm trêu cợt đầy khinh miệt khi dễ dàng bắt bài và chặn đứng đội tiên phong bằng Vách Ngăn Hắc Ám",
+          "text": "Kế hoạch ám sát hoàn hảo lắm… tiếc là ta đọc vị từ trước rồi! Vách Ngăn Hắc Ám!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Showcase Ma Trận Thống Khổ & Kích Nổ Nội Tại Ma Thuật Đen",
+      "start": 52.19,
+      "end": 57.61,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_impact",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 22,
+      "face_lock": {
+        "max_frame": 22,
+        "ellipse": [
+          0.502,
+          0.315,
+          0.058,
+          0.042
+        ],
+        "track_box": [
+          0.38,
+          0.24,
+          0.62,
+          0.42
+        ],
+        "extra_faces": [
+          {
+            "label": "mage",
+            "ellipse": [
+              0.222,
+              0.322,
+              0.034,
+              0.026
+            ],
+            "track_box": [
+              0.14,
+              0.27,
+              0.31,
+              0.4
+            ]
+          }
+        ]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1906,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Explosive dark-fantasy AAA CGI combat continuation of the exact starting frame on the cracked obsidian stone bridge: golden-haired Veda archer Yorn anchored center gripping his glowing white-and-gold Solar Bow and his hooded light-mage behind on the left brace tensely as the giant glowing violet-and-gold arcane rune matrix beneath their boots erupts upward with crackling violet lightning arcs while the three blazing violet-gold triangular curse sigils overhead violently detonate with dark-lightning streaks and floating stone shards.",
+      "lines": [
+        {
+          "id": "l07_yn",
+          "cast_key": "yorn",
+          "speaker": "Yorn",
+          "start": 52.55,
+          "duration": 4.7,
+          "mood": "Hoảng hốt khẩn trương nhưng vẫn gồng mình chống đỡ khi cả đội bị Ma Trận Thống Khổ kích nổ sát thương chuẩn",
+          "text": "Không xong rồi! Ma Trận Thống Khổ kích nổ ba dấu ấn Ma Thuật Đen — cả đội mắc bẫy rồi!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào — Triệu Hồi Chiêu Cuối Ngục Tù Vĩnh Hằng (Nhịp 1)",
+      "start": 57.61,
+      "end": 66.13,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "magic_prison_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "lines": [
+        {
+          "id": "l08_al",
+          "cast_key": "aleister",
+          "speaker": "Aleister",
+          "start": 57.97,
+          "duration": 7.8,
+          "mood": "Lạnh lẽo tàn nhẫn mà sang trọng đầy uy áp khi nâng tay hợp ấn tung chiêu cuối Ngục Tù Vĩnh Hằng khóa chặt Yorn",
+          "text": "Đồng đội cũ à… hãy ở lại vực thẳm này mãi mãi đi! Ngục Tù Vĩnh Hằng!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào — Áp Chế Ngục Tù Vĩnh Hằng & Cầu Đá Sụp Đổ (Im Lặng 4.0s)",
+      "start": 66.13,
+      "end": 70.13,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_prison_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v_facelock/s07b.mp4",
+      "max_frame": 34,
+      "face_lock": {
+        "max_frame": 34,
+        "ellipse": [
+          0.498,
+          0.37,
+          0.048,
+          0.035
+        ],
+        "track_box": [
+          0.39,
+          0.31,
+          0.61,
+          0.48
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "sfx_gain": 0.42,
+      "sfx_offset": 0.22,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1972,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash blinding the lens. Epic slow-motion dark-fantasy AAA CGI continuation of the exact starting frame on the crumbling obsidian bridge: golden-haired archer Yorn remains bound upright in center frame wrapped in glowing golden energy chains inside the towering translucent golden-violet pyramidal Magic Prison as crackling violet-gold lightning pulses vividly up the pyramid beams and shattering shockwaves crack outward across the dark stone bridge floor, hurling the two airborne armored Temple vanguard soldiers further outward into the dark stormy chasm mist.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào — Toàn Cảnh Hẻm Vực: Yorn Thoát Chết Trong Gang Tấc & Vết Phản Bội",
+      "start": 70.13,
+      "end": 78.06,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "battlefield_breakout_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 70.49,
+          "duration": 7.21,
+          "mood": "Trầm hùng bi tráng khi toàn cảnh hẻm vực mở rộng cho thấy đội Yorn suýt bị chôn vùi và vết sẹo phản bội còn mãi",
+          "text": "Đội tinh nhuệ của Yorn suýt bị chôn vùi dưới vực thẳm — vết phản bội khắc sâu khó thể phai!"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Bóng Ma Thánh Sơn Lôi Điện & Cải Trang Tiến Về Miền Bão Cát (S2B · S7B)",
+      "start": 78.06,
+      "end": 85.47,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 78.42,
+          "duration": 6.69,
+          "mood": "Trầm sâu bí hiểm đầy toan tính khi Aleister rời bóng Tháp Quang Minh lôi điện, cải trang mang mưu kế hướng về miền bão cát",
+          "text": "Bỏ lại bóng ma nơi Thánh Sơn lôi điện, hắn cải trang mang mưu kế tiến về miền bão cát!"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở Vũ Trụ Trung Tính 2 Season — Lời Thách Thức Đấu Trí Của Ác Thần",
+      "start": 85.47,
+      "end": 89.82,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1909,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic chilling photorealistic dark-fantasy AAA CGI vertical close-up portrait half-veiled in dark hood shadow and glowing golden-violet lightning sparks (solo character, strictly NO distant small people): sorcerer Aleister with ornate twin-spired gold-and-obsidian crown glinting beneath his dark hood, luminous sly violet-gold eyes, sharp arrogant smirk, and gloved right index finger raised gently beside his temple locks his gaze straight into the camera with a subtle knowing blink and slight smirk as tiny glowing golden triangular runes and violet lightning arcs drift smoothly past his face.",
+      "lines": [
+        {
+          "id": "l11_al",
+          "cast_key": "aleister",
+          "speaker": "Aleister",
+          "start": 85.83,
+          "duration": 3.69,
+          "mood": "Trầm mượt ranh mãnh, chậm rãi đầy thách thức trí tuệ như cú chốt ván cờ trước khi cắt đen đột ngột",
+          "text": "Ngươi có đủ thông minh để đấu trí với ta không?"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 89.82,
+      "end": 94.62,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "ALEISTER — ÁC THẦN XẢO QUYỆT",
+    "question": "Theo bạn, trên toàn đại lục Athanor, ai đủ trí tuệ phá giải thế cờ và Ngục Tù Vĩnh Hằng của Aleister?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ để khám phá trọn 124 vị tướng đại lục Athanor!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "NGỤC TÙ VĨNH HẰNG",
+      "ÁC THẦN XẢO QUYỆT"
+    ],
+    "thumbnail_kicker": "AOV · BÌNH NGUYÊN KÝ",
+    "summary": "Từng sánh vai cùng Yorn mang danh 'Con của Ánh Sáng' và dùng sấm sét tiên tri thần dụ tại Tháp Quang Minh, Aleister sa ngã trước sự mê hoặc của Veera để trở thành quân sư quỷ quyệt bậc nhất Vực Hỗn Mang. Khi Yorn bỏ lại vinh quang dẫn đội tinh nhuệ ám sát kẻ phản bội, Ác Thần Xảo Quyệt dễ dàng đọc vị mọi nước đi — phô diễn Vách Ngăn Hắc Ám, Ma Trận Thống Khổ, Ma Thuật Đen sát thương chuẩn và chiêu cuối áp chế Ngục Tù Vĩnh Hằng suýt chôn vùi đồng đội cũ nơi vực thẳm.",
+    "alt_titles": [
+      "[Fan-Made] ALEISTER — Ác Thần Xảo Quyệt: Lật Kèo Ám Sát & Ngục Tù Vĩnh Hằng #LienQuanMobile #Shorts",
+      "[Fan-Made] Từ 'Con Của Ánh Sáng' Thành Quân Sư Ma Tộc: Bẫy Đoạn Hồn Của Aleister! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Vách Ngăn Hắc Ám · Ma Trận Thống Khổ · Ngục Tù Vĩnh Hằng: Đấu Trí Cùng Aleister! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Từng cùng Yorn mang danh 'Con của Ánh Sáng', nhưng chính sự mê hoặc của Veera đã biến Aleister thành quân sư xảo quyệt đáng gờm nhất Vực Hỗn Mang! Theo bạn, ai trên đại lục Athanor đủ trí tuệ đấu trí với Aleister?"
+  }
+}

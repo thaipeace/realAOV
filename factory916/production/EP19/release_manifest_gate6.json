@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP19",
+  "packaged_at": "2026-12-18T10:17:53+0700",
+  "title": "[Fan-Made] ALEISTER — Ác Thần Xảo Quyệt: Mưu Bẫy Đoạn Hồn & Ngục Tù Vĩnh Hằng | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP19/EP19_Aleister_AcThanXaoQuyet_916_FanMade.mp4",
+      "sha256": "35a6bf9769bbf602f6af7c6f7bd3913d5c6857137ea09f5741981a956df42fd3"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP19_Aleister_AcThanXaoQuyet_916_FanMade.mp4",
+      "sha256": "35a6bf9769bbf602f6af7c6f7bd3913d5c6857137ea09f5741981a956df42fd3"
+    },
+    "srt": {
+      "path": "factory916/production/EP19/EP19_Aleister_AcThanXaoQuyet_916.srt",
+      "sha256": "b7f13d6fbd9ef157fd9214be6b28289d57a6a29f8aeb97ef51ffe933b0aea456"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP19/EP19_cover_1080x1920.jpg",
+      "sha256": "e8edb785eefe7c183e471a45db0de4e282846be6ee403d91c525d6cf4ee97ca0"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP19/PUBLISH_PACKAGE_EP19.md",
+      "sha256": "47a1b8457e48d38f7acdb71d072221c686d601945f3fbd833e90948aaee0bcc0"
+    }
+  }
+}

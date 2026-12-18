@@ -19,7 +19,7 @@
   "format": {
     "default_duration_sec": 95.0,
     "min_duration_sec": 45.0,
-    "max_duration_sec": 600.0,
+    "max_duration_sec": 1200.0,
     "hook_must_start_before_sec": 2.0,
     "recommended_words_per_line": 22,
     "max_words_per_line": 30,

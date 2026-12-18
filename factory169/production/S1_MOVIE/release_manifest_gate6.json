@@ -1,0 +1,27 @@
+{
+  "episode_id": "S1_MOVIE",
+  "packaged_at": "2026-12-18T11:35:26+0700",
+  "title": "[Fan-Made] SEASON 1 MOVIE — Vương Quốc Norman: Thanh Gươm & Hoa Hồng Thép | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory169/production/S1_MOVIE/S1_MOVIE_Season1_VuongQuocNorman_ThanhGuomVaHoaHongThep_169_FanMade.mp4",
+      "sha256": "6e5512f59104f6e23378e6452abff1f8a22471f8c2c4467ac8b9e76e821e1ad5"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_VIDEOS/S1_MOVIE_Season1_VuongQuocNorman_ThanhGuomVaHoaHongThep_169_FanMade.mp4",
+      "sha256": "6e5512f59104f6e23378e6452abff1f8a22471f8c2c4467ac8b9e76e821e1ad5"
+    },
+    "srt": {
+      "path": "factory169/production/S1_MOVIE/S1_MOVIE_Season1_VuongQuocNorman_ThanhGuomVaHoaHongThep_169.srt",
+      "sha256": "d6538b126b357a46f0797dbe973489c5a46e66c5d9807a2e43a265fc48614583"
+    },
+    "thumbnail": {
+      "path": "factory169/production/S1_MOVIE/S1_MOVIE_thumbnail_1280x720.jpg",
+      "sha256": "4256a820dc7f9ba71bbcb36197092c897d90fd45d97b247d09fb02ad74b33ca2"
+    },
+    "publish_package": {
+      "path": "factory169/production/S1_MOVIE/PUBLISH_PACKAGE_S1_MOVIE.md",
+      "sha256": "f65451883ad6d8fc5c4dc97e32c4ada017d5f5af7d0e27b08b3fe7bae65b6c34"
+    }
+  }
+}

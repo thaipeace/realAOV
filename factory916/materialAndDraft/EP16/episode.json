@@ -1,0 +1,395 @@
+{
+  "episode_id": "EP16",
+  "slug": "Ilumia_NuThanAnhSang_916",
+  "title": "[Fan-Made] ILUMIA — Nữ Thần Ánh Sáng: Mặt Nạ Hào Quang & Bàn Cờ Quyền Lực | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Ilumia (Nữ Thần Ánh Sáng)",
+  "theme_accent_rgb": [
+    255,
+    224,
+    130
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 94.35,
+  "bgm": "assets/audio/bgm_divine_cataclysm_cinema.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Cầu Đá Điện Cloud & Lời Khinh Miệt Của Quân Vực Thẳm",
+      "start": 0.0,
+      "end": 6.65,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "CẦU ĐÁ ĐIỆN CLOUD · THÁP QUANG MINH",
+      "lines": [
+        {
+          "id": "l01_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Tướng Vực Thẳm",
+          "start": 0.38,
+          "duration": 5.89,
+          "mood": "Ngạo mạn cười nhạo Tháp Quang Minh tưởng đã suy yếu sau khi Edras ngã xuống và đồng môn ly tán",
+          "text": "Edras đã ngã, đồng môn ly tán — Tháp Quang Minh chỉ còn cái vỏ rỗng mà thôi!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Tuyên Ngôn Ánh Sáng Lạnh Băng Của Nữ Thần Ilumia",
+      "start": 6.65,
+      "end": 14.85,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1601,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Majestic photorealistic high-fantasy AAA CGI vertical close-up portrait between sunlit white marble Cloud Palace columns (solo character, strictly NO distant small people): Goddess Ilumia with platinum-blonde wavy hair, towering ornate golden sunburst halo crown with turquoise gems, and luminous golden eyes gazes calmly and coldly straight into camera with a faint sovereign blink as blazing golden sunbeams and shimmering light motes drift through storm clouds behind her crown. Subtle graceful breathing and gentle flowing hair.",
+      "lines": [
+        {
+          "id": "l02_il",
+          "cast_key": "ilumia",
+          "af": "default",
+          "speaker": "Ilumia",
+          "start": 7.03,
+          "duration": 7.44,
+          "mood": "Cao quý điềm tĩnh mà lạnh lẽo tuyệt đối, giọng phán xét uy nghi của bậc thần tối cao",
+          "text": "Kẻ nào quỳ dưới ánh sáng sẽ được cứu rỗi… kẻ nào ngẩng đầu sẽ hóa tro tàn!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức Quang Minh Tứ Đại Mỹ Nhân Ly Tán (S2A → Veera)",
+      "start": 14.85,
+      "end": 26.1,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 15.23,
+          "duration": 10.49,
+          "mood": "Trầm mượt ma mị, châm chọc sắc lạnh khi bóc trần quá khứ từng đứng thứ hai và chiếc mặt nạ Nữ Thần của Ilumia",
+          "text": "Mãi đứng thứ hai thuở trước… giờ đeo mặt nạ Nữ Thần lên, nàng có thấy lạnh không, Ilumia?"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Bàn Cờ Quyền Lực Điện Cloud & Vua Thane (S1 ← Thane)",
+      "start": 26.1,
+      "end": 33.79,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_th",
+          "cast_key": "thane",
+          "speaker": "Thane",
+          "start": 26.48,
+          "duration": 6.93,
+          "mood": "Trầm ấm điềm tĩnh, pha chút dè chừng tôn trọng trước mưu lược giữ quyền tự chủ Tháp Quang Minh của Ilumia",
+          "text": "Vương quyền Norman đang ở đỉnh cao… nhưng bàn cờ Tháp Quang Minh, ta vẫn chưa thể chạm tới!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Tín Ngưỡng Veda & Bức Tường Hào Quang Chói Lòa",
+      "start": 33.79,
+      "end": 42.92,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l05_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 34.17,
+          "duration": 8.37,
+          "mood": "Trầm hùng uy nghiêm khi kể về việc Ilumia giấu bản ngã sau hào quang để dựng tín ngưỡng Veda chống quân xâm lược",
+          "text": "Nàng giấu kín bản ngã sau hào quang chói lòa, biến tín ngưỡng Veda thành tường thành bất khả xâm phạm!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Showcase Trục Xuất & Tích Đầy Thần Lực",
+      "start": 42.92,
+      "end": 51.36,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 24,
+      "face_lock": {
+        "max_frame": 24,
+        "ellipse": [
+          0.343,
+          0.288,
+          0.056,
+          0.044
+        ],
+        "track_box": [
+          0.22,
+          0.19,
+          0.46,
+          0.37
+        ]
+      },
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1605,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Majestic high-fantasy AAA CGI action continuation of the exact starting frame on the cracked marble Cloud Palace sky-bridge: poised Goddess Ilumia anchored calmly on the left flicks her hand outward as her golden sunburst crown blazes brighter and an expanding blinding golden-white circular shockwave ring erupts across the marble floor, blasting the two obsidian-armored horned Abyssal warriors violently backward through the air amid flying sparks while the hooded purple caster braces on the far right.",
+      "lines": [
+        {
+          "id": "l06_il",
+          "cast_key": "ilumia",
+          "af": "default",
+          "speaker": "Ilumia",
+          "start": 43.3,
+          "duration": 7.68,
+          "mood": "Khinh miệt thanh cao mà sắc lạnh tuyệt đối, tung chiêu Trục Xuất không chút nao núng",
+          "text": "Lũ phàm tục dơ bẩn… ngay cả chạm vào gấu áo ta cũng không xứng — Trục Xuất!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Pháp Sư Tầm Xa 12m: Thần Lực & Quả Cầu Ánh Sáng",
+      "start": 51.36,
+      "end": 56.28,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_impact",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 22,
+      "face_lock": {
+        "max_frame": 22,
+        "ellipse": [
+          0.33,
+          0.201,
+          0.044,
+          0.033
+        ],
+        "track_box": [
+          0.21,
+          0.12,
+          0.42,
+          0.28
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1606,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Long-range 12m high-fantasy AAA CGI mage combat continuation of the exact starting frame on Cloud Palace marble bridge: levitating Goddess Ilumia anchored calmly in the upper-left thrusts her slender hands forward as the blazing golden solar Orb of Light surges into a searing beam detonating violently among the obsidian-armored demon warriors and purple sorcerer on the lower right, sending shattered marble shards and blinding golden shockwaves outward.",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Tướng Vực Thẳm",
+          "start": 51.74,
+          "duration": 4.16,
+          "mood": "Hốt hoảng gầm lên khi Quả Cầu Ánh Sáng cường hóa từ Thần Lực đánh tan đội hình từ xa",
+          "text": "Coi chừng! Quả Cầu Ánh Sáng cường hóa từ Thần Lực — đội hình bị thổi bay rồi!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào — Triệu Hồi Chiêu Cuối Thần Trận (Nhịp 1)",
+      "start": 56.28,
+      "end": 63.96,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "cataclysm_array_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "lines": [
+        {
+          "id": "l08_il",
+          "cast_key": "ilumia",
+          "af": "default",
+          "speaker": "Ilumia",
+          "start": 56.66,
+          "duration": 6.92,
+          "mood": "Uy nghiêm sấm sét vang vọng đất trời khi triệu hồi Thần Trận phán xét toàn chiến trường",
+          "text": "Không một bóng tối nào thoát khỏi ánh mắt Nữ Thần — giáng xuống đi, Thần Trận!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào — Cột Sáng Thần Trận Giáng Xuống Thiêu Rụi Quân Đoàn (Im Lặng 4.0s)",
+      "start": 63.96,
+      "end": 67.96,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_cataclysm_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "max_frame": 36,
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "sfx_gain": 0.36,
+      "sfx_offset": 0.25,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1607,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation or blur. Cataclysmic slow-motion dark-fantasy AAA CGI continuation of the exact starting frame on the marble sky-bridge: five towering vertical pillars of blazing white-gold celestial fire surge downward from rotating golden rune circles in the storm clouds, blasting the horned obsidian Demon Commander, armored demon warriors, and hooded dark sorcerer upward in glowing golden disintegration embers as shattering marble slabs and concentric radiant shockwaves explode outward.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào — Toàn Cảnh Thánh Sơn Orphean & Tháp Quang Minh Vững Bền",
+      "start": 67.96,
+      "end": 75.29,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "battlefield_breakout_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 68.34,
+          "duration": 6.57,
+          "mood": "Hùng tráng vang dội khi hàng chục cột ánh sáng Thần Trận đánh tan quân xâm lược trên Thánh Sơn",
+          "text": "Mọi bóng tối đều bị Thần Trận thiêu rụi — Tháp Quang Minh đứng vững dưới uy quyền Nữ Thần!"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Ngai Vàng Điện Cloud & Bàn Cờ Athanor (S2A → Veera · S7A → Teeri)",
+      "start": 75.29,
+      "end": 83.26,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 75.67,
+          "duration": 7.21,
+          "mood": "Trầm lắng lạnh gáy, nhấn mạnh lớp mặt nạ hào quang bất khả xâm phạm trước mọi ánh nhìn thấu thị",
+          "text": "Giữa hào quang chói lòa, không một đôi mắt phàm trần hay thấu thị nào nhìn thấu tâm can nàng."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở Vũ Trụ Trung Tính — Ngai Vàng Điện Cloud",
+      "start": 83.26,
+      "end": 89.55,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1609,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic chillingly majestic photorealistic AAA CGI vertical close-up portrait inside sunlit Cloud Palace throne room (solo character, strictly NO distant small people): Goddess Ilumia seated on her ornate golden throne with blazing sunburst halo crown, platinum-blonde hair, and piercing luminous golden eyes gazes straight into the lens with unreadable timeless sovereign calm and a barely perceptible cold glint as warm golden morning sunbeams and floating light motes shimmer behind her crown. Subtle natural breathing.",
+      "lines": [
+        {
+          "id": "l11_il",
+          "cast_key": "ilumia",
+          "af": "default",
+          "speaker": "Ilumia",
+          "start": 83.64,
+          "duration": 5.53,
+          "mood": "Lạnh lẽo chậm rãi, thâm sâu và tuyệt đối bất khuất như lời tuyên ngôn vĩnh hằng trước khi cắt đen",
+          "text": "Trên bàn cờ ánh sáng này… ngai vàng mãi thuộc về ta!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 89.55,
+      "end": 94.35,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "ILUMIA — NỮ THẦN ÁNH SÁNG",
+    "question": "Theo bạn, sau vầng hào quang chói lòa của Ilumia là lý trí bảo vệ Tháp Quang Minh hay nỗi ám ảnh quyền lực?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ để khám phá trọn 124 vị tướng đại lục Athanor!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "MẶT NẠ HÀO QUANG",
+      "NỮ THẦN ÁNH SÁNG"
+    ],
+    "thumbnail_kicker": "AOV · BÌNH NGUYÊN KÝ",
+    "summary": "Từng mãi đứng thứ hai dưới bóng quá khứ, khi Tháp Quang Minh chao đảo vì chiến tranh và đồng môn ly tán, Ilumia đeo lên chiếc mặt nạ Nữ Thần Ánh Sáng — tuyệt đối giấu kín bản ngã sau vầng hào quang chói lòa. Nàng dựng tín ngưỡng Veda đoàn kết tín đồ chống quân xâm lược, khéo léo giữ quyền tự chủ trước vương quyền đỉnh cao của Vua Thane, và phô diễn trọn uy lực Thần Lực, Trục Xuất, Quả Cầu Ánh Sáng cùng Thần Trận trên bàn cờ Athanor.",
+    "alt_titles": [
+      "[Fan-Made] ILUMIA — Nữ Thần Ánh Sáng: Mặt Nạ Hào Quang & Bàn Cờ Quyền Lực #LienQuanMobile #Shorts",
+      "[Fan-Made] Vì Sao Không Đôi Mắt Thấu Thị Nào Nhìn Thấu Tâm Can Ilumia? | AOV Bình Nguyên Ký",
+      "[Fan-Made] Thần Trận Giáng Trời: Uy Quyền Tối Cao Của Nữ Thần Ilumia! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Nàng giấu kín con người thật sau vầng hào quang chói lòa, biến tín ngưỡng Veda thành tường thành kiên cố và giữ vững quyền tự chủ ngay cả khi vương quyền Norman đạt đỉnh cao! Theo bạn, trên bàn cờ Athanor, ai là đối thủ xứng tầm nhất với Nữ Thần Ilumia?"
+  }
+}

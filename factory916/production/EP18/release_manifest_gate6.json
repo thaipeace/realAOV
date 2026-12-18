@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP18",
+  "packaged_at": "2026-12-17T22:27:09+0700",
+  "title": "[Fan-Made] MALOCH — Ma Vương Quản Ngục: Đôi Cánh Bất Bại & Luyện Ngục Hủy Diệt | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP18/EP18_Maloch_MaVuongQuanNguc_916_FanMade.mp4",
+      "sha256": "584bbbb5db52dd3464b074d7cdd34b6752ee76a7d68d327d22dc3fad44179c34"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP18_Maloch_MaVuongQuanNguc_916_FanMade.mp4",
+      "sha256": "584bbbb5db52dd3464b074d7cdd34b6752ee76a7d68d327d22dc3fad44179c34"
+    },
+    "srt": {
+      "path": "factory916/production/EP18/EP18_Maloch_MaVuongQuanNguc_916.srt",
+      "sha256": "3c2a8ec789b183c7ea51960e35f316c0986185ea4a8a048ff1fd54e992d65235"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP18/EP18_cover_1080x1920.jpg",
+      "sha256": "e0a3bb3080521ce86cacd65995f1bb33f140271dc0487520448451758a9c436a"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP18/PUBLISH_PACKAGE_EP18.md",
+      "sha256": "410f22ad64daad0679b61096f9cb4bd4932f29aa2a90d375a6bed7c2a511011e"
+    }
+  }
+}

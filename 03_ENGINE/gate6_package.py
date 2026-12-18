@@ -69,8 +69,9 @@ def _build_thumbnail(ep: Episode, out_jpg: Path) -> None:
         yg_bot = np.clip((np.linspace(0.0, 1.0, th, dtype=np.float32) - 0.56) / 0.36, 0.0, 1.0)[:, None, None]
         f = f * (1.0 - 0.45 * yg_top - 0.62 * yg_bot)
     else:
-        xg = np.clip((0.52 - np.linspace(0.0, 1.0, tw, dtype=np.float32)) / 0.52, 0.0, 1.0)[None, :, None]
-        f = f * (1.0 - 0.58 * xg)
+        xg = np.clip((0.68 - np.linspace(0.0, 1.0, tw, dtype=np.float32)) / 0.68, 0.0, 1.0)[None, :, None]
+        yg_bot = np.clip((np.linspace(0.0, 1.0, th, dtype=np.float32) - 0.50) / 0.45, 0.0, 1.0)[:, None, None]
+        f = f * (1.0 - 0.52 * yg_bot * (0.45 + 0.55 * xg))
 
     img = Image.fromarray(cv2.cvtColor(np.clip(f, 0, 255).astype(np.uint8), cv2.COLOR_BGR2RGB)).convert("RGBA")
     lay = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
@@ -100,25 +101,41 @@ def _build_thumbnail(ep: Episode, out_jpg: Path) -> None:
     lines = pub.get("thumbnail_lines", ["ĐỪNG CHỌC", "VÀO RỪNG"])
     kicker = pub.get("thumbnail_kicker", f"{ch.get('name', 'VẠN CHUYỆN')} · {ch.get('series_name', 'AOV - BÌNH NGUYÊN KÝ')}")
     if is_vert:
-        font_big = ImageFont.truetype(fp, 92)
         font_sub = ImageFont.truetype(fp, 30)
         y_cursor = 1140
+        max_line_w = tw - 96
         for i, txt in enumerate(lines):
+            fsize = 92
+            font_big = ImageFont.truetype(fp, fsize)
+            while fsize > 48:
+                bb = dr.textbbox((0, 0), txt, font=font_big, stroke_width=6)
+                if bb[2] - bb[0] <= max_line_w:
+                    break
+                fsize -= 4
+                font_big = ImageFont.truetype(fp, fsize)
             col = (255, 255, 255, 255) if i == 0 else (*acc_bright, 255)
             dr.text((tw // 2 + 4, y_cursor + 5), txt, font=font_big, anchor="mm", fill=(0, 0, 0, 230))
             dr.text((tw // 2, y_cursor), txt, font=font_big, anchor="mm", fill=col, stroke_width=6, stroke_fill=(6, 12, 10, 255))
             y_cursor += 110
         dr.text((tw // 2, y_cursor + 18), kicker, font=font_sub, anchor="mm", fill=(255, 224, 135, 245), stroke_width=3, stroke_fill=(8, 12, 10, 240))
     else:
-        font_big = ImageFont.truetype(fp, 62)
         font_sub = ImageFont.truetype(fp, 24)
-        y_cursor = 215
+        max_line_w = int(tw * 0.68)
+        y_cursor = 485 if len(lines) <= 2 else 435
         for i, txt in enumerate(lines):
-            col = (255, 255, 255, 255) if i == 0 else (115, 255, 175, 255)
-            dr.text((42, y_cursor + 4), txt, font=font_big, fill=(0, 0, 0, 225))
-            dr.text((38, y_cursor), txt, font=font_big, fill=col, stroke_width=5, stroke_fill=(6, 12, 10, 255))
-            y_cursor += 78
-        dr.text((40, y_cursor + 20), kicker, font=font_sub, fill=(255, 222, 130, 245), stroke_width=3, stroke_fill=(8, 12, 10, 240))
+            fsize = 64
+            font_big = ImageFont.truetype(fp, fsize)
+            while fsize > 38:
+                bb = dr.textbbox((0, 0), txt, font=font_big, stroke_width=5)
+                if bb[2] - bb[0] <= max_line_w:
+                    break
+                fsize -= 4
+                font_big = ImageFont.truetype(fp, fsize)
+            col = (255, 255, 255, 255) if i == 0 else (*acc_bright, 255)
+            dr.text((44, y_cursor + 4), txt, font=font_big, fill=(0, 0, 0, 225))
+            dr.text((40, y_cursor), txt, font=font_big, fill=col, stroke_width=5, stroke_fill=(6, 12, 10, 255))
+            y_cursor += fsize + 14
+        dr.text((42, y_cursor + 12), kicker, font=font_sub, fill=(255, 226, 145, 245), stroke_width=3, stroke_fill=(8, 12, 10, 240))
 
     final = Image.alpha_composite(img, lay).convert("RGB")
     final.save(str(out_jpg), quality=94)

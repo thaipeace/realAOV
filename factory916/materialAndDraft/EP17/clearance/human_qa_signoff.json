@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP17",
+  "approved_by": "Chủ kênh",
+  "note": "Approved Staging — lên prod",
+  "timestamp": "2026-12-17T17:43:47+0700",
+  "episode_json_sha256": "03a8718ff074b97a86229367f28670cfce6ec41f5b5d624b904b079bbdef2015",
+  "staging_mp4_sha256": "6a857b9b61cd7abe13fdb051b48b2ce24dfd812d126d1d72959fdd40527fd77d",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP16",
+  "packaged_at": "2026-12-17T15:27:35+0700",
+  "title": "[Fan-Made] ILUMIA — Nữ Thần Ánh Sáng: Mặt Nạ Hào Quang & Bàn Cờ Quyền Lực | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP16/EP16_Ilumia_NuThanAnhSang_916_FanMade.mp4",
+      "sha256": "33d23839fff6218fd445e77a0dedfb7357ea706681e6a5d24dd714346b138cb3"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP16_Ilumia_NuThanAnhSang_916_FanMade.mp4",
+      "sha256": "33d23839fff6218fd445e77a0dedfb7357ea706681e6a5d24dd714346b138cb3"
+    },
+    "srt": {
+      "path": "factory916/production/EP16/EP16_Ilumia_NuThanAnhSang_916.srt",
+      "sha256": "561257dbe539a529d28cfc489518eb519fa00b8322e6cc22029fc2928dd0021b"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP16/EP16_cover_1080x1920.jpg",
+      "sha256": "57c533434f880fd2d6f9e02815ea2813e13b588cf45668ef53123f2523fe2aea"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP16/PUBLISH_PACKAGE_EP16.md",
+      "sha256": "c04fc80a1340b2589cbed108ce4e10224c1c3aa28d83a2369407646da3f28498"
+    }
+  }
+}

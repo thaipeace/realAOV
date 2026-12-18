@@ -1,0 +1,392 @@
+{
+  "episode_id": "EP17",
+  "slug": "Veera_NuHoangBongDem_916",
+  "title": "[Fan-Made] VEERA — Nữ Hoàng Bóng Đêm: Nụ Cười Mỉm Giật Dây Cả Athanor | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Veera (Nữ Hoàng Bóng Đêm)",
+  "theme_accent_rgb": [
+    235,
+    118,
+    255
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 99.5,
+  "bgm": "assets/audio/bgm_night_queen_cinema.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Hẻm Đá Biên Giới & Đội Thanh Trừng Tháp Quang Minh",
+      "start": 0.0,
+      "end": 7.23,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "BIÊN GIỚI VỰC HỖN MANG · ĐỘI THANH TRỪNG VEDA",
+      "lines": [
+        {
+          "id": "l01_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ Huy Veda",
+          "start": 0.36,
+          "duration": 6.52,
+          "mood": "Khinh miệt hống hách khi dẫn đội Thanh Trừng Veda truy sát Veera ở biên giới Vực Hỗn Mang",
+          "text": "Vẻ đẹp tà mị trái chuẩn mực Tháp Quang Minh — hôm nay ta sẽ thanh trừng ngươi, Veera!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Nụ Cười Mỉm Che Giấu Thịnh Nộ Của Nữ Hoàng Bóng Đêm",
+      "start": 7.23,
+      "end": 17.26,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1701,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dramatic dark-fantasy AAA CGI vertical close-up portrait inside shadowy basalt gorge mist (solo character, strictly NO distant small people): Queen of the Night Veera with curved black demon horns, dark violet-black hair, crimson-black bat wings, and piercing glowing magenta-violet eyes gazes coldly straight into camera as her lips subtly deepen into a silky dangerous half-smile hiding quiet fury while violet magical wisps and embers drift across her dark obsidian-gold armor. Subtle graceful breathing.",
+      "lines": [
+        {
+          "id": "l02_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 7.59,
+          "duration": 9.32,
+          "mood": "Trầm mượt ma mị, bật nụ cười mỉm lạnh gáy ẩn chứa cơn thịnh nộ chế giễu chuẩn mực Tháp Quang Minh",
+          "text": "Càng phẫn nộ, ta lại càng thích mỉm cười… chuẩn mực của Tháp Quang Minh thật nực cười làm sao!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức Tháp Quang Minh & Cú Quay Lưng Với Ilumia (S2A ← Ilumia)",
+      "start": 17.26,
+      "end": 24.44,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_il",
+          "cast_key": "ilumia",
+          "af": "default",
+          "speaker": "Ilumia",
+          "start": 17.62,
+          "duration": 6.47,
+          "mood": "Lạnh lẽo khắt khe và đầy quyền uy tối cao khi bác bỏ vẻ đẹp cùng tư tưởng mưu mô của Veera tại Veda",
+          "text": "Vẻ đẹp và tư tưởng đầy mưu mô ấy… tuyệt đối không dung thứ nơi Tháp Quang Minh!"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Thế Cân Bằng Quyền Lực Bên Maloch Dưới Bóng Volkath (S2A → Maloch)",
+      "start": 24.44,
+      "end": 34.37,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_ml",
+          "cast_key": "maloch",
+          "speaker": "Maloch",
+          "start": 24.8,
+          "duration": 9.22,
+          "mood": "Cực trầm dày vang khàn, gầm nhẹ đầy nghi hoặc xen lẫn kiêu ngạo khi chất vấn nụ cười thản nhiên của Veera",
+          "text": "Volkath đặt ta bên cạnh để kìm chế dã tâm của nàng… vậy mà nàng vẫn mỉm cười sao, Veera?"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Kẻ Giật Dây Nắm Bàn Cờ Giữa Hẻm Vực Bóng Đêm",
+      "start": 34.37,
+      "end": 42.8,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l05_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 34.73,
+          "duration": 7.72,
+          "mood": "Trầm ấm đầy thâm thúy khi vạch trần bản chất mưu sĩ giật dây của Nữ Hoàng Bóng Đêm",
+          "text": "Biết Volkath dùng Maloch kiềm chế mình nhưng nàng vẫn nguyện ý — vì kẻ giật dây mới nắm bàn cờ!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Showcase Tầm Xa 10m: Hôn Gió & Nội Tại Mê Hoặc",
+      "start": 42.8,
+      "end": 51.34,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 24,
+      "face_lock": {
+        "max_frame": 24,
+        "ellipse": [
+          0.388,
+          0.287,
+          0.052,
+          0.036
+        ],
+        "track_box": [
+          0.28,
+          0.2,
+          0.47,
+          0.37
+        ]
+      },
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1705,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dark-fantasy AAA CGI ranged mage combat continuation of the exact starting frame inside the volcanic basalt canyon: poised Veera hovering left-of-center sends a surging blazing hot-magenta energy heart stream forward from her fingertips straight into the golden-armored Veda Commander on the lower right, causing his glowing golden shield to shatter violently into sparks while a pulsing violet charm magic circle locks him rigid in place.",
+      "lines": [
+        {
+          "id": "l06_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 43.16,
+          "duration": 7.83,
+          "mood": "Lả lơi mê hoặc mà sắc bén chết người khi tung chiêu Hôn Gió khóa cứng Chỉ Huy Veda",
+          "text": "Đừng vội vung kiếm thế chứ… nếm thử một nụ hôn từ bóng đêm đi — Hôn Gió!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Showcase Tầm Xa 12m: Dơi Địa Ngục Phá Đội Hình Veda",
+      "start": 51.34,
+      "end": 57.26,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_impact",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 22,
+      "face_lock": {
+        "max_frame": 22,
+        "ellipse": [
+          0.358,
+          0.205,
+          0.04,
+          0.026
+        ],
+        "track_box": [
+          0.27,
+          0.14,
+          0.43,
+          0.27
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1706,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Long-range 12m dark-fantasy AAA CGI mage combat continuation of the exact starting frame in the volcanic basalt canyon: hovering Veera anchored calmly upper-left sweeps her hand forward as the colossal blazing crimson-magenta spectral Hell Bat energy wave roars downward slamming straight into the golden-armored Veda knights, hooded light mage, and purple-stunned Commander on the lower right, exploding their golden shields into flying debris and violet lightning.",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ Huy Veda",
+          "start": 51.7,
+          "duration": 5.21,
+          "mood": "Hoảng loạn gào lên khi bị Hôn Gió trói cứng, kháng phép bị Mê Hoặc phá sạch trước luồng Dơi Địa Ngục",
+          "text": "Không thể cử động được! Kháng phép bị Mê Hoặc phá sạch — Dơi Địa Ngục đang lao tới!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào — Triệu Hồi Chiêu Cuối Tiểu Quỷ Dưới Trăng Máu (Nhịp 1)",
+      "start": 57.26,
+      "end": 66.51,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "inferno_bats_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "lines": [
+        {
+          "id": "l08_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 57.62,
+          "duration": 8.54,
+          "mood": "Ngạo mạn rợn người đầy thích thú khi triệu hồi đàn Tiểu Quỷ dồn sát thương kết liễu con mồi",
+          "text": "Đêm nay các ngươi không thoát nổi đâu… ra chơi với con mồi nào — Tiểu Quỷ!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào — 5 Đợt Oanh Tạc Tiểu Quỷ Nổ Tung Đội Thanh Trừng (Im Lặng 4.0s)",
+      "start": 66.51,
+      "end": 70.51,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_inferno_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "max_frame": 34,
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "sfx_gain": 0.36,
+      "sfx_offset": 0.25,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1707,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation or blur. Cataclysmic slow-motion dark-fantasy AAA CGI continuation of the exact starting frame inside the volcanic basalt canyon: five blazing hot-magenta and crimson-violet flaming demonic Inferno Bat-imps dive rapidly downward slamming simultaneously into the golden-armored Veda knights, hooded mage, and Commander, erupting blinding magenta-crimson plasma shockwaves that shatter golden shields and hurl glowing armor shards and jagged rocks outward.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào — Toàn Cảnh Hẻm Vực Bóng Đêm & Đàn Dơi Phủ Chân Trời Athanor",
+      "start": 70.51,
+      "end": 78.2,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "battlefield_breakout_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 70.87,
+          "duration": 6.98,
+          "mood": "Hùng tráng lạnh gáy khi chứng kiến sức mạnh thao túng tàn khốc của Nữ Hoàng Bóng Đêm",
+          "text": "Không cần sức mạnh vũ phu, Nữ Hoàng Bóng Đêm biến mọi kẻ kiêu ngạo thành con rối!"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Mật Thất Vực Hỗn Mang & Ba Sợi Tơ Tím (S2B · S3A · S6A)",
+      "start": 78.2,
+      "end": 87.48,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 78.52,
+          "duration": 8.71,
+          "mood": "Trầm sâu bí ẩn khi những sợi tơ tím vươn ra khắp đại lục mở màn hàng loạt biến cố",
+          "text": "Từ học giả Tháp Quang Minh, khe hở rừng xanh đến khế ước máu — mọi quân cờ đều chờ nàng!"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở Vũ Trụ Trung Tính 4 Season — Nụ Cười Mỉm Kẻ Giật Dây",
+      "start": 87.48,
+      "end": 94.7,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1709,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic hypnotically chilling photorealistic dark-fantasy AAA CGI vertical close-up portrait inside shadowed obsidian chamber (solo character, strictly NO distant small people): Queen of the Night Veera with ridged black demon horns, flowing dark violet-black hair, crimson-black bat wings, and glowing magenta-violet eyes locks her gaze straight into the lens as her lips slowly curve into a silky, calculating, terrifyingly confident half-smile while soft purple shadow wisps and magenta embers drift gently past her shoulders. Subtle natural breathing.",
+      "lines": [
+        {
+          "id": "l11_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 87.84,
+          "duration": 6.51,
+          "mood": "Chậm rãi ma mị, thâm sâu quyến rũ mà rợn người như tuyên ngôn của kẻ giật dây cả đại lục trước khi cắt đen",
+          "text": "Khi ta còn mỉm cười… cả đại lục đều là quân cờ!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 94.7,
+      "end": 99.5,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "VEERA — NỮ HOÀNG BÓNG ĐÊM",
+    "question": "Theo bạn, ai mới thật sự là người cầm cương ván cờ bóng tối tại Vực Hỗn Mang — Volkath, Maloch hay Veera?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ để khám phá trọn 124 vị tướng đại lục Athanor!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "NỤ CƯỜI BÓNG ĐÊM",
+      "NỮ HOÀNG GIẬT DÂY"
+    ],
+    "thumbnail_kicker": "AOV · BÌNH NGUYÊN KÝ",
+    "summary": "Từng là một trong Quang Minh Tứ Đại Mỹ Nhân nhưng bị gạt bỏ vì vẻ đẹp và tư duy quá sắc sảo đối lập chuẩn mực khắc nghiệt của Tháp Quang Minh, Veera bước sang Vực Hỗn Mang hóa thân thành Nữ Hoàng Bóng Đêm. Càng phẫn nộ càng mỉm cười, nàng ung dung xoay chuyển thế cờ bên Ma Vương Maloch dưới bóng Volkath, phô diễn trọn uy lực Mê Hoặc, Hôn Gió, Dơi Địa Ngục và Tiểu Quỷ rồi lặng lẽ giăng những sợi tơ tím khắp đại lục Athanor.",
+    "alt_titles": [
+      "[Fan-Made] VEERA — Nữ Hoàng Bóng Đêm: Nụ Cười Mỉm Giật Dây Cả Athanor #LienQuanMobile #Shorts",
+      "[Fan-Made] Vì Sao Veera Chấp Nhận Để Volkath Dùng Maloch Kìm Chế Mình? | AOV Bình Nguyên Ký",
+      "[Fan-Made] Hôn Gió · Dơi Địa Ngục · Tiểu Quỷ: Đỉnh Cao Mưu Lược Của Veera! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Càng phẫn nộ lại càng mỉm cười — từ cựu bán thần Tháp Quang Minh đến Nữ Hoàng Bóng Đêm giật dây hàng loạt biến cố khắp Athanor! Theo bạn, trong số những quân cờ trên bản đồ của Veera, nước đi nào khiến bạn nổi da gà nhất?"
+  }
+}

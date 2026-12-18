@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP18",
+  "approved_by": "Chủ kênh",
+  "note": "Approved Staging",
+  "timestamp": "2026-12-17T22:25:26+0700",
+  "episode_json_sha256": "c835affedfb6ce6f06b9da663135f1a294416b2d2963305e7e1a766c9a41403c",
+  "staging_mp4_sha256": "584bbbb5db52dd3464b074d7cdd34b6752ee76a7d68d327d22dc3fad44179c34",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

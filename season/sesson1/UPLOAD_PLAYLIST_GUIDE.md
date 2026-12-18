@@ -1,6 +1,6 @@
-# HƯỚNG DẪN ĐĂNG TẢI & VẬN HÀNH PLAYLIST SEASON 1 (YOUTUBE SHORTS · TIKTOK · FACEBOOK REELS)
+# HƯỚNG DẪN ĐĂNG TẢI & VẬN HÀNH PLAYLIST SEASON 1 (SHORTS 9:16 + PHIM ĐIỆN ẢNH 16:9)
 
-Tài liệu này là **cẩm nang vận hành đăng tải trực tiếp** cho trọn bộ **7/7 tập Season 1: Vương Quốc Norman — Thanh Gươm & Hoa Hồng Thép** thuộc kênh **`VẠN CHUYỆN (VCH) · AOV - BÌNH NGUYÊN KÝ`**.
+Tài liệu này là **cẩm nang vận hành đăng tải trực tiếp** cho trọn bộ **7/7 tập Short 9:16** và **1 Phim Điện Ảnh Trọn Mùa 16:9 (`S1_MOVIE`)** của **Season 1: Vương Quốc Norman — Thanh Gươm & Hoa Hồng Thép** thuộc kênh **`VẠN CHUYỆN (VCH) · AOV - BÌNH NGUYÊN KÝ`**.
 
 ---
 
@@ -49,7 +49,11 @@ Trọn bộ 7 tập phim ngắn AI Cinema được xây dựng dựa trên nền
 
 ## 3. Lịch Đăng & Chiến Lược Kéo Chuỗi Xem (Binge-Watch Strategy)
 
-- **Thứ tự đăng BẮT BUỘC:** `1/7 Arthur (EP04)` → `2/7 Thane (EP06)` → `3/7 Nakroth (EP02)` → `4/7 Arduin (EP07)` → `5/7 Florentino (EP08)` → `6/7 Astrid (EP09)` → `7/7 Rourke (EP10)`.
+- **Thứ tự đăng BẮT BUỘC:** `1/7 Arthur (EP04)` → `2/7 Thane (EP06)` → `3/7 Nakroth (EP02)` → `4/7 Arduin (EP07)` → `5/7 Florentino (EP08)` → `6/7 Astrid (EP09)` → `7/7 Rourke (EP10)` → **🎬 Chốt mùa 16:9: `SEASON 1 MOVIE` (`S1_MOVIE`)**.
+- **Chiến lược phễu Shorts → Phim Điện Ảnh 16:9 (YouTube Watch-Time Funnel):**
+  - Sau khi đăng xong Tập 7/7 (`Rourke`) **1–2 ngày**, công chiếu bản **Phim Điện Ảnh 16:9 (`S1_MOVIE`, `5 phút 07 giây`)** vào khung giờ vàng cuối tuần **19:30 – 20:30 (GMT+7)**.
+  - Ngay khi `S1_MOVIE` công chiếu, cập nhật **Related Video (Video liên quan)** trên các tập Shorts Season 1 (ưu tiên Tập 6 `Astrid` & Tập 7 `Rourke`, hoặc toàn bộ 7 tập) trỏ thẳng sang **`S1_MOVIE`** để kéo luồng khán giả Shorts sang xem video ngang 16:9 trọn vẹn (tăng mạnh Watch Time & doanh thu/đề xuất kênh!).
+  - Thêm `S1_MOVIE` vào vị trí **8/8 (Chốt mùa)** của Playlist YouTube Season 1 và ghim làm video nổi bật (Channel Trailer / Featured Video) trong thời gian chờ Season 2.
 - **Nhịp đăng tối ưu (14 ngày trọn mùa — giữ đà thuật toán mạnh nhất):**
   - **Cách 1 (Khuyến nghị — 2 ngày/tập):** Đăng vào khung giờ vàng **19:30 – 20:30 (GMT+7)** các ngày `T2 – T4 – T6 – CN`, phủ gọn 2 tuần liên tục để người xem nhớ mạch truyện từ tập trước sang tập sau.
   - **Cách 2 (Ra mắt dồn tập — Binge Launch):** Ngày 1 đăng liên tiếp Tập 1 (`Arthur`) + Tập 2 (`Thane`) để tạo sẵn Playlist có mạch xem liền, sau đó giữ nhịp **1 ngày/tập** đến hết Tập 7 (`Rourke`).
@@ -170,11 +174,31 @@ Cam kết nội dung & Miễn trừ trách nhiệm (Disclaimer): Video này là 
 
 ---
 
-## 5. Checklist Nhanh Trước Khi Public Mỗi Tập
-- [ ] Chọn đúng file `06_RENDERED_SHORTS/EPxx_..._FanMade.mp4` (KHÔNG lấy file `_staging.mp4`).
+### 🎬 PHIM ĐIỆN ẢNH TRỌN MÙA 16:9 — `SEASON 1 MOVIE` (`S1_MOVIE` · YouTube Long-Form & Facebook Watch)
+- **Video Master 16:9:** `06_RENDERED_VIDEOS/S1_MOVIE_Season1_VuongQuocNorman_ThanhGuomVaHoaHongThep_169_FanMade.mp4` (`307.23s` · `5p07s` · `252.89 MB`)
+- **Thumbnail 1280×720:** `factory169/production/S1_MOVIE/S1_MOVIE_thumbnail_1280x720.jpg`
+- **Phụ đề SRT:** `factory169/production/S1_MOVIE/S1_MOVIE_Season1_VuongQuocNorman_ThanhGuomVaHoaHongThep_169.srt`
+- **Gói đăng tải chi tiết (đủ 28 mốc Chapters):** `factory169/production/S1_MOVIE/PUBLISH_PACKAGE_S1_MOVIE.md`
+- **Ghi chú phát hành:** Bản điện ảnh 16:9 dựng mới hoàn toàn 3 Hồi đa tuyến (KHÔNG phải cắt ghép lại 7 tập Short 9:16), có thẻ chuyển Chương, thẻ địa danh, nhạc nền 9 motif riêng và màn hợp kích `Excalibur + Embertrail` + Post-Credit `Veera & Maloch` mở thẳng sang Season 2.
+- **Tiêu đề chính (PA 1 — Khuyến nghị YouTube):**
+  `[Fan-Made] SEASON 1 MOVIE — Vương Quốc Norman: Thanh Gươm & Hoa Hồng Thép | AOV Bình Nguyên Ký (16:9)`
+- **Tiêu đề A/B Test (PA 2 / PA 3):**
+  - `[Fan-Made] Toàn Cảnh Vương Quốc Norman: Arthur, Thane, Nakroth, Arduin, Florentino, Astrid & Rourke | AOV AI Cinema`
+  - `[Fan-Made] Bẫy Băng Hỏa Arctica & Trận Đại Chiến Bảo Vệ Norman | AOV Season 1 Movie 16:9`
+- **Mô tả (copy đầy đủ từ `PUBLISH_PACKAGE_S1_MOVIE.md` kèm 28 mốc Chapters + AI Disclosure + Disclaimer):**
+  > Bộ phim điện ảnh AI 16:9 trọn vẹn của Season 1 — Vương Quốc Norman: Thanh Gươm & Hoa Hồng Thép! Dựng lại theo cấu trúc sử thi 3 Hồi đa tuyến: từ ngọn đuốc nhân loại của Arthur, ngai vàng Excalibur của Vua Thane, bi kịch bán đứng khiến Nakroth nhận chiếc móng tay đen của Veera, bài học kiếm hoa của Florentino cho tiểu thư Astrid, bẫy băng hỏa Arctica cướp đi Arduin — dẫn tới đại cao trào hợp kích Excalibur & Embertrail cùng lão tướng Rourke đẩy lùi Taara và Arduin Giáp Băng! *(+ 28 mốc Chapters + Khai báo AI + Disclaimer chuẩn)*
+- **Hashtags:** `#VanChuyen #BinhNguyenKy #LienQuanMobile #AOVLore #AOVFanMade #Season1Movie #VuongQuocNorman`
+- **Bình luận ghim (Pinned Comment):**
+  > Bạn thích nhân vật nào nhất trong bản Movie 16:9 của Season 1: Arthur, Thane, Nakroth, Arduin, Florentino, Astrid hay Rourke? Comment ngay để tiếp lửa cho bản Movie Season 2: Khởi Nguyên Thần Ma nhé!
+- **Lưu ý End Screen trên YouTube (5 giây cuối thẻ Outro):** Đặt 1 thẻ **Playlist Season 1 (7 tập Shorts chi tiết từng tướng)** ở góc trái và 1 nút **Subscribe** ở góc phải để kéo người xem đào sâu tiểu sử từng tướng sau khi xem xong bản Movie.
+
+---
+
+## 5. Checklist Nhanh Trước Khi Public Mỗi Tập & Bản Movie 16:9
+- [ ] Chọn đúng file Master Production: `06_RENDERED_SHORTS/EPxx_..._FanMade.mp4` (9:16) hoặc `06_RENDERED_VIDEOS/S1_MOVIE_..._FanMade.mp4` (16:9) — KHÔNG lấy file `_staging.mp4`.
 - [ ] Kiểm tra tiêu đề có chữ `[Fan-Made]` và không chứa từ `"chính thức"` / `"official"`.
-- [ ] Dán đầy đủ Mô tả + Disclaimer phi thương mại + Hashtags.
+- [ ] Dán đầy đủ Mô tả + Chapters (với bản Movie 16:9) + Disclaimer phi thương mại + Hashtags.
 - [ ] Bật nhãn **AI-generated / Altered or synthetic content**.
-- [ ] Upload file phụ đề `.srt` (YouTube) và chọn đúng ảnh bìa `EPxx_cover_1080x1920.jpg` (TikTok / Reels).
-- [ ] Thêm video vào Playlist **`Season 1: Vương Quốc Norman`** đúng thứ tự `1/7 → 7/7` và gắn **Related Video** trỏ sang tập kế tiếp.
-- [ ] Đăng ngay **Bình luận ghim (Pinned Comment)** để kích thích thảo luận giữ chân người xem.
+- [ ] Upload file phụ đề `.srt` (YouTube) và chọn đúng ảnh bìa `EPxx_cover_1080x1920.jpg` (Shorts) hoặc `S1_MOVIE_thumbnail_1280x720.jpg` (Movie 16:9).
+- [ ] Thêm đủ 7 tập Shorts (`1/7 → 7/7`) + bản Điện Ảnh `S1_MOVIE` (`8/8`) vào Playlist **`Season 1: Vương Quốc Norman`** và trỏ **Related Video** từ các tập Shorts sang `S1_MOVIE`.
+- [ ] Đăng ngay **Bình luận ghim (Pinned Comment)** & gắn End Screen (cho bản 16:9) để kéo giữ chân người xem sang Season 2.

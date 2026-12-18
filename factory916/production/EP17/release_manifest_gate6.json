@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP17",
+  "packaged_at": "2026-12-17T17:43:49+0700",
+  "title": "[Fan-Made] VEERA — Nữ Hoàng Bóng Đêm: Nụ Cười Mỉm Giật Dây Cả Athanor | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP17/EP17_Veera_NuHoangBongDem_916_FanMade.mp4",
+      "sha256": "6a857b9b61cd7abe13fdb051b48b2ce24dfd812d126d1d72959fdd40527fd77d"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP17_Veera_NuHoangBongDem_916_FanMade.mp4",
+      "sha256": "6a857b9b61cd7abe13fdb051b48b2ce24dfd812d126d1d72959fdd40527fd77d"
+    },
+    "srt": {
+      "path": "factory916/production/EP17/EP17_Veera_NuHoangBongDem_916.srt",
+      "sha256": "df375515ec76adc49d9b2aeb13196db13f39d98876de838ea9e9d7292d23a6eb"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP17/EP17_cover_1080x1920.jpg",
+      "sha256": "393cb09558fd0ac64b497c237ade350da17505b736f2c99919e18f3c3dd06ef5"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP17/PUBLISH_PACKAGE_EP17.md",
+      "sha256": "f35ade46a2ddfb3e8e4667375b81d0f859e6ddd2a601459aef313d3bfc8ee35e"
+    }
+  }
+}

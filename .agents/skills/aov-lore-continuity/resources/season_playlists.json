@@ -913,8 +913,8 @@
     },
     "ilumia": {
       "name": "Ilumia",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP16",
+      "status": "gate6_done",
       "lore_status": "full_lore",
       "canon_anchor": "Hiện thân quyền lực tối cao của Ánh Sáng, không bao giờ để lộ con người thật sau chiếc mặt nạ Nữ Thần; xây dựng tôn giáo Veda chống quân xâm lược, khéo léo giật quyền tự chủ của Tháp khỏi ảnh hưởng của Vua Thane và sống chết nắm giữ ngai vị.",
       "incoming_clues": [
@@ -947,8 +947,8 @@
     },
     "veera": {
       "name": "Veera",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP17",
+      "status": "gate6_done",
       "lore_status": "profile_and_cross_lore",
       "canon_anchor": "Cựu bán thần Tháp Quang Minh (1 trong Quang Minh Tứ Đại Mỹ Nhân) hóa thành Nữ Hoàng Bóng Đêm — quân sư mưu lược đứng sau mọi cú sa ngã và âm mưu lớn của Vực Hỗn Mang (mê hoặc Aleister, bẫy băng hỏa Arduin, gửi móng tay mời Nakroth, tập kích rừng giết Payna, giao kèo máu với Veres, nuôi dưỡng trí tuệ cho Zip), chấp nhận để Volkath dùng Maloch kiềm chế mình.",
       "incoming_clues": [
@@ -986,8 +986,8 @@
     },
     "aleister": {
       "name": "Aleister",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP19",
+      "status": "gate6_done",
       "lore_status": "full_lore",
       "canon_anchor": "Từng cùng Yorn được tôn vinh là cặp 'Con của Ánh Sáng' triển vọng nhất Tháp Quang Minh, nhưng yếu ý chí nên sa ngã bởi sự mê hoặc của Veera; trở thành quân sư quỷ quyệt liên tục bày bẫy phá quân kháng chiến và suýt chôn sống đội tinh nhuệ của Yorn dưới vực thẳm.",
       "incoming_clues": [
@@ -1020,8 +1020,8 @@
     },
     "maloch": {
       "name": "Maloch",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP18",
+      "status": "gate6_done",
       "lore_status": "full_lore",
       "canon_anchor": "Cựu thành viên Tháp Quang Minh trỗi dậy từ tầng sâu địa ngục, cai trị lũ ác quỷ Ravenous bằng đau đớn và tra tấn, nắm thanh Quỷ Kiếm Volkath trao tặng, chưa từng thua bất kỳ thống lĩnh Vực Hỗn Mang nào — dẫn đại quân xâm lăng Athanor.",
       "incoming_clues": [

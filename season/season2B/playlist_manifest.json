@@ -1,0 +1,119 @@
+{
+  "season_id": "S2B",
+  "season_folder": "season/season2B",
+  "channel": "VẠN CHUYỆN",
+  "title": "Season 2B: Thánh Chiến Tháp Quang Minh — Lôi Thần, Thiên Sứ & Thánh Hỏa",
+  "playlist_title_youtube": "VẠN CHUYỆN | Season 2B: Thánh Chiến Tháp Quang Minh — Lôi Thần, Thiên Sứ & Thánh Hỏa [Fan-Made]",
+  "playlist_title_tiktok": "AOV Bình Nguyên Ký - Season 2B: Thánh Chiến Tháp Quang Minh",
+  "playlist_title_facebook": "VẠN CHUYỆN | Season 2B: Thánh Chiến Tháp Quang Minh — Lôi Thần, Thiên Sứ & Thánh Hỏa",
+  "series": "VẠN CHUYỆN (VCH) · AOV - BÌNH NGUYÊN KÝ",
+  "description": "🔥 VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — SEASON 2B: THÁNH CHIẾN THÁP QUANG MINH — LÔI THẦN, THIÊN SỨ & THÁNH HỎA [Fan-Made · Dựa trên & Phóng tác]\n\nBước tiếp vào tâm bão Thánh Chiến trên Tháp Quang Minh: từ lời mê hoặc của Nữ Hoàng Bóng Đêm Veera kéo thiên tài Aleister sa ngã dựng bẫy Ngục Tù Vĩnh Hằng, đến bản lĩnh kiêu ngạo của Hoàng Tử Lôi Quang Tulen, mũi tên mặt trời đầy vết sẹo phản bội của Thánh Đồ Yorn, ký ức ấm áp bên Tiểu Thần Alice, đôi cánh Đại Thiên Sứ Lauriel, lá chắn Sứ Giả Xeniel, Thiền Sư Jinna và Ngọn Lửa Thánh Ignis tử thủ Thánh Sơn giữa biển lửa.\n\nTrọn bộ 9 tập phim ngắn AI Cinema được xây dựng dựa trên nền tảng cốt truyện gốc đại lục Athanor và có phóng tác, xâu chuỗi tình tiết điện ảnh theo dòng thời gian (đang cập nhật từng tập đạt chuẩn Gate 6 Production):\n\n1. Veera — Nữ Hoàng Bóng Đêm: Nụ Cười Mỉm Giật Dây Cả Athanor (✅ Đã phát hành · 🔁 Cầu nối S2A/S2B/S3A/S6A)\n2. Aleister — Ác Thần Xảo Quyệt: Mưu Bẫy Đoạn Hồn & Ngục Tù Vĩnh Hằng (✅ Đã phát hành · 🔁 Cầu nối S2B/S7B)\n3. Tulen — Hoàng Tử Lôi Quang (⏳ Sắp ra mắt)\n4. Yorn — Mũi Tên Mặt Trời (⏳ Sắp ra mắt)\n5. Alice — Tiểu Thần Thiện Lương (⏳ Sắp ra mắt)\n6. Lauriel — Đại Thiên Sứ (⏳ Sắp ra mắt)\n7. Xeniel — Sứ Giả Thần Khải (⏳ Sắp ra mắt)\n8. Jinna — Đại Thiền Sư (⏳ Sắp ra mắt)\n9. Ignis — Hỏa Thuật Sư (⏳ Sắp ra mắt)\n\n⚠️ Cam kết nội dung & Miễn trừ trách nhiệm (Disclaimer): Danh sách phát này gồm các tác phẩm điện ảnh AI phi thương mại do cộng đồng người hâm mộ (Fan-Made) sáng tạo, DỰA TRÊN nền tảng cốt truyện gốc và có PHÓNG TÁC, xâu chuỗi tình tiết điện ảnh trong vũ trụ Liên Quân Mobile (Arena of Valor). Đây là dự án độc lập nhằm giải trí và tôn vinh từng vị tướng, không đại diện hay liên kết với nhà phát hành. Bản quyền nhân vật, tên gọi & cốt truyện gốc thuộc về Tencent Games, TiMi Studio Group và Garena.\n\n#VanChuyen #BinhNguyenKy #LienQuanMobile #AOVFanMade #Season2B #ThanhChienThapQuangMinh #AICinema",
+  "description_short": "🔥 Season 2B: Thánh Chiến Tháp Quang Minh [Fan-Made AI Cinema] trên VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — hành trình Veera → Aleister → Tulen → Yorn → Alice → Lauriel → Xeniel → Jinna → Ignis!",
+  "format": "9:16 Vertical Shorts (1080x1920, 24fps)",
+  "status": "in_progress",
+  "completed_episodes": 2,
+  "total_episodes": 9,
+  "completed_duration_sec": 194.12,
+  "completed_size_mb": 165.9,
+  "playlist": [
+    {
+      "order": 1,
+      "episode_id": "EP17",
+      "hero_slug": "veera",
+      "hero_name": "Veera (Nữ Hoàng Bóng Đêm)",
+      "shared_seasons": ["S2A", "S2B", "S3A", "S6A"],
+      "bridge_hero": true,
+      "neutral_cliffhanger": true,
+      "status": "gate6_done",
+      "duration_sec": 99.5,
+      "size_mb": 86.4,
+      "title": "[Fan-Made] VEERA — Nữ Hoàng Bóng Đêm: Nụ Cười Mỉm Giật Dây Cả Athanor | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+      "description": "Từng là một trong Quang Minh Tứ Đại Mỹ Nhân nhưng bị gạt bỏ vì vẻ đẹp và tư duy quá sắc sảo đối lập chuẩn mực khắc nghiệt của Tháp Quang Minh, Veera bước sang Vực Hỗn Mang hóa thân thành Nữ Hoàng Bóng Đêm. Càng phẫn nộ càng mỉm cười, nàng ung dung xoay chuyển thế cờ bên Ma Vương Maloch dưới bóng Volkath, phô diễn trọn uy lực Mê Hoặc, Hôn Gió, Dơi Địa Ngục và Tiểu Quỷ rồi lặng lẽ giăng những sợi tơ tím khắp đại lục Athanor.",
+      "video_path": "06_RENDERED_SHORTS/EP17_Veera_NuHoangBongDem_916_FanMade.mp4",
+      "cover_path": "factory916/production/EP17/EP17_cover_1080x1920.jpg",
+      "srt_path": "factory916/production/EP17/EP17_Veera_NuHoangBongDem_916.srt",
+      "publish_package": "factory916/production/EP17/PUBLISH_PACKAGE_EP17.md"
+    },
+    {
+      "order": 2,
+      "episode_id": "EP19",
+      "hero_slug": "aleister",
+      "hero_name": "Aleister (Ác Thần Xảo Quyệt)",
+      "shared_seasons": ["S2B", "S7B"],
+      "bridge_hero": true,
+      "neutral_cliffhanger": true,
+      "status": "gate6_done",
+      "duration_sec": 94.62,
+      "size_mb": 79.5,
+      "title": "[Fan-Made] ALEISTER — Ác Thần Xảo Quyệt: Mưu Bẫy Đoạn Hồn & Ngục Tù Vĩnh Hằng | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+      "description": "Từng sánh vai cùng Yorn mang danh 'Con của Ánh Sáng' và dùng sấm sét tiên tri thần dụ tại Tháp Quang Minh, Aleister sa ngã trước sự mê hoặc của Veera để trở thành quân sư quỷ quyệt bậc nhất Vực Hỗn Mang. Khi Yorn bỏ lại vinh quang dẫn đội tinh nhuệ ám sát kẻ phản bội, Ác Thần Xảo Quyệt dễ dàng đọc vị mọi nước đi — phô diễn Vách Ngăn Hắc Ám, Ma Trận Thống Khổ, Ma Thuật Đen sát thương chuẩn và chiêu cuối áp chế Ngục Tù Vĩnh Hằng suýt chôn vùi đồng đội cũ nơi vực thẳm.",
+      "video_path": "06_RENDERED_SHORTS/EP19_Aleister_AcThanXaoQuyet_916_FanMade.mp4",
+      "cover_path": "factory916/production/EP19/EP19_cover_1080x1920.jpg",
+      "srt_path": "factory916/production/EP19/EP19_Aleister_AcThanXaoQuyet_916.srt",
+      "publish_package": "factory916/production/EP19/PUBLISH_PACKAGE_EP19.md"
+    },
+    {
+      "order": 3,
+      "episode_id": null,
+      "hero_slug": "tulen",
+      "hero_name": "Tulen (Hoàng Tử Lôi Quang)",
+      "shared_seasons": ["S2B"],
+      "bridge_hero": false,
+      "status": "planned"
+    },
+    {
+      "order": 4,
+      "episode_id": null,
+      "hero_slug": "yorn",
+      "hero_name": "Yorn (Mũi Tên Mặt Trời)",
+      "shared_seasons": ["S2B"],
+      "bridge_hero": false,
+      "status": "planned"
+    },
+    {
+      "order": 5,
+      "episode_id": null,
+      "hero_slug": "alice",
+      "hero_name": "Alice (Tiểu Thần Thiện Lương)",
+      "shared_seasons": ["S2B"],
+      "bridge_hero": false,
+      "status": "planned"
+    },
+    {
+      "order": 6,
+      "episode_id": null,
+      "hero_slug": "lauriel",
+      "hero_name": "Lauriel (Đại Thiên Sứ)",
+      "shared_seasons": ["S2B"],
+      "bridge_hero": false,
+      "status": "planned"
+    },
+    {
+      "order": 7,
+      "episode_id": null,
+      "hero_slug": "xeniel",
+      "hero_name": "Xeniel (Sứ Giả Thần Khải)",
+      "shared_seasons": ["S2B"],
+      "bridge_hero": false,
+      "status": "planned"
+    },
+    {
+      "order": 8,
+      "episode_id": null,
+      "hero_slug": "jinna",
+      "hero_name": "Jinna (Đại Thiền Sư)",
+      "shared_seasons": ["S2B"],
+      "bridge_hero": false,
+      "status": "planned"
+    },
+    {
+      "order": 9,
+      "episode_id": null,
+      "hero_slug": "ignis",
+      "hero_name": "Ignis (Hỏa Thuật Sư)",
+      "shared_seasons": ["S2B"],
+      "bridge_hero": false,
+      "status": "planned"
+    }
+  ]
+}

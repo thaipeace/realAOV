@@ -1,0 +1,73 @@
+# TỔNG KẾT SEASON 2A (`S2A`) — KHỞI NGUYÊN THẦN MA: EDRAS, VOLKATH & BỐN BÓNG HỒNG ĐỌA LẠC
+
+- **Hệ sinh thái:** `VẠN CHUYỆN (VCH)` · **Series:** `AOV - BÌNH NGUYÊN KÝ` (`[Fan-Made · Dựa trên & Phóng tác]`)
+- **Kỷ nguyên Canon:** Kỷ nguyên 1 — 1.000+ năm trước (*Thánh Sơn Orphean – Tháp Quang Minh Veda – Ngục U Ảnh – Tháp Linh Hồn – Vực Hỗn Mang Lokheim*)
+- **Trạng thái hoàn thiện:** ✅ **8 / 8 TẬP — 100% GATE 6 PRODUCTION HOÀN TẤT** *(8/8 tiêu chí QA & 100% Copyright Guard PASS trên toàn bộ 8 tập)*
+- **Định dạng Master:** `1080×1920` (9:16 Vertical Shorts), `24fps`, H.264 High Profile, âm thanh chuẩn broadcast `-19.5..-19.3 dBFS` (`peak ≤ -1.4 dB`)
+- **Tổng thời lượng trọn mùa:** **12 phút 48 giây (`768.33s`)** · **Tổng dung lượng Master MP4:** **`638.6 MB`**
+
+---
+
+## 1. Danh Sách 8 Tập Trong Playlist Season 2A (Đúng Thứ Tự Xem & Thời Gian Diễn Biến)
+
+> **Lưu ý về Tập Cầu Nối (`🔁` — 6/8 tập trong Season 2A):** `EP11 Edras`, `EP12 Tamyn`, `EP14 Marja`, `EP16 Ilumia`, `EP17 Veera` và `EP18 Maloch` đều sử dụng **Kết mở vũ trụ trung tính** — chỉ cần **upload đúng 1 lần duy nhất** trên kênh rồi **Add chung vào mọi Season Playlist liên quan** (`S2B`, `S2D`, `S3A`, `S6A`, `S7A`, `S8B`, `S9`), không bao giờ quay lặp hay upload trùng!
+
+| Thứ tự Playlist | Mã SX | Tướng chính | Loại tập | Thời lượng | Dung lượng | Video Master 9:16 (`06_RENDERED_SHORTS/`) | Gói đăng tải (`factory916/production/`) |
+| :-: | :-: | :--- | :-: | :-: | :-: | :--- | :--- |
+| **1 / 8** | `EP11` | **Edras** *(Thánh Quang Đạo Sư)* | **🔁 `S2A, S7A, S9`** | `99.57s` | `82.6 MB` | `06_RENDERED_SHORTS/EP11_Edras_ThanhQuangDaoSu_916_FanMade.mp4` | `factory916/production/EP11/PUBLISH_PACKAGE_EP11.md` |
+| **2 / 8** | `EP12` | **Tamyn** *(Chiến Thần Quang Minh)* | **🔁 `S2A, S9`** | `86.63s` | `74.9 MB` | `06_RENDERED_SHORTS/EP12_Tamyn_ChienThanQuangMinh_916_FanMade.mp4` | `factory916/production/EP12/PUBLISH_PACKAGE_EP12.md` |
+| **3 / 8** | `EP13` | **Volkath** *(Chúa Tể Hắc Ám)* | Đơn tuyến `S2A` | `93.19s` | `81.0 MB` | `06_RENDERED_SHORTS/EP13_Volkath_ChuaTeHacAm_916_FanMade.mp4` | `factory916/production/EP13/PUBLISH_PACKAGE_EP13.md` |
+| **4 / 8** | `EP14` | **Marja** *(Oán Hồn Vực Thẳm)* | **🔁 `S2A, S2D`** | `95.90s` | `71.3 MB` | `06_RENDERED_SHORTS/EP14_Marja_OanHonVucTham_916_FanMade.mp4` | `factory916/production/EP14/PUBLISH_PACKAGE_EP14.md` |
+| **5 / 8** | `EP15` | **Kahlii** *(Nữ Thần Nghiệp Chướng)* | Đơn tuyến `S2A` | `98.23s` | `73.1 MB` | `06_RENDERED_SHORTS/EP15_Kahlii_NuThanNghiepChuong_916_FanMade.mp4` | `factory916/production/EP15/PUBLISH_PACKAGE_EP15.md` |
+| **6 / 8** | `EP16` | **Ilumia** *(Nữ Thần Ánh Sáng)* | **🔁 `S2A, S7A`** | `94.35s` | `85.5 MB` | `06_RENDERED_SHORTS/EP16_Ilumia_NuThanAnhSang_916_FanMade.mp4` | `factory916/production/EP16/PUBLISH_PACKAGE_EP16.md` |
+| **7 / 8** | `EP17` | **Veera** *(Nữ Hoàng Bóng Đêm)* | **🔁 `S2A, S2B, S3A, S6A`** | `99.50s` | `86.4 MB` | `06_RENDERED_SHORTS/EP17_Veera_NuHoangBongDem_916_FanMade.mp4` | `factory916/production/EP17/PUBLISH_PACKAGE_EP17.md` |
+| **8 / 8** | `EP18` | **Maloch** *(Ma Vương Quản Ngục)* | **🔁 `S2A, S3A, S8B`** | `100.96s` | `83.8 MB` | `06_RENDERED_SHORTS/EP18_Maloch_MaVuongQuanNguc_916_FanMade.mp4` | `factory916/production/EP18/PUBLISH_PACKAGE_EP18.md` |
+
+---
+
+## 2. Bản Đồ Cốt Truyện & Dấu Vết Liên Hoàn (`Setup – Payoff` Xuyên Vũ Trụ)
+
+```mermaid
+flowchart TD
+    E1["1/8 · EP11 Edras (🔁 S2A, S7A, S9)<br/>Thánh Quang Đạo Sư Song Diện"] -->|"Lời thề Thánh Sơn & nén bản nguyên hắc ám"| E2["2/8 · EP12 Tamyn (🔁 S2A, S9)<br/>Chiến Thần Quang Minh giữ Cấm Địa"]
+    E1 -->|"Học trò nổi loạn trên Thánh Sơn Orphean"| E3["3/8 · EP13 Volkath<br/>Bẻ xiềng Veda · Dựng Vực Hỗn Mang"]
+    E2 -->|"Cảnh báo bão hắc ám từ Cấm Địa"| E3
+    E3 -->|"Giúp Volkath trước chiến tranh · Mảnh hắc lực"| E4["4/8 · EP14 Marja (🔁 S2A, S2D)<br/>Ngục U Ảnh · Nuôi bầy Ảnh Trùng"]
+    E3 -->|"Lời thuyết phục vượt thời-không"| E5["5/8 · EP15 Kahlii<br/>Rũ bỏ ánh sáng · Dựng Tháp Linh Hồn"]
+    E4 -->|"Bóng đổ tranh đoạt thần vị & trả thù tình"| E6["6/8 · EP16 Ilumia (🔁 S2A, S7A)<br/>Mặt nạ hào quang · Ngai vàng Veda"]
+    E5 -->|"Tháp Linh Hồn đối trọng trật tự Veda"| E6
+    E6 -->|"Bị gạt bỏ vì trái chuẩn mực Tháp Quang Minh"| E7["7/8 · EP17 Veera (🔁 S2A, S2B, S3A, S6A)<br/>Nụ cười mỉm giật dây cả Athanor"]
+    E3 -->|"Trao Quỷ Kiếm & dùng Maloch kìm chế Veera"| E8["8/8 · EP18 Maloch (🔁 S2A, S3A, S8B)<br/>Đôi cánh bất bại · Luyện Ngục tiến lên Athanor"]
+    E7 -->|"Nghịch lý ngủ ngon bên lòng Veera"| E8
+    E7 -->|"Mở màn S2B (Aleister) · S3A (Helen) · S6A (Veres)"| S2B["S2B · S3A · S6A"]
+    E8 -->|"Mở màn S3A (Tel'Annas) · S8B (Airi) · S2B (Jinna)"| S3A["S3A · S8B · S2B"]
+    E4 -->|"Mở màn S2D (Kriknak & trùng độc)"| S2D["S2D: Hậu Trường Vực Hỗn Mang"]
+    E1 -->|"Truyền thần lực Bright (S7A) · Khe Nứt Truy Nguyên (S9)"| S7A["S7A · S9"]
+```
+
+### Dây chuyền nhân – quả đã khóa chặt 100%
+1. **Edras → Tamyn → Volkath:** Đạo sư đời đầu **Edras** bị học trò kiệt xuất **Volkath** đánh tan thân xác trên Thánh Sơn Orphean, giác ngộ song diện Quang Minh – Hắc Ám; trong khi **Tamyn** áp chế bản nguyên hắc ám giữ Cấm Địa còn **Volkath** bẻ xiềng lập Vực Hỗn Mang.
+2. **Volkath → Marja → Kahlii → Ilumia:** **Marja** tin tưởng mở lối cho Volkath trước chiến tranh nên bị Tân Nữ Thần **Ilumia** trả thù tình đày xuống Ngục U Ảnh nuôi bầy Ảnh Trùng; **Kahlii** nghe lời Volkath tự nguyện rời ánh sáng dựng Tháp Linh Hồn cứu rỗi phàm nhân; còn **Ilumia** đeo chiếc mặt nạ hào quang giữ chặt ngai vàng Tháp Quang Minh.
+3. **Ilumia → Veera → Maloch:** **Veera** bị gạt bỏ vì vẻ đẹp và tư duy mưu lược trái chuẩn mực Veda, sang Vực Hỗn Mang trở thành kẻ giật dây toàn đại lục; khép lại mùa là Ma Vương **Maloch** nhận thanh **Quỷ Kiếm** từ Volkath, bất bại mọi thống lĩnh Ravenous, ẩn giấu nghịch lý chỉ ngủ ngon khi dựa vào lòng **Veera**, và tung **Luyện Ngục** dẫn đại quân ác quỷ tràn lên Athanor!
+
+---
+
+## 3. Kho Tài Sản Chuẩn Hóa Mở Rộng Từ Season 2A
+
+### Master Character Sheets 9:16 (`02_CAST/character_sheets/`)
+- **Mới khóa & chuẩn hóa trong S2A:** `edras_light_master_9x16.jpg` · `edras_dark_master_9x16.jpg` · `tamyn_master_9x16.jpg` · `volkath_master_9x16.jpg` · `marja_veda_master_9x16.jpg` · `marja_abyss_master_9x16.jpg` · `kahlii_veda_master_9x16.jpg` · `kahlii_abyss_master_9x16.jpg`.
+- **Tái sử dụng xuyên mùa:** `ilumia_master_9x16.jpg` · `veera_master_9x16.jpg` · `maloch_master_9x16.jpg`.
+
+### Bảng Giọng Gemini TTS Miền Nam Khóa Mới (`02_CAST/cast.json` — `gemini-3.8-flash-tts`)
+- `edras` (`Umbriel`) · `tamyn` (`Zubenelgenubi`) · `volkath` (`Rasalgethi`) · `marja` (`Despina`) · `kahlii` (`Vindemiatrix`) · `maloch` (`Sadaltager`), phối hợp mượt với dàn giọng cũ (`ilumia`, `veera`, `chi_huy`, `nguoi_dan`).
+
+### 8 Hiệu Ứng Chiêu Cuối 1080p Độc Quyền (`03_ENGINE/gate4_compositor.py` & `gate3_audio.py`)
+- `DualBalanceSlashField` (`EP11 Edras`) · `HolySpearConvergenceField` (`EP12 Tamyn`) · `ImmortalDarkLordField` (`EP13 Volkath`) · `ShadowSwarmWraithField` (`EP14 Marja`) · `SoulLegionField` (`EP15 Kahlii`) · `DivineCataclysmField` (`EP16 Ilumia`) · `InfernoBatsField` (`EP17 Veera`) · `PurgatoryLeapField` (`EP18 Maloch`).
+- **Nâng cấp Gate 6 (`gate6_package.py`):** Bổ sung cơ chế tự động co giãn cỡ chữ ảnh bìa 9:16 (`auto-fit` an toàn lề `48px`), bảo đảm không bao giờ cắt chữ trên ảnh bìa dọc cho toàn bộ 124 tập.
+
+---
+
+## 4. Cầu Nối Sẵn Sàng Cho Các Season Kế Tiếp
+- **Ưu tiên #3 đề xuất (`Season 2B — Thánh Chiến Tháp Quang Minh`, `1/9` sẵn sàng nhờ `Veera` 🔁):** Tiếp tục ngay với **`EP19 — Aleister` (`S2B [2/9] · 🔁 S2B, S7B`)** → `Tulen` → `Yorn` → `Alice` → `Lauriel` → `Xeniel` → `Jinna` → `Ignis`.
+- **Đóng góp sẵn 6 tập cầu nối cho 7 Season khác:**
+  - `S2B`: `Veera` ✅ (`1/9`) · `S2D`: `Marja` ✅ (`1/6`) · `S3A`: `Maloch` ✅ + `Veera` ✅ (nâng `S3A` lên **`4/11`**!) · `S6A`: `Veera` ✅ (`2/14`) · `S7A`: `Edras` ✅ + `Ilumia` ✅ (`2/7`) · `S8B`: `Maloch` ✅ (`1/7`) · `S9`: `Edras` ✅ + `Tamyn` ✅ (`2/5`).

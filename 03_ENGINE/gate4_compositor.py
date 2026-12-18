@@ -66,6 +66,27 @@ def _mood(bgr: np.ndarray, mood: str) -> np.ndarray:
         f[:, :, 0] *= 1.06
         f[:, :, 1] *= 0.98
         f[:, :, 2] *= 0.93
+    elif mood == "icy_arctica":
+        g = cv2.cvtColor(bgr, cv2.COLOR_BGR2GRAY).astype(np.float32)[:, :, None]
+        f = f * 0.82 + g * 0.18
+        f[:, :, 0] *= 1.12
+        f[:, :, 1] *= 1.02
+        f[:, :, 2] *= 0.88
+    elif mood == "dark_abyss":
+        f[:, :, 0] *= 1.06
+        f[:, :, 1] *= 0.90
+        f[:, :, 2] *= 1.02
+        f *= 0.93
+    elif mood == "golden_dawn":
+        f[:, :, 0] *= 0.92
+        f[:, :, 1] *= 1.03
+        f[:, :, 2] *= 1.08
+        f += np.array([2.0, 4.0, 6.0], dtype=np.float32)
+    elif mood == "tragic_rain":
+        g = cv2.cvtColor(bgr, cv2.COLOR_BGR2GRAY).astype(np.float32)[:, :, None]
+        f = f * 0.68 + g * 0.32
+        f[:, :, 0] *= 1.08
+        f[:, :, 2] *= 0.90
     return np.clip(f, 0, 255).astype(np.uint8)
 
 
@@ -105,6 +126,14 @@ class ParticleField:
         elif kind in ("ash", "war_ash"):
             self.vy = rng.uniform(16.0, 42.0, count).astype(np.float32)
             self.r = rng.uniform(2.0, 4.5, count).astype(np.float32)
+        elif kind == "snow":
+            self.vx = rng.uniform(-110.0, -45.0, count).astype(np.float32)
+            self.vy = rng.uniform(55.0, 145.0, count).astype(np.float32)
+            self.r = rng.uniform(1.8, 4.8, count).astype(np.float32)
+        elif kind == "rose_petals":
+            self.vx = rng.uniform(22.0, 68.0, count).astype(np.float32)
+            self.vy = rng.uniform(14.0, 48.0, count).astype(np.float32)
+            self.r = rng.uniform(4.5, 9.0, count).astype(np.float32)
         else:
             self.vy = rng.uniform(-28.0, -8.0, count).astype(np.float32)
             self.r = rng.uniform(2.8, 6.0, count).astype(np.float32)
@@ -129,6 +158,13 @@ class ParticleField:
             elif self.kind == "war_ash":
                 c = (40 * pu, 95 * pu, 235 * pu) if i % 4 == 0 else (135 * pu, 138 * pu, 148 * pu)
                 cv2.circle(ov, (px, py), rad, c, -1)
+            elif self.kind == "snow":
+                c = (245 * pu, 235 * pu, 220 * pu)
+                cv2.circle(ov, (px, py), rad, c, -1)
+            elif self.kind == "rose_petals":
+                ang = int((t * 75.0 + self.ph[i] * 57.0) % 360)
+                c = (78 * pu, 62 * pu, 245 * pu) if i % 3 else (110 * pu, 185 * pu, 255 * pu)
+                cv2.ellipse(ov, (px, py), (rad + 2, max(2, rad // 2)), ang, 0, 360, c, -1)
             else:
                 c = (90 * pu, 240 * pu, 180 * pu) if i % 2 else (70 * pu, 215 * pu, 255 * pu)
                 cv2.circle(ov, (px, py), rad + 4, (c[0] * 0.22, c[1] * 0.22, c[2] * 0.22), -1)
@@ -591,6 +627,58 @@ class ScatterBoltStormField:
         ).astype(np.uint8)
 
 
+class DualRoseExcaliburField:
+    """Combined Grand Climax VFX: Thane's sapphire-gold Excalibur glory beams (left) + Astrid's molten crimson-gold Embertrail rose storm (right)."""
+    def __init__(self, w: int, h: int, count: int = 34, seed: int = 2026):
+        self.w, self.h, self.count = w, h, count
+        rng = np.random.default_rng(seed)
+        self.xs = rng.uniform(0.05 * w, 0.95 * w, count).astype(np.float32)
+        self.ys = rng.uniform(0.12 * h, 0.92 * h, count).astype(np.float32)
+        self.ph = rng.uniform(0.0, 1.0, count).astype(np.float32)
+        self.len_s = rng.uniform(110.0, 250.0, count).astype(np.float32)
+        self.thick = rng.uniform(2.5, 5.5, count).astype(np.float32)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        glow = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        core = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        cx, cy = int(self.w * 0.50), int(self.h * 0.54)
+        # Converging golden-sapphire Excalibur arcs (left-dominant) & molten crimson Embertrail sweeps (right-dominant)
+        for k in range(3):
+            cyc = (t * 1.12 + k * 0.333) % 1.0
+            rx = int(self.w * (0.18 + 0.36 * cyc))
+            ry = int(rx * 0.38)
+            al = math.sin(math.pi * cyc) * 0.95
+            ang = int((t * 145.0 + k * 115.0) % 360)
+            cv2.ellipse(glow, (int(self.w * 0.36), cy), (rx, ry), -12 + k * 10, ang, ang + 175, (255 * al, 195 * al, 75 * al), 11, cv2.LINE_AA)
+            cv2.ellipse(core, (int(self.w * 0.36), cy), (rx, ry), -12 + k * 10, ang, ang + 175, (255 * al, 244 * al, 200 * al), 2, cv2.LINE_AA)
+            cv2.ellipse(glow, (int(self.w * 0.64), cy), (rx, ry), 12 - k * 10, ang + 180, ang + 355, (60 * al, 125 * al, 255 * al), 11, cv2.LINE_AA)
+            cv2.ellipse(core, (int(self.w * 0.64), cy), (rx, ry), 12 - k * 10, ang + 180, ang + 355, (195 * al, 238 * al, 255 * al), 2, cv2.LINE_AA)
+        # Twin soaring sword pillars converging toward upper center
+        for bi, (bx_f, col_g) in enumerate([(0.34, (255, 210, 95)), (0.50, (125, 225, 255)), (0.66, (65, 130, 255))]):
+            bcyc = (t * 1.35 + bi * 0.28) % 1.0
+            bal = math.sin(math.pi * bcyc) * 0.90
+            x0, y0 = int(self.w * bx_f), int(self.h * (0.86 - 0.25 * bcyc))
+            x1, y1 = int(cx + (bx_f - 0.50) * self.w * 0.35), int(self.h * 0.08)
+            cv2.line(glow, (x0, y0), (x1, y1), tuple(c * bal for c in col_g), 18, cv2.LINE_AA)
+            cv2.line(core, (x0, y0), (x1, y1), (240 * bal, 250 * bal, 255 * bal), 4, cv2.LINE_AA)
+        # Swirling sapphire-gold sparks & crimson rose flame streaks
+        for i in range(self.count):
+            cyc = (t * 1.38 + self.ph[i]) % 1.0
+            x0 = int(self.xs[i] + math.sin(t * 2.8 + i) * 30.0)
+            y0 = int((self.ys[i] - cyc * self.h * 0.34) % self.h)
+            x1 = int(x0 + math.cos(t * 2.2 + i) * 42.0)
+            y1 = int(y0 - self.len_s[i] * 0.52)
+            al = math.sin(math.pi * cyc)
+            th = max(2, int(self.thick[i] * al))
+            col = (255 * al, 200 * al, 85 * al) if i % 2 == 0 else (65 * al, 115 * al, 255 * al)
+            cv2.line(glow, (x0, y0), (x1, y1), col, th * 2 + 2, cv2.LINE_AA)
+            cv2.line(core, (x0, y0), (x1, y1), (220 * al, 245 * al, 255 * al), max(1, th - 1), cv2.LINE_AA)
+        return np.clip(
+            bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 10.0) * 0.72 + cv2.GaussianBlur(core, (0, 0), 1.5) * 0.88,
+            0, 255,
+        ).astype(np.uint8)
+
+
 class DualBalanceSlashField:
     """Intertwined Holy Light triple sword beams (Thánh Quang Hủy Diệt) & Abyssal violet-crimson vortex arcs for Edras."""
     def __init__(self, w: int, h: int, count: int = 24, seed: int = 1110):
@@ -914,6 +1002,281 @@ class SoulLegionField:
         ).astype(np.uint8)
 
 
+class DivineCataclysmField:
+    """Radiant golden celestial light pillars, spinning Veda halo rings & sunbeams for Ilumia's Thần Trận."""
+    def __init__(self, w: int, h: int, count: int = 26, seed: int = 1608):
+        self.w, self.h, self.count = w, h, count
+        rng = np.random.default_rng(seed)
+        self.pillars = np.array((0.14, 0.30, 0.50, 0.70, 0.86), dtype=np.float32)
+        self.ph = rng.uniform(0.0, 1.0, count).astype(np.float32)
+        self.xs = rng.uniform(0.08, 0.92, count).astype(np.float32)
+        self.spd = rng.uniform(0.95, 1.85, count).astype(np.float32)
+        self.len_y = rng.uniform(110.0, 260.0, count).astype(np.float32)
+        self.thick = rng.uniform(2.4, 5.0, count).astype(np.float32)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        glow = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        core = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        cx, cy = int(self.w * 0.50), int(self.h * 0.38)
+        pulse = 0.65 + 0.35 * math.sin(t * 5.0)
+
+        xx = np.arange(self.w, dtype=np.float32)[None, :]
+        yfade = np.linspace(1.0, 0.28, self.h, dtype=np.float32)[:, None]
+        pillar_acc = np.zeros((self.h, self.w), dtype=np.float32)
+        for pi, px in enumerate(self.pillars):
+            p_al = 0.45 + 0.55 * math.sin(t * 4.2 + pi * 6.28 / len(self.pillars))
+            sigma = self.w * (0.065 if pi == 2 else 0.036)
+            amp = (34.0 if pi == 2 else 22.0) * p_al * pulse
+            beam = np.exp(-0.5 * ((xx - px * self.w) / sigma) ** 2) * amp
+            pillar_acc += beam * yfade
+        glow += pillar_acc[:, :, None] * np.array((0.38, 0.86, 1.0), dtype=np.float32)
+
+        for k in range(3):
+            cyc = (t * 0.90 + k * 0.333) % 1.0
+            rx = int(self.w * (0.18 + 0.28 * cyc))
+            ry = int(rx * 1.04)
+            al = math.sin(math.pi * cyc) * 0.92
+            rot = int((t * (55 if k % 2 == 0 else -42) + k * 45) % 360)
+            col = (95 * al, 222 * al, 255 * al) if k % 2 == 0 else (185 * al, 240 * al, 255 * al)
+            cv2.ellipse(glow, (cx, cy), (rx, ry), 0, rot, rot + 310, col, 10, cv2.LINE_AA)
+            cv2.ellipse(core, (cx, cy), (rx, ry), 0, rot, rot + 310, (235 * al, 252 * al, 255 * al), 2, cv2.LINE_AA)
+
+        for r_idx in range(8):
+            ang = t * 0.55 + r_idx * (math.pi / 4.0)
+            r0, r1 = self.w * 0.14, self.w * (0.44 + 0.10 * math.sin(t * 3.8 + r_idx))
+            p0 = (int(cx + math.cos(ang) * r0), int(cy + math.sin(ang) * r0))
+            p1 = (int(cx + math.cos(ang) * r1), int(cy + math.sin(ang) * r1))
+            cv2.line(glow, p0, p1, (90 * pulse, 218 * pulse, 255 * pulse), 7, cv2.LINE_AA)
+            cv2.line(core, p0, p1, (235 * pulse, 252 * pulse, 255 * pulse), 2, cv2.LINE_AA)
+
+        for i in range(self.count):
+            cyc = (t * self.spd[i] + self.ph[i]) % 1.0
+            y0 = int(self.h * (0.04 + 0.88 * cyc))
+            y1 = max(0, y0 - int(self.len_y[i]))
+            x = int(self.xs[i] * self.w)
+            al = math.sin(math.pi * cyc) * 0.90
+            th = max(2, int(self.thick[i]))
+            cv2.line(glow, (x, y0), (x, y1), (105 * al, 224 * al, 255 * al), th * 2 + 2, cv2.LINE_AA)
+            cv2.line(core, (x, y0), (x, y1), (215 * al, 245 * al, 255 * al), max(1, th - 1), cv2.LINE_AA)
+
+        return np.clip(
+            bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 10.0) * 0.72 + cv2.GaussianBlur(core, (0, 0), 1.5) * 0.90,
+            0, 255,
+        ).astype(np.uint8)
+
+
+class InfernoBatsField:
+    """Swirling violet-crimson demonic energy rings & circling Inferno Bats for Veera's Tiểu Quỷ."""
+    def __init__(self, w: int, h: int, count: int = 24, seed: int = 1708):
+        self.w, self.h, self.count = w, h, count
+        rng = np.random.default_rng(seed)
+        self.ph = rng.uniform(0.0, 1.0, count).astype(np.float32)
+        self.rad = rng.uniform(0.16, 0.45, count).astype(np.float32)
+        self.spd = rng.uniform(1.15, 2.05, count).astype(np.float32)
+        self.y0 = rng.uniform(0.14 * h, 0.88 * h, count).astype(np.float32)
+        self.thick = rng.uniform(2.6, 5.0, count).astype(np.float32)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        glow = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        core = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        cx, cy = int(self.w * 0.50), int(self.h * 0.44)
+
+        for k in range(3):
+            cyc = (t * 1.05 + k * 0.333) % 1.0
+            rx = int(self.w * (0.18 + 0.38 * cyc))
+            ry = int(rx * 1.06)
+            al = math.sin(math.pi * cyc) * 0.90
+            rot = int((t * (68 if k % 2 == 0 else -54) + k * 60) % 360)
+            col = (235 * al, 55 * al, 245 * al) if k % 2 == 0 else (155 * al, 45 * al, 255 * al)
+            cv2.ellipse(glow, (cx, cy), (rx, ry), 0, rot, rot + 290, col, 10, cv2.LINE_AA)
+            cv2.ellipse(core, (cx, cy), (rx, ry), 0, rot, rot + 290, (245 * al, 200 * al, 255 * al), 2, cv2.LINE_AA)
+
+        for b in range(5):
+            ang_b = t * 2.35 + b * (2.0 * math.pi / 5.0)
+            rb_x = self.w * (0.28 + 0.08 * math.sin(t * 3.1 + b))
+            rb_y = self.h * (0.14 + 0.05 * math.cos(t * 2.6 + b))
+            pts = []
+            for s in range(6):
+                a_s = ang_b - s * 0.14
+                px = int(cx + math.cos(a_s) * rb_x)
+                py = int(cy + math.sin(a_s) * rb_y)
+                pts.append((px, py))
+            for j in range(len(pts) - 1):
+                fade = 1.0 - j / len(pts)
+                col_g = (220 * fade, 40 * fade, 255 * fade) if b % 2 == 0 else (140 * fade, 40 * fade, 255 * fade)
+                cv2.line(glow, pts[j], pts[j + 1], col_g, max(4, 18 - j * 2), cv2.LINE_AA)
+                cv2.line(core, pts[j], pts[j + 1], (255 * fade, 215 * fade, 255 * fade), max(2, 6 - j), cv2.LINE_AA)
+            hx, hy = pts[0]
+            cv2.circle(glow, (hx, hy), 22, (235, 65, 255), -1, cv2.LINE_AA)
+            cv2.circle(core, (hx, hy), 8, (255, 232, 255), -1, cv2.LINE_AA)
+            cv2.line(glow, (hx - 24, hy - 14), (hx, hy), (185, 50, 255), 8, cv2.LINE_AA)
+            cv2.line(glow, (hx + 24, hy - 14), (hx, hy), (185, 50, 255), 8, cv2.LINE_AA)
+
+        for i in range(self.count):
+            cyc = (t * self.spd[i] + self.ph[i]) % 1.0
+            ang = cyc * 2.0 * math.pi + i * 0.48
+            r = self.w * self.rad[i] * (0.68 + 0.32 * math.sin(math.pi * cyc))
+            y_cur = self.y0[i] - cyc * self.h * 0.32
+            x0, y0 = int(cx + math.cos(ang) * r), int(y_cur % self.h)
+            x1, y1 = int(cx + math.cos(ang - 0.24) * (r + 36)), int((y_cur + 42) % self.h)
+            al = math.sin(math.pi * cyc) * 0.88
+            th = max(2, int(self.thick[i] * (0.7 + 0.3 * al)))
+            col = (230 * al, 55 * al, 240 * al) if i % 2 == 0 else (145 * al, 45 * al, 255 * al)
+            cv2.line(glow, (x0, y0), (x1, y1), col, th * 2 + 2, cv2.LINE_AA)
+            cv2.line(core, (x0, y0), (x1, y1), (245 * al, 215 * al, 255 * al), max(1, th - 1), cv2.LINE_AA)
+
+        return np.clip(
+            bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 10.0) * 0.74 + cv2.GaussianBlur(core, (0, 0), 1.5) * 0.90,
+            0, 255,
+        ).astype(np.uint8)
+
+
+class PurgatoryLeapField:
+    """Blazing molten hellfire Purgatory rune circle, lava pillars & demonic wing embers for Maloch's Luyện Ngục."""
+    def __init__(self, w: int, h: int, count: int = 28, seed: int = 1808):
+        self.w, self.h, self.count = w, h, count
+        rng = np.random.default_rng(seed)
+        self.ph = rng.uniform(0.0, 1.0, count).astype(np.float32)
+        self.rad = rng.uniform(0.18, 0.48, count).astype(np.float32)
+        self.spd = rng.uniform(1.10, 1.95, count).astype(np.float32)
+        self.y0 = rng.uniform(0.16 * h, 0.92 * h, count).astype(np.float32)
+        self.thick = rng.uniform(2.8, 5.4, count).astype(np.float32)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        glow = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        core = np.zeros((self.h, self.w, 3), dtype=np.float32)
+
+        # 1. Perspective molten Purgatory target rune circle pulsing on the arena floor below Maloch
+        gx, gy = int(self.w * 0.50), int(self.h * 0.89)
+        for k in range(3):
+            cyc = (t * 0.95 + k * 0.333) % 1.0
+            rx = int(self.w * (0.24 + 0.24 * cyc))
+            ry = int(rx * 0.34)
+            al = (0.45 + 0.55 * math.sin(math.pi * cyc)) * 0.92
+            rot = int((t * (55 if k % 2 == 0 else -42) + k * 75) % 360)
+            col_g = (35 * al, 105 * al, 255 * al) if k % 2 == 0 else (28 * al, 55 * al, 240 * al)
+            cv2.ellipse(glow, (gx, gy), (rx, ry), 0, rot, rot + 280, col_g, 11, cv2.LINE_AA)
+            cv2.ellipse(core, (gx, gy), (rx, ry), 0, rot, rot + 280, (170 * al, 225 * al, 255 * al), 2, cv2.LINE_AA)
+
+        # 2. Rising flanking volcanic lava-fire streaks framing Maloch's soaring wings
+        for side in (-1, 1):
+            for p_idx in range(3):
+                cyc = (t * (1.25 + 0.22 * p_idx) + p_idx * 0.31 + (0.17 if side > 0 else 0.0)) % 1.0
+                px = int(self.w * (0.50 + side * (0.31 + 0.06 * p_idx)))
+                y_bot = int(self.h * (0.94 - 0.52 * cyc))
+                y_top = max(0, y_bot - int(self.h * (0.16 + 0.08 * math.sin(t * 4.0 + p_idx))))
+                al = math.sin(math.pi * cyc) * 0.85
+                cv2.line(glow, (px, y_bot), (px - side * 18, y_top), (30 * al, 95 * al, 255 * al), 14, cv2.LINE_AA)
+                cv2.line(core, (px, y_bot), (px - side * 18, y_top), (185 * al, 232 * al, 255 * al), 3, cv2.LINE_AA)
+
+        # 3. 28 swirling molten embers & crimson hellfire arcs surging around Maloch & Demon Blade
+        cx, cy = int(self.w * 0.50), int(self.h * 0.42)
+        for i in range(self.count):
+            cyc = (t * self.spd[i] + self.ph[i]) % 1.0
+            ang = cyc * 2.0 * math.pi + i * 0.45
+            r = self.w * self.rad[i] * (0.65 + 0.40 * math.sin(math.pi * cyc))
+            y_cur = self.y0[i] - cyc * self.h * 0.38
+            x0, y0 = int(cx + math.cos(ang) * r), int(y_cur % self.h)
+            x1, y1 = int(cx + math.cos(ang - 0.22) * (r + 34)), int((y_cur + 46) % self.h)
+            al = math.sin(math.pi * cyc) * 0.90
+            th = max(2, int(self.thick[i] * (0.7 + 0.3 * al)))
+            col = (30 * al, 118 * al, 255 * al) if i % 2 == 0 else (45 * al, 55 * al, 245 * al)
+            cv2.line(glow, (x0, y0), (x1, y1), col, th * 2 + 2, cv2.LINE_AA)
+            cv2.line(core, (x0, y0), (x1, y1), (190 * al, 235 * al, 255 * al), max(1, th - 1), cv2.LINE_AA)
+
+        return np.clip(
+            bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 10.0) * 0.74 + cv2.GaussianBlur(core, (0, 0), 1.5) * 0.90,
+            0, 255,
+        ).astype(np.uint8)
+
+
+class MagicPrisonField:
+    """Geometric golden-violet arcane Magic Prison triangles, Matrix hex rings & dark lightning arcs for Aleister's Ngục Tù Vĩnh Hằng."""
+    def __init__(self, w: int, h: int, count: int = 24, seed: int = 1908):
+        self.w, self.h, self.count = w, h, count
+        rng = np.random.default_rng(seed)
+        self.ph = rng.uniform(0.0, 1.0, count).astype(np.float32)
+        self.ang0 = rng.uniform(0.0, 2.0 * math.pi, count).astype(np.float32)
+        self.rad = rng.uniform(0.18, 0.46, count).astype(np.float32)
+        self.spd = rng.uniform(1.15, 2.05, count).astype(np.float32)
+        self.seed = seed
+
+    def _draw_poly(self, img: np.ndarray, cx: int, cy: int, r: float, sides: int, rot_rad: float, col: tuple, thick: int, squash_y: float = 1.0):
+        pts = np.array(
+            [
+                [int(cx + math.cos(rot_rad + 2.0 * math.pi * k / sides) * r),
+                 int(cy + math.sin(rot_rad + 2.0 * math.pi * k / sides) * r * squash_y)]
+                for k in range(sides)
+            ],
+            dtype=np.int32,
+        )
+        cv2.polylines(img, [pts], True, col, thick, cv2.LINE_AA)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        glow = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        core = np.zeros((self.h, self.w, 3), dtype=np.float32)
+
+        # 1. Counter-rotating golden-violet Magic Prison triangular & hexagonal sigils centered around Aleister's hands
+        cx, cy = int(self.w * 0.50), int(self.h * 0.44)
+        for k in range(2):
+            pu = 0.65 + 0.35 * math.sin(t * 4.2 + k * 1.7)
+            r_tri = self.w * (0.29 + 0.06 * k + 0.018 * math.sin(t * 3.1 + k))
+            rot = t * (0.65 if k == 0 else -0.52) + k * (math.pi / 3.0)
+            col_g = (255 * pu, 90 * pu, 210 * pu) if k == 0 else (65 * pu, 215 * pu, 255 * pu)
+            self._draw_poly(glow, cx, cy, r_tri, 3, rot, col_g, 11)
+            self._draw_poly(core, cx, cy, r_tri, 3, rot, (225 * pu, 240 * pu, 255 * pu), 2)
+        pu_h = 0.60 + 0.40 * math.sin(t * 3.6)
+        self._draw_poly(glow, cx, cy, self.w * 0.41, 6, -t * 0.32, (240 * pu_h, 110 * pu_h, 235 * pu_h), 8)
+        self._draw_poly(core, cx, cy, self.w * 0.41, 6, -t * 0.32, (200 * pu_h, 245 * pu_h, 255 * pu_h), 2)
+
+        # 2. Perspective Matrix of Woe pulsing on the obsidian pillar floor beneath Aleister
+        gx, gy = int(self.w * 0.50), int(self.h * 0.87)
+        for k in range(2):
+            cyc = (t * 0.88 + k * 0.5) % 1.0
+            rx = int(self.w * (0.22 + 0.24 * cyc))
+            ry = int(rx * 0.33)
+            al = math.sin(math.pi * cyc) * 0.90
+            col_m = (245 * al, 85 * al, 225 * al) if k == 0 else (70 * al, 225 * al, 255 * al)
+            cv2.ellipse(glow, (gx, gy), (rx, ry), 0, 0, 360, col_m, 9, cv2.LINE_AA)
+            self._draw_poly(glow, gx, gy, rx * 0.86, 6, t * (0.55 if k == 0 else -0.45), col_m, 7, squash_y=0.33)
+            self._draw_poly(core, gx, gy, rx * 0.86, 6, t * (0.55 if k == 0 else -0.45), (210 * al, 245 * al, 255 * al), 2, squash_y=0.33)
+
+        # 3. Crackling jagged arcane lightning bolts & glowing rune sparks spiraling inward
+        frame_rng = np.random.default_rng(self.seed + int(t * 14.0))
+        for b in range(6):
+            ang = t * 1.1 + b * (math.pi / 3.0)
+            r_out = self.w * 0.46
+            r_in = self.w * 0.14
+            pts = []
+            for s in range(5):
+                frac = s / 4.0
+                r_cur = r_out * (1.0 - frac) + r_in * frac
+                jit = 0.0 if s in (0, 4) else float(frame_rng.uniform(-24.0, 24.0))
+                px = int(cx + math.cos(ang) * r_cur + (-math.sin(ang)) * jit)
+                py = int(cy + math.sin(ang) * r_cur * 1.25 + math.cos(ang) * jit)
+                pts.append([px, py])
+            al = 0.55 + 0.45 * math.sin(t * 12.0 + b * 1.9)
+            arr = np.array(pts, dtype=np.int32)
+            col_l = (255 * al, 105 * al, 235 * al) if b % 2 == 0 else (75 * al, 225 * al, 255 * al)
+            cv2.polylines(glow, [arr], False, col_l, 9, cv2.LINE_AA)
+            cv2.polylines(core, [arr], False, (240 * al, 250 * al, 255 * al), 2, cv2.LINE_AA)
+
+        for i in range(self.count):
+            cyc = (t * self.spd[i] + self.ph[i]) % 1.0
+            ang = self.ang0[i] + cyc * 3.1
+            r = self.w * self.rad[i] * (1.05 - 0.55 * cyc)
+            x0, y0 = int(cx + math.cos(ang) * r), int(cy + math.sin(ang) * r * 1.35)
+            al = math.sin(math.pi * cyc) * 0.90
+            col_s = (250 * al, 110 * al, 240 * al) if i % 2 == 0 else (80 * al, 235 * al, 255 * al)
+            cv2.circle(glow, (x0, y0), 7, col_s, -1, cv2.LINE_AA)
+            cv2.circle(core, (x0, y0), 2, (235 * al, 250 * al, 255 * al), -1, cv2.LINE_AA)
+
+        return np.clip(
+            bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 9.0) * 0.72 + cv2.GaussianBlur(core, (0, 0), 1.4) * 0.92,
+            0, 255,
+        ).astype(np.uint8)
+
+
 def _wrap(draw: ImageDraw.ImageDraw, text: str, font, max_w: int, stroke: int = 4) -> list[str]:
     lines, cur = [], []
     for word in text.split():
@@ -1049,6 +1412,15 @@ class _SceneLoader:
         elif self.preset == "scatter_bolt_1080p":
             self.particles = ParticleField(self.w, self.h, 50, 1007, "ember")
             self.meteors = ScatterBoltStormField(self.w, self.h, 22, 1008)
+        elif self.preset == "dual_rose_excalibur_1080p":
+            self.particles = ParticleField(self.w, self.h, 56, 2027, "rose_petals")
+            self.meteors = DualRoseExcaliburField(self.w, self.h, 34, 2028)
+        elif self.preset == "snowstorm_pullout":
+            self.particles = ParticleField(self.w, self.h, 75, 770, "snow")
+        elif self.preset in ("cinematic_pan_left", "cinematic_pan_right", "slow_dolly_in", "slow_dolly_out"):
+            pkind = self.sc.get("particles", "")
+            if pkind:
+                self.particles = ParticleField(self.w, self.h, 48, 300 + int(self.sc.get("index", 0)), pkind)
         elif self.preset == "dual_balance_1080p":
             self.particles = ParticleField(self.w, self.h, 54, 1107, "ember")
             self.meteors = DualBalanceSlashField(self.w, self.h, 24, 1108)
@@ -1064,6 +1436,18 @@ class _SceneLoader:
         elif self.preset == "soul_legion_1080p":
             self.particles = ParticleField(self.w, self.h, 30, 1507, "firefly")
             self.meteors = SoulLegionField(self.w, self.h, 30, 1508)
+        elif self.preset == "cataclysm_array_1080p":
+            self.particles = ParticleField(self.w, self.h, 48, 1607, "ember")
+            self.meteors = DivineCataclysmField(self.w, self.h, 26, 1608)
+        elif self.preset == "inferno_bats_1080p":
+            self.particles = ParticleField(self.w, self.h, 26, 1707, "violet_smoke")
+            self.meteors = InfernoBatsField(self.w, self.h, 24, 1708)
+        elif self.preset == "purgatory_leap_1080p":
+            self.particles = ParticleField(self.w, self.h, 54, 1807, "ember")
+            self.meteors = PurgatoryLeapField(self.w, self.h, 28, 1808)
+        elif self.preset == "magic_prison_1080p":
+            self.particles = ParticleField(self.w, self.h, 28, 1907, "violet_smoke")
+            self.meteors = MagicPrisonField(self.w, self.h, 24, 1908)
         elif self.preset == "lokheim_veera_reveal_1080p":
             self.particles = ParticleField(self.w, self.h, 36, 209, "ember")
             self.meteors = ParticleField(self.w, self.h, 18, 210, "violet_smoke")
@@ -1092,7 +1476,7 @@ class _SceneLoader:
             fr = _crop_cam(raw_fr, self.w, self.h, 1.0, px, 0.5)
             if self.preset == "ai_i2v_impact" and 0.85 <= t_rel <= 1.45:
                 fr = _chromatic_shake(fr, self.w, self.h, math.sin(math.pi * (t_rel - 0.85) / 0.60), t_rel)
-            elif self.preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact"):
+            elif self.preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_rose_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact", "ai_i2v_cataclysm_impact", "ai_i2v_inferno_impact", "ai_i2v_purgatory_impact", "ai_i2v_prison_impact"):
                 if 0.25 <= t_rel <= 0.95:
                     fr = _chromatic_shake(fr, self.w, self.h, math.sin(math.pi * (t_rel - 0.25) / 0.70) * 1.25, t_rel)
                 if 0.28 <= t_rel <= 0.58:
@@ -1115,6 +1499,8 @@ class _SceneLoader:
                         flash_bgr = (115, 165, 255)
                     elif self.preset == "ai_i2v_scatter_impact":
                         flash_bgr = (135, 220, 255)
+                    elif self.preset == "ai_i2v_dual_rose_impact":
+                        flash_bgr = (165, 210, 255)
                     elif self.preset == "ai_i2v_dual_impact":
                         flash_bgr = (225, 210, 255)
                     elif self.preset == "ai_i2v_spear_impact":
@@ -1125,6 +1511,14 @@ class _SceneLoader:
                         flash_bgr = (215, 155, 245)
                     elif self.preset == "ai_i2v_soul_impact":
                         flash_bgr = (245, 232, 165)
+                    elif self.preset == "ai_i2v_cataclysm_impact":
+                        flash_bgr = (165, 236, 255)
+                    elif self.preset == "ai_i2v_inferno_impact":
+                        flash_bgr = (225, 125, 255)
+                    elif self.preset == "ai_i2v_purgatory_impact":
+                        flash_bgr = (70, 145, 255)
+                    elif self.preset == "ai_i2v_prison_impact":
+                        flash_bgr = (245, 185, 255)
                     else:
                         flash_bgr = (215, 255, 232)
                     fr = cv2.addWeighted(fr, 1.0 - fl, np.full_like(fr, flash_bgr), fl, 0)
@@ -1218,6 +1612,30 @@ class _SceneLoader:
             ys = np.linspace(0.0, 1.0, self.h, dtype=np.float32)[:, None, None] ** 1.5
             fr = np.clip(fr.astype(np.float32) + ys * (16.0 * pu) * np.array([0.35, 0.78, 1.0], dtype=np.float32), 0, 255).astype(np.uint8)
             return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.20)
+        if self.preset == "dual_rose_excalibur_1080p":
+            fr = _crop_cam(self.img_big, self.w, self.h, 1.02 + 0.085 * sp, px, 0.52 - 0.025 * sp)
+            pu = 0.5 + 0.5 * math.sin(t_rel * 4.6)
+            xg = np.linspace(1.0, 0.0, self.w, dtype=np.float32)[None, :, None] ** 1.35
+            dual_tint = xg * np.array([1.0, 0.80, 0.35], dtype=np.float32) + (1.0 - xg) * np.array([0.28, 0.55, 1.0], dtype=np.float32)
+            fr = np.clip(fr.astype(np.float32) + dual_tint * (18.0 * pu), 0, 255).astype(np.uint8)
+            return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.20)
+        if self.preset == "snowstorm_pullout":
+            fr = _mood(_crop_cam(self.img_big, self.w, self.h, 1.10 - 0.08 * sp, px, 0.50 - 0.02 * sp), self.sc.get("mood", "icy_arctica"))
+            return _vignette(self.particles.draw(fr, t_rel), self.w, self.h, 0.32)
+        if self.preset in ("cinematic_pan_left", "cinematic_pan_right", "slow_dolly_in", "slow_dolly_out"):
+            if self.preset == "cinematic_pan_left":
+                fr = _crop_cam(self.img_big, self.w, self.h, 1.06, 0.68 - 0.36 * sp, 0.50)
+            elif self.preset == "cinematic_pan_right":
+                fr = _crop_cam(self.img_big, self.w, self.h, 1.06, 0.32 + 0.36 * sp, 0.50)
+            elif self.preset == "slow_dolly_in":
+                fr = _crop_cam(self.img_big, self.w, self.h, 1.01 + 0.08 * sp, px, 0.50 - 0.02 * sp)
+            else:
+                fr = _crop_cam(self.img_big, self.w, self.h, 1.09 - 0.08 * sp, px, 0.50)
+            if self.sc.get("mood"):
+                fr = _mood(fr, self.sc["mood"])
+            if self.particles is not None:
+                fr = self.particles.draw(fr, t_rel)
+            return _vignette(fr, self.w, self.h, 0.28)
         if self.preset == "dual_balance_1080p":
             fr = _crop_cam(self.img_big, self.w, self.h, 1.02 + 0.085 * sp, px, 0.52 - 0.025 * sp)
             pu = 0.5 + 0.5 * math.sin(t_rel * 4.4)
@@ -1251,6 +1669,30 @@ class _SceneLoader:
             ys = np.linspace(0.0, 1.0, self.h, dtype=np.float32)[:, None, None] ** 1.45
             fr = np.clip(fr.astype(np.float32) + ys * (18.0 * pu) * np.array([0.95, 0.78, 0.55], dtype=np.float32), 0, 255).astype(np.uint8)
             return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.22)
+        if self.preset == "cataclysm_array_1080p":
+            fr = _crop_cam(self.img_big, self.w, self.h, 1.02 + 0.085 * sp, px, 0.52 - 0.028 * sp)
+            pu = 0.5 + 0.5 * math.sin(t_rel * 4.2)
+            ys = np.linspace(1.0, 0.0, self.h, dtype=np.float32)[:, None, None] ** 1.35
+            fr = np.clip(fr.astype(np.float32) + ys * (20.0 * pu) * np.array([0.42, 0.86, 1.0], dtype=np.float32), 0, 255).astype(np.uint8)
+            return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.18)
+        if self.preset == "inferno_bats_1080p":
+            fr = _crop_cam(self.img_big, self.w, self.h, 1.02 + 0.085 * sp, px, 0.52 - 0.025 * sp)
+            pu = 0.5 + 0.5 * math.sin(t_rel * 4.6)
+            ys = np.linspace(0.0, 1.0, self.h, dtype=np.float32)[:, None, None] ** 1.45
+            fr = np.clip(fr.astype(np.float32) + ys * (18.0 * pu) * np.array([0.92, 0.24, 1.0], dtype=np.float32), 0, 255).astype(np.uint8)
+            return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.22)
+        if self.preset == "purgatory_leap_1080p":
+            fr = _crop_cam(self.img_big, self.w, self.h, 1.02 + 0.085 * sp, px, 0.52 - 0.028 * sp)
+            pu = 0.5 + 0.5 * math.sin(t_rel * 4.8)
+            ys = np.linspace(0.0, 1.0, self.h, dtype=np.float32)[:, None, None] ** 1.35
+            fr = np.clip(fr.astype(np.float32) + ys * (20.0 * pu) * np.array([0.16, 0.44, 1.0], dtype=np.float32), 0, 255).astype(np.uint8)
+            return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.22)
+        if self.preset == "magic_prison_1080p":
+            fr = _crop_cam(self.img_big, self.w, self.h, 1.02 + 0.082 * sp, px, 0.52 - 0.024 * sp)
+            pu = 0.5 + 0.5 * math.sin(t_rel * 4.6)
+            ys = np.linspace(1.0, 0.0, self.h, dtype=np.float32)[:, None, None] ** 1.4
+            fr = np.clip(fr.astype(np.float32) + ys * (18.0 * pu) * np.array([0.85, 0.42, 0.95], dtype=np.float32), 0, 255).astype(np.uint8)
+            return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.20)
         if self.preset == "lokheim_veera_reveal_1080p":
             fr = _crop_cam(self.img_big, self.w, self.h, 1.00 + 0.10 * sp, 0.50 + 0.07 * sp, 0.50 - 0.07 * sp)
             pu = 0.55 + 0.45 * math.sin(t_rel * 3.2)
@@ -1357,6 +1799,10 @@ def run_gate4(ep: Episode) -> Path:
         "hook": ImageFont.truetype(font_path, 28 if is_vert else 28),
         "sub": ImageFont.truetype(font_path, 42 if is_vert else 42),
         "wm": ImageFont.truetype(font_path, 22),
+        "chap_eye": ImageFont.truetype(font_path, 22 if is_vert else 24),
+        "chap_t": ImageFont.truetype(font_path, 46 if is_vert else 56),
+        "chap_sub": ImageFont.truetype(font_path, 24 if is_vert else 26),
+        "loc": ImageFont.truetype(font_path, 20 if is_vert else 22),
         "outro_t": ImageFont.truetype(font_path, 46 if is_vert else 54),
         "outro_q": ImageFont.truetype(font_path, 34 if is_vert else 34),
         "outro_c": ImageFont.truetype(font_path, 28 if is_vert else 28),
@@ -1430,6 +1876,47 @@ def run_gate4(ep: Episode) -> Path:
             dr.rounded_rectangle([x0, y0, x0 + bw_h + 52, y0 + bh_h + 24], radius=10, fill=(*acc_dark, int(195 * ha)), outline=(*acc_rgb, int(210 * ha)), width=2)
             dr.rectangle([x0, y0, x0 + 7, y0 + bh_h + 24], fill=(*acc_rgb, int(255 * ha)))
             dr.text((x0 + 26, y0 + 10), htxt, font=fonts["hook"], fill=(248, 252, 255, int(255 * ha)))
+
+        # 1b. Theatrical Chapter Card (for Long-Form Featurettes/Movies, upper-center non-overlapping with subtitles)
+        cc = sc.get("chapter_card")
+        if cc and 0.25 <= tr <= 3.75:
+            ca = _smoothstep((tr - 0.25) / 0.45) if tr < 0.70 else (_smoothstep((3.75 - tr) / 0.65) if tr > 3.10 else 1.0)
+            eye = str(cc.get("eyebrow", ""))
+            ctitle = str(cc.get("title", ""))
+            csub = str(cc.get("subtitle", ""))
+            cy_base = int(H * 0.26)
+            box_w = int(W * 0.54)
+            box_h = 158 if csub else 122
+            bx0 = (W - box_w) // 2
+            dr.rounded_rectangle([bx0, cy_base - 18, bx0 + box_w, cy_base + box_h], radius=14, fill=(8, 10, 16, int(165 * ca)), outline=(*acc_rgb, int(150 * ca)), width=2)
+            # Thin golden theatrical rules
+            rw = int(box_w * 0.72 * (0.4 + 0.6 * ca))
+            rx0 = (W - rw) // 2
+            dr.line([(rx0, cy_base - 4), (rx0 + rw, cy_base - 4)], fill=(*acc_rgb, int(215 * ca)), width=2)
+            dr.line([(rx0, cy_base + box_h - 14), (rx0 + rw, cy_base + box_h - 14)], fill=(*acc_rgb, int(215 * ca)), width=2)
+            if eye:
+                eb = dr.textbbox((0, 0), eye, font=fonts["chap_eye"])
+                dr.text(((W - (eb[2] - eb[0])) // 2, cy_base + 8), eye, font=fonts["chap_eye"], fill=(*acc_rgb, int(245 * ca)))
+            if ctitle:
+                tb = dr.textbbox((0, 0), ctitle, font=fonts["chap_t"])
+                tx = (W - (tb[2] - tb[0])) // 2
+                dr.text((tx + 3, cy_base + 42), ctitle, font=fonts["chap_t"], fill=(0, 0, 0, int(190 * ca)))
+                dr.text((tx, cy_base + 39), ctitle, font=fonts["chap_t"], fill=(255, 250, 238, int(255 * ca)))
+            if csub:
+                sb = dr.textbbox((0, 0), csub, font=fonts["chap_sub"])
+                dr.text(((W - (sb[2] - sb[0])) // 2, cy_base + 108), csub, font=fonts["chap_sub"], fill=(215, 224, 232, int(235 * ca)))
+
+        # 1c. Subtle Location / Front Stamp (top-left below VCH bar, 0.35s..3.55s)
+        ltag = sc.get("location_tag")
+        if ltag and not sc.get("hook_banner") and 0.35 <= tr <= 3.55:
+            la = _smoothstep((tr - 0.35) / 0.35) if tr < 0.70 else (_smoothstep((3.55 - tr) / 0.50) if tr > 3.05 else 1.0)
+            lb = dr.textbbox((0, 0), ltag, font=fonts["loc"])
+            lw_t, lh_t = lb[2] - lb[0], lb[3] - lb[1]
+            lx0 = 48 if not is_vert else int(sz["left_x"])
+            ly0 = 92 if not is_vert else int(sz["top_hook_y"]) + 10
+            dr.rounded_rectangle([lx0, ly0, lx0 + lw_t + 36, ly0 + lh_t + 16], radius=8, fill=(10, 13, 18, int(175 * la)), outline=(*acc_rgb, int(175 * la)), width=1)
+            dr.rectangle([lx0, ly0 + 2, lx0 + 5, ly0 + lh_t + 14], fill=(*acc_rgb, int(245 * la)))
+            dr.text((lx0 + 18, ly0 + 6), ltag, font=fonts["loc"], fill=(242, 246, 252, int(245 * la)))
 
         # 2. Boxless Subtitles (Strictly inside platform Safe Zone!)
         for st_s, en_s, txt, spk, ckey in subs:

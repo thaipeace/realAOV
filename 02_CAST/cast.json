@@ -217,6 +217,33 @@
       "style": "Giọng nữ miền Nam Sài Gòn khoảng 27 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc dịu dàng ấm áp đầy lòng trắc ẩn nhưng sâu lắng, kiên quyết và có uy lực trầm tĩnh của Nữ Thần Chúc Phúc hóa thân thành Nữ Thần Nghiệp Chướng; giữ cố định một tông giọng duy nhất, ngắt nghỉ giàu cảm xúc.",
       "subtitle_rgb": [186, 238, 255],
       "af": "highpass=f=75,equalizer=f=185:width_type=o:width=1.2:g=1.8,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    },
+    "maloch": {
+      "label": "Maloch — Ma Vương Quản Ngục (Nam ~40t, cực trầm dày vang khàn, uy áp thống lĩnh Vực Hỗn Mang)",
+      "label_short": "MALOCH",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Sadaltager",
+      "style": "Giọng nam ma vương miền Nam Sài Gòn khoảng 40 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc cực trầm dày, hơi khàn đầy uy áp hung bạo và kiêu ngạo bất bại của Ma Vương nắm Quỷ Kiếm cai trị Vực Hỗn Mang; giữ cố định một tông giọng duy nhất, ngắt nghỉ nặng ký đầy sức ép.",
+      "subtitle_rgb": [255, 178, 162],
+      "af": "highpass=f=65,equalizer=f=140:width_type=o:width=1.2:g=2.4,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=115:makeup=2dB,alimiter=limit=0.92"
+    },
+    "aleister": {
+      "label": "Aleister — Ác Thần Xảo Quyệt (Nam ~30t, trầm mượt trơn tru, mỉa mai sắc sảo bậc thầy mưu lược)",
+      "label_short": "ALEISTER",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Algieba",
+      "style": "Giọng nam quý tộc mưu sĩ miền Nam Sài Gòn khoảng 30 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc trầm mượt, trơn tru lịch lãm nhưng thấm đẫm vẻ mỉa mai sắc sảo, tự phụ lạnh gáy của bậc thầy giăng bẫy đấu trí; giữ cố định một tông giọng duy nhất, nhấn nhá ranh mãnh giàu kịch tính.",
+      "subtitle_rgb": [216, 250, 178],
+      "af": "highpass=f=72,equalizer=f=175:width_type=o:width=1.2:g=1.9,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    },
+    "yorn": {
+      "label": "Yorn — Mũi Tên Mặt Trời (Nam ~26t, ấm sáng chính trực, kiên định giàu khí chất Thánh Đồ)",
+      "label_short": "YORN",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Achird",
+      "style": "Giọng nam kỵ sĩ xạ thủ miền Nam Sài Gòn khoảng 26 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc ấm sáng, chính trực, kiên định và giàu khí chất hào hùng của Mũi Tên Mặt Trời gánh vác danh dự Tháp Quang Minh; giữ cố định một tông giọng duy nhất, cảm xúc chân thật rõ nét.",
+      "subtitle_rgb": [255, 232, 150],
+      "af": "highpass=f=75,equalizer=f=185:width_type=o:width=1.2:g=1.8,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
     }
   }
 }

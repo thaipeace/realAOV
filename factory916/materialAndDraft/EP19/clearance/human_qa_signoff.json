@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP19",
+  "approved_by": "Chủ kênh",
+  "note": "Approved EP19 Aleister Staging for Gate 6 Production",
+  "timestamp": "2026-12-18T10:17:50+0700",
+  "episode_json_sha256": "f7b4aae18018c98c845f6b7bcdea29d69a72f99f6d7a421e31ec570d8dca3d9e",
+  "staging_mp4_sha256": "35a6bf9769bbf602f6af7c6f7bd3913d5c6857137ea09f5741981a956df42fd3",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

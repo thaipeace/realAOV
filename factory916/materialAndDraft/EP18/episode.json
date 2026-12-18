@@ -1,0 +1,406 @@
+{
+  "episode_id": "EP18",
+  "slug": "Maloch_MaVuongQuanNguc_916",
+  "title": "[Fan-Made] MALOCH — Ma Vương Quản Ngục: Đôi Cánh Bất Bại & Luyện Ngục Hủy Diệt | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Maloch (Ma Vương Quản Ngục)",
+  "theme_accent_rgb": [
+    255,
+    96,
+    52
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 100.96,
+  "bgm": "assets/audio/bgm_purgatory_overlord_cinema.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Đấu Trường Hầm Ngục Ravenous & Cuộc Nổi Loạn",
+      "start": 0.0,
+      "end": 7.87,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "VỰC HỖN MANG · HẦM NGỤC QUỶ RAVENOUS",
+      "lines": [
+        {
+          "id": "l01_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Thống Lĩnh Ravenous",
+          "start": 0.36,
+          "duration": 7.16,
+          "mood": "Ngạo mạn hung hãn khi dẫn đám ác quỷ Ravenous phản loạn thách thức ngôi vị Ma Vương của Maloch",
+          "text": "Kẻ rời Tháp Quang Minh mà đòi làm chủ Vực Thẳm sao? Hôm nay ta sẽ xé nát cánh ngươi!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Triết Lý Đau Khổ Của Ma Vương Quản Ngục",
+      "start": 7.87,
+      "end": 17.02,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1801,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dramatic dark-fantasy AAA CGI vertical close-up portrait inside glowing volcanic smoke and rising lava embers (solo character, strictly NO distant small people): Demon Overlord Maloch with massive curved ribbed black horns, crimson demonic face, glowing molten red-orange eyes, magma-cracked black plate armor, and intact crimson-black bat wings glares straight into the camera with cold ruthless supremacy as his fanged jaw subtly tightens and heavy volcanic embers drift upward past his shoulders. Subtle intimidating breathing.",
+      "lines": [
+        {
+          "id": "l02_ml",
+          "cast_key": "maloch",
+          "speaker": "Maloch",
+          "start": 8.23,
+          "duration": 8.44,
+          "mood": "Cực trầm dày vang khàn, lạnh lẽo tàn khốc đầy uy áp khi đáp trả kẻ dám thách thức quyền uy mình",
+          "text": "Tra tấn tạo ra đau khổ… còn lũ thèm khát sức mạnh như ngươi chỉ là thức ăn cho ta!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Thanh Quỷ Kiếm Volkath Trao Tặng (S2A ← Volkath)",
+      "start": 17.02,
+      "end": 26.33,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_vk",
+          "cast_key": "volkath",
+          "speaker": "Volkath",
+          "start": 17.38,
+          "duration": 8.6,
+          "mood": "Trầm dày ngạo mạn đầy uy quyền khi trao thanh Quỷ Kiếm và giao quyền thống trị lũ Ravenous cho Maloch",
+          "text": "Cầm lấy thanh Quỷ Kiếm này, Maloch! Dùng đau khổ và trí tuệ của ngươi mà cai trị lũ Ravenous!"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Nghịch Lý Yên Bình Bên Nữ Hoàng Bóng Đêm (S2A ← Veera)",
+      "start": 26.33,
+      "end": 35.08,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 26.69,
+          "duration": 8.04,
+          "mood": "Trầm mượt ma mị, pha chút dịu dàng trêu chọc thâm sâu khi nhìn Ma Vương khát máu ngủ yên bên mình",
+          "text": "Volkath dùng chàng kìm chế thiếp… thế mà Ma Vương bất bại lại chỉ ngủ ngon trong lòng thiếp sao?"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Kẻ Chưa Từng Thất Bại Trước Mọi Thống Lĩnh Vực Hỗn Mang",
+      "start": 35.08,
+      "end": 43.12,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "lines": [
+        {
+          "id": "l05_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 35.44,
+          "duration": 7.33,
+          "mood": "Trầm ấm hùng tráng đầy uy lực khi khẳng định chiến tích bất bại của Maloch giữa vòng vây phản loạn",
+          "text": "Chưa từng thua bất kỳ thống lĩnh nào ở Vực Hỗn Mang — kẻ khinh thường Maloch đều phải trả giá!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Showcase Kỹ Năng Đoạt Hồn & Giáp Linh Hồn",
+      "start": 43.12,
+      "end": 52.66,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 24,
+      "face_lock": {
+        "max_frame": 24,
+        "ellipse": [
+          0.425,
+          0.305,
+          0.062,
+          0.044
+        ],
+        "track_box": [
+          0.3,
+          0.21,
+          0.55,
+          0.39
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1805,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dark-fantasy AAA CGI combat continuation of the exact starting frame inside the volcanic Abyss arena: towering Demon Overlord Maloch anchored left-of-center clenches his outstretched left gauntlet as blazing crimson-violet ethereal soul tendrils violently surge inward from the staggered Ravenous Commander and rune-bound melee demons on the lower right, feeding a bright crackling crimson-violet Soul Shield dome around Maloch's armored torso while magma sparks rise around them.",
+      "lines": [
+        {
+          "id": "l06_ml",
+          "cast_key": "maloch",
+          "speaker": "Maloch",
+          "start": 43.48,
+          "duration": 8.83,
+          "mood": "Cực trầm khàn ngạo mạn đầy tàn nhẫn khi rút cạn linh hồn quân phản loạn dựng giáp bảo hộ",
+          "text": "Chạy đi đâu giữa địa ngục của ta? Nộp hết sinh lực lại đây — Đoạt Hồn!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Showcase Quỷ Kiếm & Nội Tại Ma Vương Sát Thương Chuẩn",
+      "start": 52.66,
+      "end": 59.11,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_impact",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 22,
+      "face_lock": {
+        "max_frame": 22,
+        "ellipse": [
+          0.46,
+          0.312,
+          0.06,
+          0.042
+        ],
+        "track_box": [
+          0.34,
+          0.21,
+          0.58,
+          0.39
+        ]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1806,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Explosive dark-fantasy AAA CGI melee combat continuation of the exact starting frame inside the volcanic arena: towering Maloch anchored upper-left sweeps his colossal Demon Blade horizontally forward as the blazing crimson-orange hellfire crescent cleave wave tears straight through the iron shields and armor of the Ravenous Commander, melee demons, and backline warlock on the lower right, detonating molten steel sparks and fiery shockwaves outward.",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Thống Lĩnh Ravenous",
+          "start": 53.02,
+          "duration": 5.74,
+          "mood": "Hoảng loạn kinh hãi gào thét khi giáp sắt bị nhát chém Quỷ Kiếm sát thương chuẩn xé nát",
+          "text": "Hắn dựng giáp linh hồn rồi! Quỷ Kiếm bùng hắc hỏa Ma Vương — sát thương chuẩn xuyên nát hết khiên!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào — Triệu Hồi Chiêu Cuối Luyện Ngục & Đôi Cánh Kiêu Hãnh (Nhịp 1)",
+      "start": 59.11,
+      "end": 66.97,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "purgatory_leap_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "lines": [
+        {
+          "id": "l08_ml",
+          "cast_key": "maloch",
+          "speaker": "Maloch",
+          "start": 59.47,
+          "duration": 7.15,
+          "mood": "Gầm vang rợn người đầy cuồng nộ uy áp khi dang rộng đôi cánh bay vút lên tung chiêu cuối Luyện Ngục",
+          "text": "Mọi linh hồn đều phải quỳ khóc cầu xin cái chết dưới chân ta — Luyện Ngục!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào — Cú Giáng Trời Luyện Ngục Nổ Tung Nham Thạch (Im Lặng 4.0s)",
+      "start": 66.97,
+      "end": 70.97,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_purgatory_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v_facelock/s07b.mp4",
+      "max_frame": 34,
+      "face_lock": {
+        "max_frame": 34,
+        "ellipse": [
+          0.502,
+          0.425,
+          0.058,
+          0.04
+        ],
+        "track_box": [
+          0.39,
+          0.33,
+          0.62,
+          0.5
+        ]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "sfx_gain": 0.4,
+      "sfx_offset": 0.24,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1872,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO fireball blocking the camera. Epic slow-motion dark-fantasy AAA CGI continuation of the exact starting frame inside the volcanic Abyssal arena: towering Demon Overlord Maloch remains solidly anchored in center frame gripping his blazing Demon Blade planted vertically into the glowing circular rune seal as his huge crimson-black demon wings beat powerfully outward, while bright molten shockwaves surge across the cracked basalt ground around his boots, glowing rocks and fiery embers spray outward, and the airborne Ravenous Commander, warlock, and blade-demons tumble further backward through rising volcanic smoke.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào — Toàn Cảnh Cửa Vực Hỗn Mang & Đại Quân Ác Quỷ Trồi Lên Athanor",
+      "start": 70.97,
+      "end": 79.75,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "battlefield_breakout_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 71.33,
+          "duration": 8.07,
+          "mood": "Hùng tráng sử thi đầy áp lực khi chứng kiến đại quân Vực Hỗn Mang theo chân Maloch tràn lên đại lục",
+          "text": "Hầm ngục Ravenous chẳng còn đủ thỏa cơn khát chiến — Ma Vương dẫn đại quân trỗi dậy tiến lên Athanor!"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Tầm Nhìn Vách Đá Athanor & Dấu Vết Đa Tuyến (S2B · S3A · S8B)",
+      "start": 79.75,
+      "end": 89.42,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 80.07,
+          "duration": 9.12,
+          "mood": "Trầm sâu hiểm họa khi tầm mắt Ma Vương quét qua Tháp Quang Minh, rừng cổ Afata và toàn cõi Athanor",
+          "text": "Từ tà khí Linh Châu hướng về Tháp, phong ấn rừng cổ ngàn năm — mọi chiến trường đều chờ hắn!"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở Vũ Trụ Trung Tính 3 Season — Tuyên Ngôn Đôi Cánh Bất Bại",
+      "start": 89.42,
+      "end": 96.16,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 1809,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic chilling photorealistic dark-fantasy AAA CGI vertical close-up portrait inside volcanic ash storm and glowing embers (solo character, strictly NO distant small people): undefeated Demon Overlord Maloch with colossal curved black horns, blazing red-orange eyes, magma-cracked black plate armor, and massive intact crimson-black demon wings flared proudly behind his shoulders locks his gaze straight into the camera as his fanged jaw opens slightly in a terrifying deep victorious snarl while fiery sparks and ash sweep gently past him.",
+      "lines": [
+        {
+          "id": "l11_ml",
+          "cast_key": "maloch",
+          "speaker": "Maloch",
+          "start": 89.78,
+          "duration": 6.08,
+          "mood": "Cực trầm vang lạnh khốc, kiêu ngạo bất bại như tiếng gầm tuyên chiến vang khắp Athanor trước khi cắt đen",
+          "text": "Đôi cánh này bất bại… Athanor sẽ nếm mùi đau khổ!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 96.16,
+      "end": 100.96,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "MALOCH — MA VƯƠNG QUẢN NGỤC",
+    "question": "Theo bạn, trên toàn đại lục Athanor, ai đủ bản lĩnh xuyên phá đôi cánh kiêu hãnh bất bại của Ma Vương Maloch?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ để khám phá trọn 124 vị tướng đại lục Athanor!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "ĐÔI CÁNH BẤT BẠI",
+      "MA VƯƠNG QUẢN NGỤC"
+    ],
+    "thumbnail_kicker": "AOV · BÌNH NGUYÊN KÝ",
+    "summary": "Từng rời Tháp Quang Minh rồi trỗi dậy từ tầng sâu Địa Ngục, Maloch cầm thanh Quỷ Kiếm Volkath trao tặng để cai trị lũ ác quỷ Ravenous bằng đau khổ và trí tuệ tàn nhẫn. Bất bại trước mọi thống lĩnh Vực Hỗn Mang nhưng lại chỉ ngủ ngon khi dựa vào lòng Veera, Ma Vương Quản Ngục phô diễn trọn uy lực Đoạt Hồn, Quỷ Kiếm, nội tại Ma Vương sát thương chuẩn và cú giáng trời Luyện Ngục — dẫn đại quân ác quỷ tiến thẳng lên đại lục Athanor.",
+    "alt_titles": [
+      "[Fan-Made] MALOCH — Ma Vương Quản Ngục: Đôi Cánh Bất Bại & Luyện Ngục Hủy Diệt #LienQuanMobile #Shorts",
+      "[Fan-Made] Bí Mật Ít Ai Biết Về Maloch: Bất Bại Vực Thẳm Nhưng Chỉ Ngủ Ngon Bên Veera! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Đoạt Hồn · Quỷ Kiếm · Luyện Ngục: Ma Vương Maloch Dẫn Quân Lên Athanor! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Cựu chiến binh Tháp Quang Minh hóa thân Ma Vương Quản Ngục bất bại mọi thống lĩnh Vực Hỗn Mang — nhưng chỉ ngủ ngon khi dựa vào lòng Veera! Theo bạn, chiêu thức nào của Maloch gây áp lực kinh hoàng nhất trên chiến trường Athanor?"
+  }
+}

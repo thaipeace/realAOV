@@ -2,9 +2,10 @@
 
 - **Hệ sinh thái:** `VẠN CHUYỆN (VCH)` · **Series:** `AOV - BÌNH NGUYÊN KÝ` (`[Fan-Made]`)
 - **Kỷ nguyên Canon:** Kỷ nguyên 2 — Khởi dựng Vương quốc Nhân loại (*Norman – Okka – Pháo đài Casanova – Băng nguyên Arctica – Biên giới Tân Liên Hiệp*)
-- **Trạng thái hoàn thiện:** ✅ **7 / 7 TẬP — 100% GATE 6 PRODUCTION HOÀN TẤT** *(8/8 tiêu chí QA & 100% Copyright Guard PASS)*
-- **Định dạng Master:** `1080×1920` (9:16 Vertical Shorts), `24fps`, H.264 High Profile, âm thanh chuẩn broadcast `-19.5 dBFS` (`peak ≤ -1.4 dB`)
-- **Tổng thời lượng trọn mùa:** **11 phút 00 giây (`659.80s`)** · **Tổng dung lượng Master MP4:** **`587.0 MB`**
+- **Trạng thái hoàn thiện:** ✅ **7 / 7 TẬP SHORT 9:16 + 1 PHIM ĐIỆN ẢNH TRỌN MÙA 16:9 (`S1_MOVIE`) — 100% GATE 6 PRODUCTION HOÀN TẤT** *(8/8 tiêu chí QA & 100% Copyright Guard PASS)*
+- **Định dạng Master:**
+  - **Series Shorts 9:16:** `1080×1920`, `24fps`, tổng **`11 phút 00 giây` (`659.80s`)**, **`587.0 MB`** (`06_RENDERED_SHORTS/`).
+  - **Phim Điện Ảnh 16:9 (`S1_MOVIE`):** `1920×1080` Full HD Cinema, `24fps`, **`5 phút 07 giây` (`307.23s`)**, **`252.89 MB`** (`06_RENDERED_VIDEOS/`), âm thanh `-19.5 dB` (`peak -2.5 dB`).
 
 ---
 
@@ -21,6 +22,21 @@
 | **5 / 7** | `EP08` | **Florentino** *(Tay Kiếm Hào Hoa)* | Đơn tuyến `S1` | `103.00s` | `86.0 MB` | `06_RENDERED_SHORTS/EP08_Florentino_TayKiemHaoHoa_916_FanMade.mp4` | `factory916/production/EP08/PUBLISH_PACKAGE_EP08.md` |
 | **6 / 7** | `EP09` | **Astrid** *(Nữ Kiếm Sư Hoa Hồng)* | Đơn tuyến `S1` | `93.50s` | `79.3 MB` | `06_RENDERED_SHORTS/EP09_Astrid_NuKiemSuHoaHong_916_FanMade.mp4` | `factory916/production/EP09/PUBLISH_PACKAGE_EP09.md` |
 | **7 / 7** | `EP10` | **Rourke** *(Lão Tướng Lạc Quan)* | **🔁 Cầu nối `S1` & `S5`** | `96.75s` | `86.2 MB` | `06_RENDERED_SHORTS/EP10_Rourke_LaoTuongLacQuan_916_FanMade.mp4` | `factory916/production/EP10/PUBLISH_PACKAGE_EP10.md` |
+
+---
+
+## 1B. Phiên Bản Phim Điện Ảnh Trọn Mùa 16:9 (`S1_MOVIE` · `factory169/`)
+
+> **Điểm khác biệt cốt lõi:** `S1_MOVIE` **KHÔNG** phải bản ghép lại 7 tập Short 9:16 mà được **tái cấu trúc và dựng mới hoàn toàn cho khung ngang điện ảnh `1920×1080`** theo kịch bản 3 Hồi đa tuyến (28 keyframe 16:9 mới + 10 clip AI Video I2V 16:9 + Multi-Face Face-Lock 1080p + 9 motif nhạc nền theo Hồi + thẻ chuyển Chương/địa danh + đại cao trào hợp kích `Excalibur & Embertrail` + Post-Credit Veera–Maloch–Nakroth–Ilumia mở thẳng sang Season 2).
+
+| Mã SX | Định dạng | Thời lượng | Dung lượng | Video Master 16:9 (`06_RENDERED_VIDEOS/`) | Thumbnail & Gói xuất bản (`factory169/production/S1_MOVIE/`) |
+| :-: | :-: | :-: | :-: | :--- | :--- |
+| **`S1_MOVIE`** | `1920×1080` (16:9 Cinema) | **`307.23s`** (`5p07s`) | **`252.89 MB`** | `06_RENDERED_VIDEOS/S1_MOVIE_Season1_VuongQuocNorman_ThanhGuomVaHoaHongThep_169_FanMade.mp4` | `S1_MOVIE_thumbnail_1280x720.jpg` · `PUBLISH_PACKAGE_S1_MOVIE.md` |
+
+### Ghi chú phát hành bản Phim Điện Ảnh 16:9 (`Release Notes`)
+- **Cấu trúc 3 Hồi cài–trả:** Mở màn (`s00–s01`: cờ Hoa Hồng gãy & móng tay đen Veera) → **Chương I: Ngọn Đuốc Norman** (`s02–s06`: Arthur → Thane rút Excalibur → Ilumia & Arduin → mặt tối quý tộc) → **Chương II: Bàn Cờ Bóng Tối** (`s07–s16`: cắt song song Nakroth sa ngã · Florentino dạy kiếm ý Hoa Hồng cho Astrid · Thane–Arduin rạn nứt & bẫy băng hỏa Arctica · khoảng lặng mưa Rosenburg) → **Chương III: Hoa Hồng Thép & Đại Cao Trào** (`s17–s24`: Astrid tuyên thệ tuổi 18 · Rourke giữ cánh đông · Thane đấu huynh đệ Arduin · Astrid đáp trả Taara · Hợp kích `DualRoseExcaliburField` + bóng Arthur) → **Hồi Kết & Post-Credit** (`s25–s27`: Rourke đi Tân Liên Hiệp · Florentino mỉm cười · Lokheim Veera–Maloch–Nakroth–Ilumia khai màn Season 2).
+- **Nâng cấp kỹ thuật mới đi kèm:** Thẻ Chương điện ảnh (`chapter_card`), thẻ địa danh (`location_tag`), bão tuyết Arctica (`snowstorm_pullout`), VFX hợp kích 1080p `DualRoseExcaliburField` và nhạc nền đa Hồi 9 chủ đề (`gate3_audio.py`, `gate4_compositor.py`).
+- **Chiến lược phát hành chốt mùa:** Đăng trên YouTube (video ngang 16:9) & Facebook Watch **sau Tập 7/7 Rourke 1–2 ngày** (khung giờ 19:30–20:30 cuối tuần), thêm vào vị trí kết Playlist Season 1 (`8/8`) và gắn **Related Video** từ các tập Shorts Season 1 trỏ sang `S1_MOVIE` để tối đa hóa Watch Time.
 
 ---
 
