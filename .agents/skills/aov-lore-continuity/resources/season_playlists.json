@@ -2682,8 +2682,8 @@
     },
     "tulen": {
       "name": "Tulen",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP20",
+      "status": "gate6_done",
       "lore_status": "profile_and_cross_lore",
       "canon_anchor": "Hoàng tử Lôi Quang kiêu ngạo bậc nhất Tháp Quang Minh, nắm quyền năng sấm sét hủy diệt, cực kỳ ghét bị đem ra so sánh với kẻ phản bội Aleister và luôn đứng tuyến đầu trừng phạt những kẻ phản giáo.",
       "incoming_clues": [

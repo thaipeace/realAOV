@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP20",
+  "approved_by": "Chủ kênh",
+  "note": "Approved Staging v2",
+  "timestamp": "2026-12-18T16:08:40+0700",
+  "episode_json_sha256": "cc83c8dc4ab2ce7e0534a0ec917ad756efbba4e9064ed64910632afdf7cfbef0",
+  "staging_mp4_sha256": "3fc412c160ddcf3d2b00541c9e1553c51bc1a30823bd5910c577d6cffeb288c7",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

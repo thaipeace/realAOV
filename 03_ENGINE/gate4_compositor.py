@@ -1277,6 +1277,242 @@ class MagicPrisonField:
         ).astype(np.uint8)
 
 
+class ThunderbirdField:
+    """Supercharged celestial storm bolts, target-lock beam, 5 rapid Thunderclap orbs & high-voltage plasma arcs for Tulen's Lôi Điểu."""
+    def __init__(self, w: int, h: int, count: int = 42, seed: int = 2008):
+        self.w, self.h, self.count = w, h, count
+        rng = np.random.default_rng(seed)
+        self.ph = rng.uniform(0.0, 1.0, count).astype(np.float32)
+        self.ang0 = rng.uniform(0.0, 2.0 * math.pi, count).astype(np.float32)
+        self.rad = rng.uniform(0.14, 0.49, count).astype(np.float32)
+        self.spd = rng.uniform(1.6, 2.9, count).astype(np.float32)
+        self.seed = seed
+
+    def _bolt(self, glow: np.ndarray, core: np.ndarray, p0: tuple[float, float], p1: tuple[float, float], segs: int, jit: float, col_g: tuple, w_g: int, w_c: int, rng):
+        pts = []
+        dx, dy = p1[0] - p0[0], p1[1] - p0[1]
+        ln = max(1.0, math.hypot(dx, dy))
+        nx, ny = -dy / ln, dx / ln
+        for s in range(segs + 1):
+            frac = s / float(segs)
+            off = 0.0 if s in (0, segs) else float(rng.uniform(-jit, jit))
+            pts.append([int(p0[0] + dx * frac + nx * off), int(p0[1] + dy * frac + ny * off)])
+        arr = np.array(pts, dtype=np.int32)
+        cv2.polylines(glow, [arr], False, col_g, w_g, cv2.LINE_AA)
+        cv2.polylines(core, [arr], False, (255, 252, 245), w_c, cv2.LINE_AA)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        glow = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        core = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        frame_rng = np.random.default_rng(self.seed + int(t * 18.0))
+
+        # 1. Sky-splitting storm thunderbolts flashing down from upper clouds
+        for s_idx in range(3):
+            flash = max(0.0, math.sin(t * (7.5 + s_idx * 2.1) + s_idx * 2.4)) ** 3
+            if flash > 0.22:
+                sx = self.w * (0.14 + 0.36 * s_idx + 0.06 * math.sin(t * 3.0 + s_idx))
+                ex = sx + float(frame_rng.uniform(-110, 110))
+                ey = self.h * (0.28 + 0.14 * (s_idx % 2))
+                self._bolt(glow, core, (sx, 0.0), (ex, ey), 7, 34.0, (255 * flash, 220 * flash, 90 * flash), 11, 3, frame_rng)
+
+        # 2. Pulsing Celestial Halo behind Tulen's shoulders
+        hx, hy = int(self.w * 0.50), int(self.h * 0.36)
+        pu = 0.70 + 0.30 * math.sin(t * 6.4)
+        r_halo = int(self.w * (0.285 + 0.018 * math.sin(t * 4.5)))
+        cv2.circle(glow, (hx, hy), r_halo, (255 * pu, 215 * pu, 75 * pu), 14, cv2.LINE_AA)
+        cv2.circle(core, (hx, hy), r_halo, (255 * pu, 250 * pu, 230 * pu), 3, cv2.LINE_AA)
+
+        # 3. Blazing electric target-lock beam & concentric pulses streaming out from Tulen's extended right palm
+        bp0 = (self.w * 0.33, self.h * 0.45)
+        bp1 = (0.0, self.h * 0.62)
+        b_pu = 0.72 + 0.28 * math.sin(t * 14.0)
+        cv2.line(glow, (int(bp0[0]), int(bp0[1])), (int(bp1[0]), int(bp1[1])), (255 * b_pu, 228 * b_pu, 95 * b_pu), 22, cv2.LINE_AA)
+        cv2.line(core, (int(bp0[0]), int(bp0[1])), (int(bp1[0]), int(bp1[1])), (255 * b_pu, 254 * b_pu, 245 * b_pu), 5, cv2.LINE_AA)
+        self._bolt(glow, core, bp0, bp1, 6, 22.0, (255 * b_pu, 235 * b_pu, 120 * b_pu), 10, 2, frame_rng)
+        for rk in range(3):
+            rcyc = (t * 2.1 + rk * 0.33) % 1.0
+            rx = int(bp0[0] + (bp1[0] - bp0[0]) * rcyc)
+            ry = int(bp0[1] + (bp1[1] - bp0[1]) * rcyc)
+            rr = int(18 + 38 * (1.0 - rcyc))
+            ral = math.sin(math.pi * rcyc) * 0.92
+            cv2.circle(glow, (rx, ry), rr, (255 * ral, 230 * ral, 110 * ral), 5, cv2.LINE_AA)
+            cv2.circle(core, (rx, ry), rr, (255 * ral, 252 * ral, 240 * ral), 2, cv2.LINE_AA)
+
+        # 4. Five high-velocity orbiting Thunderclap (Lôi Điện) plasma orbs with roaring electric trails
+        ox_c, oy_c = int(self.w * 0.50), int(self.h * 0.47)
+        for k in range(5):
+            ang = t * 3.6 + k * (2.0 * math.pi / 5.0)
+            ox = int(ox_c + math.cos(ang) * self.w * 0.35)
+            oy = int(oy_c + math.sin(ang) * self.w * 0.15)
+            depth = 0.75 + 0.25 * math.sin(ang)
+            cv2.circle(glow, (ox, oy), int(26 * depth), (255 * depth, 225 * depth, 100 * depth), -1, cv2.LINE_AA)
+            cv2.circle(core, (ox, oy), int(9 * depth), (255 * depth, 254 * depth, 245 * depth), -1, cv2.LINE_AA)
+            t_pts = [[int(ox_c + math.cos(ang - s * 0.14) * self.w * 0.35), int(oy_c + math.sin(ang - s * 0.14) * self.w * 0.15)] for s in range(7)]
+            cv2.polylines(glow, [np.array(t_pts, dtype=np.int32)], False, (255 * depth, 205 * depth, 70 * depth), 8, cv2.LINE_AA)
+            cv2.polylines(core, [np.array(t_pts[:4], dtype=np.int32)], False, (255 * depth, 250 * depth, 235 * depth), 2, cv2.LINE_AA)
+
+        # 5. Nine fierce jagged lightning arcs surging across wings & body
+        for b in range(9):
+            ang = t * 1.9 + b * (2.0 * math.pi / 9.0)
+            p_out = (hx + math.cos(ang) * self.w * 0.50, hy + math.sin(ang) * self.w * 0.64)
+            p_in = (hx + math.cos(ang) * self.w * 0.12, hy + math.sin(ang) * self.w * 0.16)
+            al = 0.60 + 0.40 * math.sin(t * 16.0 + b * 2.1)
+            col_l = (255 * al, 228 * al, 95 * al) if b % 2 == 0 else (255 * al, 185 * al, 65 * al)
+            self._bolt(glow, core, p_out, p_in, 6, 30.0, col_l, 10, 2, frame_rng)
+
+        # 6. High-speed swirling plasma lightning sparks
+        for i in range(self.count):
+            cyc = (t * self.spd[i] + self.ph[i]) % 1.0
+            ang = self.ang0[i] + cyc * 3.4
+            r = self.w * self.rad[i] * (1.10 - 0.56 * cyc)
+            x0, y0 = int(ox_c + math.cos(ang) * r), int(oy_c + math.sin(ang) * r * 1.42)
+            x1, y1 = int(ox_c + math.cos(ang - 0.18) * (r + 24)), int(oy_c + math.sin(ang - 0.18) * (r + 24) * 1.42)
+            al = math.sin(math.pi * cyc) * 0.95
+            col_s = (255 * al, 230 * al, 110 * al) if i % 2 == 0 else (200 * al, 245 * al, 255 * al)
+            cv2.line(glow, (x0, y0), (x1, y1), col_s, 7, cv2.LINE_AA)
+            cv2.line(core, (x0, y0), (x1, y1), (255 * al, 254 * al, 248 * al), 2, cv2.LINE_AA)
+
+        return np.clip(
+            bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 10.0) * 0.80 + cv2.GaussianBlur(core, (0, 0), 1.5) * 0.96,
+            0, 255,
+        ).astype(np.uint8)
+
+
+class ThunderCombatField:
+    """Real-time 1080p high-voltage electric combat VFX overlay for Level D Tulen action scenes (`cone`, `blink`, `impact`, `aftermath`)."""
+    def __init__(self, w: int, h: int, mode: str = "cone", seed: int = 2050):
+        self.w, self.h, self.mode, self.seed = w, h, mode, seed
+        rng = np.random.default_rng(seed)
+        self.n = 44 if mode == "impact" else 30
+        self.ph = rng.uniform(0.0, 1.0, self.n).astype(np.float32)
+        self.ang = rng.uniform(0.0, 2.0 * math.pi, self.n).astype(np.float32)
+        self.spd = rng.uniform(1.4, 2.8, self.n).astype(np.float32)
+        self.rad = rng.uniform(0.10, 0.46, self.n).astype(np.float32)
+
+    def _bolt(self, glow: np.ndarray, core: np.ndarray, p0: tuple[float, float], p1: tuple[float, float], segs: int, jit: float, al: float, w_g: int, w_c: int, rng):
+        pts = []
+        dx, dy = p1[0] - p0[0], p1[1] - p0[1]
+        ln = max(1.0, math.hypot(dx, dy))
+        nx, ny = -dy / ln, dx / ln
+        for s in range(segs + 1):
+            frac = s / float(segs)
+            off = 0.0 if s in (0, segs) else float(rng.uniform(-jit, jit))
+            pts.append([int(p0[0] + dx * frac + nx * off), int(p0[1] + dy * frac + ny * off)])
+        arr = np.array(pts, dtype=np.int32)
+        cv2.polylines(glow, [arr], False, (255 * al, 224 * al, 92 * al), w_g, cv2.LINE_AA)
+        cv2.polylines(core, [arr], False, (255 * al, 253 * al, 245 * al), w_c, cv2.LINE_AA)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        glow = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        core = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        rng = np.random.default_rng(self.seed + int(t * 20.0))
+
+        if self.mode == "cone":
+            # Aggressive diagonal triple lightning surge from Tulen's palm -> blasted knights lower-right
+            src = (self.w * 0.50, self.h * 0.37)
+            targets = [(self.w * 0.78, self.h * 0.56), (self.w * 0.78, self.h * 0.70), (self.w * 0.88, self.h * 0.78)]
+            for idx, dst in enumerate(targets):
+                al = 0.62 + 0.38 * math.sin(t * 17.0 + idx * 1.9)
+                self._bolt(glow, core, src, dst, 7, 26.0, al, 11, 3, rng)
+                self._bolt(glow, core, src, dst, 5, 42.0, al * 0.65, 6, 1, rng)
+            # High-voltage impact spark bursts around lower-right knights
+            icx, icy = int(self.w * 0.76), int(self.h * 0.64)
+            for i in range(self.n):
+                cyc = (t * self.spd[i] + self.ph[i]) % 1.0
+                r0 = self.w * (0.04 + 0.34 * cyc)
+                r1 = r0 + 34
+                x0, y0 = int(icx + math.cos(self.ang[i]) * r0), int(icy + math.sin(self.ang[i]) * r0 * 1.2)
+                x1, y1 = int(icx + math.cos(self.ang[i]) * r1), int(icy + math.sin(self.ang[i]) * r1 * 1.2)
+                al = math.sin(math.pi * cyc) * 0.92
+                cv2.line(glow, (x0, y0), (x1, y1), (255 * al, 225 * al, 100 * al), 6, cv2.LINE_AA)
+                cv2.line(core, (x0, y0), (x1, y1), (255 * al, 254 * al, 245 * al), 2, cv2.LINE_AA)
+
+        elif self.mode == "blink":
+            # Supersonic lightning blink speed-streaks from mid-left afterimage -> upper-right Tulen
+            for k in range(5):
+                cyc = (t * 2.8 + k * 0.2) % 1.0
+                y_off = (k - 2) * 28.0
+                p0 = (self.w * (0.28 + 0.20 * cyc), self.h * 0.37 + y_off)
+                p1 = (self.w * (0.50 + 0.16 * cyc), self.h * 0.27 + y_off * 0.7)
+                al = math.sin(math.pi * cyc) * 0.82
+                cv2.line(glow, (int(p0[0]), int(p0[1])), (int(p1[0]), int(p1[1])), (255 * al, 232 * al, 110 * al), 8, cv2.LINE_AA)
+                cv2.line(core, (int(p0[0]), int(p0[1])), (int(p1[0]), int(p1[1])), (255 * al, 254 * al, 245 * al), 2, cv2.LINE_AA)
+            # Multiple homing lightning bolts whipping down from Tulen & his 5 orbs into shattering shield
+            orb_pts = [(0.48, 0.28), (0.51, 0.38), (0.87, 0.36), (0.72, 0.19)]
+            shield_dst = (self.w * 0.44, self.h * 0.71)
+            for idx, (ox, oy) in enumerate(orb_pts):
+                al = 0.58 + 0.42 * math.sin(t * 19.0 + idx * 1.7)
+                self._bolt(glow, core, (self.w * ox, self.h * oy), shield_dst, 7, 28.0, al, 10, 3, rng)
+            # Shattering shield plasma-and-metal sparks bursting outward
+            icx, icy = int(self.w * 0.48), int(self.h * 0.71)
+            for i in range(self.n):
+                cyc = (t * self.spd[i] + self.ph[i]) % 1.0
+                r0 = self.w * (0.04 + 0.36 * cyc)
+                r1 = r0 + 36
+                x0, y0 = int(icx + math.cos(self.ang[i]) * r0), int(icy + math.sin(self.ang[i]) * r0 * 1.15)
+                x1, y1 = int(icx + math.cos(self.ang[i]) * r1), int(icy + math.sin(self.ang[i]) * r1 * 1.15)
+                al = math.sin(math.pi * cyc) * 0.92
+                col = (255 * al, 225 * al, 95 * al) if i % 3 != 0 else (85 * al, 185 * al, 255 * al)
+                cv2.line(glow, (x0, y0), (x1, y1), col, 6, cv2.LINE_AA)
+                cv2.line(core, (x0, y0), (x1, y1), (255 * al, 254 * al, 245 * al), 2, cv2.LINE_AA)
+
+        elif self.mode == "impact":
+            # Cataclysmic Thunderbird dive shockwave rings at crater + chest lightning explosion + 6 chain-lightning slashes
+            gx, gy = int(self.w * 0.54), int(self.h * 0.87)
+            cx, cy = int(self.w * 0.62), int(self.h * 0.61)
+            # Expanding concentric plasma shockwave rings rippling out of the shattered marble crater
+            for k in range(3):
+                cyc = (t * 1.45 + k * 0.33) % 1.0
+                rx = int(self.w * (0.14 + 0.44 * cyc))
+                ry = int(rx * 0.36)
+                al = math.sin(math.pi * cyc) * 0.96
+                cv2.ellipse(glow, (gx, gy), (rx, ry), 0, 0, 360, (255 * al, 232 * al, 105 * al), 14, cv2.LINE_AA)
+                cv2.ellipse(core, (gx, gy), (rx, ry), 0, 0, 360, (255 * al, 254 * al, 248 * al), 3, cv2.LINE_AA)
+            # Primary Thunderbird-talons -> Warlord-chest -> Crater vertical-diagonal lightning lance
+            p_al = 0.76 + 0.24 * math.sin(t * 22.0)
+            self._bolt(glow, core, (self.w * 0.48, self.h * 0.36), (float(cx), float(cy)), 7, 32.0, p_al, 15, 4, rng)
+            self._bolt(glow, core, (float(cx), float(cy)), (float(gx), float(gy)), 6, 28.0, p_al, 13, 3, rng)
+            # 6 ferocious chain-lightning bolts slashing outward from Warlord's shattering chest across flanking enemies
+            for b in range(6):
+                bang = b * (math.pi / 3.0) + 0.25 + 0.14 * math.sin(t * 10.0 + b)
+                ex = cx + math.cos(bang) * self.w * 0.48
+                ey = cy + math.sin(bang) * self.h * 0.24
+                bal = 0.64 + 0.36 * math.sin(t * 18.0 + b * 2.3)
+                self._bolt(glow, core, (float(cx), float(cy)), (ex, ey), 6, 30.0, bal, 10, 3, rng)
+            # 44 high-speed radial electric plasma streaks exploding outward from chest & crater
+            for i in range(self.n):
+                cyc = (t * self.spd[i] + self.ph[i]) % 1.0
+                ox, oy = (cx, cy) if i % 2 == 0 else (gx, gy)
+                r0 = self.w * (0.05 + 0.46 * cyc)
+                r1 = r0 + 44
+                x0, y0 = int(ox + math.cos(self.ang[i]) * r0), int(oy + math.sin(self.ang[i]) * r0 * 1.12)
+                x1, y1 = int(ox + math.cos(self.ang[i]) * r1), int(oy + math.sin(self.ang[i]) * r1 * 1.12)
+                al = math.sin(math.pi * cyc) * 0.96
+                cv2.line(glow, (x0, y0), (x1, y1), (255 * al, 228 * al, 105 * al), 7, cv2.LINE_AA)
+                cv2.line(core, (x0, y0), (x1, y1), (255 * al, 254 * al, 248 * al), 2, cv2.LINE_AA)
+
+        elif self.mode == "aftermath":
+            # Distant crackling sky lightning + residual cyan ground arcs across Mt. Orphean
+            for s_idx in range(2):
+                fl = max(0.0, math.sin(t * (5.2 + s_idx * 1.8) + s_idx * 2.1)) ** 4
+                if fl > 0.25:
+                    sx = self.w * (0.22 + 0.56 * s_idx)
+                    self._bolt(glow, core, (sx, 0.0), (sx + float(rng.uniform(-90, 90)), self.h * 0.26), 6, 32.0, fl * 0.9, 10, 2, rng)
+            for i in range(20):
+                cyc = (t * (0.8 + 0.5 * self.ph[i]) + self.ph[i]) % 1.0
+                px = int(self.w * (0.12 + 0.76 * ((i * 0.173) % 1.0)))
+                py = int(self.h * (0.88 - 0.58 * cyc))
+                al = math.sin(math.pi * cyc) * 0.85
+                cv2.circle(glow, (px, py), 8, (255 * al, 225 * al, 95 * al), -1, cv2.LINE_AA)
+                cv2.circle(core, (px, py), 2, (255 * al, 252 * al, 242 * al), -1, cv2.LINE_AA)
+
+        gain_g = 0.82 if self.mode == "impact" else 0.74
+        return np.clip(
+            bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 9.0) * gain_g + cv2.GaussianBlur(core, (0, 0), 1.4) * 0.94,
+            0, 255,
+        ).astype(np.uint8)
+
+
 def _wrap(draw: ImageDraw.ImageDraw, text: str, font, max_w: int, stroke: int = 4) -> list[str]:
     lines, cur = [], []
     for word in text.split():
@@ -1448,6 +1684,18 @@ class _SceneLoader:
         elif self.preset == "magic_prison_1080p":
             self.particles = ParticleField(self.w, self.h, 28, 1907, "violet_smoke")
             self.meteors = MagicPrisonField(self.w, self.h, 24, 1908)
+        elif self.preset == "thunderbird_summon_1080p":
+            self.particles = ParticleField(self.w, self.h, 36, 2007, "firefly")
+            self.meteors = ThunderbirdField(self.w, self.h, 42, 2008)
+        elif self.preset == "thunder_aftermath_zoomout":
+            self.particles = ParticleField(self.w, self.h, 38, 2011, "war_ash")
+            self.meteors = ThunderCombatField(self.w, self.h, "aftermath", 2012)
+        elif self.preset == "ai_i2v_thunder_cone":
+            self.meteors = ThunderCombatField(self.w, self.h, "cone", 2051)
+        elif self.preset == "ai_i2v_thunder_blink":
+            self.meteors = ThunderCombatField(self.w, self.h, "blink", 2061)
+        elif self.preset == "ai_i2v_thunderbird_impact":
+            self.meteors = ThunderCombatField(self.w, self.h, "impact", 2071)
         elif self.preset == "lokheim_veera_reveal_1080p":
             self.particles = ParticleField(self.w, self.h, 36, 209, "ember")
             self.meteors = ParticleField(self.w, self.h, 18, 210, "violet_smoke")
@@ -1476,9 +1724,30 @@ class _SceneLoader:
             fr = _crop_cam(raw_fr, self.w, self.h, 1.0, px, 0.5)
             if self.preset == "ai_i2v_impact" and 0.85 <= t_rel <= 1.45:
                 fr = _chromatic_shake(fr, self.w, self.h, math.sin(math.pi * (t_rel - 0.85) / 0.60), t_rel)
-            elif self.preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_rose_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact", "ai_i2v_cataclysm_impact", "ai_i2v_inferno_impact", "ai_i2v_purgatory_impact", "ai_i2v_prison_impact"):
+            elif self.preset == "ai_i2v_thunder_cone":
+                if self.meteors is not None:
+                    fr = self.meteors.draw(fr, t_rel)
+                if 0.35 <= t_rel <= 1.05:
+                    fr = _chromatic_shake(fr, self.w, self.h, math.sin(math.pi * (t_rel - 0.35) / 0.70) * 1.15, t_rel)
+                if 0.38 <= t_rel <= 0.62:
+                    fl = math.sin(math.pi * (t_rel - 0.38) / 0.24) * 0.28
+                    fr = cv2.addWeighted(fr, 1.0 - fl, np.full_like(fr, (255, 228, 130)), fl, 0)
+            elif self.preset == "ai_i2v_thunder_blink":
+                if self.meteors is not None:
+                    fr = self.meteors.draw(fr, t_rel)
                 if 0.25 <= t_rel <= 0.95:
                     fr = _chromatic_shake(fr, self.w, self.h, math.sin(math.pi * (t_rel - 0.25) / 0.70) * 1.25, t_rel)
+                if 0.28 <= t_rel <= 0.56:
+                    fl = math.sin(math.pi * (t_rel - 0.28) / 0.28) * 0.30
+                    fr = cv2.addWeighted(fr, 1.0 - fl, np.full_like(fr, (255, 232, 145)), fl, 0)
+            elif self.preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_rose_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact", "ai_i2v_cataclysm_impact", "ai_i2v_inferno_impact", "ai_i2v_purgatory_impact", "ai_i2v_prison_impact", "ai_i2v_thunderbird_impact"):
+                if self.preset == "ai_i2v_thunderbird_impact" and self.meteors is not None:
+                    fr = self.meteors.draw(fr, t_rel)
+                if 0.20 <= t_rel <= 1.15:
+                    sh_mul = 1.45 if self.preset == "ai_i2v_thunderbird_impact" else 1.25
+                    fr = _chromatic_shake(fr, self.w, self.h, math.sin(math.pi * (t_rel - 0.20) / 0.95) * sh_mul, t_rel)
+                if self.preset == "ai_i2v_thunderbird_impact" and 1.75 <= t_rel <= 2.35:
+                    fr = _chromatic_shake(fr, self.w, self.h, math.sin(math.pi * (t_rel - 1.75) / 0.60) * 0.95, t_rel)
                 if 0.28 <= t_rel <= 0.58:
                     fl = math.sin(math.pi * (t_rel - 0.28) / 0.30) * 0.44
                     if self.preset == "ai_i2v_blade_impact":
@@ -1519,6 +1788,8 @@ class _SceneLoader:
                         flash_bgr = (70, 145, 255)
                     elif self.preset == "ai_i2v_prison_impact":
                         flash_bgr = (245, 185, 255)
+                    elif self.preset == "ai_i2v_thunderbird_impact":
+                        flash_bgr = (255, 230, 145)
                     else:
                         flash_bgr = (215, 255, 232)
                     fr = cv2.addWeighted(fr, 1.0 - fl, np.full_like(fr, flash_bgr), fl, 0)
@@ -1693,6 +1964,12 @@ class _SceneLoader:
             ys = np.linspace(1.0, 0.0, self.h, dtype=np.float32)[:, None, None] ** 1.4
             fr = np.clip(fr.astype(np.float32) + ys * (18.0 * pu) * np.array([0.85, 0.42, 0.95], dtype=np.float32), 0, 255).astype(np.uint8)
             return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.20)
+        if self.preset == "thunderbird_summon_1080p":
+            fr = _crop_cam(self.img_big, self.w, self.h, 1.02 + 0.084 * sp, px, 0.52 - 0.026 * sp)
+            pu = 0.5 + 0.5 * math.sin(t_rel * 5.2)
+            ys = np.linspace(1.0, 0.0, self.h, dtype=np.float32)[:, None, None] ** 1.35
+            fr = np.clip(fr.astype(np.float32) + ys * (20.0 * pu) * np.array([1.0, 0.84, 0.36], dtype=np.float32), 0, 255).astype(np.uint8)
+            return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.19)
         if self.preset == "lokheim_veera_reveal_1080p":
             fr = _crop_cam(self.img_big, self.w, self.h, 1.00 + 0.10 * sp, 0.50 + 0.07 * sp, 0.50 - 0.07 * sp)
             pu = 0.55 + 0.45 * math.sin(t_rel * 3.2)
@@ -1701,12 +1978,12 @@ class _SceneLoader:
             orb = np.exp(-((xx - gx) ** 2 + (yy - gy) ** 2) / (2.0 * (self.w * 0.16) ** 2)).astype(np.float32)[:, :, None]
             fr = np.clip(fr.astype(np.float32) + orb * (32.0 * pu) * np.array([1.0, 0.25, 0.85], dtype=np.float32), 0, 255).astype(np.uint8)
             return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.30)
-        elif self.preset == "battlefield_epic_zoomout" or self.preset == "battlefield_breakout_zoomout":
+        elif self.preset in ("battlefield_epic_zoomout", "battlefield_breakout_zoomout", "thunder_aftermath_zoomout"):
             eo = 1.0 - (1.0 - p) ** 2.1
             fr = self.particles.draw(self.meteors.draw(_crop_cam(self.img_big, self.w, self.h, 1.40 - 0.40 * eo, px, 0.60 - 0.10 * eo), t_rel), t_rel)
             if t_rel >= self.dur - 0.75:
                 bl = _smoothstep((t_rel - (self.dur - 0.75)) / 0.75) * 0.42
-                fade_col = (210, 218, 228) if self.preset == "battlefield_breakout_zoomout" else (220, 255, 236)
+                fade_col = (240, 232, 205) if self.preset == "thunder_aftermath_zoomout" else ((210, 218, 228) if self.preset == "battlefield_breakout_zoomout" else (220, 255, 236))
                 fr = cv2.addWeighted(fr, 1.0 - bl, np.full_like(fr, fade_col), bl, 0)
             return _vignette(fr, self.w, self.h, 0.26)
         if self.preset == "slow_pull_out_ash":

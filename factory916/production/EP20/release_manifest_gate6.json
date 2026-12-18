@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP20",
+  "packaged_at": "2026-12-18T16:08:44+0700",
+  "title": "[Fan-Made] TULEN — Hoàng Tử Lôi Quang: Lôi Điểu Giáng Thế & Vết Nhơ Kẻ Phản Đồ | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP20/EP20_Tulen_HoangTuLoiQuang_916_FanMade.mp4",
+      "sha256": "3fc412c160ddcf3d2b00541c9e1553c51bc1a30823bd5910c577d6cffeb288c7"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP20_Tulen_HoangTuLoiQuang_916_FanMade.mp4",
+      "sha256": "3fc412c160ddcf3d2b00541c9e1553c51bc1a30823bd5910c577d6cffeb288c7"
+    },
+    "srt": {
+      "path": "factory916/production/EP20/EP20_Tulen_HoangTuLoiQuang_916.srt",
+      "sha256": "29dbfc86e9b6460cb62e568b0b6bb75709712429505f41dcb47ed44a89f84eea"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP20/EP20_cover_1080x1920.jpg",
+      "sha256": "3915940ec96f777451b42459d4ba7d63e0a5f681f658eacbb02e96418d441c23"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP20/PUBLISH_PACKAGE_EP20.md",
+      "sha256": "a60ebfa67622a1a413c98e43bcf2bd5cae0bf500edca07e85912b991a5c4f70b"
+    }
+  }
+}

@@ -113,6 +113,27 @@ def _note(freq: float, dur_s: float, vib_hz: float = 4.5) -> np.ndarray:
     return (sig * _env(n, 0.12, 0.35)).astype(np.float32)
 
 
+def _lightning_crack(dur_s: float = 0.85, seed: int = 2020) -> np.ndarray:
+    """High-voltage electric whip snap + jagged plasma crackle decay."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 2800.0) / 1400.0) ** 2) + 0.55 * np.exp(-0.5 * ((f - 6200.0) / 1800.0) ** 2)
+    z = np.fft.irfft(spec * bp, n).astype(np.float32)
+    z /= max(np.max(np.abs(z)), 1e-6)
+    snap = z * np.exp(-t * 14.0) * 0.90
+    cr = np.zeros(n, dtype=np.float32)
+    for _ in range(int(dur_s * 28)):
+        pos = int(rng.integers(0, max(1, n - 240)))
+        ln = int(rng.integers(35, 190))
+        cr[pos : pos + ln] += rng.standard_normal(ln).astype(np.float32) * np.exp(-np.linspace(0, 7, ln)) * 0.55
+    buzz = np.sin(2 * np.pi * 165.0 * t + 3.5 * np.sin(2 * np.pi * 55.0 * t)) * np.exp(-t * 5.2) * 0.24
+    return (snap + cr * np.exp(-t * 2.4) + buzz).astype(np.float32)
+
+
 def run_gate3(ep: Episode) -> Path:
     total_dur = float(ep.data["duration_sec"])
     n_total = int(total_dur * SR)
@@ -233,7 +254,7 @@ def run_gate3(ep: Episode) -> Path:
                 _add(bgm, drum, ts, 0.28)
             _add(sfx, _riser(min(2.6, max(1.0, dur - 0.3)), 95.0, 480.0), max(st, en - 2.6), 0.22)
         elif bt == "climax":
-            is_high = preset in ("starfall_summon_1080p", "blade_storm_1080p", "bullet_storm_1080p", "holy_judgment_1080p", "sanctuary_bloom_1080p", "excalibur_summon_1080p", "frost_axe_1080p", "floral_blade_1080p", "embertrail_sweep_1080p", "scatter_bolt_1080p", "dual_balance_1080p", "holy_spear_convergence_1080p", "immortal_steed_1080p", "shadow_swarm_1080p", "soul_legion_1080p", "cataclysm_array_1080p", "inferno_bats_1080p", "purgatory_leap_1080p", "magic_prison_1080p", "ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact", "ai_i2v_cataclysm_impact", "ai_i2v_inferno_impact", "ai_i2v_purgatory_impact", "ai_i2v_prison_impact", "battlefield_epic_zoomout", "battlefield_breakout_zoomout")
+            is_high = preset in ("starfall_summon_1080p", "blade_storm_1080p", "bullet_storm_1080p", "holy_judgment_1080p", "sanctuary_bloom_1080p", "excalibur_summon_1080p", "frost_axe_1080p", "floral_blade_1080p", "embertrail_sweep_1080p", "scatter_bolt_1080p", "dual_balance_1080p", "holy_spear_convergence_1080p", "immortal_steed_1080p", "shadow_swarm_1080p", "soul_legion_1080p", "cataclysm_array_1080p", "inferno_bats_1080p", "purgatory_leap_1080p", "magic_prison_1080p", "thunderbird_summon_1080p", "ai_i2v_thunder_cone", "ai_i2v_thunder_blink", "ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact", "ai_i2v_cataclysm_impact", "ai_i2v_inferno_impact", "ai_i2v_purgatory_impact", "ai_i2v_prison_impact", "ai_i2v_thunderbird_impact", "battlefield_epic_zoomout", "battlefield_breakout_zoomout", "thunder_aftermath_zoomout")
             ch = [98.0, 196.0, 293.66, 392.0, 587.33] if is_high else [73.42, 146.83, 220.0, 293.66, 349.23]
             _add(bgm, _pad(ch, dur + 0.15, 0.15, 0.35, shimmer=0.12 if is_high else 0.08), st, 0.45 if is_high else 0.40)
             for ts in np.arange(st + 0.1, en - 0.2, 0.625):
@@ -241,9 +262,24 @@ def run_gate3(ep: Episode) -> Path:
             arp = [587.33, 698.46, 880.0, 1174.66, 880.0, 698.46]
             for k, ts in enumerate(np.arange(st + 0.15, en - 0.2, 0.3125)):
                 _add(bgm, _note(arp[k % len(arp)], 0.32, 0.0), ts, 0.05, pan=0.25 if k % 2 else -0.25)
-            if preset in ("starfall_summon_1080p", "blade_storm_1080p", "bullet_storm_1080p", "holy_judgment_1080p", "sanctuary_bloom_1080p", "excalibur_summon_1080p", "frost_axe_1080p", "floral_blade_1080p", "embertrail_sweep_1080p", "scatter_bolt_1080p", "dual_balance_1080p", "holy_spear_convergence_1080p", "immortal_steed_1080p", "shadow_swarm_1080p", "soul_legion_1080p", "cataclysm_array_1080p", "inferno_bats_1080p", "purgatory_leap_1080p", "magic_prison_1080p"):
+            if preset in ("starfall_summon_1080p", "blade_storm_1080p", "bullet_storm_1080p", "holy_judgment_1080p", "sanctuary_bloom_1080p", "excalibur_summon_1080p", "frost_axe_1080p", "floral_blade_1080p", "embertrail_sweep_1080p", "scatter_bolt_1080p", "dual_balance_1080p", "holy_spear_convergence_1080p", "immortal_steed_1080p", "shadow_swarm_1080p", "soul_legion_1080p", "cataclysm_array_1080p", "inferno_bats_1080p", "purgatory_leap_1080p", "magic_prison_1080p", "thunderbird_summon_1080p"):
                 _add(sfx, _riser(max(2.0, dur - 0.6), 120.0, 760.0), st + 0.5, 0.28)
-            elif preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact", "ai_i2v_cataclysm_impact", "ai_i2v_inferno_impact", "ai_i2v_purgatory_impact", "ai_i2v_prison_impact"):
+                if preset == "thunderbird_summon_1080p":
+                    _add(sfx, _lightning_crack(1.2, 2070), st + 0.25, 0.48, pan=-0.20)
+                    _add(sfx, _lightning_crack(1.4, 2071), st + max(1.2, dur - 1.8), 0.54, pan=0.22)
+                    _add(sfx, _boom(1.8, 170.0, 30.0), st + 0.35, 0.42)
+            elif preset == "ai_i2v_thunder_cone":
+                for k, pn in enumerate((-0.35, 0.0, 0.35)):
+                    _add(sfx, _lightning_crack(0.75, 2050 + k), st + 0.22 + k * 0.14, 0.50, pan=pn)
+                _add(sfx, _whoosh(0.65, 2055, 0.92), st + 0.15, 0.54)
+                _add(sfx, _boom(1.8, 220.0, 28.0), st + 0.42, 0.56)
+            elif preset == "ai_i2v_thunder_blink":
+                _add(sfx, _whoosh(0.42, 2060, 1.0), st + 0.06, 0.64, pan=-0.32)
+                _add(sfx, _lightning_crack(0.65, 2061), st + 0.10, 0.54, pan=-0.25)
+                for k, pn in enumerate((-0.42, 0.42, -0.22, 0.22, 0.0)):
+                    _add(sfx, _lightning_crack(0.45, 2062 + k), st + 0.26 + k * 0.12, 0.44, pan=pn)
+                _add(sfx, _boom(2.0, 240.0, 26.0), st + 0.36, 0.62)
+            elif preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact", "ai_i2v_cataclysm_impact", "ai_i2v_inferno_impact", "ai_i2v_purgatory_impact", "ai_i2v_prison_impact", "ai_i2v_thunderbird_impact"):
                 _add(sfx, _whoosh(1.2, 91, 0.95), max(0.0, st - 0.25), 0.65)
                 if preset in ("ai_i2v_silver_impact", "ai_i2v_scatter_impact"):
                     for k in range(6):
@@ -329,6 +365,20 @@ def run_gate3(ep: Episode) -> Path:
                     _add(sfx, _boom(1.6, 180.0, 28.0), st + 0.58, 0.44, pan=-0.25)
                     _add(sfx, _boom(1.5, 175.0, 28.0), st + 0.72, 0.42, pan=0.25)
                     _add(sfx, _pad([138.59, 207.65, 277.18, 329.63, 415.30], 2.5, 0.08, 1.5, shimmer=0.26), st + 0.30, 0.36)
+                elif preset == "ai_i2v_thunderbird_impact":
+                    # Cataclysmic supersonic Thunderbird dive -> sky-splitting double thunderclap + 5 violent electric chain strikes
+                    _add(sfx, _whoosh(0.45, 201, 1.0), st + 0.02, 0.78)
+                    _add(sfx, _lightning_crack(1.1, 202), st + 0.08, 0.68)
+                    _add(sfx, _boom(2.6, 310.0, 22.0), st + 0.24, 0.80)
+                    _add(sfx, _lightning_crack(1.3, 203), st + 0.28, 0.72)
+                    pans = [-0.48, 0.48, -0.26, 0.26, 0.0]
+                    for k, pn in enumerate(pans):
+                        t_st = st + 0.48 + k * 0.14
+                        _add(sfx, _lightning_crack(0.55, 205 + k), t_st, 0.52, pan=pn)
+                        _add(sfx, _boom(1.2, 235.0 - k * 14.0, 28.0), t_st + 0.04, 0.44, pan=pn)
+                    _add(sfx, _boom(1.8, 220.0, 24.0), st + 1.75, 0.58)
+                    _add(sfx, _lightning_crack(0.95, 212), st + 1.78, 0.56)
+                    _add(sfx, _pad([220.0, 329.63, 440.0, 659.25, 880.0], 2.6, 0.08, 1.6, shimmer=0.30), st + 0.28, 0.38)
                 elif preset == "ai_i2v_floral_impact":
                     for k in range(5):
                         _add(sfx, _note(987.77 + k * 140.0, 0.28, 0.0), st + 0.14 + k * 0.10, 0.16, pan=-0.40 + k * 0.20)
@@ -338,10 +388,13 @@ def run_gate3(ep: Episode) -> Path:
                     _add(sfx, _boom(2.4, 240.0, 26.0), st + 0.26, 0.62)
                     _add(sfx, _pad([293.66, 440.0, 587.33, 880.0], 2.2, 0.08, 1.4, shimmer=0.16), st + 0.28, 0.32)
                 _add(sfx, _boom(2.0, 210.0, 28.0), st + 0.32, 0.55)
-            elif preset in ("battlefield_epic_zoomout", "battlefield_breakout_zoomout"):
+            elif preset in ("battlefield_epic_zoomout", "battlefield_breakout_zoomout", "thunder_aftermath_zoomout"):
                 for off in [0.25, 0.95, 1.65, 2.25]:
                     if st + off < en:
                         _add(sfx, _boom(1.4, 165.0, 32.0), st + off, 0.38)
+                if preset == "thunder_aftermath_zoomout":
+                    _add(sfx, _lightning_crack(1.1, 2080), st + 0.30, 0.42, pan=-0.25)
+                    _add(sfx, _lightning_crack(1.0, 2081), st + 2.10, 0.38, pan=0.25)
                 _add(sfx, _whoosh(min(2.8, dur), 92, 0.60), st + 0.1, 0.55)
             elif sc["id"] == "s08":
                 _add(sfx, _boom(1.8, 150.0, 34.0), st + 0.05, 0.45)

@@ -1,6 +1,6 @@
 # HƯỚNG DẪN ĐĂNG TẢI & VẬN HÀNH PLAYLIST SEASON 2B (YOUTUBE SHORTS · TIKTOK · FACEBOOK REELS)
 
-Tài liệu này là **cẩm nang vận hành đăng tải trực tiếp** cho **Season 2B: Thánh Chiến Tháp Quang Minh — Lôi Thần, Thiên Sứ & Thánh Hỏa** (`2/9 tập đã hoàn tất Gate 6`, cập nhật liên tục theo tiến độ từng tập) thuộc kênh **`VẠN CHUYỆN (VCH) · AOV - BÌNH NGUYÊN KÝ`**.
+Tài liệu này là **cẩm nang vận hành đăng tải trực tiếp** cho **Season 2B: Thánh Chiến Tháp Quang Minh — Lôi Thần, Thiên Sứ & Thánh Hỏa** (`3/9 tập đã hoàn tất Gate 6`, cập nhật liên tục theo tiến độ từng tập) thuộc kênh **`VẠN CHUYỆN (VCH) · AOV - BÌNH NGUYÊN KÝ`**.
 
 ---
 
@@ -39,7 +39,7 @@ Bước tiếp vào tâm bão Thánh Chiến trên Tháp Quang Minh: từ lời 
 
 ---
 
-## 3. Bộ Copy-Paste Đăng Tải Các Tập Đã Hoàn Tất (`2 / 9`)
+## 3. Bộ Copy-Paste Đăng Tải Các Tập Đã Hoàn Tất (`3 / 9`)
 
 ### Mẫu Cam Kết & Disclaimer Chuẩn (Dán ở cuối phần Mô tả của MỌI tập)
 ```text
@@ -68,7 +68,16 @@ Cam kết nội dung & Miễn trừ trách nhiệm (Disclaimer): Video này là 
 - **Mô tả:** Từng sánh vai cùng Yorn mang danh 'Con của Ánh Sáng' và dùng sấm sét tiên tri thần dụ tại Tháp Quang Minh, Aleister sa ngã trước sự mê hoặc của Veera để trở thành quân sư quỷ quyệt bậc nhất Vực Hỗn Mang. Khi Yorn bỏ lại vinh quang dẫn đội tinh nhuệ ám sát kẻ phản bội, Ác Thần Xảo Quyệt dễ dàng đọc vị mọi nước đi — phô diễn Vách Ngăn Hắc Ám, Ma Trận Thống Khổ, Ma Thuật Đen sát thương chuẩn và chiêu cuối áp chế Ngục Tù Vĩnh Hằng suýt chôn vùi đồng đội cũ nơi vực thẳm. *(+ dán Disclaimer)*
 - **Bình luận ghim:** Từng cùng Yorn mang danh 'Con của Ánh Sáng', nhưng chính sự mê hoặc của Veera đã biến Aleister thành quân sư xảo quyệt đáng gờm nhất Vực Hỗn Mang! Theo bạn, ai trên đại lục Athanor đủ trí tuệ đấu trí với Aleister?
 
+### Tập 3 / 9 — TULEN (`EP20` · Đơn tuyến `S2B`, nối thẳng sang `4/9 Yorn`)
+- **Video Master:** `06_RENDERED_SHORTS/EP20_Tulen_HoangTuLoiQuang_916_FanMade.mp4` (`85.90s`)
+- **Ảnh bìa 9:16:** `factory916/production/EP20/EP20_cover_1080x1920.jpg`
+- **Phụ đề SRT:** `factory916/production/EP20/EP20_Tulen_HoangTuLoiQuang_916.srt`
+- **Tiêu đề chính:** `[Fan-Made] TULEN — Hoàng Tử Lôi Quang: Lôi Điểu Giáng Thế & Vết Nhơ Kẻ Phản Đồ | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ`
+- **Tiêu đề A/B test:** `[Fan-Made] Ghét Bị So Sánh Với Aleister: Đòn Lôi Điểu Hủy Diệt Của Tulen! | AOV Bình Nguyên Ký`
+- **Mô tả:** Mang dòng máu bán thần điều khiển thiên lôi bẩm sinh tại Tháp Quang Minh, Tulen từng bị học giả Aleister đố kỵ giấu nghề không dạy một phép thuật nào — để rồi tự dùng bản năng thuần khiết ngự trị sấm sét vượt xa cổ thuật cũ. Khi quân tiên phong Vực Hỗn Mang tràn lên Thánh Sơn Orphean và buông lời mỉa mai so sánh chàng với kẻ phản giáo Aleister, Hoàng Tử Lôi Quang thịnh nộ quét sạch tiền tuyến bằng Lôi Quang, tàn ảnh Lôi Động, năm luồng Lôi Điện và cú kết liễu Lôi Điểu giáng thế, mở đường cho Mũi Tên Mặt Trời Yorn tiến lên! *(+ dán Disclaimer)*
+- **Bình luận ghim:** Aleister từng giấu nghề vì đố kỵ với thiên phú sấm sét của Tulen — và đó chính là lý do Hoàng Tử Lôi Quang khinh ghét nhất mỗi khi bị đem ra so sánh! Theo bạn, Mũi Tên Mặt Trời Yorn sẽ xử lý món nợ với Aleister thế nào ở tập kế tiếp?
+
 ---
 
-### Các tập kế tiếp (`3/9` → `9/9`) — Cập nhật dần sau mỗi mốc Gate 6
-- `3/9` **Tulen** *(Hoàng Tử Lôi Quang)* → `4/9` **Yorn** *(Mũi Tên Mặt Trời)* → `5/9` **Alice** → `6/9` **Lauriel** → `7/9` **Xeniel** → `8/9` **Jinna** → `9/9` **Ignis**.
+### Các tập kế tiếp (`4/9` → `9/9`) — Cập nhật dần sau mỗi mốc Gate 6
+- `4/9` **Yorn** *(Mũi Tên Mặt Trời)* → `5/9` **Alice** → `6/9` **Lauriel** → `7/9` **Xeniel** → `8/9` **Jinna** → `9/9` **Ignis**.

@@ -1,0 +1,390 @@
+{
+  "episode_id": "EP20",
+  "slug": "Tulen_HoangTuLoiQuang_916",
+  "title": "[Fan-Made] TULEN — Hoàng Tử Lôi Quang: Lôi Điểu Giáng Thế & Vết Nhơ Kẻ Phản Đồ | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Tulen (Hoàng Tử Lôi Quang)",
+  "theme_accent_rgb": [
+    110,
+    215,
+    255
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 85.9,
+  "bgm": "assets/audio/bgm_thunder_prince_cinema.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Chiến Tuyến Thánh Sơn Orphean & Lời Khiêu Khích Kẻ Phản Giáo",
+      "start": 0.0,
+      "end": 7.56,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "THÁNH SƠN ORPHEAN · CHIẾN TUYẾN THÁP QUANG MINH",
+      "lines": [
+        {
+          "id": "l01_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Hắc Ám",
+          "start": 0.36,
+          "duration": 6.84,
+          "mood": "Ngạo mạn khinh thường, cười khẩy khiêu khích khi đạp nát khiên Veda và đem Tulen ra so sánh với kẻ phản giáo Aleister",
+          "text": "Nghe đồn ngươi là học trò cũ của Aleister? Cũng chỉ là cái bóng của kẻ phản giáo thôi!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Lôi Điện Thịnh Nộ Của Hoàng Tử Lôi Quang",
+      "start": 7.56,
+      "end": 14.29,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2001,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dramatic high-fantasy AAA CGI vertical close-up portrait surrounded by crackling electric cyan-blue and white lightning arcs (solo character, strictly NO distant small people): aristocratic young demigod mage Tulen with bold swept-up silver-white spiky hair, piercing glowing electric cyan-blue eyes, sculpted handsome features, pearlescent ivory-white royal sapphire-blue and gold filigree high-collared armor, and glowing antique-gold celestial halo ring shimmering behind his shoulders narrows his eyes with an arrogant cold sneer as brilliant blue-white lightning arcs dance across his raised fingers in the lower foreground. Subtle confident breathing and floating hair strands.",
+      "lines": [
+        {
+          "id": "l02_tl",
+          "cast_key": "tulen",
+          "speaker": "Tulen",
+          "start": 7.92,
+          "duration": 6.01,
+          "mood": "Lạnh băng khinh miệt, tự tôn bùng nổ sắc lạnh khi bị đem ra so sánh với kẻ phản bội Aleister",
+          "text": "Đừng bao giờ đem ta so sánh với gã phản bội đó! Sấm sét của hắn chỉ là trò trẻ con!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức Thánh Điện Veda: Ilumia Giao Thần Đồng Sấm Sét Cho Aleister",
+      "start": 14.29,
+      "end": 23.88,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_il",
+          "cast_key": "ilumia",
+          "speaker": "Ilumia",
+          "start": 14.65,
+          "duration": 8.87,
+          "mood": "Cao quý trang nghiêm, quyền uy sâu lắng như lời sắc phong từ ngai vàng Tháp Quang Minh khi giao thần đồng Tulen cho Aleister dẫn dắt",
+          "text": "Dòng máu thiên lôi này vượt xa phàm thuật. Aleister, hãy dẫn dắt Tulen trở thành trụ cột Tháp Quang Minh."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Sư Phụ Đố Kỵ Giấu Nghề Nơi Thư Viện Veda (S2B ← Aleister)",
+      "start": 23.88,
+      "end": 33.18,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_al",
+          "cast_key": "aleister",
+          "speaker": "Aleister",
+          "start": 24.24,
+          "duration": 8.58,
+          "mood": "Trầm mượt mỉa mai lạnh nhạt, ẩn chứa sự đố kỵ cay nghiệt khi cố tình khép cổ thư từ chối dạy phép cho Tulen",
+          "text": "Thiên tài như ngươi cần gì cổ thư của ta? Để xem bản năng ngạo mạn đó đưa ngươi đi được bao xa!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Trở Lại Chiến Tuyến Thánh Sơn: Bản Năng Ngự Trị Thiên Lôi",
+      "start": 33.18,
+      "end": 41.54,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "lines": [
+        {
+          "id": "l05_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 33.54,
+          "duration": 7.64,
+          "mood": "Trầm hùng rực lửa chiến trận khi đẩy thẳng từ hồi ức sang cơn thịnh nộ thiên lôi bùng nổ giữa vòng vây Hắc Ám",
+          "text": "Không cần một chữ của kẻ phản đồ — cơn thịnh nộ thiên lôi bùng nổ giữa vòng vây Hắc Ám!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Showcase Pháp Sư Tầm Xa 10m: Chiêu 1 Lôi Quang",
+      "start": 41.54,
+      "end": 47.91,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_thunder_cone",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 24,
+      "face_lock": {
+        "max_frame": 24,
+        "ellipse": [
+          0.34,
+          0.252,
+          0.048,
+          0.036
+        ],
+        "track_box": [
+          0.23,
+          0.18,
+          0.44,
+          0.35
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2055,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Explosive high-fantasy AAA CGI ranged mage combat continuation of the exact starting frame on the rain-lashed marble stairs: silver-haired lightning demigod Tulen anchored fiercely upper-left with his golden halo glowing drives his outstretched left hand forward as intense branching cyan-white thunderbolts surge violently through the two horned dark-iron Abyssal knights lower-right, hurling the foreground knight backward through flying marble rubble and electric sparks while the upper knight reels backward clutching his visor.",
+      "lines": [
+        {
+          "id": "l06_tl",
+          "cast_key": "tulen",
+          "speaker": "Tulen",
+          "start": 41.9,
+          "duration": 5.65,
+          "mood": "Khinh miệt lạnh tanh pha chút tàn nhẫn kiêu ngạo giữa trận chiến khốc liệt khi thổi bay hai kỵ sĩ tiên phong",
+          "text": "Lũ sâu bọ chậm chạp! Chưa kịp chạm vạt áo ta đã hóa tro rồi!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Showcase Cơ Động Tầm Xa: Lôi Động & 5 Luồng Lôi Điện",
+      "start": 47.91,
+      "end": 52.78,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_thunder_blink",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 22,
+      "face_lock": {
+        "max_frame": 22,
+        "ellipse": [
+          0.652,
+          0.228,
+          0.05,
+          0.036
+        ],
+        "track_box": [
+          0.54,
+          0.15,
+          0.77,
+          0.33
+        ]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2066,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Visceral high-speed AAA CGI combat continuation of the exact starting frame on the shattered marble terrace: on the mid-left the hooded Abyssal mage's purple curse blast bursts cleanly through Tulen's fading cyan electric afterimage silhouette while the real silver-haired Tulen hovers dynamically upper-right with five blazing cyan plasma orbs around him, slamming ferocious jagged blue lightning strikes straight down into the Abyssal Warlord's black iron tower-shield below, blasting fiery metal shrapnel, sparks, and broken marble chunks outward as the dark guards stagger back.",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Hắc Ám",
+          "start": 48.27,
+          "duration": 4.15,
+          "mood": "Kinh hoàng hỗn loạn gào thét giữa chiến trường khi Tulen lướt biến mất khỏi đòn tập kích và sét nã vỡ tan khiên sắt",
+          "text": "Hắn biến mất rồi?! Không — trên đầu kia! Khiên vỡ nát hết rồi, chặn hắn lại!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào — Triệu Hồi Chiêu Cuối Lôi Điểu (Nhịp 1)",
+      "start": 52.78,
+      "end": 58.27,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "thunderbird_summon_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "lines": [
+        {
+          "id": "l08_tl",
+          "cast_key": "tulen",
+          "speaker": "Tulen",
+          "start": 53.14,
+          "duration": 4.77,
+          "mood": "Lạnh lẽo kiêu hãnh tối thượng như lời phán quyết sinh tử của vị thần sấm sét trước khi giáng đòn kết liễu Lôi Điểu",
+          "text": "Trốn cũng vô ích thôi! Để thiên lôi phán quyết ngươi — Lôi Điểu!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào — Đòn Kết Liễu Lôi Điểu & Chuỗi Lôi Điện (Im Lặng 4.0s)",
+      "start": 58.27,
+      "end": 62.27,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_thunderbird_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "sfx_gain": 0.42,
+      "sfx_offset": 0.2,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2088,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright white flash, strictly NO red orange yellow or green sky artifacts. Visceral slow-motion dark-indigo stormy AAA CGI combat continuation of the exact starting frame on the shattering white-marble terrace: the colossal luminous electric cyan-blue Thunderbird sweeps its mighty glowing lightning wings downward as jagged high-voltage blue lightning rips fiercely out of the screaming black-armored Abyssal Warlord's cracked chestplate, blasting marble floor boulders upward from the crater beneath his staggering boots while the airborne shattered knight and flanking armored soldiers are hurled violently backward into dark storm smoke.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào — Toàn Cảnh Chiến Tuyến Thánh Sơn: Quét Sạch Tiền Tuyến Hắc Ám",
+      "start": 62.27,
+      "end": 69.88,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "thunder_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 62.63,
+          "duration": 6.89,
+          "mood": "Trầm hùng sử thi vang vọng đầy uy lực khi góc máy mở rộng toàn bộ chiến tuyến Thánh Sơn tan tác bóng địch",
+          "text": "Tiếng sấm vang dội đỉnh Thánh Sơn — một mình Hoàng Tử Lôi Quang nghiền nát cả tiền tuyến!"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Ánh Nắng Xuyên Mây & Mở Đường Sang Thánh Đồ Yorn (S2B → Yorn [4/9])",
+      "start": 69.88,
+      "end": 76.96,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_yn",
+          "cast_key": "yorn",
+          "speaker": "Yorn",
+          "start": 70.24,
+          "duration": 6.36,
+          "mood": "Ấm sáng chính trực, kiên định đầy quyết tâm mang dấu vết trận chiến Hẻm Đá Đoạn Hồn khi tiến lên tiếp quản tàn quân",
+          "text": "Tiền tuyến sạch bóng rồi, Tulen! Phần tàn quân và món nợ với Aleister, cứ để mũi tên mặt trời lo!"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở Đơn Tuyến S2B → Yorn — Câu Chốt Kiêu Hãnh Của Hoàng Tử Lôi Quang",
+      "start": 76.96,
+      "end": 81.1,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2009,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic photorealistic high-fantasy AAA CGI vertical close-up portrait illuminated by warm golden sunbeams piercing storm clouds on one side and crisp electric cyan-blue lightning sparks on the other (solo character, strictly NO distant small people): aristocratic silver-haired demigod Tulen with glowing cyan-blue eyes, sculpted proud features, white-sapphire-gold armored collar, and luminous golden celestial halo ring behind his shoulders glances coolly over his shoulder straight into the camera with an aloof regal smirk as tiny electric sparks and windblown silver hair strands drift calmly past his face.",
+      "lines": [
+        {
+          "id": "l11_tl",
+          "cast_key": "tulen",
+          "speaker": "Tulen",
+          "start": 77.32,
+          "duration": 3.48,
+          "mood": "Lạnh lùng kiêu hãnh, kiệm lời đầy uy thế vương giả trước khi cắt đen đột ngột",
+          "text": "Đừng làm vấy bẩn chiến trường ta vừa dọn sạch, Thánh Đồ!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 81.1,
+      "end": 85.9,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "TULEN — HOÀNG TỬ LÔI QUANG",
+    "question": "Theo bạn, khi Tulen đã dọn sạch tiền tuyến, Mũi Tên Mặt Trời Yorn sẽ đối mặt món nợ với Aleister ra sao ở tập kế tiếp?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — Season 2B: Tập 4/9 Yorn sắp lên sóng!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "LÔI ĐIỂU GIÁNG THẾ",
+      "HOÀNG TỬ LÔI QUANG"
+    ],
+    "thumbnail_kicker": "AOV · BÌNH NGUYÊN KÝ",
+    "summary": "Mang dòng máu bán thần điều khiển thiên lôi bẩm sinh tại Tháp Quang Minh, Tulen từng bị học giả Aleister đố kỵ giấu nghề không dạy một phép thuật nào — để rồi tự dùng bản năng thuần khiết ngự trị sấm sét vượt xa cổ thuật cũ. Khi quân tiên phong Vực Hỗn Mang tràn lên Thánh Sơn Orphean và buông lời mỉa mai so sánh chàng với kẻ phản giáo Aleister, Hoàng Tử Lôi Quang thịnh nộ phô diễn trọn bộ Lôi Quang, Lôi Động, năm luồng Lôi Điện và chiêu cuối Lôi Điểu giáng thế quét sạch tiền tuyến, mở đường cho Mũi Tên Mặt Trời Yorn tiến lên!",
+    "alt_titles": [
+      "[Fan-Made] TULEN — Hoàng Tử Lôi Quang: Lôi Điểu Giáng Thế Quét Sạch Thánh Sơn! #LienQuanMobile #Shorts",
+      "[Fan-Made] Ghét Bị So Sánh Với Aleister: Đòn Lôi Điểu Hủy Diệt Của Tulen! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Lôi Quang · Lôi Động · 5 Luồng Lôi Điện · Lôi Điểu: Chúa Tể Sấm Sét Tulen! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Aleister từng giấu nghề vì đố kỵ với thiên phú sấm sét của Tulen — và đó chính là lý do Hoàng Tử Lôi Quang khinh ghét nhất mỗi khi bị đem ra so sánh! Bạn ấn tượng nhất pha Lôi Động tích 5 luồng Lôi Điện hay cú Lôi Điểu giáng thế?"
+  }
+}

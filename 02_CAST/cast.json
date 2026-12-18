@@ -244,6 +244,15 @@
       "style": "Giọng nam kỵ sĩ xạ thủ miền Nam Sài Gòn khoảng 26 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc ấm sáng, chính trực, kiên định và giàu khí chất hào hùng của Mũi Tên Mặt Trời gánh vác danh dự Tháp Quang Minh; giữ cố định một tông giọng duy nhất, cảm xúc chân thật rõ nét.",
       "subtitle_rgb": [255, 232, 150],
       "af": "highpass=f=75,equalizer=f=185:width_type=o:width=1.2:g=1.8,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    },
+    "tulen": {
+      "label": "Tulen — Hoàng Tử Lôi Quang (Nam bán thần ~24t, sáng sắc lạnh lùng, kiêu hãnh tự phụ)",
+      "label_short": "TULEN",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Sadachbia",
+      "style": "Giọng nam thanh niên bán thần miền Nam Sài Gòn khoảng 24 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc sáng sắc bén, lạnh lùng, kiêu hãnh tự phụ đầy khí chất vương giả của Hoàng Tử Lôi Quang không nể mặt bất kỳ ai; giữ cố định một tông giọng duy nhất, ngắt nghỉ sắc lạnh đầy uy áp.",
+      "subtitle_rgb": [168, 234, 255],
+      "af": "highpass=f=76,equalizer=f=190:width_type=o:width=1.2:g=1.8,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
     }
   }
 }

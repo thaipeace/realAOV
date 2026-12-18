@@ -9,7 +9,7 @@ Kiến trúc & cam kết biên tập của **`VẠN CHUYỆN · AOV - BÌNH NGUY
 
 ---
 
-## Các Tập Đã Sản Xuất (`19 / 124` — Mốc Cố Định Vũ Trụ)
+## Các Tập Đã Sản Xuất (`20 / 124` — Mốc Cố Định Vũ Trụ)
 
 | Tập | Tướng chính | Season Playlist chứa tập này | Trạng thái |
 | :-: | :--- | :--- | :--- |
@@ -32,6 +32,7 @@ Kiến trúc & cam kết biên tập của **`VẠN CHUYỆN · AOV - BÌNH NGUY
 | **EP17** | **Veera** *(Nữ Hoàng Bóng Đêm)* | `🔁 S2A` `[7/8]`, `S2B` `[1/9]`, `S3A` `[10/11]`, `S6A` `[5/14]` | ✅ **Gate 6 Production hoàn tất** *(9:16)* |
 | **EP18** | **Maloch** *(Ma Vương Quản Ngục)* | `🔁 S2A` `[8/8]`, `S3A` `[1/11]`, `S8B` `[1/7]` | ✅ **Gate 6 Production hoàn tất** *(9:16)* |
 | **EP19** | **Aleister** *(Ác Thần Xảo Quyệt)* | `🔁 S2B` `[2/9]`, `S7B` `[1/5]` | ✅ **Gate 6 Production hoàn tất** *(9:16)* |
+| **EP20** | **Tulen** *(Hoàng Tử Lôi Quang)* | `S2B` `[3/9]` | ✅ **Gate 6 Production hoàn tất** *(9:16)* |
 
 ---
 
@@ -41,7 +42,7 @@ Kiến trúc & cam kết biên tập của **`VẠN CHUYỆN · AOV - BÌNH NGUY
 | :-: | :-: | :--- | :--- | :-: |
 | **#1** | **`S1`** | **Vương Quốc Norman — Thanh Gươm & Hoa Hồng Thép** | `Arthur`✅ → `Thane`✅ → `Nakroth`✅ → `Arduin`✅ → `Florentino`✅ → `Astrid`✅ → `Rourke`✅ | **7 / 7** *(🎉 HOÀN TẤT 100%!)* |
 | **#2** | **`S2A`** | **Khởi Nguyên Thần Ma — Edras, Volkath & Bốn Bóng Hồng Đọa Lạc** | `Edras`✅ → `Tamyn`✅ → `Volkath`✅ → `Marja`✅ → `Kahlii`✅ → `Ilumia`✅ → `Veera`✅ → `Maloch`✅ | **8 / 8** *(🎉 HOÀN TẤT 100%!)* |
-| **#3** | **`S2B`** | **Thánh Chiến Tháp Quang Minh — Lôi Thần, Thiên Sứ & Thánh Hỏa** | `Veera`✅🔁 → `Aleister`✅🔁 → `Tulen`🆕 → `Yorn`🆕 → `Alice`🆕 → `Lauriel`🆕 → `Xeniel`🆕 → `Jinna`🆕 → `Ignis`🆕 | **2 / 9** *(7 mới)* |
+| **#3** | **`S2B`** | **Thánh Chiến Tháp Quang Minh — Lôi Thần, Thiên Sứ & Thánh Hỏa** | `Veera`✅🔁 → `Aleister`✅🔁 → `Tulen`✅ → `Yorn`🆕 → `Alice`🆕 → `Lauriel`🆕 → `Xeniel`🆕 → `Jinna`🆕 → `Ignis`🆕 | **3 / 9** *(6 mới)* |
 | **#4** | **`S2C`** | **Quân Đoàn Vực Thẳm — Phẫn Nộ Phương Bắc & Điệp Viên Norman** | `Gildur`🆕 → `Taara`🆕 → `Ormarr`🆕 → `Preyta`🆕 → `Natalya`🆕 → `Omen`🆕 → `Zephys`🆕 → `Enzo`🆕 → `Raz`🆕 | **0 / 9** |
 | **#5** | **`S2D`** | **Hậu Trường Vực Hỗn Mang — Trùng Độc, Vu Thuật & Ác Quỷ** | `Marja`✅🔁 → `Kriknak`🆕 → `Mganga`🆕 → `Mina`🆕 → `Zip`🆕 → `Grakk`🆕 | **1 / 6** *(5 mới)* |
 | **#6** | **`S3A`** | **Rừng Nguyên Sinh Afata — Giấc Ngủ Ngàn Năm & Tổ Thụ Bình Minh** | `Maloch`✅🔁 → `Tel'Annas`🆕 → `Zill`🆕 → `Lumburr`🆕 → `Eland'orr`🆕 → `Krixi`✅ → `Y'bneth`🆕 → `Baldum`🆕 → `Krizzix`🆕 → `Veera`✅🔁 → `Helen`✅ | **4 / 11** *(7 mới)* |
