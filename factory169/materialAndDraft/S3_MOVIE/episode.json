@@ -1,0 +1,1165 @@
+{
+  "episode_id": "S3_MOVIE",
+  "slug": "Season2B_ThanhChienThapQuangMinh_LoiThanThienSuThanhHoa_169",
+  "title": "[Fan-Made] SEASON 2B MOVIE — Thánh Chiến Tháp Quang Minh: Lôi Thần, Thiên Sứ & Thánh Hỏa | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Veera · Aleister · Tulen · Yorn · Alice · Lauriel · Xeniel · Jinna · Ignis",
+  "theme_accent_rgb": [
+    255,
+    224,
+    148
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ · SEASON 2B MOVIE"
+  },
+  "duration_sec": 335.88,
+  "bgm": "assets/audio/bgm_s3_movie_cinema.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Vết Nứt Chí Mạng Trong Tháp Quang Minh",
+      "start": 0.0,
+      "end": 9.19,
+      "beat_type": "establishing",
+      "music_theme": "s3_prologue_betrayal",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "hook_banner": "SEASON 2B MOVIE · THÁNH CHIẾN THÁP QUANG MINH",
+      "lines": [
+        {
+          "id": "l01_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 0.4,
+          "duration": 8.24,
+          "mood": "Trầm hùng sử thi đầy kịch tính, mở màn biến cố phản bội chấn động ngay bên trong Tháp Quang Minh",
+          "text": "Sau đêm Thần Ma Phân Ly, vết nứt chí mạng lại không đến từ chiến tuyến — mà mở ngay trong Tháp Quang Minh!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Ác Thần Aleister Tuyên Chiến",
+      "start": 9.19,
+      "end": 19.31,
+      "beat_type": "anomaly",
+      "music_theme": "s3_prologue_betrayal",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 3301,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dark epic fantasy AAA CGI horizontal 16:9 close-up portrait in storm lightning: cunning trickster god Aleister with pale sculpted face, golden twin-horned crown, tall emerald-black gold-trimmed collar and calculating emerald-violet eyes holds his composed smug smirk facing camera as glowing golden-violet lightning arcs crackle smoothly across his raised hand and windswept cloak folds. Subtle calm breathing and natural blinking, strictly NO head turning.",
+      "lines": [
+        {
+          "id": "l02_al",
+          "cast_key": "aleister",
+          "speaker": "Aleister",
+          "start": 9.59,
+          "duration": 9.17,
+          "mood": "Trơn tru lịch lãm đầy mỉa mai lạnh gáy khi tuyên bố phá nát Tháp Quang Minh từ bên trong",
+          "text": "Không giải quyết được vấn đề… thì ta giải quyết kẻ tạo ra vấn đề! Đêm nay Tháp Quang Minh sẽ sụp đổ!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Chương I — Hồi Ức Thánh Điện: Con Của Ánh Sáng & Cơn Đố Kỵ",
+      "start": 19.31,
+      "end": 37.75,
+      "beat_type": "normal",
+      "music_theme": "s3_trickster_web",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s02.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "sfx_gain": 0.18,
+      "chapter_card": {
+        "eyebrow": "CHƯƠNG I",
+        "title": "BẪY ÁC THẦN & BÃO SÉT",
+        "subtitle": "Thánh Điện Veda · Hẻm Đá Đoạn Hồn · Thánh Sơn Orphean"
+      },
+      "location_tag": "THÁNH ĐIỆN VEDA",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 19.86,
+          "duration": 8.82,
+          "mood": "Trang trọng hồi tưởng thuở hoàng kim khi Yorn và Aleister còn kề vai tại Tháp Quang Minh",
+          "text": "Thuở từng cùng Yorn mang danh Con của Ánh Sáng, học giả Aleister được Ilumia giao kèm cặp thần đồng sấm sét Tulen."
+        },
+        {
+          "id": "l04_al",
+          "cast_key": "aleister",
+          "speaker": "Aleister",
+          "start": 29.04,
+          "duration": 8.16,
+          "mood": "Lạnh nhạt đố kỵ pha mỉa mai khi khép cổ thư giấu nghề trước thần đồng Tulen",
+          "text": "Thiên tài như ngươi cần gì cổ thư của ta? Cứ xem bản năng ngạo mạn ấy đưa ngươi đi được bao xa!"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Chương I — Veera Mê Hoặc Aleister Rời Bỏ Ánh Sáng",
+      "start": 37.75,
+      "end": 57.6,
+      "beat_type": "suspicion",
+      "music_theme": "s3_trickster_web",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "particles": "violet_smoke",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s03.jpg",
+      "location_tag": "HÀNH LANG HOÀNG HÔN · VEDA",
+      "lines": [
+        {
+          "id": "l05_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 38.15,
+          "duration": 10.73,
+          "mood": "Ma mị quyến rũ chậm rãi đầy thao túng khi thì thầm bên vai kéo Aleister vào bóng tối",
+          "text": "Trí tuệ như chàng mà chịu làm tôi tớ ánh sáng sao? Theo thiếp, cả đại lục này là ván cờ!"
+        },
+        {
+          "id": "l06_al",
+          "cast_key": "aleister",
+          "speaker": "Aleister",
+          "start": 49.24,
+          "duration": 7.81,
+          "mood": "Tự phụ sắc lạnh khi chính thức quay lưng với Tháp Quang Minh và nhắm vào Yorn",
+          "text": "Trật tự Tháp Quang Minh đúng là nhàm chán… ván cờ của ta, bắt đầu từ chính đồng đội cũ!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Chương I — Hẻm Đá Đoạn Hồn: Bẫy Ngục Tù Vĩnh Hằng",
+      "start": 57.6,
+      "end": 72.38,
+      "beat_type": "climax",
+      "music_theme": "s3_trickster_web",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_prison_impact",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s04.jpg",
+      "video": "assets/i2v_facelock/s04.mp4",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "location_tag": "HẺM ĐÁ ĐOẠN HỒN",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 3304,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dark epic fantasy AAA CGI horizontal 16:9 ranged combat shot in a shadowy stone canyon: trickster mage Aleister standing aloof on an obsidian pillar at left channels crackling golden-violet pyramid prison energy chains across the chasm binding golden-armored archer Yorn on the right who strains desperately raising his glowing Sun Bow amidst flying golden-violet lightning sparks and shattering bridge stones.",
+      "lines": [
+        {
+          "id": "l07_al",
+          "cast_key": "aleister",
+          "speaker": "Aleister",
+          "start": 58.0,
+          "duration": 8.11,
+          "mood": "Ranh mãnh đắc thắng khi kích hoạt lồng năng lượng Ngục Tù Vĩnh Hằng khóa cứng đồng đội cũ",
+          "text": "Kế hoạch ám sát hoàn hảo lắm, Yorn… tiếc là ta đọc vị từ trước rồi! Ngục Tù Vĩnh Hằng!"
+        },
+        {
+          "id": "l08_yr",
+          "cast_key": "yorn",
+          "speaker": "Yorn",
+          "start": 66.47,
+          "duration": 5.36,
+          "mood": "Kiên cường phẫn nộ dù cổ tay cháy xém giữa xiềng sét, dốc sức phá đá thoát thân",
+          "text": "Cổ tay cháy xém cũng mặc… kẻ phản bội như ngươi đừng hòng chôn vùi ánh sáng dưới vực thẳm này!"
+        }
+      ],
+      "face_lock": {
+        "max_frame": 28,
+        "ellipse": [
+          0.268,
+          0.165,
+          0.022,
+          0.044
+        ],
+        "track_box": [
+          0.215,
+          0.085,
+          0.325,
+          0.265
+        ],
+        "extra_faces": [
+          {
+            "label": "yorn",
+            "ellipse": [
+              0.766,
+              0.312,
+              0.02,
+              0.042
+            ],
+            "track_box": [
+              0.715,
+              0.235,
+              0.82,
+              0.405
+            ]
+          }
+        ]
+      },
+      "max_frame": 28
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Chương I — Chiến Tuyến Thánh Sơn: Hoàng Tử Lôi Quang Nổi Giận",
+      "start": 72.38,
+      "end": 88.55,
+      "beat_type": "normal",
+      "music_theme": "s3_thunder_pride",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s05.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "location_tag": "CHIẾN TUYẾN THÁNH SƠN ORPHEAN",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 72.78,
+          "duration": 8.37,
+          "mood": "Kịch tính dồn dập khi tiền quân Hắc Ám thừa thắng tràn lên đỉnh Thánh Sơn khiêu khích Tulen",
+          "text": "Thừa thắng sau mưu bẫy Đoạn Hồn, tiền quân Hắc Ám tràn lên Thánh Sơn — buông lời chế giễu Hoàng Tử Lôi Quang!"
+        },
+        {
+          "id": "l10_tl",
+          "cast_key": "tulen",
+          "speaker": "Tulen",
+          "start": 81.51,
+          "duration": 6.49,
+          "mood": "Sáng sắc lạnh băng, kiêu hãnh tự tôn cực độ khi bị đem so sánh với kẻ phản bội Aleister",
+          "text": "Đừng bao giờ đem ta so sánh với gã phản bội Aleister! Sấm sét của hắn chỉ là trò trẻ con!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Chương I — Tulen Tung Lôi Điểu Quét Sạch Tiền Tuyến",
+      "start": 88.55,
+      "end": 94.27,
+      "beat_type": "climax",
+      "music_theme": "s3_thunder_pride",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_thunderbird_impact",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 3306,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Electrifying dark epic fantasy AAA CGI horizontal 16:9 action shot atop storm-lashed Mount Orphean: silver-haired Prince of Thunder Tulen floating calmly on the left with his radiant golden-blue halo ring and five orbiting electric-blue orbs unleashes a massive blazing lightning Thunderbird surging across the rocky ridge blasting dark abyssal vanguard knights apart in violent electric-blue shockwaves and flying stone debris.",
+      "lines": [
+        {
+          "id": "l11_tl",
+          "cast_key": "tulen",
+          "speaker": "Tulen",
+          "start": 88.95,
+          "duration": 4.77,
+          "mood": "Uy áp lạnh lùng sắc bén khi triệu hồi Lôi Điểu quét sạch toàn bộ đội tiên phong địch",
+          "text": "Trốn cũng vô ích thôi! Để thiên lôi phán quyết ngươi — Lôi Điểu!"
+        }
+      ],
+      "face_lock": {
+        "max_frame": 18,
+        "ellipse": [
+          0.275,
+          0.282,
+          0.025,
+          0.05
+        ],
+        "track_box": [
+          0.22,
+          0.195,
+          0.335,
+          0.375
+        ]
+      },
+      "max_frame": 18
+    },
+    {
+      "index": 7,
+      "id": "s07",
+      "act": "Chương I — Yorn Giương Cung Ánh Sáng Phóng Tên Thần",
+      "start": 94.27,
+      "end": 106.9,
+      "beat_type": "climax",
+      "music_theme": "s3_solar_oath",
+      "motion_level": "B",
+      "motion_preset": "solar_arrow_1080p",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s07.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "location_tag": "THUNG LŨNG DƯỚI CHÂN THÁNH SƠN",
+      "lines": [
+        {
+          "id": "l12_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 94.67,
+          "duration": 6.45,
+          "mood": "Hào hùng xúc động tôn vinh nghị lực phàm nhân mười ngàn giờ rèn cung của Yorn",
+          "text": "Nhưng khi bóng tối đe dọa Thánh Sơn, đôi tay rướm máu ấy lại hóa thành ngọn lửa mặt trời!"
+        },
+        {
+          "id": "l13_yr",
+          "cast_key": "yorn",
+          "speaker": "Yorn",
+          "start": 101.48,
+          "duration": 4.87,
+          "mood": "Chính trực dõng dạc bùng cháy quyết tâm khi kéo căng mũi Tên Thần xuyên mây",
+          "text": "Không một bóng tối nào được phép bước qua Thánh Sơn này — Tên Thần, xuyên mây!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s08",
+      "act": "Chương I — Khoảng Lặng Nắng Sớm: Kẹo Ngọt Của Alice & Thiệp Mời Lauriel",
+      "start": 106.9,
+      "end": 120.85,
+      "beat_type": "aftermath",
+      "music_theme": "s3_chrono_warmth",
+      "motion_level": "B",
+      "motion_preset": "cinematic_pan_right",
+      "particles": "firefly",
+      "mood": "golden_dawn",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s08.jpg",
+      "location_tag": "SÂN ĐÁ THÁNH ĐƯỜNG · VEDA",
+      "lines": [
+        {
+          "id": "l14_ac",
+          "cast_key": "alice",
+          "speaker": "Alice",
+          "start": 107.3,
+          "duration": 5.39,
+          "mood": "Trong sáng ấm áp thiện lương, ân cần đưa kẹo cho Yorn và dặn dò chị Lauriel giữ thiệp dự tiệc",
+          "text": "Anh Yorn lại bắn tới rướm tay rồi! Ăn kẹo đi — lần tới, tới lượt Alice ra bảo vệ Thánh Sơn!"
+        },
+        {
+          "id": "l15_lr",
+          "cast_key": "lauriel",
+          "speaker": "Lauriel",
+          "start": 113.05,
+          "duration": 7.05,
+          "mood": "Thanh thoát dịu dàng pha dự cảm trang nghiêm khi nhìn chân trời chiến hỏa đang kéo tới",
+          "text": "Ta giữ tấm thiệp mời dự tiệc của em đây, Alice. Chiến hỏa lớn sắp tới — để đôi cánh chị gánh vác!"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "id": "s09",
+      "act": "Chương II — Đại Quân Ma Vương Maloch Áp Sát Tháp Quang Minh",
+      "start": 120.85,
+      "end": 131.41,
+      "beat_type": "climax",
+      "music_theme": "s3_divine_wall",
+      "motion_level": "B",
+      "motion_preset": "slow_dolly_out",
+      "particles": "war_ash",
+      "mood": "dark_abyss",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s09.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "chapter_card": {
+        "eyebrow": "CHƯƠNG II",
+        "title": "THIÊN SỨ, TẤM KHIÊN & THIỀN TÂM",
+        "subtitle": "Lối Mòn Đá Cổ · Điện Gospel · Sân Thiền Định · Tháp Trầm Tư"
+      },
+      "location_tag": "BA MẶT VÂY HÃM THÁNH SƠN",
+      "lines": [
+        {
+          "id": "l16_ml",
+          "cast_key": "maloch",
+          "speaker": "Maloch",
+          "start": 121.4,
+          "duration": 9.46,
+          "mood": "Gầm vang uy áp rung chuyển trời đất khi tung đôi cánh bất bại tổng tấn công Tháp Quang Minh",
+          "text": "Đôi cánh này bất bại! Hầm ngục chẳng còn đủ nữa — dẫn đại quân nghiền nát Tháp Quang Minh!"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s10",
+      "act": "Chương II — Alice Mở Dòng Chảy Thời Không Sát Cánh Cùng Yorn",
+      "start": 131.41,
+      "end": 144.23,
+      "beat_type": "climax",
+      "music_theme": "s3_chrono_warmth",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_chrono_impact",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s10.jpg",
+      "video": "assets/i2v_facelock/s10.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "location_tag": "LỐI MÒN ĐÁ CỔ SAU THÁNH SƠN",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 3310,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Radiant epic fantasy AAA CGI horizontal 16:9 combat shot on an ancient mountain path: young Norman priestess Alice on the left raises her glowing hourglass scepter unleashing a massive golden-turquoise Roman-numeral Chrono Vortex expanding across the stone trail while golden archer Yorn stands stalwart beside her inside a shimmering speed shield dome drawing his radiant Sun Bow as dark demonic raiders stagger backward frozen in swirling golden time motes.",
+      "lines": [
+        {
+          "id": "l17_ac",
+          "cast_key": "alice",
+          "speaker": "Alice",
+          "start": 131.81,
+          "duration": 4.31,
+          "mood": "Kiên cường dũng cảm bất khuất dù vóc dáng nhỏ bé khi khai mở Dòng Chảy Thời Không",
+          "text": "Bóng tối sẽ phải im bặt trước ánh sáng Thánh Sơn — Dòng Chảy Thời Không!"
+        },
+        {
+          "id": "l18_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 136.48,
+          "duration": 7.2,
+          "mood": "Hào hứng đầy nể phục trước cơn ác mộng tâm lý khi Alice giăng khiên đứng cạnh Yorn",
+          "text": "Ác mộng thật sự là khi Alice đứng cạnh chiến thần, nỗi sợ vô hình ép cả đạo quân lui binh!"
+        }
+      ],
+      "face_lock": {
+        "max_frame": 25,
+        "ellipse": [
+          0.318,
+          0.392,
+          0.022,
+          0.046
+        ],
+        "track_box": [
+          0.265,
+          0.315,
+          0.375,
+          0.485
+        ],
+        "extra_faces": [
+          {
+            "label": "yorn",
+            "ellipse": [
+              0.464,
+              0.402,
+              0.022,
+              0.046
+            ],
+            "track_box": [
+              0.415,
+              0.325,
+              0.52,
+              0.495
+            ]
+          }
+        ]
+      },
+      "max_frame": 25
+    },
+    {
+      "index": 11,
+      "id": "s11",
+      "act": "Chương II — Đại Thiên Sứ Lauriel Khai Mở Đại Phán Xét",
+      "start": 144.23,
+      "end": 150.54,
+      "beat_type": "climax",
+      "music_theme": "s3_gospel_wings",
+      "motion_level": "B",
+      "motion_preset": "archangel_judgment_1080p",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s11.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "location_tag": "QUẢNG TRƯỜNG ĐIỆN GOSPEL",
+      "lines": [
+        {
+          "id": "l19_lr",
+          "cast_key": "lauriel",
+          "speaker": "Lauriel",
+          "start": 144.63,
+          "duration": 5.36,
+          "mood": "Cao quý thanh khiết mà quyết liệt uy nghiêm khi mở tung Pháp Trận Đại Phán Xét giữa năm mặt trùng vây",
+          "text": "Trong thánh điện ánh sáng này, mọi bóng tối đều phải quỳ gối trước Đại Phán Xét!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s12",
+      "act": "Chương II — Vũ Điệu Đôi Cánh Thuần Khiết 1 Cân 5",
+      "start": 150.54,
+      "end": 157.75,
+      "beat_type": "climax",
+      "music_theme": "s3_gospel_wings",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_archangel_impact",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s12.jpg",
+      "video": "assets/i2v_facelock/s12.mp4",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 3312,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Luminous epic fantasy AAA CGI horizontal 16:9 battle choreography in Gospel Plaza: radiant Archangel Lauriel with expansive white-gold-jade feathered wings glides effortlessly mid-air dodging heavy black demon blades while bursts of blinding white-gold Divine Punishment sigils detonate across five surrounding armored abyssal vanguard knights amidst swirling golden feathers and celestial light rings.",
+      "lines": [
+        {
+          "id": "l20_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 150.94,
+          "duration": 6.26,
+          "mood": "Hùng tráng bay bổng ca ngợi chiến công vượt qua nỗi sợ độ cao và vũ điệu 1 cân 5 của Lauriel",
+          "text": "Một mình giữa trùng vây, vũ điệu ánh sáng của Đại Thiên Sứ nghiền nát cả đội tiên phong hắc ám!"
+        }
+      ],
+      "face_lock": {
+        "max_frame": 20,
+        "ellipse": [
+          0.388,
+          0.312,
+          0.022,
+          0.046
+        ],
+        "track_box": [
+          0.335,
+          0.235,
+          0.445,
+          0.4
+        ]
+      },
+      "max_frame": 20
+    },
+    {
+      "index": 13,
+      "id": "s13",
+      "act": "Chương II — Đài Tiền Tuyến: Ám Sát Ilumia & Hào Quang Cứu Thế",
+      "start": 157.75,
+      "end": 172.56,
+      "beat_type": "suspicion",
+      "music_theme": "s3_divine_wall",
+      "motion_level": "B",
+      "motion_preset": "slow_dolly_in",
+      "particles": "ember",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s13.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "location_tag": "ĐÀI TIỀN TUYẾN THÁNH SƠN",
+      "lines": [
+        {
+          "id": "l21_ml",
+          "cast_key": "maloch",
+          "speaker": "Maloch",
+          "start": 158.15,
+          "duration": 9.12,
+          "mood": "Cười gầm hung bạo đắc chí khi hai thích khách bóng tối xé khói áp sát điểm mù của Ilumia",
+          "text": "Nữ thần đứng ngay tiền tuyến mà không một kẻ nào kịp cứu, hôm nay Tháp Quang Minh sụp đổ!"
+        },
+        {
+          "id": "l22_xn",
+          "cast_key": "xeniel",
+          "speaker": "Xeniel",
+          "start": 167.63,
+          "duration": 4.38,
+          "mood": "Trầm vang chính trực như bức tường sắt từ bầu trời giáng xuống bảo hộ Nữ Thần",
+          "text": "Khiến thần linh phải lùi bước sao? Hãy bước qua tấm khiên của ta trước đã!"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "id": "s14",
+      "act": "Chương II — Sứ Giả Thần Khải Xeniel Giáng Phàm Giữ Lối Hành Hương",
+      "start": 172.56,
+      "end": 179.8,
+      "beat_type": "climax",
+      "music_theme": "s3_divine_wall",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_xeniel_descent",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s14.jpg",
+      "video": "assets/i2v_facelock/s14.mp4",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 3314,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Monumental epic fantasy AAA CGI horizontal 16:9 heroic descent on the flaming stone ramparts: towering white-gold armored angel warrior Xeniel with battle-scarred blood-flecked grand white wings plants his glowing Relic Shield and slams his radiant Divine Hammer directly in front of Goddess Ilumia on the left inside a blinding vertical heaven light pillar that blasts dark shadow assassins backward across cracked marble steps.",
+      "lines": [
+        {
+          "id": "l23_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 172.96,
+          "duration": 6.29,
+          "mood": "Trang nghiêm bi tráng trước khí phách cánh nhuốm máu vẫn đứng sừng sững giữ lối hành hương của Xeniel",
+          "text": "Từ trên trời giáng xuống giữa biển lửa, Đấng Cứu Tinh giữ vững toàn bộ phòng tuyến Tháp Quang Minh!"
+        }
+      ],
+      "face_lock": {
+        "max_frame": 20,
+        "ellipse": [
+          0.512,
+          0.345,
+          0.024,
+          0.048
+        ],
+        "track_box": [
+          0.455,
+          0.26,
+          0.57,
+          0.435
+        ],
+        "extra_faces": [
+          {
+            "label": "ilumia",
+            "ellipse": [
+              0.238,
+              0.348,
+              0.021,
+              0.045
+            ],
+            "track_box": [
+              0.185,
+              0.265,
+              0.295,
+              0.44
+            ]
+          }
+        ]
+      },
+      "max_frame": 20
+    },
+    {
+      "index": 15,
+      "id": "s15",
+      "act": "Chương II — Đại Thiền Sư Jinna Khổ Luyện Thanh Tẩy Linh Châu",
+      "start": 179.8,
+      "end": 197.59,
+      "beat_type": "normal",
+      "music_theme": "s3_zen_purify",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "particles": "firefly",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s15.jpg",
+      "location_tag": "ĐIỆN GOSPEL · THIỀN ĐƯỜNG",
+      "lines": [
+        {
+          "id": "l24_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 180.2,
+          "duration": 7.95,
+          "mood": "Sâu lắng trang trọng kể về quá trình khổ luyện Thiền tông cùng Lauriel thanh tẩy tà khí trong Linh Châu",
+          "text": "Qua lối Xeniel giữ, anh khổ luyện Thiền tông cùng Lauriel không một tiếng than để thanh tẩy tà khí!"
+        },
+        {
+          "id": "l25_jn",
+          "cast_key": "jinna",
+          "speaker": "Jinna",
+          "start": 188.51,
+          "duration": 8.53,
+          "mood": "Trầm tĩnh sâu lắng súc tích vang vọng như phát ra từ chuỗi thần khí Linh Châu thanh tịnh",
+          "text": "Thần khí không thuộc về bóng tối. Bước thêm một bước, nghiệp chướng sẽ tự thiêu rụi các ngươi."
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "id": "s16",
+      "act": "Chương II — Jinna Càn Lướt Bung Kết Giới Xá Lợi",
+      "start": 197.59,
+      "end": 206.78,
+      "beat_type": "climax",
+      "music_theme": "s3_zen_purify",
+      "motion_level": "B",
+      "motion_preset": "jinna_sanctum_1080p",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s16.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "location_tag": "SÂN THIỀN ĐỊNH · THÁP QUANG MINH",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 3316,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Powerful epic fantasy AAA CGI horizontal 16:9 action shot in a smoky stone temple courtyard: muscular bald warrior monk Jinna in ancient gold-brown saffron robes charges fearlessly into the center of armored abyssal soldiers as ten blazing golden Spirit Relic beads orbit rapidly around his invincible golden mandala aura deflecting dark swords and hurling demonic warriors outward in radiant golden shockwaves.",
+      "lines": [
+        {
+          "id": "l26_jn",
+          "cast_key": "jinna",
+          "speaker": "Jinna",
+          "start": 197.99,
+          "duration": 8.24,
+          "mood": "Trầm vang uy nghiêm bất hoại như tiếng chuông thiền khi lao thẳng vào tâm đội hình ma tộc",
+          "text": "Càng nhiều kẻ vây quanh, kết giới xá lợi càng bất hoại! Hãy chứng kiến ánh sáng thanh tẩy!"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "id": "s17",
+      "act": "Chương II — Biển Lửa Đỏ Địa Ngục Nuốt Chửng Tháp Trầm Tư",
+      "start": 206.78,
+      "end": 223.93,
+      "beat_type": "aftermath",
+      "music_theme": "s3_red_inferno_grief",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s17.jpg",
+      "sfx": "game sound/mixkit-player-losing-or-failing-2042.wav",
+      "location_tag": "THÁP TRẦM TƯ · THƯ VIỆN CỔ",
+      "lines": [
+        {
+          "id": "l27_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 207.18,
+          "duration": 7.69,
+          "mood": "Bi thương nặng nề khi lửa đỏ địa ngục bất ngờ thiêu đốt trái tim tri thức Tháp Trầm Tư",
+          "text": "Học giả chạy tán loạn, riêng ông chấp nhận lửa địa ngục thiêu thân để giữ trọn tri thức cổ xưa!"
+        },
+        {
+          "id": "l28_ig",
+          "cast_key": "ignis",
+          "speaker": "Ignis",
+          "start": 215.23,
+          "duration": 7.95,
+          "mood": "Trầm ấm kiên định bất khuất đầy xúc động khi lão học giả tay không phép lửa thà chết ôm cổ thư giữa biển lửa đỏ",
+          "text": "Nếu đây là số mệnh, hãy chôn vùi ta cùng những trang cổ thư này trong Vương Quốc Chân Lý!"
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "id": "s18",
+      "act": "Chương III — Kỳ Tích Lửa Đỏ Hóa Thánh Hỏa Trắng",
+      "start": 223.93,
+      "end": 232.35,
+      "beat_type": "anomaly",
+      "music_theme": "s3_white_flame_miracle",
+      "motion_level": "B",
+      "motion_preset": "slow_dolly_in",
+      "particles": "firefly",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s18.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "chapter_card": {
+        "eyebrow": "CHƯƠNG III",
+        "title": "KỲ TÍCH THÁNH HỎA TRẮNG",
+        "subtitle": "Ngọn Lửa Trăm Năm Hồi Sinh · Đại Phản Công Tháp Quang Minh"
+      },
+      "location_tag": "ĐẠI SẢNH THÁP TRẦM TƯ",
+      "lines": [
+        {
+          "id": "l29_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 224.48,
+          "duration": 7.32,
+          "mood": "Nghẹn ngào bùng nổ thiêng liêng chứng kiến kỳ tích lửa đỏ địa ngục chuyển hóa thành Thánh Hỏa trắng rực sáng",
+          "text": "Lòng thành cảm động trời cao — lửa đỏ địa ngục tức khắc chuyển hóa thành Thánh Hỏa trắng rực sáng!"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "id": "s19",
+      "act": "Chương III — Sứ Giả Lửa Thiêng Ignis Giáng Mưa Thánh Hỏa",
+      "start": 232.35,
+      "end": 240.33,
+      "beat_type": "climax",
+      "music_theme": "s3_white_flame_miracle",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_ignis_rain",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s19.jpg",
+      "video": "assets/i2v_facelock/s19.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 3319,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Majestic epic fantasy AAA CGI horizontal 16:9 ranged spellcast from the high stone balcony of the Tower of Contemplation: silver-bearded sage Ignis on the left in white-gold-crimson scholar robes raises his ancient gilded staff ablaze with pure blinding White Holy Flame unleashing a cascading rain of incandescent platinum-white fireballs down upon stunned dark demonic raiders across the lower courtyard steps.",
+      "lines": [
+        {
+          "id": "l30_ig",
+          "cast_key": "ignis",
+          "speaker": "Ignis",
+          "start": 232.75,
+          "duration": 7.03,
+          "mood": "Uyên bác uy nghiêm vang vọng khi giáng cơn mưa Thánh Hỏa trắng thanh tẩy quân xâm lược",
+          "text": "Kẻ xâm lược sẽ bị hủy diệt! Ngọn lửa thanh tẩy này sẽ thiêu rụi mọi dấu vết hắc ám!"
+        }
+      ],
+      "face_lock": {
+        "max_frame": 49,
+        "ellipse": [
+          0.274,
+          0.352,
+          0.025,
+          0.052
+        ],
+        "track_box": [
+          0.22,
+          0.265,
+          0.335,
+          0.45
+        ]
+      },
+      "max_frame": 49
+    },
+    {
+      "index": 20,
+      "id": "s20",
+      "act": "Chương III — Ilumia Hiệu Triệu Bảy Vị Thủ Hộ Tổng Phản Công",
+      "start": 240.33,
+      "end": 255.81,
+      "beat_type": "climax",
+      "music_theme": "s3_holy_war_climax",
+      "motion_level": "B",
+      "motion_preset": "ignis_holyflame_1080p",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s20.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "location_tag": "QUẢNG TRƯỜNG TRUNG TÂM · THÁP QUANG MINH",
+      "lines": [
+        {
+          "id": "l31_ml",
+          "cast_key": "maloch",
+          "speaker": "Maloch",
+          "start": 240.73,
+          "duration": 7.15,
+          "mood": "Cuồng nộ khinh miệt khi dẫn toàn bộ chủ lực Vực Hỗn Mang cùng Ma Trận Aleister áp sát quảng trường",
+          "text": "Mọi linh hồn đều phải quỳ khóc cầu xin cái chết dưới chân ta — Luyện Ngục!"
+        },
+        {
+          "id": "l32_il",
+          "cast_key": "ilumia",
+          "af": "default",
+          "speaker": "Ilumia",
+          "start": 248.24,
+          "duration": 7.02,
+          "mood": "Uy quyền tối cao chói lòa vang vọng khắp Thánh Sơn khi hiệu triệu cả 7 vị thủ hộ tổng phản công",
+          "text": "Không một bóng tối nào thoát khỏi ánh mắt Nữ Thần — giáng xuống đi, Thần Trận!"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "id": "s21",
+      "act": "Chương III — Cánh Trái Hợp Kích: Alice, Tulen & Yorn Phá Ma Trận Aleister",
+      "start": 255.81,
+      "end": 268.16,
+      "beat_type": "climax",
+      "music_theme": "s3_holy_war_climax",
+      "motion_level": "B",
+      "motion_preset": "thunder_solar_chrono_1080p",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s21.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l33_tl",
+          "cast_key": "tulen",
+          "speaker": "Tulen",
+          "start": 256.21,
+          "duration": 5.65,
+          "mood": "Sắc lạnh giễu cợt đầy hả hê khi nã bão sét đập vỡ Ma Trận ép Aleister tháo lui",
+          "text": "Lũ sâu bọ chậm chạp! Chưa kịp chạm vạt áo ta đã hóa tro rồi!"
+        },
+        {
+          "id": "l34_yr",
+          "cast_key": "yorn",
+          "speaker": "Yorn",
+          "start": 262.22,
+          "duration": 5.39,
+          "mood": "Hào hùng sảng khoái phối hợp cùng khiên thời không Alice và bão sét Tulen xé nát cánh địch",
+          "text": "Dùng giáp sắt chặn ánh mặt trời sao? Đừng khinh thường mười ngàn giờ rèn cung của ta!"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "id": "s22",
+      "act": "Chương III — Cánh Phải Hợp Kích: Xeniel, Lauriel & Jinna Chắn Quỷ Kiếm Maloch",
+      "start": 268.16,
+      "end": 281.46,
+      "beat_type": "climax",
+      "music_theme": "s3_holy_war_climax",
+      "motion_level": "B",
+      "motion_preset": "slow_dolly_out",
+      "particles": "ember",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s22.jpg",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "lines": [
+        {
+          "id": "l35_xn",
+          "cast_key": "xeniel",
+          "speaker": "Xeniel",
+          "start": 268.56,
+          "duration": 5.75,
+          "mood": "Gồng mình đanh thép như tường thành chặn thẳng cú chém Quỷ Kiếm của Maloch mở đường cho đồng đội",
+          "text": "Bóng tối muốn xuyên qua lớp giáp này sao? Chính tấm khiên ánh sáng sẽ nghiền nát các ngươi!"
+        },
+        {
+          "id": "l36_lr",
+          "cast_key": "lauriel",
+          "speaker": "Lauriel",
+          "start": 274.67,
+          "duration": 6.24,
+          "mood": "Uy nghi thanh thoát dứt khoát cùng Jinna dọn sạch đường cho đòn Thánh Hỏa tối thượng của Ignis",
+          "text": "Chừng nào đôi cánh này còn dang rộng, ánh sáng Điện Gospel sẽ không bao giờ tắt!"
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "id": "s23",
+      "act": "Đại Cao Trào — Nhịp 1: Đại Pháp Trận Hỏa Trận Thánh Hỏa Hợp Lực Bảy Thủ Hộ",
+      "start": 281.46,
+      "end": 289.1,
+      "beat_type": "climax",
+      "music_theme": "s3_holy_war_climax",
+      "motion_level": "B",
+      "motion_preset": "holy_war_sanctuary_climax_1080p",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s23.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l37_ig",
+          "cast_key": "ignis",
+          "speaker": "Ignis",
+          "start": 281.86,
+          "duration": 6.69,
+          "mood": "Uy nghiêm chói lòa chấn động trời đất khi hội tụ 7 nguồn thần lực vào Đại Pháp Trận Hỏa Trận Thánh Hỏa trắng",
+          "text": "Trước chân lý tuyệt đối, mọi giáp ma đều vô nghĩa! Tan biến trong Hỏa Trận Thánh Hỏa!"
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "id": "s24",
+      "act": "Đại Cao Trào — Nhịp 2: Cột Thánh Hỏa Trắng Quét Tan Đại Quân Vực Hỗn Mang",
+      "start": 289.1,
+      "end": 293.1,
+      "beat_type": "climax",
+      "music_theme": "s3_holy_war_climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_holywar_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s24.jpg",
+      "video": "assets/i2v/s24.mp4",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "sfx_gain": 0.36,
+      "sfx_offset": 0.22,
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 3324,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Cataclysmic epic fantasy AAA CGI horizontal 16:9 ultimate shockwave explosion across the Temple of Light grand plaza: a titanic pillar of incandescent pure White Holy Flame intertwined with electric-blue lightning bolts and golden solar beams erupts skyward from a giant glowing white runic array, blasting the crimson-black demonic legion and dark storm clouds backward off the mountain steps in a blinding wave of platinum fire and white embers.",
+      "lines": []
+    },
+    {
+      "index": 25,
+      "id": "s25",
+      "act": "Đại Cao Trào — Nhịp 3: Tháp Quang Minh Đứng Vững Giữa Tàn Tro Bạch Kim",
+      "start": 293.1,
+      "end": 302.5,
+      "beat_type": "climax",
+      "music_theme": "s3_holy_war_climax",
+      "motion_level": "B",
+      "motion_preset": "battlefield_breakout_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s25.jpg",
+      "lines": [
+        {
+          "id": "l38_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 293.5,
+          "duration": 8.45,
+          "mood": "Hùng tráng lắng đọng vinh danh chiến thắng lịch sử của bảy vị thủ hộ Tháp Quang Minh",
+          "text": "Thánh Hỏa tắt trăm năm đã hồi sinh — Sứ Giả Lửa Thiêng xoay chuyển càn khôn, giữ vẹn Tháp Quang Minh!"
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "id": "s26",
+      "act": "Hồi Kết — Bình Minh Điện Quang Minh: Lời Khiêm Nhường Của Ignis",
+      "start": 302.5,
+      "end": 317.18,
+      "beat_type": "aftermath",
+      "music_theme": "s3_dawn_sanctuary",
+      "motion_level": "B",
+      "motion_preset": "cinematic_pan_left",
+      "particles": "firefly",
+      "mood": "golden_dawn",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s26.jpg",
+      "chapter_card": {
+        "eyebrow": "HỒI KẾT",
+        "title": "THÁNH HỎA BẤT DIỆT",
+        "subtitle": "Bình Minh Veda · Bão Lửa Phương Bắc & Afata"
+      },
+      "location_tag": "BAN CÔNG ĐIỆN QUANG MINH",
+      "lines": [
+        {
+          "id": "l39_ig",
+          "cast_key": "ignis",
+          "speaker": "Ignis",
+          "start": 303.05,
+          "duration": 4.93,
+          "mood": "Trầm ấm khiêm nhường sâu sắc khi ngắm ngọn Thánh Hỏa trắng nhỏ dịu trên cổ trượng",
+          "text": "Trước chân lý, tri thức của ta chỉ là một giọt nước!"
+        },
+        {
+          "id": "l40_il",
+          "cast_key": "ilumia",
+          "af": "default",
+          "speaker": "Ilumia",
+          "start": 308.34,
+          "duration": 8.09,
+          "mood": "Trang nghiêm sâu xa hướng mắt về chân trời phương Bắc và Rừng Nguyên Sinh đang nổi khói lửa",
+          "text": "Tháp Quang Minh đã đứng vững trong Thánh Hỏa trắng… nhưng chiến hỏa Hắc Ám đang lan tới Rừng Nguyên Sinh!"
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "id": "s27",
+      "act": "Hồi Kết — Bàn Cờ Của Veera & Đôi Cánh Maloch Hướng Về Phương Bắc & Afata",
+      "start": 317.18,
+      "end": 324.84,
+      "beat_type": "aftermath",
+      "music_theme": "s3_postcredit_afata",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "particles": "violet_smoke",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s27.jpg",
+      "location_tag": "VÁCH ĐÁ VỰC HỖN MANG · MỞ MÀN S2C & S3A",
+      "lines": [
+        {
+          "id": "l41_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 317.58,
+          "duration": 6.51,
+          "mood": "Mỉm cười lạnh gáy bình thản đầy toan tính khi xoay bàn cờ sang phương Bắc và Rừng Nguyên Sinh Afata",
+          "text": "Khi ta còn mỉm cười… cả đại lục đều là quân cờ!"
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "id": "s28",
+      "act": "Post-Credit — Aleister Cải Trang Tiến Về Miền Bão Cát Helios",
+      "start": 324.84,
+      "end": 329.38,
+      "beat_type": "anomaly",
+      "music_theme": "s3_postcredit_afata",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s28.jpg",
+      "video": "assets/i2v_facelock/s28.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "location_tag": "BIÊN GIỚI BÃO CÁT · MỞ ĐƯỜNG SEASON 7B",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 3328,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Character holds his exact head pose facing directly toward the camera with subtle calm breathing and natural blinking, strictly NO head turning, strictly NO wide open mouth. Dark epic fantasy AAA CGI horizontal 16:9 medium close-up at desert twilight: cunning trickster Aleister wearing a weathered hooded traveler disguise cloak over his emerald-gold collar holds a glowing golden-violet dark parchment scroll as golden-purple lightning sparks crackle subtly around his gloved fingers and desert wind blows sand embers behind him across distant storm-lit Helios dunes.",
+      "lines": [
+        {
+          "id": "l42_al",
+          "cast_key": "aleister",
+          "speaker": "Aleister",
+          "start": 325.24,
+          "duration": 3.69,
+          "mood": "Ranh mãnh tự phụ lạnh sống lưng nhìn thẳng khán giả buông câu thách thức bất hủ trước khi cắt đen",
+          "text": "Ngươi có đủ thông minh để đấu trí với ta không?"
+        }
+      ],
+      "face_lock": {
+        "max_frame": 49,
+        "ellipse": [
+          0.492,
+          0.332,
+          0.055,
+          0.112
+        ],
+        "track_box": [
+          0.395,
+          0.175,
+          0.595,
+          0.485
+        ]
+      },
+      "max_frame": 49
+    },
+    {
+      "index": 29,
+      "id": "s29",
+      "act": "Outro",
+      "start": 329.38,
+      "end": 335.88,
+      "beat_type": "ending",
+      "music_theme": "s3_outro_echo",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s25.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "SEASON 2B MOVIE — THÁNH CHIẾN THÁP QUANG MINH",
+    "question": "Khoảnh khắc nào khiến bạn nổi da gà nhất: Lôi Điểu Tulen, Vũ Điệu 1 Cân 5 Lauriel, Cột Sáng Xeniel hay Kỳ Tích Thánh Hỏa Trắng của Ignis?",
+    "cta": "Đón xem tiếp SEASON 2C: QUÂN ĐOÀN VỰC THẲM & SEASON 3A: RỪNG NGUYÊN SINH AFATA!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s23.jpg",
+    "thumbnail_lines": [
+      "SEASON 2B MOVIE",
+      "THÁNH CHIẾN THÁP QUANG MINH"
+    ],
+    "thumbnail_kicker": "LÔI THẦN · THIÊN SỨ · THÁNH HỎA · 16:9",
+    "summary": "Bộ phim điện ảnh AI 16:9 trọn vẹn của Season 2B — Thánh Chiến Tháp Quang Minh: Lôi Thần, Thiên Sứ & Thánh Hỏa! Dựng mới hoàn toàn cho khung ngang 1920×1080 theo cấu trúc sử thi 3 Chương đa tuyến: từ cú mê hoặc của Veera kéo thiên tài Aleister sa ngã lập bẫy Ngục Tù Vĩnh Hằng tại Hẻm Đá Đoạn Hồn, cơn thịnh nộ Lôi Điểu của Hoàng Tử Lôi Quang Tulen, mũi Tên Thần phàm nhân của Yorn, vòng xoáy Dòng Chảy Thời Không ấm áp mà đáng sợ của tiểu công chúa Alice, vũ điệu 1 cân 5 Đôi Cánh Thuần Khiết của Đại Thiên Sứ Lauriel, đôi cánh nhuốm máu Sứ Mệnh Cứu Thể của Xeniel, Kết Giới Xá Lợi bất hoại của Đại Thiền Sư Jinna — cho tới kỳ tích lửa đỏ địa ngục hóa Thánh Hỏa trắng sau 100 năm của lão học giả Ignis hội tụ cả 7 vị thủ hộ đánh tan đại quân Ma Vương Maloch!",
+    "alt_titles": [
+      "[Fan-Made] SEASON 2B MOVIE — Thánh Chiến Tháp Quang Minh: Lôi Thần, Thiên Sứ & Thánh Hỏa | AOV Bình Nguyên Ký (16:9)",
+      "[Fan-Made] Đại Chiến Tháp Quang Minh 16:9: Aleister, Tulen, Yorn, Alice, Lauriel, Xeniel, Jinna & Kỳ Tích Thánh Hỏa Ignis",
+      "[Fan-Made] Bảy Vị Thủ Hộ Tháp Quang Minh Đại Phản Công Maloch | AOV Season 2B Movie Full HD"
+    ],
+    "pinned_comment": "Trong 9 huyền thoại của Thánh Chiến Tháp Quang Minh (Veera, Aleister, Tulen, Yorn, Alice, Lauriel, Xeniel, Jinna, Ignis), pha bùng nổ nào khiến bạn nổi da gà nhất? Comment ngay để đón Season 2C: Quân Đoàn Vực Thẳm & Season 3A: Rừng Nguyên Sinh Afata nhé!"
+  }
+}

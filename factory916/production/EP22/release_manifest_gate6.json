@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP22",
+  "packaged_at": "2026-12-19T12:13:41+0700",
+  "title": "[Fan-Made] ALICE — Tiểu Thần Thiện Lương: Đừng Dại Chọc Giận Tiểu Công Chúa Thời Không | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP22/EP22_Alice_TieuThanThienLuong_916_FanMade.mp4",
+      "sha256": "e54121fac546ef2663a1f89bb174d63667bc1892097db6c3f51761aa22b980ad"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP22_Alice_TieuThanThienLuong_916_FanMade.mp4",
+      "sha256": "e54121fac546ef2663a1f89bb174d63667bc1892097db6c3f51761aa22b980ad"
+    },
+    "srt": {
+      "path": "factory916/production/EP22/EP22_Alice_TieuThanThienLuong_916.srt",
+      "sha256": "fd120ce9b2eb4309d0f675db45f8d2e0d3de2f877c979b1e6b14ff39e5d7b301"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP22/EP22_cover_1080x1920.jpg",
+      "sha256": "92993f2f0df73e40bc8440d871c8e116182e0692ff8e968c406d08dad3a2a593"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP22/PUBLISH_PACKAGE_EP22.md",
+      "sha256": "9b34fd374b576410211950c7eaa8d39c1f663b5ef5634a2d6a5bfef56b2f4b27"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+# KỊCH BẢN ĐIỆN ẢNH AI CINEMA — EP25: JINNA (ĐẠI THIỀN SƯ)
+**Hệ sinh thái:** `VẠN CHUYỆN (VCH)` · **Series:** `AOV - BÌNH NGUYÊN KÝ` (`[Fan-Made · Dựa trên & Phóng tác]`) · **Định dạng:** `9:16 Vertical Shorts`
+
+---
+
+## Bản Đồ Liên Hoàn Season Playlist (`aov-lore-continuity` — Tập Đơn Tuyến `S2B [8/9]`)
+- **Season Playlist & Vị trí:**
+  - `S2B` `[8/9]` — *Season 2B: Thánh Chiến Tháp Quang Minh — Lôi Thần, Thiên Sứ & Thánh Hỏa* (Nối tiếp trực tiếp sau `EP24 Xeniel` `[7/9]`, hồi đáp `EP23 Lauriel` `[6/9]`, mở đường trực tiếp sang tập chốt mùa `Ignis` `[9/9]`)
+- **Loại Kết Mở:** **Đơn tuyến `S2B` (nối thẳng → `Ignis` `[9/9]`)** — khép lại trận càn quét ma tộc bằng khoảnh khắc thiên thạch hỏa ngục đỏ rực giáng xuống **Tháp Trầm Tư**, nơi lão học giả **Ignis** thà chết ôm cổ thư trong biển lửa, mở màn trực tiếp tập đại kết cục `Season 2B [9/9]`.
+- **Dấu vết hồi đáp (`Incoming`):**
+  - `S2B ← Xeniel` (`s02`, `s03`): Nối liền cảnh cuối `EP24` khi tấm khiên ánh sáng của **Xeniel** giữ thông lối đá hành hương lên Thánh Sơn cho Jinna mang chuỗi **Linh Châu** nhuốm tà khí tiến lên thanh tẩy.
+  - `S2B ← Lauriel` (`s03`): Hồi đáp trực tiếp **ánh sáng Điện Gospel** nơi Đại Thiên Sứ **Lauriel** (`lauriel_master_9x16.jpg`) hướng dẫn Jinna khổ luyện Thiền tông thanh tẩy tà khí trong Linh Châu.
+- **Dấu vết mở đường (`Outgoing`):**
+  - `S2B → Ignis` (`s08`, `s09`): Cuộc tổng tiến công của quân đoàn Hắc Ám dồn thẳng biển lửa địa ngục đỏ rực vào **Tháp Trầm Tư** — trái tim tri thức của Tháp Quang Minh, nơi lão học giả **Ignis** *(khóa mới `ignis_master_9x16.jpg` & giọng `Alnilam` dùng chung cho `EP26`)* kiên quyết ở lại bảo vệ cổ thư giữa đám cháy *(tuyệt đối CHƯA xuất hiện Thánh Hỏa trắng — giữ trọn khóa nhân–quả của tập `9/9`)*.
+- **Kiểm tra Khóa Thời Gian & Cam Kết Dựa Trên – Phóng Tác:**
+  - ✅ Tướng gốc AOV hợp lệ (`jinna`, thuộc `124/124` tướng gốc, không thuộc 5 Collab ngoài).
+  - ✅ Tuân thủ tuyệt đối khóa nhân–quả & rào chắn canon (`continuity_check.py jinna` & `ignis`): giữ trọn chi tiết Profile **Jinna giao tiếp ngắn gọn, súc tích bằng âm thanh cộng hưởng phát ra từ thần khí Linh Châu**, **Lauriel là người hướng dẫn anh khổ luyện Thiền tông**, và ở `s08` **Tháp Trầm Tư mới bốc cháy lửa địa ngục đỏ** (lời cầu nguyện biến lửa đỏ thành Thánh Hỏa trắng để dành trọn vẹn cho `EP26 Ignis`).
+  - ✅ **Nguồn nền tảng canon (`full_lore` & `profile` của `jinna` trong `aov_heroes_master.json`):** Bám sát nguyên tác hành trình mang bảo vật gia tộc **Linh Châu** bị tà khí ăn mòn lên Tháp Quang Minh thanh tẩy, bị thuộc hạ của **Maloch** lần theo mùi tà khí phục kích trọng thương, khoảnh khắc **hồn tổ tiên trong Linh Châu thức tỉnh** đánh lui địch, đến được Tháp và chịu đựng khổ luyện Thiền tông cùng **Lauriel** không hé một lời than — kết hợp **phóng tác điện ảnh** màn tử thủ **Sân Thiền Định Tháp Quang Minh** tôn vinh trọn vẹn bản sắc **Pháp sư càn lướt lao thẳng vào tâm đội hình địch** với đủ 4 chiêu thức (*Loạn Hạt*, *Ấn Chú*, *Hàng Yêu Phục Ma*, *Kết Giới Xá Lợi* tăng miễn thương theo số địch) — **0% liệt kê chiêu**.
+  - ✅ Không chứa từ khóa mạo danh (`official`, `chính thức`...) trong tiêu đề, lời thoại hay metadata.
+
+---
+
+## Bản Đồ Cài – Trả (Setup & Payoff) — Pháp Sư Càn Lướt Bất Hoại, 0% Liệt Kê Chiêu
+1. **Setup (`s00`–`s04`):** Mở màn `00:00` In-Media-Res giữa **Sân Thiền Định Ngoại Vi Tháp Quang Minh** ngập khói chiến hỏa: mũi đột kích tinh nhuệ của quân đoàn Maloch lần theo dấu vết tà khí Linh Châu xông thẳng vào sân đá, tên chỉ huy hắc ám quát tháo đòi vị tăng lữ trầm mặc giao nộp thần khí (`s00`). Cận mặt **Jinna** (`s01`) từ từ mở mắt — không cần mở miệng gào thét, chuỗi **Linh Châu** lơ lửng quanh vai ngân vang sóng vàng phát ra lời cảnh báo trầm tĩnh mà lạnh gáy! Hồi ức hai nhịp (`s02`–`s03`) lật lại cú phục kích đẫm máu dưới tay quân Maloch nơi **hồn tổ tiên trong Linh Châu thức tỉnh** mở đường vượt lối khiên **Xeniel** (`S2B ← Xeniel`), rồi màn khổ luyện Thiền tông đau đớn không một tiếng than dưới ánh sáng Điện Gospel của Đại Thiên Sứ **Lauriel** (`S2B ← Lauriel`) tẩy sạch tà khí cổ xưa!
+2. **Payoff 1 — Đánh Tầm Trung `Loạn Hạt` + `Ấn Chú` & Phá Vỡ Định Kiến `Hàng Yêu Phục Ma` (`s04`–`s06`):**
+   - `s04` (`slow_pull_out_firelight`): Trở lại Sân Thiền Định — chuỗi Linh Châu giờ đã sáng rực vàng tinh khiết không còn vệt khói tím; quân ma tộc siết vòng vây nhầm tưởng Đại Thiền Sư là pháp sư máu mỏng yếu đuối!
+   - `s05` (`ai_i2v_jinna_beads` + `ZenOrbCombatField("beads")` 1080p + Face-Lock): Jinna vung tay phóng **`Loạn Hạt`** — các hạt Linh Châu rực vàng nảy liên hoàn như tia chớp giữa hàng trọng giáp ma tộc (vừa đánh lan vừa tỏa hào quang hồi phục quanh thân), nối tiếp bằng luồng kình lực **`Ấn Chú`** xuyên thấu thẳng qua lớp khiên sắt!
+   - `s06` (`ai_i2v_jinna_banish` + `ZenOrbCombatField("banish")` 1080p + Face-Lock): Đám ma binh gầm thét áp sát tưởng đã bắt gọn pháp sư — nhưng Jinna không hề lùi bước mà **lướt thẳng vào giữa trận hình** phóng sóng kình lực tròn **`Hàng Yêu Phục Ma`** làm chậm trĩu bước chân cả đội hình địch, khiến tên chỉ huy hoảng loạn tột độ!
+3. **Payoff 2 — Cao Trào 3 Nhịp Thương Hiệu `Kết Giới Xá Lợi` Lao Thẳng Vào Tâm Địch (`s07a`–`s07c`):**
+   - `s07a` (`jinna_sanctum_1080p` + `RelicSanctumField` 1080p): Toàn thân **Jinna** ở khung dọc `1080p` sắc nét tung tốc độ lao thẳng vào trung tâm trùng vây, khai mở **Kết Giới Xá Lợi** khổng lồ với 10 hạt Xá Lợi vàng rực và vòng kinh văn xoay cuồng — càng nhiều kẻ địch bao vây, hào quang miễn thương quanh thân Đại Thiền Sư càng rắn chắc bất khả xâm phạm!
+   - `s07b` (`ai_i2v_jinna_vortex` + `ZenOrbCombatField("vortex")` 1080p + Face-Lock, **Im Lặng `4.0s`**): Vòng xoáy **Kết Giới Xá Lợi** giáng liên hoàn 10 đợt xung kích vàng rực giữa tâm đội hình ma tộc — đao kiếm hắc ám đập vào lớp hào quang miễn thương đều bật ngược tóe lửa trong khi từng đợt Xá Lợi quét văng toàn bộ trọng giáp Sa Đọa ra tứ phía!
+   - `s07c` (`jinna_aftermath_zoomout`): Toàn cảnh aerial Sân Thiền Định ngập ánh vàng thanh tẩy hình mạn đà la rực sáng, toàn bộ mũi đột kích ma tộc nằm gục tan tác khắp bậc đá, còn **Jinna** đứng trầm tĩnh bất động giữa tâm trận với chuỗi Linh Châu thanh tịnh xoay êm đềm!
+4. **Payoff 3 — Kết Mở Đơn Tuyến Chốt Mùa `S2B → Ignis [9/9]` (`s08`–`s09`):** Hồi 4 gọn `≤ 8.5s` — phía sau sân thiền, mưa thiên thạch hỏa ngục đỏ rực bất ngờ trút xuống **Tháp Trầm Tư**; giữa đám học giả hốt hoảng sơ tán, lão học giả râu tóc bạc trắng **Ignis** (`ignis_master_9x16.jpg`) ôm chặt chồng cổ thư quý giá và cây trượng cổ đứng kiên quyết giữa khung cửa rực lửa đỏ thề không bỏ lại tri thức (`s08`) → Cận mặt biểu tượng **Jinna** trầm mặc hướng mắt về phía Tháp Trầm Tư đang bốc cháy (`12 từ`) → **Cắt đen đột ngột!**
+
+---
+
+## Phân Cảnh & Lời Thoại (`13 cảnh · 11 thoại Gemini TTS · ~86s` — 0% Liệt Kê Chiêu)
+
+| Cảnh | Hồi / Nhịp | Motion | Nhân vật & Thoại (Phương ngữ miền Nam, ≤ 20 từ/câu) |
+| :-: | :--- | :-: | :--- |
+| **s00** | Hook 00:00 — **Sân Thiền Định Tháp Quang Minh** ngập khói đỏ: mũi đột kích trọng giáp quân đoàn Maloch vây kín sân đá chĩa đao vào **Jinna** đang tĩnh tọa điềm nhiên ở trung tâm | `B` (`rack_focus_drift`) | **Chỉ huy Vực Thẳm (`chi_huy`):** *"Mùi tà khí Linh Châu dẫn bọn ta tới tận đây, tên tăng lữ kia, giao thần khí ra ngay!"* |
+| **s01** | Hook — Cận mặt **Jinna** trầm tĩnh mở mắt: đôi mắt sâu thẳm bình thản, chuỗi **Linh Châu** vàng rực rung nhẹ phát sóng âm linh thiêng quanh vai | `D` (`ai_i2v`) | **Jinna (`jinna` — vang từ thần khí Linh Châu):** *"Thần khí không thuộc về bóng tối. Bước thêm một bước, nghiệp chướng sẽ tự thiêu rụi các ngươi."* |
+| **s02** | Hồi 1 — Hồi ức phục kích (`Canon` & **`S2B ← Xeniel`**): đêm đường hành hương ngập lửa, **Jinna** trọng thương giữa vòng vây thuộc hạ Maloch — **hồn tổ tiên trong Linh Châu** bùng sáng đánh bật địch mở đường lên Thánh Sơn | `B` (`pan_right_flashback`) | **Dẫn truyện (`nguoi_dan`):** *"Trọng thương dưới vòng phục kích của Maloch, hồn tổ tiên trong Linh Châu thức tỉnh mở đường lên Thánh Sơn."* |
+| **s03** | Hồi 1 — Khổ luyện Thiền tông cùng **Lauriel** (`Canon` & **`S2B ← Lauriel`**): trong Điện Gospel rực nắng quét ngang, **Jinna** ngồi kiết già chịu ánh sáng thanh tẩy đau đớn không hé lời dưới sự dẫn dắt của Đại Thiên Sứ **Lauriel** | `C` (`static_hold_light_sweep`) | **Dẫn truyện (`nguoi_dan`):** *"Qua lối Xeniel giữ, anh khổ luyện Thiền tông cùng Lauriel không một tiếng than để thanh tẩy tà khí!"* |
+| **s04** | Hồi 2 — Trở lại Sân Thiền Định: chuỗi **Linh Châu** giờ tỏa sáng vàng tinh khiết không còn khói đen; đội quân ma tộc gầm thét lao lên tưởng anh là pháp sư yếu ớt | `B` (`slow_pull_out_firelight`) | **Dẫn truyện (`nguoi_dan`):** *"Nay Linh Châu đã thanh tịnh, nhưng lũ ma tộc vẫn nhầm tưởng Đại Thiền Sư là pháp sư yếu đuối!"* |
+| **s05** | Hồi 2 — Thực chiến **`Loạn Hạt` & `Ấn Chú`**: **Jinna** vung tay phóng chuỗi hạt Linh Châu nảy liên hoàn tóe lửa giữa các kỵ sĩ ma tộc kèm luồng kình lực vàng xuyên thấu khiên sắt *(+ `ZenOrbCombatField` + Face-Lock)* | `D` (`ai_i2v_jinna_beads` + Face-Lock) | **Jinna (`jinna`):** *"Loạn tâm sinh diệt! Mỗi hạt châu nảy qua, tà niệm càng vỡ vụn trước kình lực xuyên thấu!"* |
+| **s06** | Hồi 2 — Thực chiến **`Hàng Yêu Phục Ma`** (Pháp sư càn lướt): thay vì lùi lại, **Jinna** lướt thẳng vào giữa vòng vây phóng sóng kình lực tròn khóa nặng bước chân toàn đội ma binh khiến tên chỉ huy kinh hoàng *(+ `ZenOrbCombatField` + Face-Lock)* | `D` (`ai_i2v_jinna_banish` + Face-Lock) | **Chỉ huy Vực Thẳm (`chi_huy`):** *"Cái gì?! Hắn không lùi mà lao thẳng vào giữa?! Kình lực gì nặng trĩu khóa cứng bước chân thế này?!"* |
+| **s07a** | Cao trào 1 — Khai mở **`Kết Giới Xá Lợi`**: toàn thân **Jinna** bứt tốc lao vào tâm trùng vây, hào quang miễn thương rực vàng cùng 10 hạt Xá Lợi & vòng kinh văn khổng lồ xoay cuồng *(+ `RelicSanctumField` 1080p)* | `B` (`jinna_sanctum_1080p`) | **Jinna (`jinna`):** *"Càng nhiều kẻ vây quanh, kết giới xá lợi càng bất hoại! Hãy chứng kiến ánh sáng thanh tẩy!"* |
+| **s07b** | Cao trào 2 — **10 Đợt `Kết Giới Xá Lợi` Càn Quét Giữa Tâm Địch** *(Im lặng `4.0s`)*: bão Xá Lợi vàng xoay rít đánh bật mọi lưỡi đao hắc ám khỏi giáp miễn thương và quét tung toàn đội trọng giáp Sa Đọa văng khắp sân đá *(+ `ZenOrbCombatField` + Face-Lock)* | `D` (`ai_i2v_jinna_vortex` + Face-Lock) | *(Không thoại — tiếng chuông đồng thiền tự vang trầm hùng, 10 đợt Xá Lợi xoay rít xé gió đập nát trọng giáp và sóng kình lực đẩy văng cả đội hình ma tộc!)* |
+| **s07c** | Cao trào 3 — Toàn cảnh Sân Thiền Định từ trên cao: pháp trận mạn đà la ánh vàng tan nhẹ trên sân đá ngập khói, cả mũi đột kích ma tộc gục tan tác quanh bóng dáng tĩnh tại bất động của Đại Thiền Sư *(+ `jinna_aftermath_zoomout`)* | `B` (`jinna_aftermath_zoomout`) | **Dẫn truyện (`nguoi_dan`):** *"Giữa vòng vây ma tộc, Đại Thiền Sư đứng bất động như đỉnh núi, nghiền nát cả mũi tiên phong hắc ám!"* |
+| **s08** | Hồi 4 (`≤ 8.5s`) — Mở đường chốt mùa **`S2B → Ignis [9/9]`**: mưa hỏa ngục đỏ rực trút xuống **Tháp Trầm Tư**, các học giả chạy tán loạn trong khi lão học giả **Ignis** ôm chặt cổ thư & trượng cổ kiên quyết đứng lại giữa biển lửa đỏ *(CHƯA có Thánh Hỏa trắng)* | `B` (`slow_pull_out_ash`) | **Ignis (`ignis`):** *"Mau rút đi! Dù biển lửa thiêu rụi Tháp Trầm Tư, ta thà chết chứ không bỏ lại cổ thư!"* |
+| **s09** | Kết mở đơn tuyến **`S2B → Ignis [9/9]`** — Cận mặt **Jinna** trầm mặc uy nghiêm ánh hỏa quang đỏ từ Tháp Trầm Tư phản chiếu bên chuỗi Linh Châu vàng (`12 từ`) → **Cắt đen đột ngột** | `D` (`ai_i2v`) | **Jinna (`jinna`):** *"Bóng tối chưa dừng — biển lửa đang nuốt chửng Tháp Trầm Tư!"* |
+| **s10** | Outro Card `VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ` + `[AOV Fan-Made · Dựa trên & Phóng tác]` + CTA `Season 2B: Tập cuối 9/9 Ignis sắp lên sóng!` | `A` (`static_hold`) | *(CTA chuẩn chốt Season 2B)* |
+
+---
+
+## Kế Hoạch Tài Nguyên Sản Xuất (Triển Khai Sau Khi Duyệt Kịch Bản)
+- **Master Character Sheets (`02_CAST/character_sheets/`):**
+  - *Đã khóa sẵn (tận dụng 100%):* `jinna_master_9x16.jpg` ✅ *(khóa chuẩn từ EP24)* · `lauriel_master_9x16.jpg` ✅ · `xeniel_master_9x16.jpg` ✅.
+  - *Tạo mới & khóa chuẩn lâu dài cho Tập Cuối Season 2B (`S2B [9/9]`):*
+    1. **`ignis_master_9x16.jpg`** — Sứ Giả Lửa Thiêng / Học Giả Tháp Trầm Tư *(lão pháp sư học giả cao quý ~65 tuổi của Vương quốc Okka / Tháp Quang Minh, mái tóc dài và bộ râu bạc trắng uy nghiêm, đôi mắt sâu sáng đầy trí tuệ, khoác áo choàng học giả trắng–vàng kim–đỏ thẫm thêu cổ tự Tháp Trầm Tư, tay cầm cây cổ trượng chạm khắc vàng đồng có khung lồng hỏa đỉnh — dùng trực tiếp cho tập đại kết cục `EP26 Ignis`!)*.
+- **Bảng giọng Gemini TTS (`02_CAST/cast.json` — `gemini-3.8-flash-tts`, 4 GIỌNG TÁCH BIỆT HOÀN TOÀN):**
+  - *Đã khóa sẵn:* `jinna` (`Umbriel` + âm vang thần khí Linh Châu) ✅ · `chi_huy` (`Fenrir`) ✅ · `nguoi_dan` (`Charon`) ✅.
+  - *Khóa mới lâu dài cho Season 2B (`EP26 Ignis`):*
+    - **`ignis` (`Alnilam`)** — giọng lão học giả miền Nam trầm ấm, uyên bác, khoan thai nhưng đanh thép kiên định khi tử thủ cổ thư Tháp Trầm Tư *(dùng chung cho `EP26 Ignis`, không dùng `asetrate`/`atempo`)*.
+- **Hiệu ứng Xá Lợi & Thiền Quang 1080p độc quyền (`03_ENGINE/gate4_compositor.py` & `gate3_audio.py`):**
+  - `RelicSanctumField` (`jinna_sanctum_1080p`) — vòng kết giới 10 hạt Xá Lợi vàng xoay tốc độ cao quanh Jinna, mạn đà la kinh văn phát sáng & lớp hào quang miễn thương rực rỡ ở `s07a`.
+  - `ZenOrbCombatField` (`ai_i2v_jinna_beads`, `ai_i2v_jinna_banish`, `ai_i2v_jinna_vortex`, `jinna_aftermath_zoomout`) — tia hạt `Loạn Hạt` nảy zigzag + chùm kình lực xuyên thấu `Ấn Chú` (`s05`), sóng tròn làm chậm `Hàng Yêu Phục Ma` (`s06`), bão 10 đợt `Kết Giới Xá Lợi` phản bật đòn đánh & rung chấn 2 nhịp (`s07b`), và mạn đà la thanh tẩy tỏa sáng (`s07c`).
+  - Âm thanh thiền tự chuyên biệt (tiếng chuông đồng thiền đường ngân sâu + tiếng hạt Linh Châu va chạm sắc vang + tiếng rít xoay 10 đợt Xá Lợi trong `gate3_audio.py`) + BGM procedural sạch bản quyền `assets/audio/bgm_jinna_zen_relics.wav`.

@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP25",
+  "approved_by": "Chủ kênh",
+  "note": "Approved Staging",
+  "timestamp": "2026-12-20T22:56:10+0700",
+  "episode_json_sha256": "8c47e63c0bac05397adad2d6513d1538af16e84dcb06fc2390bec1dc3b26439b",
+  "staging_mp4_sha256": "ebf24c95726ad5ac5b132c91c5210dd2c632e5332189247a0dc74207389cf61f",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

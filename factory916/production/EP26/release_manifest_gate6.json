@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP26",
+  "packaged_at": "2026-12-20T23:40:50+0700",
+  "title": "[Fan-Made] IGNIS — Sứ Giả Lửa Thiêng: Lửa Địa Ngục Hóa Thánh Hỏa Trắng Chốt Mùa Tháp Quang Minh | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP26/EP26_Ignis_SuGiaLuaThieng_916_FanMade.mp4",
+      "sha256": "b5675e40ee161fbc4fcecfd9c51909ca2c532cf43ba2bf93bf9319c26f62320f"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP26_Ignis_SuGiaLuaThieng_916_FanMade.mp4",
+      "sha256": "b5675e40ee161fbc4fcecfd9c51909ca2c532cf43ba2bf93bf9319c26f62320f"
+    },
+    "srt": {
+      "path": "factory916/production/EP26/EP26_Ignis_SuGiaLuaThieng_916.srt",
+      "sha256": "d4b4edf31c64b7c81ade9c9d4d2b022574287866a7d90de3b716bb27cae16a9d"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP26/EP26_cover_1080x1920.jpg",
+      "sha256": "6974f64aea181915ba0debfceb45d14547933ce1f1c98a308e1188615caedee5"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP26/PUBLISH_PACKAGE_EP26.md",
+      "sha256": "57c632eee6980a0db91fe3021163c5b003bfdfc89e6beaa0d63c0650cc5eb949"
+    }
+  }
+}

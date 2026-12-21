@@ -1,0 +1,391 @@
+{
+  "episode_id": "EP23",
+  "slug": "Lauriel_DaiThienSu_916",
+  "title": "[Fan-Made] LAURIEL — Đại Thiên Sứ: Vũ Điệu Đại Phán Xét Một Cân Năm Tại Điện Gospel | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Lauriel (Đại Thiên Sứ)",
+  "theme_accent_rgb": [
+    180,
+    248,
+    238
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 87.68,
+  "bgm": "assets/audio/bgm_archangel_gospel_cinema.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Quảng Trường Điện Gospel Rực Lửa: Năm Mặt Vây Kín Đại Thiên Sứ",
+      "start": 0.0,
+      "end": 9.01,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "QUẢNG TRƯỜNG ĐIỆN GOSPEL · THÁP QUANG MINH",
+      "lines": [
+        {
+          "id": "l01_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Sa Đọa",
+          "start": 0.36,
+          "duration": 8.29,
+          "mood": "Cười gằn ngạo mạn mỉa mai khi dẫn năm tên trọng giáp và pháp sư Vực Hỗn Mang vây kín Đại Thiên Sứ giữa quảng trường rực lửa",
+          "text": "Nghe đồn Đại Thiên Sứ từng không dám cất cánh, nay năm mặt vây kín, ngươi còn đường nào thoát?"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Lời Cảnh Cáo Của Chủ Điện Gospel",
+      "start": 9.01,
+      "end": 16.4,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2301,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dramatic high-fantasy AAA CGI vertical close-up portrait surrounded by drifting golden feathers and shimmering aqua-gold holy radiance (solo character, strictly NO distant small people): majestic Archangel Lauriel with flowing golden-blonde waves, ornate golden winged tiara halo-crown with aqua gems, luminous ivory-gold-teal celestial armor vestments, and colossal feathered ivory-gold wings fanning softly behind her gazes straight into the camera with serene uncompromising divine authority as her raised graceful hand channels a blazing golden-aqua star-glyph of holy fire.",
+      "lines": [
+        {
+          "id": "l02_lr",
+          "cast_key": "lauriel",
+          "speaker": "Lauriel",
+          "start": 9.37,
+          "duration": 6.67,
+          "mood": "Thanh thoát trang nghiêm mà sắc lạnh đầy uy quyền thiêng liêng, tuyệt đối không dung tha cho kẻ xâm phạm thánh điện",
+          "text": "Ta luôn bao dung kẻ biết hối cải, nhưng kẻ xâm phạm Điện Gospel sẽ không bao giờ được thứ tha!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức Điện Gospel: Thiệp Của Alice, Thiền Tông & Chữa Lành Linh Hồn (S2B ← Alice)",
+      "start": 16.4,
+      "end": 24.59,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 16.76,
+          "duration": 7.47,
+          "mood": "Trầm ấm giàu tình cảm tôn kính khi kể về tấm lòng từ bi gần gũi của Chủ Điện Gospel bên tấm thiệp của Alice",
+          "text": "Giữ thiệp của Alice bên tim, nàng từng dẫn đường thiền tông và chữa lành bao linh hồn đổ nát…"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Quá Khứ Vượt Qua Nỗi Sợ Độ Cao: Bung Nở Đôi Cánh Bất Bại",
+      "start": 24.59,
+      "end": 31.08,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 24.95,
+          "duration": 5.77,
+          "mood": "Xúc động hào hùng bi tráng khi kể khoảnh khắc thiên sứ trẻ từng sợ độ cao vẫn lao xuống vực cứu bạn và thức tỉnh đôi cánh rực sáng",
+          "text": "Từng bị khinh miệt vì sợ độ cao, lòng dũng cảm cứu bạn đã đánh thức đôi cánh bất bại ấy!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Trở Lại Quảng Trường Điện Gospel: Khai Chiến Giữa Năm Mặt Vây Kín",
+      "start": 31.08,
+      "end": 39.08,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "lines": [
+        {
+          "id": "l05_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 31.44,
+          "duration": 7.28,
+          "mood": "Trầm hùng uy lực dứt khoát khi năm tên trọng giáp gầm thét siết vòng vây còn đôi cánh Đại Thiên Sứ bừng sáng rực rỡ",
+          "text": "Từ bi với người hiền, nhưng trước kẻ phá luật và bóng tối, Đại Thiên Sứ chưa từng nương tay!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Thực Chiến Con Đường Sám Hối & Khắc Ấn Ký Trời Phạt",
+      "start": 39.08,
+      "end": 46.38,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_archangel_path",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 22,
+      "face_lock": {
+        "max_frame": 22,
+        "ellipse": [
+          0.4,
+          0.258,
+          0.042,
+          0.028
+        ],
+        "track_box": [
+          0.3,
+          0.19,
+          0.5,
+          0.33
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2315,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash or whiteout covering Lauriel's face or body. Smooth kinetic high-fantasy AAA CGI combat continuation of the exact starting frame on the marble Gospel plaza: Archangel Lauriel hovers steadily upper-left with her serene face clearly visible and her ivory-gold wings billowing gently while maintaining a focused golden-aqua beam down into the screaming horned Abyssal halberd knight in the lower-right foreground as marble debris flies outward and glowing golden star-sparks pulse on his dark spiked breastplate.",
+      "lines": [
+        {
+          "id": "l06_lr",
+          "cast_key": "lauriel",
+          "speaker": "Lauriel",
+          "start": 39.44,
+          "duration": 6.58,
+          "mood": "Uy nghiêm lạnh lùng thanh thoát đầy quyền lực khi vạch vệt thánh quang xé toạc hàng trọng giáp địch",
+          "text": "Ánh sáng phán xét đã giáng xuống, bước thêm một tấc tội lỗi của các ngươi sẽ tự thiêu rụi!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Thực Chiến Đôi Cánh Thuần Khiết: Lướt Vô Ảnh Né Sạch Bốn Lưỡi Đao",
+      "start": 46.38,
+      "end": 52.5,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_archangel_wings",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 20,
+      "face_lock": {
+        "max_frame": 20,
+        "ellipse": [
+          0.692,
+          0.208,
+          0.048,
+          0.032
+        ],
+        "track_box": [
+          0.59,
+          0.14,
+          0.79,
+          0.28
+        ]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2306,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Ultra-kinetic high-fantasy AAA CGI combat continuation of the exact starting frame on the smoking Gospel marble plaza: Archangel Lauriel glides swiftly upward-right in a burst of luminous golden-white angelic feathers evading four massive heavy dark blades that smash violently into empty cracked marble where she stood a split-second earlier, as three blazing golden-aqua homing holy bolts curve out from her wings and slam straight into the shocked Abyssal knights and hooded warlock.",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Sa Đọa",
+          "start": 46.74,
+          "duration": 5.4,
+          "mood": "Kinh hoàng gào lên mất bình tĩnh khi bốn lưỡi đại đao đều bổ vào khoảng không còn ba luồng thánh quang phản công găm thẳng vào giáp",
+          "text": "Cái gì?! Bốn lưỡi đao đều chém vào khoảng không, làm sao nó lướt xuyên qua cả trận hình vậy?!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào 1 — Khai Mở Pháp Trận Đại Phán Xét Toàn Quảng Trường",
+      "start": 52.5,
+      "end": 58.58,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "archangel_judgment_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "lines": [
+        {
+          "id": "l08_lr",
+          "cast_key": "lauriel",
+          "speaker": "Lauriel",
+          "start": 52.86,
+          "duration": 5.36,
+          "mood": "Dõng dạc thánh khiết vang vọng đầy uy áp tối thượng khi dang rộng đôi cánh khai mở pháp trận Đại Phán Xét",
+          "text": "Trong thánh điện ánh sáng này, mọi bóng tối đều phải quỳ gối trước Đại Phán Xét!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào 2 — Vũ Điệu 1 Cân 5 & Chuỗi Nổ Trời Phạt Sát Thương Chuẩn (Im Lặng 4.0s)",
+      "start": 58.58,
+      "end": 62.58,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_archangel_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "max_frame": 48,
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "sfx_gain": 0.44,
+      "sfx_offset": 0.18,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2379,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Epic slow-motion high-fantasy AAA CGI combat continuation of the exact starting frame on the blazing Gospel sanctuary plaza under dark stormy twilight clouds: sweeping warm golden-white angelic dash arcs streak across the glowing golden floor rune circle as crisp star-shaped warm golden-ivory holy explosions shatter the dark spiked armor of the five heavy Abyssal knights and hooded warlock, hurling them violently backward in slow motion amid flying marble debris, golden sparks, and drifting white feathers.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào 3 — Toàn Cảnh Điện Gospel Ngập Mưa Lông Vũ Chiến Thắng",
+      "start": 62.58,
+      "end": 69.56,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "archangel_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 62.94,
+          "duration": 6.26,
+          "mood": "Trầm hùng tráng lệ đầy thán phục khi toàn cảnh quảng trường bừng sáng mưa lông vũ và năm bộ trọng giáp Sa Đọa nằm gục tan tác",
+          "text": "Một mình giữa trùng vây, vũ điệu ánh sáng của Đại Thiên Sứ nghiền nát cả đội tiên phong hắc ám!"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Sứ Giả Thần Khải Xeniel Giáng Phàm Sát Cánh (S2B → Xeniel [7/9])",
+      "start": 69.56,
+      "end": 75.98,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_xn",
+          "cast_key": "xeniel",
+          "speaker": "Xeniel",
+          "start": 69.92,
+          "duration": 5.7,
+          "mood": "Trầm vang chính trực uy nghiêm đầy khí phách xả thân khi giáng phàm cùng tấm khiên và cây chùy ánh sáng sát cánh bên Lauriel",
+          "text": "Quân Vực Thẳm đã áp sát chân Thánh Sơn, Lauriel! Để tấm khiên này cùng nàng giữ Tháp Quang Minh!"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở Đơn Tuyến S2B → Xeniel — Lời Thề Điện Gospel Không Bao Giờ Tắt",
+      "start": 75.98,
+      "end": 82.88,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2309,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic luminous golden-and-aqua photorealistic high-fantasy AAA CGI vertical close-up portrait (solo character, strictly NO distant small people): serene majestic Archangel Lauriel with flowing golden-blonde waves swaying softly in the dawn breeze, ornate golden winged aqua-gem crown, pearlescent ivory-gold-teal celestial armor, and colossal feathered ivory-gold wings catching warm sunlight gazes calmly and resolutely straight into the camera as glowing white-gold feathers and divine sunbeams drift behind her.",
+      "lines": [
+        {
+          "id": "l11_lr",
+          "cast_key": "lauriel",
+          "speaker": "Lauriel",
+          "start": 76.34,
+          "duration": 6.24,
+          "mood": "Thanh thoát kiên định sâu lắng như lời thề bất diệt của Chủ Điện Gospel trước khi cắt đen đột ngột",
+          "text": "Chừng nào đôi cánh này còn dang rộng, ánh sáng Điện Gospel sẽ không bao giờ tắt!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 82.88,
+      "end": 87.68,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "LAURIEL — ĐẠI THIÊN SỨ",
+    "question": "Theo bạn, khi Sứ Giả Thần Khải Xeniel giáng phàm ở tập kế tiếp, tấm khiên ánh sáng của anh sẽ chặn đứng đại quân Vực Thẳm ra sao?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — Season 2B: Tập 7/9 Xeniel sắp lên sóng!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "ĐẠI PHÁN XÉT 1 CÂN 5",
+      "ĐẠI THIÊN SỨ LAURIEL"
+    ],
+    "thumbnail_kicker": "AOV · BÌNH NGUYÊN KÝ",
+    "summary": "Là Chủ Điện Gospel và bán thần ấm áp gần gũi nhất Tháp Quang Minh, Lauriel từng bị khinh miệt vì nỗi sợ độ cao — cho tới ngày lòng dũng cảm cứu bạn đã đánh thức đôi cánh ánh sáng bất bại! Khi đội tiên phong trọng giáp Vực Hỗn Mang vây kín năm mặt Quảng Trường Điện Gospel, Đại Thiên Sứ tung trọn vũ điệu Con Đường Sám Hối, Đôi Cánh Thuần Khiết né sạch bốn lưỡi đại đao và khai mở Đại Phán Xét kích nổ Trời Phạt nghiền nát cả đội quân hắc ám, trước khi Sứ Giả Thần Khải Xeniel giáng phàm sát cánh!",
+    "alt_titles": [
+      "[Fan-Made] LAURIEL — Đại Thiên Sứ: Vũ Điệu Đại Phán Xét 1 Cân 5 Tại Điện Gospel! #LienQuanMobile #Shorts",
+      "[Fan-Made] Từng Sợ Độ Cao Đến Đại Thiên Sứ Bất Bại: Đôi Cánh Thuần Khiết Của Lauriel! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Né Sạch 4 Lưỡi Đao & Nổ Trời Phạt Hủy Diệt: Đại Thiên Sứ Lauriel! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Từng bị khinh miệt vì nỗi sợ độ cao, nhưng khi bước vào vòng pháp trận Đại Phán Xét thì Đại Thiên Sứ Lauriel trở thành vũ công bất khả xâm phạm của cả Athanor! Bạn ấn tượng nhất pha Đôi Cánh Thuần Khiết né sạch 4 lưỡi đao hay màn nổ Trời Phạt 1 cân 5?"
+  }
+}

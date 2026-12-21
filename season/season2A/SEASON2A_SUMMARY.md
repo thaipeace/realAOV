@@ -2,9 +2,10 @@
 
 - **Hệ sinh thái:** `VẠN CHUYỆN (VCH)` · **Series:** `AOV - BÌNH NGUYÊN KÝ` (`[Fan-Made · Dựa trên & Phóng tác]`)
 - **Kỷ nguyên Canon:** Kỷ nguyên 1 — 1.000+ năm trước (*Thánh Sơn Orphean – Tháp Quang Minh Veda – Ngục U Ảnh – Tháp Linh Hồn – Vực Hỗn Mang Lokheim*)
-- **Trạng thái hoàn thiện:** ✅ **8 / 8 TẬP — 100% GATE 6 PRODUCTION HOÀN TẤT** *(8/8 tiêu chí QA & 100% Copyright Guard PASS trên toàn bộ 8 tập)*
-- **Định dạng Master:** `1080×1920` (9:16 Vertical Shorts), `24fps`, H.264 High Profile, âm thanh chuẩn broadcast `-19.5..-19.3 dBFS` (`peak ≤ -1.4 dB`)
-- **Tổng thời lượng trọn mùa:** **12 phút 48 giây (`768.33s`)** · **Tổng dung lượng Master MP4:** **`638.6 MB`**
+- **Trạng thái hoàn thiện:** ✅ **8 / 8 TẬP SHORT 9:16 + 1 PHIM ĐIỆN ẢNH TRỌN MÙA 16:9 (`S2_MOVIE`) — 100% GATE 6 PRODUCTION HOÀN TẤT** *(8/8 tiêu chí QA & 100% Copyright Guard PASS trên toàn bộ 8 tập Short và bản Movie 16:9)*
+- **Định dạng Master:**
+  - **Series Shorts 9:16:** `1080×1920`, `24fps`, H.264 High Profile, tổng **`12 phút 48 giây` (`768.33s`)**, **`638.6 MB`** (`06_RENDERED_SHORTS/`), âm thanh `-19.5..-19.3 dBFS` (`peak ≤ -1.4 dB`).
+  - **Phim Điện Ảnh 16:9 (`S2_MOVIE`):** `1920×1080` Full HD Cinema, `24fps`, **`5 phút 52 giây` (`351.83s`)**, **`274.38 MB`** (`06_RENDERED_VIDEOS/`), âm thanh `-19.4 dB` (`peak -3.0 dB`).
 
 ---
 
@@ -22,6 +23,21 @@
 | **6 / 8** | `EP16` | **Ilumia** *(Nữ Thần Ánh Sáng)* | **🔁 `S2A, S7A`** | `94.35s` | `85.5 MB` | `06_RENDERED_SHORTS/EP16_Ilumia_NuThanAnhSang_916_FanMade.mp4` | `factory916/production/EP16/PUBLISH_PACKAGE_EP16.md` |
 | **7 / 8** | `EP17` | **Veera** *(Nữ Hoàng Bóng Đêm)* | **🔁 `S2A, S2B, S3A, S6A`** | `99.50s` | `86.4 MB` | `06_RENDERED_SHORTS/EP17_Veera_NuHoangBongDem_916_FanMade.mp4` | `factory916/production/EP17/PUBLISH_PACKAGE_EP17.md` |
 | **8 / 8** | `EP18` | **Maloch** *(Ma Vương Quản Ngục)* | **🔁 `S2A, S3A, S8B`** | `100.96s` | `83.8 MB` | `06_RENDERED_SHORTS/EP18_Maloch_MaVuongQuanNguc_916_FanMade.mp4` | `factory916/production/EP18/PUBLISH_PACKAGE_EP18.md` |
+
+---
+
+## 1B. Phiên Bản Phim Điện Ảnh Trọn Mùa 16:9 (`S2_MOVIE` · `factory169/`)
+
+> **Điểm khác biệt cốt lõi:** `S2_MOVIE` **KHÔNG** phải bản ghép lại 8 tập Short 9:16 mà được **tái cấu trúc và dựng mới hoàn toàn cho khung ngang điện ảnh `1920×1080`** theo kịch bản sử thi 3 Hồi đa tuyến (29 keyframe 16:9 mới khóa 12 Character Sheets + 10 clip AI Video I2V 16:9 + Multi-Face Face-Lock 1080p trên 9 khuôn mặt + 13 chủ đề nhạc nền giao hưởng đa Hồi + thẻ chuyển Chương/địa danh + đại cao trào **`MythicSchismClimaxField`** khi Edras Song Diện giáng thế + Post-Credit **`Veera & Aleister`** mở thẳng sang **Season 2B**).
+
+| Mã SX | Định dạng | Thời lượng | Dung lượng | Video Master 16:9 (`06_RENDERED_VIDEOS/`) | Thumbnail & Gói xuất bản (`factory169/production/S2_MOVIE/`) |
+| :-: | :-: | :-: | :-: | :--- | :--- |
+| **`S2_MOVIE`** | `1920×1080` (16:9 Cinema) | **`351.83s`** (`5p52s`) | **`274.38 MB`** | `06_RENDERED_VIDEOS/S2_MOVIE_Season2A_KhoiNguyenThanMa_ThanMaPhanLy_169_FanMade.mp4` | `S2_MOVIE_thumbnail_1280x720.jpg` · `PUBLISH_PACKAGE_S2_MOVIE.md` |
+
+### Ghi chú phát hành bản Phim Điện Ảnh 16:9 (`Release Notes`)
+- **Cấu trúc 3 Hồi cài–trả:** Mở màn (`s00–s01`: Thánh Sơn Orphean nứt đôi & Volkath bẻ xiềng Veda) → **Chương I: Thánh Sơn Nứt Vỡ** (`s02–s07`: lời thề Edras–Tamyn · Tứ Đại Mỹ Nhân Veda · đêm Khe Nứt Marja–Volkath · Volkath đánh tan thân xác Edras · Tamyn nén hắc ám giữ Cấm Địa · mùa đông Edras trao Quang Minh Thần Lực cho thiếu niên tóc trắng) → **Chương II: Bốn Bóng Hồng Đọa Lạc** (`s08–s17`: Ilumia đày Marja xuống Ngục U Ảnh · Marja nuôi bầy Ảnh Trùng phá phong ấn · Kahlii rũ bỏ túi da dựng Tháp Linh Hồn · Ilumia & Veera phân ly · Volkath dựng Lokheim trao Quỷ Kiếm cho Maloch · nghịch lý Maloch ngủ yên bên lòng Veera · Edras giác ngộ Song Diện) → **Chương III: Thần Ma Phân Ly & Đại Cao Trào** (`s18–s25`: Tamyn `Thánh Thương Quy Tụ` · Veera `Tiểu Quỷ` · Ilumia `Thần Trận` · Volkath `Bất Tử Ma Thân` & Maloch `Luyện Ngục` · **Edras Song Diện `MythicSchismClimaxField`** chia đôi đại lục Athanor) → **Hồi Kết & Post-Credit** (`s26–s28`: đối thoại Ilumia–Edras tại Điện Cloud · toàn cảnh Kahlii–Marja–Maloch · **Veera & Aleister** kích hoạt Ma Trận dưới tia sét Thánh Sơn mở thẳng sang **Season 2B**).
+- **Nâng cấp kỹ thuật mới đi kèm:** Hiệu ứng đại cao trào 16:9 1080p **`MythicSchismClimaxField`** (`mythic_schism_climax_1080p`), xung kích song sắc **`ai_i2v_schism_impact`** và bộ **13 chủ đề nhạc nền giao hưởng đa Hồi** (`bgm_s2_movie_cinema.wav`) trong `03_ENGINE/gate3_audio.py` và `gate4_compositor.py`.
+- **Chiến lược phát hành chốt mùa:** Đăng trên YouTube (video ngang 16:9) & Facebook Watch **sau Tập 8/8 Maloch 1–2 ngày** (khung giờ vàng 19:30–20:30 cuối tuần), thêm vào vị trí kết Playlist Season 2A (`9/9`) và gắn **Related Video** từ các tập Shorts Season 2A trỏ sang `S2_MOVIE` để tối đa hóa Watch Time.
 
 ---
 

@@ -1,0 +1,13 @@
+{
+  "episode_id": "S3_MOVIE",
+  "approved_by": "Chủ kênh",
+  "note": "Approved S3_MOVIE Staging 16:9 for Production",
+  "timestamp": "2026-12-21T11:24:10+0700",
+  "episode_json_sha256": "e81c1f3e46420a08b69634c83fbcfcd45877b5bb54515bfefd474e31c6f94e43",
+  "staging_mp4_sha256": "972b1805799cd2365fcb9464f3ab9460ab71357c2827b3ac744a9767fdea4ea9",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

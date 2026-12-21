@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP21",
+  "approved_by": "Chủ kênh",
+  "note": "Approved Staging",
+  "timestamp": "2026-12-19T10:39:56+0700",
+  "episode_json_sha256": "bd5dd6050432b1aacad516ee6d619664860041cf6380b5e1686a305271290b29",
+  "staging_mp4_sha256": "a0bd670e6db6c37f2ad75dce2f84f0d8db2ac68dd15d947788f03679c82c484f",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

@@ -253,6 +253,51 @@
       "style": "Giọng nam thanh niên bán thần miền Nam Sài Gòn khoảng 24 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc sáng sắc bén, lạnh lùng, kiêu hãnh tự phụ đầy khí chất vương giả của Hoàng Tử Lôi Quang không nể mặt bất kỳ ai; giữ cố định một tông giọng duy nhất, ngắt nghỉ sắc lạnh đầy uy áp.",
       "subtitle_rgb": [168, 234, 255],
       "af": "highpass=f=76,equalizer=f=190:width_type=o:width=1.2:g=1.8,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    },
+    "alice": {
+      "label": "Alice — Tiểu Thần Thiện Lương (Nữ tư tế trẻ hoàng tộc Norman, trong sáng ấm áp, kiên cường dũng cảm)",
+      "label_short": "ALICE",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Autonoe",
+      "style": "Giọng nữ trẻ miền Nam Sài Gòn khoảng 16 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc trong sáng, ấm áp thiện lương, dịu dàng nhưng ẩn chứa nét lanh lợi kiên cường và lòng dũng cảm của nữ tư tế hoàng tộc Norman; giữ cố định một tông giọng duy nhất, giàu cảm xúc tự nhiên, không giả tạo hay nhõng nhẽo.",
+      "subtitle_rgb": [255, 240, 186],
+      "af": "highpass=f=82,equalizer=f=210:width_type=o:width=1.2:g=1.6,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    },
+    "lauriel": {
+      "label": "Lauriel — Đại Thiên Sứ (Nữ bán thần ~27t, thanh thoát cao quý, từ bi ấm áp mà quyết liệt uy nghiêm)",
+      "label_short": "LAURIEL",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Erinome",
+      "style": "Giọng nữ bán thần miền Nam Sài Gòn khoảng 27 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc thanh thoát trong trẻo, cao quý, ấm áp từ bi gần gũi nhưng ẩn chứa uy nghiêm kiên quyết không dung tha cái ác của Đại Thiên Sứ Chủ Điện Gospel; giữ cố định một tông giọng duy nhất, ngắt nghỉ khoan thai giàu nội lực.",
+      "subtitle_rgb": [210, 252, 244],
+      "af": "highpass=f=76,equalizer=f=185:width_type=o:width=1.2:g=1.8,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    },
+    "xeniel": {
+      "label": "Xeniel — Sứ Giả Thần Khải (Nam thiên sứ chiến binh ~34t, trầm vang chính trực, uy nghiêm như tường thành)",
+      "label_short": "XENIEL",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Iapetus",
+      "style": "Giọng nam thiên sứ chiến binh miền Nam Sài Gòn khoảng 34 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc trầm vang chính trực, uy nghiêm vững chãi và đầy tinh thần xả thân bảo hộ Tháp Quang Minh của Sứ Giả Thần Khải; giữ cố định một tông giọng duy nhất, ngắt nghỉ dõng dạc đầy uy lực.",
+      "subtitle_rgb": [255, 242, 198],
+      "af": "highpass=f=70,equalizer=f=155:width_type=o:width=1.2:g=2.0,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=115:makeup=2dB,alimiter=limit=0.92"
+    },
+    "jinna": {
+      "label": "Jinna — Đại Thiền Sư (Nam thiền sư ~33t, trầm tĩnh sâu lắng, vang nhẹ như âm thanh từ thần khí Linh Châu)",
+      "label_short": "JINNA",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Umbriel",
+      "style": "Giọng nam thiền sư miền Nam Sài Gòn khoảng 33 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc trầm tĩnh sâu lắng, điềm đạm súc tích và mang độ cộng hưởng linh thiêng như âm thanh phát ra từ chuỗi thần khí Linh Châu cổ xưa; giữ cố định một tông giọng duy nhất, ngắt nghỉ khoan thai đầy trí tuệ.",
+      "subtitle_rgb": [255, 226, 166],
+      "af": "highpass=f=85,equalizer=f=170:width_type=o:width=1.2:g=1.8,aecho=0.85:0.75:45|92:0.20|0.10,acompressor=threshold=-18dB:ratio=2.5:attack=10:release=120:makeup=2dB,alimiter=limit=0.91"
+    },
+    "ignis": {
+      "label": "Ignis — Sứ Giả Lửa Thiêng / Lão Học Giả Tháp Trầm Tư (Nam ~65t, trầm ấm uyên bác, kiên định bất khuất)",
+      "label_short": "IGNIS",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Alnilam",
+      "style": "Giọng lão học giả miền Nam Sài Gòn khoảng 65 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc trầm ấm uyên bác, khoan thai trang trọng nhưng ẩn chứa ý chí sắt đá kiên định sẵn sàng tử thủ bảo vệ tri thức Tháp Trầm Tư đến hơi thở cuối cùng; giữ cố định một tông giọng duy nhất, giàu cảm xúc điện ảnh.",
+      "subtitle_rgb": [255, 244, 210],
+      "af": "highpass=f=70,equalizer=f=150:width_type=o:width=1.2:g=2.1,acompressor=threshold=-18dB:ratio=2.5:attack=9:release=115:makeup=2dB,alimiter=limit=0.92"
     }
   }
 }

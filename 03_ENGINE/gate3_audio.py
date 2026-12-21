@@ -134,6 +134,101 @@ def _lightning_crack(dur_s: float = 0.85, seed: int = 2020) -> np.ndarray:
     return (snap + cr * np.exp(-t * 2.4) + buzz).astype(np.float32)
 
 
+def _arrow_snap(dur_s: float = 0.34, pitch_mul: float = 1.0, seed: int = 2120) -> np.ndarray:
+    """Crisp taut bowstring twang + high-speed radiant solar arrow zip."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    twang = (np.sin(2 * np.pi * 240.0 * pitch_mul * t) * 0.55 + np.sin(2 * np.pi * 620.0 * pitch_mul * t) * 0.30) * np.exp(-t * 18.0)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 3200.0 * pitch_mul) / 1100.0) ** 2)
+    zip_s = np.fft.irfft(spec * bp, n).astype(np.float32)
+    zip_s /= max(np.max(np.abs(zip_s)), 1e-6)
+    chime = np.sin(2 * np.pi * 1760.0 * pitch_mul * t) * np.exp(-t * 11.0) * 0.16
+    return (twang * 0.65 + zip_s * np.sin(np.pi * t / dur_s) * 0.55 + chime).astype(np.float32)
+
+
+def _chrono_chime(dur_s: float = 1.4, base_hz: float = 523.25) -> np.ndarray:
+    """Celestial astronomical clock bell resonance + crystalline time-lock overtones."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    bell = (
+        0.55 * np.sin(2 * np.pi * base_hz * t) * np.exp(-t * 2.2)
+        + 0.28 * np.sin(2 * np.pi * base_hz * 2.003 * t) * np.exp(-t * 3.8)
+        + 0.14 * np.sin(2 * np.pi * base_hz * 3.01 * t) * np.exp(-t * 5.6)
+        + 0.08 * np.sin(2 * np.pi * base_hz * 4.52 * t) * np.exp(-t * 7.5)
+    )
+    tick = np.sin(2 * np.pi * 2400.0 * t) * np.exp(-t * 48.0) * 0.35
+    return (bell + tick).astype(np.float32)
+
+
+def _shield_clang(dur_s: float = 1.25, base_hz: float = 392.0, seed: int = 2420) -> np.ndarray:
+    """Heavy metallic celestial shield block + crystalline sacred rune ring."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    hit = rng.standard_normal(n).astype(np.float32) * np.exp(-t * 34.0) * 0.55
+    metal = (
+        0.52 * np.sin(2 * np.pi * base_hz * t) * np.exp(-t * 3.2)
+        + 0.30 * np.sin(2 * np.pi * base_hz * 2.41 * t) * np.exp(-t * 5.0)
+        + 0.18 * np.sin(2 * np.pi * base_hz * 3.87 * t) * np.exp(-t * 7.2)
+        + 0.12 * np.sin(2 * np.pi * base_hz * 5.12 * t) * np.exp(-t * 9.5)
+    )
+    return ((hit + metal) * _env(n, 0.004, 0.15)).astype(np.float32)
+
+
+def _celestial_horn(dur_s: float = 2.0, base_hz: float = 146.83) -> np.ndarray:
+    """Heroic cathedral brass fanfare swell for Xeniel's Angelic Splendor."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    vib = 1.0 + 0.003 * np.sin(2 * np.pi * 4.2 * t) * np.clip(t / 0.4, 0, 1)
+    sig = (
+        0.48 * np.sin(2 * np.pi * base_hz * vib * t)
+        + 0.34 * np.sin(2 * np.pi * base_hz * 2.0 * vib * t)
+        + 0.22 * np.sin(2 * np.pi * base_hz * 3.0 * vib * t)
+        + 0.12 * np.sin(2 * np.pi * base_hz * 4.0 * vib * t)
+        + 0.06 * np.sin(2 * np.pi * base_hz * 5.0 * vib * t)
+    )
+    return (np.tanh(sig * 1.15) * 0.72 * _env(n, 0.22, 0.55)).astype(np.float32)
+
+
+def _temple_bell(dur_s: float = 2.6, base_hz: float = 130.81) -> np.ndarray:
+    """Deep bronze Zen monastery temple bell strike + long shimmering harmonic hum."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    strike = np.random.default_rng(2520).standard_normal(n).astype(np.float32) * np.exp(-t * 36.0) * 0.24
+    bell = (
+        0.54 * np.sin(2 * np.pi * base_hz * t) * np.exp(-t * 1.15)
+        + 0.30 * np.sin(2 * np.pi * base_hz * 2.002 * t) * np.exp(-t * 2.05)
+        + 0.18 * np.sin(2 * np.pi * base_hz * 2.756 * t) * np.exp(-t * 3.10)
+        + 0.12 * np.sin(2 * np.pi * base_hz * 4.07 * t) * np.exp(-t * 4.60)
+        + 0.06 * np.sin(2 * np.pi * base_hz * 5.42 * t) * np.exp(-t * 6.40)
+    )
+    return ((strike + bell) * _env(n, 0.008, 0.28)).astype(np.float32)
+
+
+def _white_flame_roar(dur_s: float = 1.9, seed: int = 2620) -> np.ndarray:
+    """Purifying sacred White Holy Flame surge + celestial crystalline shimmer."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 360.0) / 280.0) ** 2) + 0.50 * np.exp(-0.5 * ((f - 1800.0) / 950.0) ** 2)
+    roar = np.fft.irfft(spec * bp, n).astype(np.float32)
+    roar /= max(np.max(np.abs(roar)), 1e-6)
+    shimmer = (
+        0.26 * np.sin(2 * np.pi * 880.0 * t)
+        + 0.18 * np.sin(2 * np.pi * 1318.51 * t)
+        + 0.12 * np.sin(2 * np.pi * 1760.0 * t)
+    ) * np.exp(-t * 1.8)
+    env = _env(n, 0.08, 0.45) * (0.65 + 0.35 * np.sin(np.pi * t / dur_s))
+    return ((roar * 0.62 + shimmer) * env).astype(np.float32)
+
+
 def run_gate3(ep: Episode) -> Path:
     total_dur = float(ep.data["duration_sec"])
     n_total = int(total_dur * SR)
@@ -229,6 +324,276 @@ def run_gate3(ep: Episode) -> Path:
             _add(bgm, _pad([61.74, 123.47, 146.83, 185.0], max(0.5, dur - 0.05), 0.6, 0.08, shimmer=0.05), st, 0.18)
             _add(sfx, _boom(2.0, 96.0, 28.0), st + 0.40, 0.38)
             bgm[int(en * SR) :] = 0.0
+        elif mtheme == "s2_prologue_orphean":
+            # Mythic Mount Orphean storm omen: ancient D-minor celestial choir drone + deep thunder
+            _add(bgm, _pad([73.42, 110.0, 146.83, 174.61, 220.0], dur + 0.15, 0.45, 0.55, shimmer=0.07), st, 0.30)
+            _add(sfx, _boom(2.0, 115.0, 30.0), st + 0.30, 0.36)
+            _add(sfx, _lightning_crack(1.05, 3200 + int(sc.get("index", 0))), st + 0.85, 0.34, pan=-0.18)
+            _add(sfx, _whoosh(min(3.2, dur), 321, 0.28), st + 0.12, 0.48)
+        elif mtheme == "s2_orphean_oath":
+            # Noble solemn Lydian brass & harp for Edras, Tamyn & Mount Orphean Golden Era
+            _add(bgm, _pad([87.31, 130.81, 174.61, 220.0, 261.63], dur + 0.15, 0.55, 0.65, shimmer=0.09), st, 0.29)
+            _add(sfx, _celestial_horn(2.2, 146.83), st + 0.35, 0.24)
+            oath = [523.25, 659.25, 783.99, 880.0, 783.99, 659.25]
+            for k, ts in enumerate(np.arange(st + 0.45, en - 0.45, 0.95)):
+                _add(bgm, _note(oath[k % len(oath)], 0.95, 3.6), ts, 0.058, pan=0.18 if k % 2 else -0.18)
+        elif mtheme == "s2_abyss_temptation":
+            # Haunting dark C# minor pulse + eerie abyssal drift for Rift pact & Forbidden Gate
+            _add(bgm, _pad([69.30, 103.83, 138.59, 164.81], dur + 0.15, 0.45, 0.55, shimmer=0.05), st, 0.30)
+            for ts in np.arange(st + 0.35, en - 0.35, 1.25):
+                _add(bgm, _boom(0.50, 90.0, 34.0), ts, 0.23)
+            _add(sfx, _whoosh(min(3.0, dur), 324, 0.25), st + 0.15, 0.46)
+            _add(sfx, _riser(min(2.2, max(0.8, dur - 0.4)), 85.0, 390.0), max(st, en - 2.2), 0.19)
+        elif mtheme == "s2_schism_war":
+            # Fierce Mount Orphean rupture duel: Volkath shattering Edras
+            _add(bgm, _pad([82.41, 123.47, 164.81, 246.94], dur + 0.15, 0.20, 0.40, shimmer=0.11), st, 0.40)
+            for ts in np.arange(st + 0.12, en - 0.20, 0.58):
+                _add(bgm, drum, ts, 0.31)
+            _add(sfx, _lightning_crack(1.15, 3205), st + 0.45, 0.42, pan=0.22)
+            _add(sfx, _boom(2.1, 185.0, 28.0), st + 0.50, 0.48)
+        elif mtheme == "s2_quiet_lament":
+            # Sparse poignant cello & crystalline snow/sanctum bells (intentional emotional breather)
+            _add(bgm, _pad([73.42, 110.0, 174.61], dur + 0.15, 0.85, 1.05, shimmer=0.03), st, 0.18)
+            for off, f, d in [(0.7, 587.33, 2.2), (3.2, 523.25, 2.1), (5.8, 440.0, 2.4), (8.4, 392.0, 2.2)]:
+                if st + off < en - 0.5:
+                    _add(bgm, _note(f, d), st + off, 0.062, pan=-0.15)
+        elif mtheme == "s2_goddess_mask":
+            # Cold sovereign cathedral glass harmonics & high-tension Veda strings for Ilumia
+            _add(bgm, _pad([98.0, 146.83, 220.0, 293.66], dur + 0.15, 0.50, 0.60, shimmer=0.12), st, 0.27)
+            _add(sfx, _chrono_chime(1.8, 587.33), st + 0.30, 0.26, pan=0.16)
+            for off, f, d in [(0.8, 783.99, 1.6), (3.1, 739.99, 1.5), (5.6, 659.25, 1.8), (8.0, 587.33, 2.0)]:
+                if st + off < en - 0.5:
+                    _add(bgm, _note(f, d, 3.0), st + off, 0.056, pan=0.20)
+        elif mtheme == "s2_prison_wraith":
+            # Subterranean gothic drone & pulsing shadow swarm power for Marja in Nguc U Anh
+            is_break = preset == "shadow_swarm_1080p"
+            _add(bgm, _pad([65.41, 98.0, 146.83, 196.0], dur + 0.15, 0.35, 0.45, shimmer=0.09 if is_break else 0.05), st, 0.38 if is_break else 0.31)
+            step = 0.62 if is_break else 1.05
+            for ts in np.arange(st + 0.18, en - 0.25, step):
+                _add(bgm, _boom(0.48, 96.0, 32.0), ts, 0.29 if is_break else 0.23)
+            if is_break:
+                _add(sfx, _riser(max(2.0, dur - 0.6), 105.0, 680.0), st + 0.4, 0.26)
+                _add(sfx, _boom(2.0, 175.0, 28.0), st + 0.35, 0.44)
+        elif mtheme == "s2_soul_tower":
+            # Bittersweet ethereal choir & resonant temple chimes for Kahlii's Soul Tower
+            _add(bgm, _pad([82.41, 130.81, 196.0, 246.94, 329.63], dur + 0.15, 0.65, 0.85, shimmer=0.10), st, 0.26)
+            _add(sfx, _temple_bell(2.6, 164.81), st + 0.30, 0.30)
+            for off, f, d in [(0.6, 659.25, 1.9), (2.9, 783.99, 1.8), (5.2, 987.77, 2.0), (7.6, 783.99, 2.2)]:
+                if st + off < en - 0.5:
+                    _add(bgm, _note(f, d, 4.0), st + off, 0.060, pan=-0.20)
+        elif mtheme == "s2_lokheim_rise":
+            # Heavy volcanic anvil war drums & infernal low brass for Volkath & Maloch founding Lokheim
+            _add(bgm, _pad([55.0, 82.41, 110.0, 155.56], dur + 0.15, 0.30, 0.45, shimmer=0.06), st, 0.35)
+            for ts in np.arange(st + 0.20, en - 0.25, 0.78):
+                _add(bgm, _boom(0.62, 108.0, 30.0), ts, 0.31)
+            _add(sfx, _fire(dur), st, 0.18)
+            _add(sfx, _celestial_horn(2.2, 110.0), st + 0.40, 0.28)
+        elif mtheme == "s2_dual_awakening":
+            # Transcendent Light+Dark convergence swell for Edras's Dual-Form Enlightenment
+            _add(bgm, _pad([73.42, 110.0, 146.83, 220.0, 293.66, 369.99], dur + 0.15, 0.55, 0.65, shimmer=0.15), st, 0.34)
+            _add(sfx, _riser(max(2.0, dur - 0.5), 95.0, 740.0), st + 0.35, 0.26)
+            _add(sfx, _chrono_chime(2.0, 587.33), st + 0.45, 0.30)
+        elif mtheme == "s2_final_schism":
+            # Grand Act III Mythological Climax: Tamyn, Veera, Ilumia, Volkath+Maloch & Dual-Form Edras!
+            is_peak = preset in ("holy_spear_convergence_1080p", "cataclysm_array_1080p", "mythic_schism_climax_1080p", "ai_i2v_schism_impact", "battlefield_breakout_zoomout")
+            ch = [110.0, 164.81, 220.0, 293.66, 440.0] if is_peak else [82.41, 146.83, 220.0, 293.66, 349.23]
+            _add(bgm, _pad(ch, dur + 0.15, 0.15, 0.35, shimmer=0.16 if is_peak else 0.10), st, 0.46 if is_peak else 0.40)
+            for ts in np.arange(st + 0.10, en - 0.20, 0.54):
+                _add(bgm, drum, ts, 0.32)
+            arp = [587.33, 698.46, 880.0, 1174.66, 1046.50, 880.0]
+            for k, ts in enumerate(np.arange(st + 0.14, en - 0.20, 0.27)):
+                _add(bgm, _note(arp[k % len(arp)], 0.27, 0.0), ts, 0.052, pan=0.28 if k % 2 else -0.28)
+            if preset == "holy_spear_convergence_1080p":
+                _add(sfx, _riser(max(1.8, dur - 0.5), 140.0, 820.0), st + 0.30, 0.26)
+                _add(sfx, _shield_clang(1.2, 440.0, 3219), st + 0.45, 0.36)
+            elif preset == "cataclysm_array_1080p":
+                _add(sfx, _celestial_horn(2.2, 164.81), st + 0.20, 0.34)
+                _add(sfx, _chrono_chime(2.0, 659.25), st + 0.35, 0.34)
+            elif preset == "mythic_schism_climax_1080p":
+                _add(sfx, _riser(max(2.4, dur - 0.5), 110.0, 920.0), st + 0.35, 0.32)
+                _add(sfx, _celestial_horn(2.6, 146.83), st + 0.25, 0.38)
+                _add(sfx, _lightning_crack(1.25, 3223), st + max(0.8, dur - 1.6), 0.44, pan=0.24)
+            elif preset == "ai_i2v_schism_impact":
+                _add(sfx, _whoosh(1.25, 3224, 1.0), max(0.0, st - 0.20), 0.70)
+                _add(sfx, _boom(2.8, 280.0, 24.0), st + 0.20, 0.72)
+                _add(sfx, _lightning_crack(1.3, 3225), st + 0.24, 0.54, pan=-0.22)
+                _add(sfx, _pad([293.66, 440.0, 587.33, 880.0, 1174.66], 2.7, 0.08, 1.7, shimmer=0.26), st + 0.28, 0.38)
+            elif preset == "battlefield_breakout_zoomout":
+                for off in [0.25, 0.95, 1.65, 2.35]:
+                    if st + off < en:
+                        _add(sfx, _boom(1.4, 165.0, 32.0), st + off, 0.36)
+                _add(sfx, _celestial_horn(2.4, 146.83), st + 0.35, 0.30)
+                _add(sfx, _whoosh(min(3.0, dur), 3225, 0.55), st + 0.1, 0.50)
+        elif mtheme == "s2_balance_epilogue":
+            # Majestic bittersweet resolution chord: Golden Light & Amethyst Shadow in equilibrium
+            _add(bgm, _pad([73.42, 110.0, 146.83, 185.0, 293.66], dur + 0.15, 0.70, 1.0, shimmer=0.07), st, 0.23)
+            for off, f, d in [(0.6, 587.33, 1.8), (2.8, 659.25, 1.7), (5.0, 880.0, 2.1), (7.6, 739.99, 2.2)]:
+                if st + off < en - 0.6:
+                    _add(bgm, _note(f, d), st + off, 0.062, pan=0.14)
+        elif mtheme == "s2b_cliffhanger":
+            # Chilling Veera + Aleister trickster chord + distant Tulen thunder -> hard black cut to silence!
+            _add(bgm, _pad([61.74, 123.47, 146.83, 185.0], max(0.5, dur - 0.05), 0.55, 0.08, shimmer=0.06), st, 0.19)
+            _add(sfx, _boom(2.0, 96.0, 28.0), st + 0.35, 0.38)
+            _add(sfx, _lightning_crack(0.95, 3228), st + max(0.6, dur * 0.48), 0.36, pan=0.25)
+            bgm[int(en * SR) :] = 0.0
+        elif mtheme == "s2_outro_echo":
+            # Delayed soft atmospheric coda chord after the 0.40s hard-black-cut silence
+            _add(bgm, _pad([73.42, 146.83, 220.0, 293.66], max(0.6, dur - 0.45), 0.70, 1.2, shimmer=0.05), st + 0.40, 0.16)
+        elif mtheme == "s3_prologue_betrayal":
+            # S3_MOVIE Opening Omen: Temple of Light storm breach & Aleister's golden-violet crackle
+            _add(bgm, _pad([73.42, 110.0, 146.83, 174.61, 220.0], dur + 0.15, 0.40, 0.50, shimmer=0.08), st, 0.31)
+            _add(sfx, _boom(2.0, 120.0, 30.0), st + 0.25, 0.36)
+            _add(sfx, _lightning_crack(1.0, 3300 + int(sc.get("index", 0))), st + 0.75, 0.35, pan=0.20)
+            _add(sfx, _whoosh(min(3.0, dur), 331, 0.32), st + 0.12, 0.45)
+        elif mtheme == "s3_trickster_web":
+            # Aleister & Veera scheming web: sly pizzicato pulse, dark strings & Magic Prison surge
+            is_trap = preset == "ai_i2v_prison_impact"
+            _add(bgm, _pad([65.41, 98.0, 146.83, 196.0], dur + 0.15, 0.35, 0.45, shimmer=0.09 if is_trap else 0.05), st, 0.37 if is_trap else 0.28)
+            pizz = [392.0, 466.16, 440.0, 349.23, 392.0, 523.25]
+            for k, ts in enumerate(np.arange(st + 0.30, en - 0.35, 0.72 if is_trap else 0.96)):
+                _add(bgm, _note(pizz[k % len(pizz)], 0.32, 0.0), ts, 0.062, pan=0.22 if k % 2 else -0.22)
+            if is_trap:
+                _add(sfx, _lightning_crack(1.15, 3304), st + 0.28, 0.44, pan=-0.16)
+                _add(sfx, _boom(2.0, 180.0, 28.0), st + 0.24, 0.48)
+                _add(sfx, _riser(min(2.0, max(0.8, dur - 0.5)), 110.0, 620.0), st + 0.35, 0.24)
+        elif mtheme == "s3_thunder_pride":
+            # Tulen's regal electric storm: bright high-voltage strings & crackling thunderbolts
+            is_strike = preset == "ai_i2v_thunderbird_impact"
+            _add(bgm, _pad([98.0, 146.83, 196.0, 293.66, 392.0], dur + 0.15, 0.22, 0.40, shimmer=0.14 if is_strike else 0.09), st, 0.41 if is_strike else 0.33)
+            for ts in np.arange(st + 0.15, en - 0.25, 0.56 if is_strike else 0.84):
+                _add(bgm, drum, ts, 0.30 if is_strike else 0.22)
+            _add(sfx, _lightning_crack(1.20, 3306 + int(sc.get("index", 0))), st + 0.26, 0.48 if is_strike else 0.32, pan=0.20)
+            if is_strike:
+                _add(sfx, _boom(2.2, 220.0, 26.0), st + 0.24, 0.56)
+                _add(sfx, _lightning_crack(1.05, 3307), st + 1.45, 0.42, pan=-0.22)
+        elif mtheme == "s3_solar_oath":
+            # Yorn's resolute mortal archer horn & sweeping golden solar volley
+            _add(bgm, _pad([87.31, 130.81, 174.61, 261.63, 349.23], dur + 0.15, 0.30, 0.45, shimmer=0.13), st, 0.37)
+            _add(sfx, _celestial_horn(2.2, 174.61), st + 0.25, 0.30)
+            for k, off in enumerate([0.45, 0.80, 1.15, 1.55]):
+                if st + off < en - 0.4:
+                    _add(sfx, _arrow_snap(0.36, 1.0 + 0.08 * k, 3308 + k), st + off, 0.34, pan=-0.18 + 0.12 * k)
+            _add(sfx, _riser(min(2.4, max(0.8, dur - 0.6)), 130.0, 740.0), max(st, en - 2.4), 0.24)
+        elif mtheme == "s3_chrono_warmth":
+            # Alice's crystalline chrono music-box warmth (s08) & time-freeze chime impact (s10)
+            is_combat = preset == "ai_i2v_chrono_impact"
+            _add(bgm, _pad([98.0, 146.83, 196.0, 246.94, 392.0], dur + 0.15, 0.45, 0.65, shimmer=0.11), st, 0.35 if is_combat else 0.23)
+            chime_notes = [587.33, 739.99, 880.0, 1174.66, 880.0, 739.99]
+            for k, ts in enumerate(np.arange(st + 0.40, en - 0.45, 0.88 if is_combat else 1.15)):
+                _add(bgm, _note(chime_notes[k % len(chime_notes)], 0.90, 2.8), ts, 0.058, pan=0.18 if k % 2 else -0.18)
+            if is_combat:
+                _add(sfx, _chrono_chime(2.0, 587.33), st + 0.25, 0.44)
+                _add(sfx, _boom(2.0, 170.0, 30.0), st + 0.32, 0.46)
+                _add(sfx, _chrono_chime(1.6, 880.0), st + 1.55, 0.32, pan=-0.20)
+            else:
+                _add(sfx, _chrono_chime(1.6, 659.25), st + 0.45, 0.22, pan=0.14)
+        elif mtheme == "s3_gospel_wings":
+            # Lauriel's radiant cathedral choir & 1v5 Archangel Judgment chimes
+            is_dance = preset == "ai_i2v_archangel_impact"
+            _add(bgm, _pad([110.0, 164.81, 220.0, 277.18, 329.63], dur + 0.15, 0.25, 0.45, shimmer=0.14), st, 0.40 if is_dance else 0.35)
+            for ts in np.arange(st + 0.15, en - 0.25, 0.58):
+                _add(bgm, drum, ts, 0.26)
+            _add(sfx, _celestial_horn(2.0, 164.81), st + 0.22, 0.28)
+            _add(sfx, _chrono_chime(1.8, 783.99), st + 0.40, 0.32, pan=0.18)
+            if is_dance:
+                _add(sfx, _whoosh(1.4, 3312, 0.85), st + 0.20, 0.50)
+                _add(sfx, _boom(2.1, 200.0, 28.0), st + 0.30, 0.50)
+        elif mtheme == "s3_divine_wall":
+            # Maloch's volcanic siege vs Xeniel's Angelic Splendor shield wall
+            is_drop = preset == "ai_i2v_xeniel_descent"
+            _add(bgm, _pad([65.41, 98.0, 146.83, 220.0], dur + 0.15, 0.22, 0.40, shimmer=0.11 if is_drop else 0.07), st, 0.42 if is_drop else 0.35)
+            for ts in np.arange(st + 0.16, en - 0.22, 0.60 if is_drop else 0.78):
+                _add(bgm, _boom(0.55, 110.0, 30.0), ts, 0.30)
+            if is_drop:
+                _add(sfx, _celestial_horn(2.4, 146.83), st + 0.15, 0.42)
+                _add(sfx, _boom(2.4, 240.0, 26.0), st + 0.26, 0.58)
+                _add(sfx, _shield_clang(1.4, 440.0, 3314), st + 0.34, 0.46)
+            else:
+                _add(sfx, _celestial_horn(2.0, 130.81), st + 0.35, 0.28)
+                _add(sfx, _fire(dur), st, 0.16)
+        elif mtheme == "s3_zen_purify":
+            # Jinna's resonant temple bells, chanting drone & Relic Sanctum 10-orb vortex
+            is_vortex = preset in ("ai_i2v_jinna_vortex", "jinna_sanctum_1080p")
+            _add(bgm, _pad([82.41, 123.47, 164.81, 246.94, 329.63], dur + 0.15, 0.35, 0.55, shimmer=0.11), st, 0.39 if is_vortex else 0.29)
+            _add(sfx, _temple_bell(2.8, 130.81), st + 0.25, 0.40 if is_vortex else 0.32)
+            if is_vortex:
+                for ts in np.arange(st + 0.18, en - 0.25, 0.54):
+                    _add(bgm, drum, ts, 0.29)
+                _add(sfx, _boom(2.1, 195.0, 28.0), st + 0.30, 0.50)
+                _add(sfx, _temple_bell(2.2, 196.0), st + 1.55, 0.34, pan=-0.16)
+        elif mtheme == "s3_red_inferno_grief":
+            # Tragic crackling Red Hellfire engulfing the Tower of Contemplation around mortal scholar Ignis
+            _add(bgm, _pad([65.41, 98.0, 130.81, 155.56], dur + 0.15, 0.65, 0.85, shimmer=0.04), st, 0.26)
+            _add(sfx, _fire(dur), st, 0.26)
+            _add(sfx, _boom(1.8, 130.0, 32.0), st + 0.30, 0.36)
+            for off, f, d in [(0.8, 493.88, 2.2), (3.4, 440.0, 2.2), (6.2, 392.0, 2.4), (9.0, 349.23, 2.6)]:
+                if st + off < en - 0.5:
+                    _add(bgm, _note(f, d, 3.2), st + off, 0.058, pan=-0.15)
+        elif mtheme == "s3_white_flame_miracle":
+            # Miracle of the 100-year-extinguished White Holy Flame rekindling & purifying rain
+            is_rain = preset == "ai_i2v_ignis_rain"
+            _add(bgm, _pad([98.0, 146.83, 196.0, 293.66, 369.99, 440.0], dur + 0.15, 0.45, 0.60, shimmer=0.16), st, 0.40 if is_rain else 0.35)
+            _add(sfx, _white_flame_roar(2.2, 3318 + int(sc.get("index", 0))), st + 0.28, 0.46 if is_rain else 0.38)
+            _add(sfx, _celestial_horn(2.4, 196.0), st + 0.35, 0.34)
+            if is_rain:
+                for ts in np.arange(st + 0.15, en - 0.25, 0.56):
+                    _add(bgm, drum, ts, 0.29)
+                _add(sfx, _boom(2.0, 190.0, 30.0), st + 0.32, 0.46)
+            else:
+                _add(sfx, _riser(max(2.0, dur - 0.6), 110.0, 820.0), st + 0.35, 0.28)
+        elif mtheme == "s3_holy_war_climax":
+            # Grand Act III 7-Guardian Unified Sanctuary Climax: Ignis White Flame + 6 Guardians vs Maloch & Aleister!
+            is_peak = preset in ("ignis_holyflame_1080p", "thunder_solar_chrono_1080p", "holy_war_sanctuary_climax_1080p", "ai_i2v_holywar_impact", "battlefield_breakout_zoomout")
+            ch = [110.0, 164.81, 220.0, 293.66, 440.0] if is_peak else [87.31, 146.83, 220.0, 293.66, 349.23]
+            _add(bgm, _pad(ch, dur + 0.15, 0.15, 0.35, shimmer=0.18 if is_peak else 0.12), st, 0.47 if is_peak else 0.41)
+            for ts in np.arange(st + 0.10, en - 0.20, 0.52):
+                _add(bgm, drum, ts, 0.33)
+            arp = [587.33, 739.99, 880.0, 1174.66, 1046.50, 880.0]
+            for k, ts in enumerate(np.arange(st + 0.14, en - 0.20, 0.26)):
+                _add(bgm, _note(arp[k % len(arp)], 0.26, 0.0), ts, 0.054, pan=0.28 if k % 2 else -0.28)
+            if preset == "thunder_solar_chrono_1080p":
+                _add(sfx, _lightning_crack(1.05, 3321), st + 0.35, 0.42, pan=-0.20)
+                _add(sfx, _arrow_snap(0.38, 1.12, 3322), st + 0.70, 0.36, pan=0.22)
+                _add(sfx, _chrono_chime(1.6, 739.99), st + 0.25, 0.30)
+            elif preset == "ignis_holyflame_1080p":
+                _add(sfx, _white_flame_roar(2.0, 3320), st + 0.30, 0.38)
+                _add(sfx, _celestial_horn(2.2, 164.81), st + 0.20, 0.32)
+            elif preset == "holy_war_sanctuary_climax_1080p":
+                _add(sfx, _riser(max(2.4, dur - 0.5), 110.0, 960.0), st + 0.30, 0.34)
+                _add(sfx, _celestial_horn(2.6, 174.61), st + 0.25, 0.40)
+                _add(sfx, _white_flame_roar(2.2, 3323), st + 0.55, 0.44)
+                _add(sfx, _lightning_crack(1.15, 3324), st + max(0.9, dur - 1.5), 0.42, pan=-0.22)
+            elif preset == "ai_i2v_holywar_impact":
+                _add(sfx, _whoosh(1.25, 3324, 1.0), max(0.0, st - 0.20), 0.72)
+                _add(sfx, _boom(2.9, 290.0, 24.0), st + 0.20, 0.74)
+                _add(sfx, _white_flame_roar(2.5, 3325), st + 0.24, 0.62)
+                _add(sfx, _lightning_crack(1.25, 3326), st + 0.30, 0.48, pan=0.20)
+                _add(sfx, _celestial_horn(2.6, 196.0), st + 0.40, 0.40)
+                _add(sfx, _pad([293.66, 440.0, 587.33, 880.0, 1174.66], 2.8, 0.08, 1.8, shimmer=0.28), st + 0.28, 0.40)
+            elif preset == "battlefield_breakout_zoomout":
+                for off in [0.25, 0.95, 1.65, 2.35]:
+                    if st + off < en:
+                        _add(sfx, _boom(1.4, 165.0, 32.0), st + off, 0.34)
+                _add(sfx, _celestial_horn(2.6, 174.61), st + 0.30, 0.34)
+                _add(sfx, _whoosh(min(3.0, dur), 3325, 0.55), st + 0.10, 0.48)
+        elif mtheme == "s3_dawn_sanctuary":
+            # Radiant humble D-major sunrise over Temple of Light (Ignis & Ilumia epilogue)
+            _add(bgm, _pad([73.42, 110.0, 146.83, 185.0, 293.66, 369.99], dur + 0.15, 0.70, 1.0, shimmer=0.09), st, 0.24)
+            _add(sfx, _temple_bell(2.6, 146.83), st + 0.45, 0.24)
+            for off, f, d in [(0.6, 587.33, 1.8), (2.8, 739.99, 1.8), (5.2, 880.0, 2.1), (7.8, 1174.66, 2.3)]:
+                if st + off < en - 0.6:
+                    _add(bgm, _note(f, d), st + off, 0.062, pan=0.14)
+        elif mtheme == "s3_postcredit_afata":
+            # Ominous multi-arc cliffhanger (Veera S2C/S3A & disguised Aleister S7B) -> hard black cut!
+            is_end_cut = sc.get("id") == "s28"
+            _add(bgm, _pad([61.74, 123.47, 146.83, 185.0], max(0.5, dur - (0.05 if is_end_cut else 0.0)), 0.55, 0.08 if is_end_cut else 0.40, shimmer=0.06), st, 0.20)
+            _add(sfx, _boom(2.0, 96.0, 28.0), st + 0.35, 0.38)
+            _add(sfx, _lightning_crack(0.95, 3328 + int(sc.get("index", 0))), st + max(0.6, dur * 0.45), 0.34, pan=-0.22)
+            if is_end_cut:
+                bgm[int(en * SR) :] = 0.0
+        elif mtheme == "s3_outro_echo":
+            # Delayed serene platinum-gold coda chord after hard black cut
+            _add(bgm, _pad([73.42, 146.83, 220.0, 293.66], max(0.6, dur - 0.45), 0.70, 1.2, shimmer=0.06), st + 0.40, 0.16)
         elif bt == "establishing":
             _add(bgm, _pad([73.42, 110.0, 146.83, 174.61], dur, 0.3, 0.25), st, 0.33)
             _add(sfx, _fire(dur), st, 0.22)
@@ -254,7 +619,7 @@ def run_gate3(ep: Episode) -> Path:
                 _add(bgm, drum, ts, 0.28)
             _add(sfx, _riser(min(2.6, max(1.0, dur - 0.3)), 95.0, 480.0), max(st, en - 2.6), 0.22)
         elif bt == "climax":
-            is_high = preset in ("starfall_summon_1080p", "blade_storm_1080p", "bullet_storm_1080p", "holy_judgment_1080p", "sanctuary_bloom_1080p", "excalibur_summon_1080p", "frost_axe_1080p", "floral_blade_1080p", "embertrail_sweep_1080p", "scatter_bolt_1080p", "dual_balance_1080p", "holy_spear_convergence_1080p", "immortal_steed_1080p", "shadow_swarm_1080p", "soul_legion_1080p", "cataclysm_array_1080p", "inferno_bats_1080p", "purgatory_leap_1080p", "magic_prison_1080p", "thunderbird_summon_1080p", "ai_i2v_thunder_cone", "ai_i2v_thunder_blink", "ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact", "ai_i2v_cataclysm_impact", "ai_i2v_inferno_impact", "ai_i2v_purgatory_impact", "ai_i2v_prison_impact", "ai_i2v_thunderbird_impact", "battlefield_epic_zoomout", "battlefield_breakout_zoomout", "thunder_aftermath_zoomout")
+            is_high = preset in ("starfall_summon_1080p", "blade_storm_1080p", "bullet_storm_1080p", "holy_judgment_1080p", "sanctuary_bloom_1080p", "excalibur_summon_1080p", "frost_axe_1080p", "floral_blade_1080p", "embertrail_sweep_1080p", "scatter_bolt_1080p", "dual_balance_1080p", "holy_spear_convergence_1080p", "immortal_steed_1080p", "shadow_swarm_1080p", "soul_legion_1080p", "cataclysm_array_1080p", "inferno_bats_1080p", "purgatory_leap_1080p", "magic_prison_1080p", "thunderbird_summon_1080p", "solar_arrow_1080p", "chrono_vortex_1080p", "chrono_mortar_1080p", "chrono_slow_crush_1080p", "chrono_duo_dread_1080p", "archangel_judgment_1080p", "xeniel_splendor_1080p", "jinna_sanctum_1080p", "ignis_holyflame_1080p", "ai_i2v_thunder_cone", "ai_i2v_thunder_blink", "ai_i2v_solar_burst", "ai_i2v_solar_rain", "ai_i2v_chrono_burst", "ai_i2v_chrono_glide", "ai_i2v_chrono_shield", "ai_i2v_archangel_path", "ai_i2v_archangel_wings", "ai_i2v_xeniel_shield", "ai_i2v_xeniel_hammer", "ai_i2v_jinna_beads", "ai_i2v_jinna_banish", "ai_i2v_ignis_fireball", "ai_i2v_ignis_rain", "ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact", "ai_i2v_cataclysm_impact", "ai_i2v_inferno_impact", "ai_i2v_purgatory_impact", "ai_i2v_prison_impact", "ai_i2v_thunderbird_impact", "ai_i2v_solar_impact", "ai_i2v_chrono_impact", "ai_i2v_archangel_impact", "ai_i2v_xeniel_descent", "ai_i2v_jinna_vortex", "ai_i2v_ignis_purify", "battlefield_epic_zoomout", "battlefield_breakout_zoomout", "thunder_aftermath_zoomout", "solar_aftermath_zoomout", "chrono_aftermath_zoomout", "archangel_aftermath_zoomout", "xeniel_aftermath_zoomout", "jinna_aftermath_zoomout", "ignis_aftermath_zoomout")
             ch = [98.0, 196.0, 293.66, 392.0, 587.33] if is_high else [73.42, 146.83, 220.0, 293.66, 349.23]
             _add(bgm, _pad(ch, dur + 0.15, 0.15, 0.35, shimmer=0.12 if is_high else 0.08), st, 0.45 if is_high else 0.40)
             for ts in np.arange(st + 0.1, en - 0.2, 0.625):
@@ -262,12 +627,57 @@ def run_gate3(ep: Episode) -> Path:
             arp = [587.33, 698.46, 880.0, 1174.66, 880.0, 698.46]
             for k, ts in enumerate(np.arange(st + 0.15, en - 0.2, 0.3125)):
                 _add(bgm, _note(arp[k % len(arp)], 0.32, 0.0), ts, 0.05, pan=0.25 if k % 2 else -0.25)
-            if preset in ("starfall_summon_1080p", "blade_storm_1080p", "bullet_storm_1080p", "holy_judgment_1080p", "sanctuary_bloom_1080p", "excalibur_summon_1080p", "frost_axe_1080p", "floral_blade_1080p", "embertrail_sweep_1080p", "scatter_bolt_1080p", "dual_balance_1080p", "holy_spear_convergence_1080p", "immortal_steed_1080p", "shadow_swarm_1080p", "soul_legion_1080p", "cataclysm_array_1080p", "inferno_bats_1080p", "purgatory_leap_1080p", "magic_prison_1080p", "thunderbird_summon_1080p"):
+            if preset in ("starfall_summon_1080p", "blade_storm_1080p", "bullet_storm_1080p", "holy_judgment_1080p", "sanctuary_bloom_1080p", "excalibur_summon_1080p", "frost_axe_1080p", "floral_blade_1080p", "embertrail_sweep_1080p", "scatter_bolt_1080p", "dual_balance_1080p", "holy_spear_convergence_1080p", "immortal_steed_1080p", "shadow_swarm_1080p", "soul_legion_1080p", "cataclysm_array_1080p", "inferno_bats_1080p", "purgatory_leap_1080p", "magic_prison_1080p", "thunderbird_summon_1080p", "solar_arrow_1080p", "chrono_vortex_1080p", "chrono_mortar_1080p", "chrono_slow_crush_1080p", "chrono_duo_dread_1080p", "archangel_judgment_1080p", "xeniel_splendor_1080p", "jinna_sanctum_1080p", "ignis_holyflame_1080p"):
                 _add(sfx, _riser(max(2.0, dur - 0.6), 120.0, 760.0), st + 0.5, 0.28)
                 if preset == "thunderbird_summon_1080p":
                     _add(sfx, _lightning_crack(1.2, 2070), st + 0.25, 0.48, pan=-0.20)
                     _add(sfx, _lightning_crack(1.4, 2071), st + max(1.2, dur - 1.8), 0.54, pan=0.22)
                     _add(sfx, _boom(1.8, 170.0, 30.0), st + 0.35, 0.42)
+                elif preset == "solar_arrow_1080p":
+                    _add(sfx, _arrow_snap(0.45, 0.85, 2170), st + 0.22, 0.46)
+                    _add(sfx, _pad([293.66, 440.0, 587.33, 880.0], max(1.5, dur - 0.4), 0.35, 0.45, shimmer=0.22), st + 0.30, 0.26)
+                    _add(sfx, _boom(1.6, 160.0, 32.0), st + max(0.8, dur - 1.5), 0.40)
+                elif preset == "chrono_vortex_1080p":
+                    _add(sfx, _chrono_chime(1.6, 523.25), st + 0.18, 0.46, pan=-0.20)
+                    _add(sfx, _chrono_chime(1.6, 659.25), st + max(1.2, dur - 1.6), 0.50, pan=0.20)
+                    _add(sfx, _boom(1.7, 155.0, 28.0), st + 0.35, 0.40)
+                elif preset == "chrono_mortar_1080p":
+                    # High whistling parabolic artillery arc -> rising warning shimmer
+                    _add(sfx, _chrono_chime(1.0, 783.99), st + 0.10, 0.44, pan=-0.32)
+                    _add(sfx, _whoosh(min(2.2, dur * 0.55), 2216, 0.96), st + 0.25, 0.58)
+                    _add(sfx, _chrono_chime(1.2, 587.33), st + max(0.8, dur - 1.3), 0.46, pan=0.28)
+                elif preset == "chrono_slow_crush_1080p":
+                    # Heavy descending slow-motion clockwork chimes + deep sub-gravity pulse
+                    _add(sfx, _chrono_chime(2.0, 329.63), st + 0.15, 0.52)
+                    _add(sfx, _boom(2.4, 130.0, 24.0), st + 0.28, 0.54)
+                    _add(sfx, _chrono_chime(1.8, 261.63), st + max(1.4, dur * 0.52), 0.48)
+                elif preset == "archangel_judgment_1080p":
+                    # Cathedral Gospel bells + ascending celestial choir chord
+                    _add(sfx, _chrono_chime(2.0, 440.0), st + 0.14, 0.50, pan=-0.22)
+                    _add(sfx, _chrono_chime(2.0, 659.25), st + max(1.1, dur - 1.7), 0.52, pan=0.22)
+                    _add(sfx, _pad([293.66, 440.0, 587.33, 880.0, 1174.66], max(1.6, dur - 0.4), 0.30, 0.65, shimmer=0.28), st + 0.28, 0.32)
+                    _add(sfx, _boom(1.8, 165.0, 28.0), st + 0.35, 0.44)
+                elif preset == "xeniel_splendor_1080p":
+                    # Heroic cathedral brass horn fanfare + ascending angelic wings whoosh + salvation halo chime
+                    _add(sfx, _celestial_horn(2.4, 146.83), st + 0.12, 0.50, pan=-0.18)
+                    _add(sfx, _celestial_horn(2.2, 220.0), st + max(1.0, dur - 2.1), 0.46, pan=0.18)
+                    _add(sfx, _chrono_chime(1.8, 587.33), st + 0.28, 0.44, pan=0.0)
+                    _add(sfx, _pad([146.83, 293.66, 440.0, 587.33, 880.0], max(1.8, dur - 0.35), 0.35, 0.65, shimmer=0.26), st + 0.24, 0.32)
+                    _add(sfx, _boom(1.8, 160.0, 28.0), st + 0.32, 0.44)
+                elif preset == "jinna_sanctum_1080p":
+                    # Deep bronze monastery temple bell + surging Zen Relic Sanctum chime swirl
+                    _add(sfx, _temple_bell(2.8, 130.81), st + 0.10, 0.46)
+                    _add(sfx, _chrono_chime(1.8, 523.25), st + 0.32, 0.38, pan=-0.22)
+                    _add(sfx, _chrono_chime(1.8, 659.25), st + max(1.0, dur - 1.9), 0.40, pan=0.22)
+                    _add(sfx, _pad([130.81, 196.0, 261.63, 392.0, 523.25], max(1.8, dur - 0.35), 0.35, 0.65, shimmer=0.24), st + 0.24, 0.30)
+                    _add(sfx, _boom(1.8, 155.0, 26.0), st + 0.30, 0.40)
+                elif preset == "ignis_holyflame_1080p":
+                    # White Holy Flame Hỏa Trận ignition roar + cathedral horn swell + crystalline fire choir
+                    _add(sfx, _white_flame_roar(2.4, 2607), st + 0.10, 0.48)
+                    _add(sfx, _celestial_horn(2.4, 146.83), st + 0.20, 0.42, pan=-0.18)
+                    _add(sfx, _chrono_chime(1.8, 659.25), st + max(1.0, dur - 1.8), 0.38, pan=0.20)
+                    _add(sfx, _pad([146.83, 293.66, 440.0, 587.33, 880.0], max(1.8, dur - 0.35), 0.35, 0.65, shimmer=0.26), st + 0.24, 0.30)
+                    _add(sfx, _boom(1.8, 160.0, 28.0), st + 0.30, 0.40)
             elif preset == "ai_i2v_thunder_cone":
                 for k, pn in enumerate((-0.35, 0.0, 0.35)):
                     _add(sfx, _lightning_crack(0.75, 2050 + k), st + 0.22 + k * 0.14, 0.50, pan=pn)
@@ -279,7 +689,96 @@ def run_gate3(ep: Episode) -> Path:
                 for k, pn in enumerate((-0.42, 0.42, -0.22, 0.22, 0.0)):
                     _add(sfx, _lightning_crack(0.45, 2062 + k), st + 0.26 + k * 0.12, 0.44, pan=pn)
                 _add(sfx, _boom(2.0, 240.0, 26.0), st + 0.36, 0.62)
-            elif preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact", "ai_i2v_cataclysm_impact", "ai_i2v_inferno_impact", "ai_i2v_purgatory_impact", "ai_i2v_prison_impact", "ai_i2v_thunderbird_impact"):
+            elif preset == "ai_i2v_solar_burst":
+                # Explosive Tên Nổ blast + rapid 7-arrow Vô Tận Tên golden volley
+                _add(sfx, _arrow_snap(0.38, 0.90, 2150), st + 0.12, 0.56, pan=-0.25)
+                _add(sfx, _boom(1.9, 250.0, 26.0), st + 0.32, 0.64)
+                for k in range(7):
+                    _add(sfx, _arrow_snap(0.24, 1.05 + k * 0.06, 2151 + k), st + 0.58 + k * 0.11, 0.40, pan=-0.30 + k * 0.10)
+            elif preset == "ai_i2v_solar_rain":
+                # Sky-piercing volley -> 10 cascading falling golden sun-arrows hammering shields
+                _add(sfx, _whoosh(0.55, 2160, 0.96), st + 0.08, 0.56)
+                for k in range(10):
+                    pn = -0.45 + (k % 5) * 0.22
+                    t_ar = st + 0.24 + k * 0.13
+                    _add(sfx, _arrow_snap(0.26, 1.15 - (k % 3) * 0.08, 2161 + k), t_ar, 0.38, pan=pn)
+                    if k % 2 == 0:
+                        _add(sfx, _boom(0.65, 210.0, 34.0), t_ar + 0.05, 0.34, pan=pn)
+                _add(sfx, _boom(2.0, 235.0, 26.0), st + 0.44, 0.56)
+            elif preset == "ai_i2v_chrono_burst":
+                # Time-freeze chime snap + explosive Vụ Nổ Thời Không shockwave + speed shimmer
+                _add(sfx, _chrono_chime(1.2, 659.25), st + 0.12, 0.52, pan=-0.22)
+                _add(sfx, _whoosh(0.55, 2250, 0.95), st + 0.18, 0.56)
+                _add(sfx, _boom(1.9, 240.0, 26.0), st + 0.32, 0.64)
+                _add(sfx, _chrono_chime(1.0, 880.0), st + 0.44, 0.42, pan=0.25)
+            elif preset == "ai_i2v_chrono_glide":
+                # Whipping agile wind-glide whoosh past heavy missed axe slam + sparkling speed chimes
+                _add(sfx, _boom(1.3, 195.0, 32.0), st + 0.14, 0.54, pan=-0.35)
+                _add(sfx, _whoosh(0.50, 2255, 0.98), st + 0.20, 0.60, pan=0.25)
+                for k, hz in enumerate((880.0, 1046.50, 1318.51)):
+                    _add(sfx, _chrono_chime(0.65, hz), st + 0.28 + k * 0.15, 0.34, pan=-0.10 + k * 0.20)
+            elif preset == "ai_i2v_chrono_shield":
+                # Crystalline Lá Chắn Thời Không dome expansion + deflected fire burst + speed surge
+                _add(sfx, _chrono_chime(1.4, 587.33), st + 0.08, 0.50, pan=0.0)
+                _add(sfx, _whoosh(0.65, 2260, 0.92), st + 0.18, 0.54)
+                _add(sfx, _boom(1.8, 210.0, 30.0), st + 0.34, 0.56)
+                for k, f in enumerate((783.99, 987.77, 1174.66)):
+                    _add(sfx, _chrono_chime(0.85, f), st + 0.40 + k * 0.18, 0.34, pan=-0.28 + k * 0.28)
+            elif preset == "ai_i2v_archangel_path":
+                # Con Đường Sám Hối twin-phase holy wave slash -> resonant Trời Phạt brand pop
+                _add(sfx, _whoosh(0.55, 2350, 0.96), st + 0.10, 0.60, pan=-0.25)
+                _add(sfx, _chrono_chime(1.2, 659.25), st + 0.16, 0.50, pan=0.0)
+                _add(sfx, _boom(1.9, 250.0, 26.0), st + 0.32, 0.64)
+                _add(sfx, _chrono_chime(1.1, 987.77), st + 0.56, 0.46, pan=0.28)
+            elif preset == "ai_i2v_archangel_wings":
+                # Whipping angel-wing blink evade past heavy blades + 3 homing holy bolts striking armor
+                _add(sfx, _boom(1.4, 210.0, 30.0), st + 0.12, 0.54, pan=-0.36)
+                _add(sfx, _whoosh(0.42, 2360, 1.0), st + 0.18, 0.64, pan=0.30)
+                for k, hz in enumerate((880.0, 1108.73, 1318.51)):
+                    _add(sfx, _chrono_chime(0.75, hz), st + 0.28 + k * 0.14, 0.40, pan=0.25 - k * 0.28)
+                    _add(sfx, _boom(0.75, 235.0, 34.0), st + 0.34 + k * 0.14, 0.36, pan=-0.25 + k * 0.18)
+            elif preset == "ai_i2v_xeniel_shield":
+                # Thần Hộ Thể heavy metallic shield block -> sacred dome detonation + Sách Thánh Tích rune hammer counter
+                _add(sfx, _shield_clang(1.25, 392.0, 2450), st + 0.08, 0.62, pan=-0.16)
+                _add(sfx, _whoosh(0.50, 2451, 0.96), st + 0.22, 0.56)
+                _add(sfx, _boom(2.0, 255.0, 24.0), st + 0.34, 0.68)
+                _add(sfx, _chrono_chime(1.2, 587.33), st + 0.38, 0.46, pan=0.22)
+                _add(sfx, _shield_clang(1.0, 523.25, 2452), st + 0.72, 0.44, pan=0.28)
+            elif preset == "ai_i2v_xeniel_hammer":
+                # Chùy Thần Lực leaping heavy hammer slam -> golden lightning stun shockwave across marble steps
+                _add(sfx, _whoosh(0.45, 2460, 1.0), st + 0.06, 0.60, pan=-0.20)
+                _add(sfx, _boom(2.2, 285.0, 22.0), st + 0.24, 0.74)
+                _add(sfx, _lightning_crack(0.90, 2461), st + 0.26, 0.56, pan=0.0)
+                _add(sfx, _shield_clang(1.1, 329.63, 2462), st + 0.32, 0.48, pan=0.24)
+                _add(sfx, _chrono_chime(1.1, 783.99), st + 0.55, 0.38, pan=-0.22)
+            elif preset == "ai_i2v_jinna_beads":
+                # Loạn Hạt ricocheting golden Spirit Orbs -> piercing Ấn Chú beam shattering iron tower shield
+                for k, (pn, hz) in enumerate(((-0.28, 659.25), (0.30, 783.99), (-0.12, 987.77), (0.38, 1174.66))):
+                    _add(sfx, _chrono_chime(0.65, hz), st + 0.08 + k * 0.14, 0.42, pan=pn)
+                    _add(sfx, _shield_clang(0.55, 440.0 + k * 55.0, 2550 + k), st + 0.12 + k * 0.14, 0.38, pan=pn)
+                _add(sfx, _whoosh(0.52, 2555, 0.96), st + 0.22, 0.58)
+                _add(sfx, _boom(1.9, 250.0, 24.0), st + 0.36, 0.66)
+            elif preset == "ai_i2v_jinna_banish":
+                # Hàng Yêu Phục Ma fearless forward dash -> heavy bronze bell pulse & circular gravity slow shockwave
+                _add(sfx, _whoosh(0.42, 2560, 1.0), st + 0.06, 0.54)
+                _add(sfx, _temple_bell(2.2, 146.83), st + 0.18, 0.46)
+                _add(sfx, _boom(2.2, 260.0, 22.0), st + 0.24, 0.54)
+                _add(sfx, _chrono_chime(1.2, 523.25), st + 0.36, 0.36, pan=0.24)
+            elif preset == "ai_i2v_ignis_fireball":
+                # Hỏa Cầu white-flame cone burst + Hỏa Hồn brand ignition + White-Flame Shield chime
+                _add(sfx, _whoosh(0.48, 2650, 0.96), st + 0.08, 0.52)
+                _add(sfx, _white_flame_roar(1.8, 2651), st + 0.16, 0.50)
+                _add(sfx, _boom(1.8, 240.0, 26.0), st + 0.30, 0.52)
+                _add(sfx, _chrono_chime(1.1, 783.99), st + 0.42, 0.36, pan=-0.20)
+            elif preset == "ai_i2v_ignis_rain":
+                # Hỏa Hoạn cascading rain of White Holy Fire + crackling stun freeze
+                _add(sfx, _white_flame_roar(2.2, 2660), st + 0.10, 0.48)
+                for k, pn in enumerate((-0.40, 0.40, -0.20, 0.20, 0.0)):
+                    t_r = st + 0.18 + k * 0.18
+                    _add(sfx, _whoosh(0.35, 2661 + k, 0.88), t_r, 0.36, pan=pn)
+                    _add(sfx, _boom(0.85, 220.0 - k * 10.0, 28.0), t_r + 0.06, 0.30, pan=pn)
+                _add(sfx, _chrono_chime(1.2, 880.0), st + 0.48, 0.34)
+            elif preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact", "ai_i2v_cataclysm_impact", "ai_i2v_inferno_impact", "ai_i2v_purgatory_impact", "ai_i2v_prison_impact", "ai_i2v_thunderbird_impact", "ai_i2v_solar_impact", "ai_i2v_chrono_impact", "ai_i2v_archangel_impact", "ai_i2v_xeniel_descent", "ai_i2v_jinna_vortex", "ai_i2v_ignis_purify"):
                 _add(sfx, _whoosh(1.2, 91, 0.95), max(0.0, st - 0.25), 0.65)
                 if preset in ("ai_i2v_silver_impact", "ai_i2v_scatter_impact"):
                     for k in range(6):
@@ -379,6 +878,72 @@ def run_gate3(ep: Episode) -> Path:
                     _add(sfx, _boom(1.8, 220.0, 24.0), st + 1.75, 0.58)
                     _add(sfx, _lightning_crack(0.95, 212), st + 1.78, 0.56)
                     _add(sfx, _pad([220.0, 329.63, 440.0, 659.25, 880.0], 2.6, 0.08, 1.6, shimmer=0.30), st + 0.28, 0.38)
+                elif preset == "ai_i2v_solar_impact":
+                    # Thunderous bow release -> supersonic flaming Solar Arrow dive -> double solar-nova detonation + radiant golden chord
+                    _add(sfx, _arrow_snap(0.48, 0.78, 2171), st + 0.02, 0.74)
+                    _add(sfx, _whoosh(0.55, 2172, 1.0), st + 0.05, 0.76)
+                    _add(sfx, _boom(2.6, 300.0, 22.0), st + 0.24, 0.80)
+                    _add(sfx, _fire(2.2), st + 0.26, 0.42)
+                    for k, pn in enumerate((-0.44, 0.44, -0.22, 0.22, 0.0)):
+                        _add(sfx, _note(1174.66 + (k % 3) * 196.0, 0.30, 4.0), st + 0.32 + k * 0.11, 0.14, pan=pn)
+                    _add(sfx, _boom(1.8, 225.0, 24.0), st + 1.75, 0.56)
+                    _add(sfx, _pad([293.66, 440.0, 587.33, 880.0, 1174.66], 2.7, 0.08, 1.6, shimmer=0.30), st + 0.28, 0.40)
+                elif preset == "ai_i2v_chrono_impact":
+                    # Colossal celestial clock-bell strike -> silencing gravity snap -> double chronomancy vortex detonation + heavenly harmonic shimmer
+                    _add(sfx, _chrono_chime(2.2, 392.0), st + 0.03, 0.68)
+                    _add(sfx, _whoosh(0.55, 2271, 1.0), st + 0.06, 0.72)
+                    _add(sfx, _boom(2.6, 285.0, 22.0), st + 0.24, 0.78)
+                    for k, (pn, hz) in enumerate(((-0.45, 783.99), (0.45, 987.77), (-0.22, 1046.50), (0.22, 1318.51))):
+                        _add(sfx, _chrono_chime(1.0, hz), st + 0.34 + k * 0.14, 0.38, pan=pn)
+                    _add(sfx, _boom(1.8, 220.0, 24.0), st + 1.75, 0.56)
+                    _add(sfx, _pad([261.63, 392.0, 523.25, 783.99, 1046.50], 2.7, 0.08, 1.6, shimmer=0.30), st + 0.28, 0.38)
+                elif preset == "ai_i2v_archangel_impact":
+                    # 1v5 Đại Phán Xét chaining wing-dashes + 4 cascading Trời Phạt true-damage holy blasts + angelic choir chord
+                    _add(sfx, _chrono_chime(2.2, 440.0), st + 0.02, 0.56)
+                    for k, (pn, hz) in enumerate(((-0.46, 880.0), (0.46, 1108.73), (-0.26, 1318.51), (0.26, 1479.98))):
+                        t_d = st + 0.08 + k * 0.22
+                        _add(sfx, _whoosh(0.38, 2370 + k, 1.0), t_d, 0.52, pan=pn)
+                        _add(sfx, _chrono_chime(1.0, hz), t_d + 0.06, 0.36, pan=pn)
+                        _add(sfx, _boom(1.3, 275.0 - k * 14.0, 26.0), t_d + 0.10, 0.44, pan=pn)
+                    _add(sfx, _boom(2.6, 300.0, 22.0), st + 0.24, 0.64)
+                    _add(sfx, _boom(1.9, 230.0, 24.0), st + 1.78, 0.50)
+                    _add(sfx, _pad([293.66, 440.0, 587.33, 880.0, 1174.66], 2.8, 0.08, 1.6, shimmer=0.30), st + 0.26, 0.36)
+                elif preset == "ai_i2v_xeniel_descent":
+                    # Angelic Splendor sky-splitting descent pillar -> monumental cathedral brass + ground-shattering hammer slam + healing halo choir
+                    _add(sfx, _whoosh(0.42, 2470, 1.0), st + 0.02, 0.78)
+                    _add(sfx, _celestial_horn(2.5, 146.83), st + 0.06, 0.56, pan=-0.20)
+                    _add(sfx, _celestial_horn(2.5, 220.0), st + 0.12, 0.52, pan=0.20)
+                    _add(sfx, _boom(2.8, 320.0, 20.0), st + 0.22, 0.82)
+                    _add(sfx, _shield_clang(1.6, 392.0, 2471), st + 0.24, 0.64)
+                    for k, (pn, hz) in enumerate(((-0.45, 587.33), (0.45, 783.99), (-0.22, 880.0), (0.22, 1174.66))):
+                        _add(sfx, _chrono_chime(1.3, hz), st + 0.36 + k * 0.16, 0.36, pan=pn)
+                    _add(sfx, _boom(2.0, 235.0, 22.0), st + 1.76, 0.58)
+                    _add(sfx, _pad([146.83, 293.66, 440.0, 587.33, 880.0, 1174.66], 2.9, 0.08, 1.6, shimmer=0.30), st + 0.26, 0.40)
+                elif preset == "ai_i2v_jinna_vortex":
+                    # Kết Giới Xá Lợi thunderous monastery temple bell + 10-wave orbiting relic shockwave barrage + deflected blade clang
+                    _add(sfx, _temple_bell(3.0, 130.81), st + 0.02, 0.48)
+                    _add(sfx, _shield_clang(1.2, 440.0, 2570), st + 0.14, 0.40, pan=-0.24)
+                    _add(sfx, _boom(2.6, 300.0, 20.0), st + 0.24, 0.54)
+                    for k in range(10):
+                        pn = -0.46 + (k % 5) * 0.23
+                        t_w = st + 0.26 + k * 0.22
+                        hz = 523.25 + (k % 4) * 130.0
+                        _add(sfx, _whoosh(0.28, 2571 + k, 0.92), t_w, 0.32, pan=pn)
+                        _add(sfx, _chrono_chime(0.60, hz), t_w + 0.03, 0.22, pan=pn)
+                        if k % 2 == 0:
+                            _add(sfx, _boom(0.85, 240.0 - k * 8.0, 26.0), t_w + 0.05, 0.28, pan=pn)
+                    _add(sfx, _boom(2.0, 230.0, 22.0), st + 1.78, 0.44)
+                    _add(sfx, _pad([130.81, 196.0, 261.63, 392.0, 523.25, 783.99], 2.9, 0.08, 1.6, shimmer=0.26), st + 0.24, 0.32)
+                elif preset == "ai_i2v_ignis_purify":
+                    # Season 2B Finale Hỏa Trận White Holy Flame pillar detonation + purifying fire roar + triumphant cathedral chord
+                    _add(sfx, _white_flame_roar(2.8, 2670), st + 0.02, 0.54)
+                    _add(sfx, _celestial_horn(2.6, 146.83), st + 0.08, 0.44, pan=-0.20)
+                    _add(sfx, _celestial_horn(2.6, 220.0), st + 0.14, 0.40, pan=0.20)
+                    _add(sfx, _boom(2.6, 290.0, 22.0), st + 0.24, 0.54)
+                    for k, (pn, hz) in enumerate(((-0.42, 659.25), (0.42, 880.0), (-0.20, 1046.50), (0.20, 1318.51))):
+                        _add(sfx, _chrono_chime(1.2, hz), st + 0.36 + k * 0.18, 0.28, pan=pn)
+                    _add(sfx, _boom(1.9, 225.0, 24.0), st + 1.78, 0.42)
+                    _add(sfx, _pad([146.83, 293.66, 440.0, 587.33, 880.0, 1174.66], 2.9, 0.08, 1.6, shimmer=0.28), st + 0.26, 0.34)
                 elif preset == "ai_i2v_floral_impact":
                     for k in range(5):
                         _add(sfx, _note(987.77 + k * 140.0, 0.28, 0.0), st + 0.14 + k * 0.10, 0.16, pan=-0.40 + k * 0.20)
@@ -388,13 +953,33 @@ def run_gate3(ep: Episode) -> Path:
                     _add(sfx, _boom(2.4, 240.0, 26.0), st + 0.26, 0.62)
                     _add(sfx, _pad([293.66, 440.0, 587.33, 880.0], 2.2, 0.08, 1.4, shimmer=0.16), st + 0.28, 0.32)
                 _add(sfx, _boom(2.0, 210.0, 28.0), st + 0.32, 0.55)
-            elif preset in ("battlefield_epic_zoomout", "battlefield_breakout_zoomout", "thunder_aftermath_zoomout"):
+            elif preset in ("battlefield_epic_zoomout", "battlefield_breakout_zoomout", "thunder_aftermath_zoomout", "solar_aftermath_zoomout", "chrono_aftermath_zoomout", "archangel_aftermath_zoomout", "xeniel_aftermath_zoomout", "jinna_aftermath_zoomout", "ignis_aftermath_zoomout"):
                 for off in [0.25, 0.95, 1.65, 2.25]:
                     if st + off < en:
-                        _add(sfx, _boom(1.4, 165.0, 32.0), st + off, 0.38)
+                        _add(sfx, _boom(1.4, 165.0, 32.0), st + off, 0.36)
                 if preset == "thunder_aftermath_zoomout":
                     _add(sfx, _lightning_crack(1.1, 2080), st + 0.30, 0.42, pan=-0.25)
                     _add(sfx, _lightning_crack(1.0, 2081), st + 2.10, 0.38, pan=0.25)
+                elif preset == "solar_aftermath_zoomout":
+                    _add(sfx, _pad([293.66, 440.0, 587.33, 880.0], min(3.4, dur), 0.35, 1.4, shimmer=0.20), st + 0.20, 0.26)
+                elif preset == "chrono_aftermath_zoomout":
+                    _add(sfx, _chrono_chime(2.2, 523.25), st + 0.25, 0.34)
+                    _add(sfx, _pad([261.63, 392.0, 523.25, 783.99], min(3.4, dur), 0.35, 1.4, shimmer=0.22), st + 0.20, 0.26)
+                elif preset == "archangel_aftermath_zoomout":
+                    _add(sfx, _chrono_chime(2.4, 587.33), st + 0.22, 0.38)
+                    _add(sfx, _pad([293.66, 440.0, 587.33, 880.0], min(3.6, dur), 0.35, 1.5, shimmer=0.24), st + 0.18, 0.28)
+                elif preset == "xeniel_aftermath_zoomout":
+                    _add(sfx, _celestial_horn(2.6, 146.83), st + 0.20, 0.36)
+                    _add(sfx, _chrono_chime(2.4, 587.33), st + 0.35, 0.34)
+                    _add(sfx, _pad([146.83, 293.66, 440.0, 587.33, 880.0], min(3.8, dur), 0.35, 1.5, shimmer=0.24), st + 0.18, 0.28)
+                elif preset == "jinna_aftermath_zoomout":
+                    _add(sfx, _temple_bell(3.0, 130.81), st + 0.18, 0.44)
+                    _add(sfx, _chrono_chime(2.2, 523.25), st + 0.42, 0.32)
+                    _add(sfx, _pad([130.81, 196.0, 261.63, 392.0, 523.25], min(3.8, dur), 0.35, 1.5, shimmer=0.22), st + 0.20, 0.28)
+                elif preset == "ignis_aftermath_zoomout":
+                    _add(sfx, _celestial_horn(2.8, 146.83), st + 0.18, 0.38)
+                    _add(sfx, _white_flame_roar(2.4, 2680), st + 0.22, 0.32)
+                    _add(sfx, _pad([146.83, 293.66, 440.0, 587.33, 880.0], min(3.8, dur), 0.35, 1.5, shimmer=0.26), st + 0.18, 0.30)
                 _add(sfx, _whoosh(min(2.8, dur), 92, 0.60), st + 0.1, 0.55)
             elif sc["id"] == "s08":
                 _add(sfx, _boom(1.8, 150.0, 34.0), st + 0.05, 0.45)
@@ -443,12 +1028,12 @@ def run_gate3(ep: Episode) -> Path:
     duck_smooth = np.clip(np.convolve(duck_mask, np.ones(win, dtype=np.float32) / win, mode="same"), duck_gain, 1.0)
     mix = bgm * duck_smooth[:, None] + sfx * (0.62 + 0.38 * duck_smooth[:, None]) + voice
     peak = float(np.max(np.abs(mix)))
-    if peak > 0.88:
-        mix = np.tanh(mix / 0.88) * 0.88
+    if peak > 0.80:
+        mix = np.tanh(mix / 0.80) * 0.80
     cur_rms = float(np.sqrt(np.mean(mix ** 2))) + 1e-9
     if 20.0 * np.log10(cur_rms) < -20.8:
         gain_up = min(1.38, (10.0 ** (-20.0 / 20.0)) / cur_rms)
-        mix = np.tanh((mix * gain_up) / 0.88) * 0.88
+        mix = np.tanh((mix * gain_up) / 0.80) * 0.80
 
     fi, fo = int(0.15 * SR), int(0.60 * SR)
     mix[:fi] *= np.linspace(0.0, 1.0, fi, dtype=np.float32)[:, None]

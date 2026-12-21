@@ -146,3 +146,34 @@ Cam kết nội dung & Miễn trừ trách nhiệm (Disclaimer): Video này là 
 - **Tiêu đề A/B test:** `[Fan-Made] Bí Mật Ít Ai Biết Về Maloch: Bất Bại Vực Thẳm Nhưng Chỉ Ngủ Ngon Bên Veera! | AOV Bình Nguyên Ký`
 - **Mô tả:** Từng rời Tháp Quang Minh rồi trỗi dậy từ tầng sâu Địa Ngục, Maloch cầm thanh Quỷ Kiếm Volkath trao tặng để cai trị lũ ác quỷ Ravenous bằng đau khổ và trí tuệ tàn nhẫn. Bất bại trước mọi thống lĩnh Vực Hỗn Mang nhưng lại chỉ ngủ ngon khi dựa vào lòng Veera, Ma Vương Quản Ngục phô diễn trọn uy lực Đoạt Hồn, Quỷ Kiếm, nội tại Ma Vương sát thương chuẩn và cú giáng trời Luyện Ngục — dẫn đại quân ác quỷ tiến thẳng lên đại lục Athanor. *(+ dán Disclaimer)*
 - **Bình luận ghim:** Cựu chiến binh Tháp Quang Minh hóa thân Ma Vương Quản Ngục bất bại mọi thống lĩnh Vực Hỗn Mang — nhưng chỉ ngủ ngon khi dựa vào lòng Veera! Theo bạn, chiêu thức nào của Maloch gây áp lực kinh hoàng nhất trên chiến trường Athanor?
+
+---
+
+### 🎬 PHIM ĐIỆN ẢNH TRỌN MÙA 16:9 — `SEASON 2A MOVIE` (`S2_MOVIE` · YouTube Long-Form & Facebook Watch)
+- **Video Master 16:9:** `06_RENDERED_VIDEOS/S2_MOVIE_Season2A_KhoiNguyenThanMa_ThanMaPhanLy_169_FanMade.mp4` (`351.83s` · `5p52s` · `274.38 MB`)
+- **Thumbnail 1280×720:** `factory169/production/S2_MOVIE/S2_MOVIE_thumbnail_1280x720.jpg`
+- **Phụ đề SRT:** `factory169/production/S2_MOVIE/S2_MOVIE_Season2A_KhoiNguyenThanMa_ThanMaPhanLy_169.srt`
+- **Gói đăng tải chi tiết (đủ 29 mốc Chapters):** `factory169/production/S2_MOVIE/PUBLISH_PACKAGE_S2_MOVIE.md`
+- **Ghi chú phát hành:** Bản điện ảnh 16:9 dựng mới hoàn toàn theo cấu trúc 3 Hồi đa tuyến (KHÔNG phải cắt ghép lại 8 tập Short 9:16), có thẻ chuyển Chương, thẻ địa danh, 13 chủ đề nhạc nền giao hưởng riêng, đại cao trào **`MythicSchismClimaxField`** khi Edras Song Diện giáng thế và Post-Credit **`Veera & Aleister`** mở thẳng sang Season 2B.
+- **Tiêu đề chính (PA 1 — Khuyến nghị YouTube):**
+  `[Fan-Made] SEASON 2A MOVIE — Khởi Nguyên Thần Ma: Edras, Volkath & Bốn Bóng Hồng Đọa Lạc | AOV Bình Nguyên Ký (16:9)`
+- **Tiêu đề A/B Test (PA 2 / PA 3):**
+  - `[Fan-Made] Toàn Cảnh Thần Ma Phân Ly: Edras, Tamyn, Volkath, Marja, Kahlii, Ilumia, Veera & Maloch | AOV AI Cinema`
+  - `[Fan-Made] Khởi Nguyên Tháp Quang Minh & Vực Hỗn Mang — Đại Chiến Thánh Sơn Orphean | AOV Season 2A Movie 16:9`
+- **Mô tả (copy đầy đủ từ `PUBLISH_PACKAGE_S2_MOVIE.md` kèm 29 mốc Chapters + AI Disclosure + Disclaimer):**
+  > Bộ phim điện ảnh AI 16:9 trọn vẹn của Season 2A — Khởi Nguyên Thần Ma: Edras, Volkath & Bốn Bóng Hồng Đọa Lạc! Dựng mới hoàn toàn cho khung ngang 1920×1080 theo cấu trúc sử thi 3 Hồi đa tuyến: từ lời thề cổ đại của Edras & Tamyn trên Thánh Sơn Orphean, cú phản loạn long trời của Volkath, bi kịch Ngục U Ảnh của Marja, bước ngoặt dựng Tháp Linh Hồn của Kahlii, chiếc mặt nạ hào quang lạnh lẽo của Ilumia, thế cờ ma mị của Veera cùng thanh Quỷ Kiếm bất bại của Maloch — hội tụ trong Đại Chiến Thần Ma Phân Ly khi Edras Song Diện giáng thế chia đôi đại lục Athanor, và Post-Credit Veera – Aleister khai màn Season 2B! *(+ 29 mốc Chapters + Khai báo AI + Disclaimer chuẩn)*
+- **Hashtags:** `#VanChuyen #BinhNguyenKy #LienQuanMobile #AOVLore #AOVFanMade #Season2AMovie #KhoiNguyenThanMa`
+- **Bình luận ghim (Pinned Comment):**
+  > Trong 8 huyền thoại Khởi Nguyên Thần Ma (Edras, Tamyn, Volkath, Marja, Kahlii, Ilumia, Veera, Maloch), nhân vật nào có bước ngoặt ám ảnh bạn nhất? Comment ngay để đón bản Movie 16:9 tiếp theo của Season 2B: Thánh Chiến Tháp Quang Minh nhé!
+- **Lưu ý End Screen trên YouTube (6 giây cuối thẻ Outro):** Đặt 1 thẻ **Playlist Season 2A (8 tập Shorts chi tiết từng tướng)** ở góc trái và 1 thẻ **Playlist Season 2B: Thánh Chiến Tháp Quang Minh** ở góc phải để kéo người xem sang chuỗi 9 tập Season 2B ngay sau Post-Credit `Veera & Aleister`.
+
+---
+
+## 5. Checklist Nhanh Trước Khi Public Mỗi Tập & Bản Movie 16:9
+- [ ] Chọn đúng file Master Production: `06_RENDERED_SHORTS/EPxx_..._FanMade.mp4` (9:16) hoặc `06_RENDERED_VIDEOS/S2_MOVIE_..._FanMade.mp4` (16:9) — KHÔNG lấy file `_staging.mp4`.
+- [ ] Kiểm tra tiêu đề có chữ `[Fan-Made]` và không chứa từ `"chính thức"` / `"official"`.
+- [ ] Dán đầy đủ Mô tả + 29 mốc Chapters (với bản Movie 16:9) + Disclaimer `[AOV FAN-MADE · DỰA TRÊN & PHÓNG TÁC]` + Hashtags.
+- [ ] Bật nhãn **AI-generated / Altered or synthetic content**.
+- [ ] Upload file phụ đề `.srt` (YouTube) và chọn đúng ảnh bìa `EPxx_cover_1080x1920.jpg` (Shorts) hoặc `S2_MOVIE_thumbnail_1280x720.jpg` (Movie 16:9).
+- [ ] Thêm đủ 8 tập Shorts (`1/8 → 8/8`) + bản Điện Ảnh `S2_MOVIE` (`9/9`) vào Playlist **`Season 2A: Khởi Nguyên Thần Ma`** và trỏ **Related Video** từ các tập Shorts Season 2A sang `S2_MOVIE`.
+- [ ] Đăng ngay **Bình luận ghim (Pinned Comment)** & gắn End Screen trỏ sang **Season 2B: Thánh Chiến Tháp Quang Minh**.

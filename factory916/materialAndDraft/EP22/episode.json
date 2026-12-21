@@ -1,0 +1,508 @@
+{
+  "episode_id": "EP22",
+  "slug": "Alice_TieuThanThienLuong_916",
+  "title": "[Fan-Made] ALICE — Tiểu Thần Thiện Lương: Đừng Dại Chọc Giận Tiểu Công Chúa Thời Không | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Alice (Tiểu Thần Thiện Lương)",
+  "theme_accent_rgb": [
+    150,
+    245,
+    235
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 113.4,
+  "bgm": "assets/audio/bgm_chrono_princess_cinema.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Lối Mòn Đá Cổ Sau Thánh Sơn & Cuộc Tập Kích Hậu Phương",
+      "start": 0.0,
+      "end": 6.58,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "LỐI MÒN BÍ MẬT THÁNH SƠN · HẬU PHƯƠNG THÁP QUANG MINH",
+      "lines": [
+        {
+          "id": "l01_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Sa Đọa",
+          "start": 0.36,
+          "duration": 5.86,
+          "mood": "Cười khẩy tàn bạo đầy khinh miệt khi thấy một tiểu tư tế nhỏ nhắn cầm đồng hồ bước ra chắn trước các kỵ sĩ bị thương",
+          "text": "Tháp Quang Minh cạn tướng tới mức cử một con nhóc cầm đồng hồ ra chịu chết thay sao?"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Lời Cảnh Báo Của Tiểu Công Chúa Thời Không",
+      "start": 6.58,
+      "end": 12.63,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2201,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dramatic high-fantasy AAA CGI vertical close-up portrait surrounded by shimmering golden-aqua astronomical clock runes and floating stardust (solo character, strictly NO distant small people): petite refined royal priestess Alice with braided golden twin-tails, ornate ivory-and-gold angelic laurel halo-bonnet with aqua gems, pearlescent ivory-teal-gold priestess mantle, and brave luminous turquoise-blue eyes looks straight into the camera with fierce unyielding courage as her raised hands firmly grip her blazing golden celestial hourglass staff in the lower-right foreground, glowing golden sands swirling brightly inside the hourglass.",
+      "lines": [
+        {
+          "id": "l02_ac",
+          "cast_key": "alice",
+          "speaker": "Alice",
+          "start": 6.94,
+          "duration": 5.33,
+          "mood": "Trong sáng nhưng đanh thép lanh lợi, nén nỗi sợ thành khí phách kiên cường không hề chùn bước trước quỷ binh",
+          "text": "Coi thường người nhỏ bé là sai lầm lớn nhất rồi! Đừng dại chọc giận tiểu công chúa này!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức Thánh Sơn Yên Bình Bên Yorn & Sinh Linh Nhỏ (S2B ← Yorn)",
+      "start": 12.63,
+      "end": 20.61,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 12.99,
+          "duration": 7.26,
+          "mood": "Trầm ấm dịu dàng giàu hoài niệm khi nhắc về tuổi thơ trong sáng của nữ tư tế nhỏ tuổi nhất Tháp Quang Minh bên Yorn",
+          "text": "Từng là nữ tư tế nhỏ tuổi nhất được cả Thánh Đường nâng niu, yêu thương từng sinh linh bên Yorn…"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Đêm Khói Lửa: Rời Thánh Đường Bước Vào Chiến Trận",
+      "start": 20.61,
+      "end": 29.36,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 20.97,
+          "duration": 8.03,
+          "mood": "Trầm sâu xúc động đầy trang trọng khi tiểu công chúa hoàng tộc Norman tự mình mở cửa lối mòn bước ra tiền tuyến",
+          "text": "Nhưng khi quân Sa Đọa tràn lên, tiểu công chúa hoàng tộc Norman vẫn lặng lẽ rời thánh đường ra trận!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Trở Lại Lối Mòn Đá Cổ: Đánh Thức Quyền Năng Thời Không",
+      "start": 29.36,
+      "end": 36.66,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "lines": [
+        {
+          "id": "l05_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 29.72,
+          "duration": 6.58,
+          "mood": "Trầm hùng kịch tính đầy uy lực khi bánh răng thời gian rực sáng dưới chân đạo quân Sa Đọa đang lao xuống",
+          "text": "Không một kẻ xâm lược nào ngờ được — quyền năng trong dáng hình nhỏ bé ấy đủ làm rung chuyển chiến trường!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05a",
+      "act": "Hồi 2 — Không Khựng Nhịp & Pháo Cối Cầu Vồng Phá Vỡ Đội Hình",
+      "start": 36.66,
+      "end": 44.39,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "chrono_mortar_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05a.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l06a_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 37.02,
+          "duration": 7.01,
+          "mood": "Hào hứng sắc bén đầy thán phục trước phong thái không cần dừng bước tụ lực của Alice khi tung cầu ánh sáng vẽ vòng cung như pháo cối",
+          "text": "Nàng chẳng cần dừng bước, chỉ khẽ vung trượng phóng cầu sáng vẽ vòng cung giáng xuống như pháo cối!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s05b",
+      "act": "Hồi 2 — Thực Chiến Vụ Nổ Thời Không: Trúng Hay Trượt Đều Phá Vỡ Tâm Lý",
+      "start": 44.39,
+      "end": 49.96,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_chrono_burst",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05b.mp4",
+      "max_frame": 18,
+      "face_lock": {
+        "max_frame": 18,
+        "ellipse": [
+          0.298,
+          0.281,
+          0.038,
+          0.026
+        ],
+        "track_box": [
+          0.21,
+          0.22,
+          0.39,
+          0.34
+        ]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2205,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Explosive high-fantasy AAA CGI ranged support combat continuation of the exact starting frame on the ancient marble mountain stairs: petite royal priestess Alice anchored dynamically upper-left at 12 meters range sweeps her glowing celestial hourglass staff as a blazing golden-aqua chronomancy explosion sphere bursts violently around the two charging horned Abyssal axe-raiders in the lower-right foreground, shattering stone steps and locking them rigidly frozen mid-air inside spinning luminous golden clockwork rings amid flying marble debris and radiant aqua stardust.",
+      "lines": [
+        {
+          "id": "l06b_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Sa Đọa",
+          "start": 44.75,
+          "duration": 4.85,
+          "mood": "Hoảng loạn gào lên mất bình tĩnh khi đội hình bị phân tán tan tác vì không thể đoán được điểm rơi của quả cầu pháo cối",
+          "text": "Tản ra mau! Trúng hay trượt cũng tan nát đội hình rồi, không thể nào đoán được điểm rơi của nó!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s05c",
+      "act": "Hồi 2 — Thân Pháp Lanh Lẹ Bậc Nhất Không Cần Lướt: Không Thể Bị Bắt",
+      "start": 49.96,
+      "end": 56.91,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_chrono_glide",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s05c.jpg",
+      "video": "assets/i2v_facelock/s05c.mp4",
+      "max_frame": 22,
+      "face_lock": {
+        "max_frame": 22,
+        "ellipse": [
+          0.71,
+          0.264,
+          0.054,
+          0.036
+        ],
+        "track_box": [
+          0.61,
+          0.19,
+          0.82,
+          0.34
+        ]
+      },
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2253,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Fluid high-fantasy AAA CGI combat continuation of the exact starting frame on the wet marble mountain stairs: petite royal priestess Alice upper-right glides swiftly and effortlessly on light nimble feet wrapped in shimmering golden-aqua speed-wind ribbons with a playful fearless smirk, while inches below her in the lower-left the furious horned Abyssal axe-raider's heavy battleaxe smashes harmlessly into cracked empty stone steps sending sparks flying and the hooded sorcerer's purple dark-fire bolt streaks past empty air behind her.",
+      "lines": [
+        {
+          "id": "l06c_ac",
+          "cast_key": "alice",
+          "speaker": "Alice",
+          "start": 50.32,
+          "duration": 6.23,
+          "mood": "Lanh lợi tinh nghịch đầy tự tin thanh thoát khi dễ dàng né sạch đòn đánh trong gang tấc mà không hề cần lướt",
+          "text": "Định bắt kịp bước chân ta sao? Vô ích thôi, chẳng cần lướt ngươi cũng không chạm nổi vạt áo!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s06",
+      "act": "Hồi 2 — Thực Chiến Bảo Hộ: Giáp Phép Thuật Dày Đặc & Công Thủ Toàn Diện",
+      "start": 56.91,
+      "end": 64.81,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_chrono_shield",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 22,
+      "face_lock": {
+        "max_frame": 22,
+        "ellipse": [
+          0.659,
+          0.233,
+          0.038,
+          0.026
+        ],
+        "track_box": [
+          0.57,
+          0.17,
+          0.75,
+          0.3
+        ]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2206,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Visceral high-fantasy AAA CGI combat continuation of the exact starting frame on the stone mountain staircase: petite royal priestess Alice poised upper-right lifting her blazing hourglass staff sustains luminous golden-aqua protective chronomancy domes around the two white-and-gold Temple knights center-left as the dark Abyssal sorcerer's violent purple fireballs shatter harmlessly into sparkling fragments against the radiant shields while the speed-boosted Temple knights surge aggressively forward driving back the shocked horned Abyssal Raider Captain.",
+      "lines": [
+        {
+          "id": "l07_ch_v2",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Sa Đọa",
+          "start": 57.27,
+          "duration": 7.18,
+          "mood": "Kinh hoàng gào thét bàng hoàng khi hắc hỏa bị chặn sạch bởi lớp giáp ánh sáng dày đặc còn hai thương binh vừa tăng tốc vừa công thủ áp đảo",
+          "text": "Lớp giáp phép thuật càng lúc càng dày không sao phá nổi, bọn thương binh tăng tốc công thủ toàn diện!"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "id": "s07a",
+      "act": "Cao trào 1 — Giải Phóng Vòng Xoáy Đồng Hồ Dòng Chảy Thời Không",
+      "start": 64.81,
+      "end": 69.84,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "chrono_vortex_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "lines": [
+        {
+          "id": "l08_ac",
+          "cast_key": "alice",
+          "speaker": "Alice",
+          "start": 65.17,
+          "duration": 4.31,
+          "mood": "Dõng dạc trang nghiêm, uy lực vượt xa vóc dáng nhỏ bé khi vung trượng đồng hồ cát giải phóng chiêu cuối Dòng Chảy Thời Không",
+          "text": "Bóng tối sẽ phải im bặt trước ánh sáng Thánh Sơn — Dòng Chảy Thời Không!"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s07b",
+      "act": "Cao trào 2 — Cú Giáng Câm Lặng & Nghiền Nát Đội Quân Sa Đọa (Im Lặng 4.0s)",
+      "start": 69.84,
+      "end": 73.84,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_chrono_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "max_frame": 25,
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "sfx_gain": 0.44,
+      "sfx_offset": 0.18,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2272,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO solid whiteout blinding the frame, strictly NO red or green rainbow glitches. Epic slow-motion high-fantasy AAA CGI combat continuation of the exact starting frame on the shattered marble archway stairs: a colossal radiant golden-and-aqua astronomical clockwork vortex erupts violently across the cobblestones, instantly snuffing out the hooded dark sorcerer's violet spell in silent shockwaves while giant glowing Roman-numeral energy rings snap inward crushing the screaming horned Abyssal Raider Captain's dark armor and hurling the black-armored raiders backward through airborne marble slabs and sparkling golden stardust.",
+      "lines": []
+    },
+    {
+      "index": 11,
+      "id": "s07b2",
+      "act": "Cao trào 3 — Câm Lặng Tuyệt Đối & Làm Chậm Tăng Dần Ngạt Thở",
+      "start": 73.84,
+      "end": 81.78,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "chrono_slow_crush_1080p",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s07b2.jpg",
+      "lines": [
+        {
+          "id": "l08b_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Sa Đọa",
+          "start": 74.2,
+          "duration": 7.22,
+          "mood": "Nghẹt thở kinh khiếp, giọng nặng nề run rẩy khi ma pháp bị câm bặt và cơ thể càng đứng lâu càng bị ghì chậm đến không thể nhấc nổi rìu",
+          "text": "Ma pháp câm bặt rồi… càng đứng lâu trong vòng xoáy đó, thân xác càng nặng trĩu như bị đóng băng!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s07d",
+      "act": "Cao trào 4 — Ác Mộng Tâm Lý Khi Đứng Cạnh Chiến Thần (Alice + Yorn Ép Lui Quân)",
+      "start": 81.78,
+      "end": 89.7,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "chrono_duo_dread_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07d.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "lines": [
+        {
+          "id": "l08c_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 82.14,
+          "duration": 7.2,
+          "mood": "Trầm sâu uy lực gây nổi da gà khi mô tả nỗi khiếp sợ tâm lý vô hình lúc Alice đứng sát cánh bên chiến thần Yorn ép địch phải rút lui",
+          "text": "Ác mộng thật sự là khi Alice đứng cạnh chiến thần, nỗi sợ vô hình ép cả đạo quân lui binh!"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "id": "s07c",
+      "act": "Cao trào 5 — Toàn Cảnh Lối Mòn Thánh Sơn: Đẩy Lùi Đạo Quân Sa Đọa",
+      "start": 89.7,
+      "end": 97.51,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "chrono_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 90.06,
+          "duration": 7.09,
+          "mood": "Trầm hùng xúc động đầy tự hào khi toàn cảnh lối mòn bừng sáng vòng đồng hồ vàng–ngọc lam giữa tiếng reo hò chiến thắng",
+          "text": "Bất chấp vóc dáng nhỏ bé, tiểu công chúa giải phóng quyền năng chấn động đẩy lùi cả đạo quân Sa Đọa!"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "id": "s08",
+      "act": "Hồi 4 — Đôi Cánh Đại Thiên Sứ Lauriel & Tấm Thiệp Dự Tiệc (S2B → Lauriel [6/9])",
+      "start": 97.51,
+      "end": 105.28,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_lr",
+          "cast_key": "lauriel",
+          "speaker": "Lauriel",
+          "start": 97.87,
+          "duration": 7.05,
+          "mood": "Thanh thoát ấm áp đầy yêu thương khi cầm tấm thiệp mời dự tiệc của Alice, rồi chuyển sang uy nghiêm quyết liệt gánh vác trận chiến sắp tới",
+          "text": "Ta giữ tấm thiệp mời dự tiệc của em đây, Alice. Chiến hỏa lớn sắp tới — để đôi cánh chị gánh vác!"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "id": "s09",
+      "act": "Kết mở Đơn Tuyến S2B → Lauriel — Tuyên Ngôn Dũng Cảm Của Tiểu Công Chúa",
+      "start": 105.28,
+      "end": 108.6,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2209,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic warm golden-and-aqua photorealistic high-fantasy AAA CGI vertical close-up portrait (solo character, strictly NO distant small people): petite refined royal priestess Alice with braided golden twin-tails swaying softly in the breeze, ornate ivory-and-gold angelic laurel halo-bonnet with aqua gems, pearlescent ivory-teal-gold priestess mantle, and bright courageous turquoise eyes resting beside her radiant golden hourglass staff gives a warm fearless slight smile as shimmering golden-aqua stardust motes and sunlit temple rays drift serenely behind her.",
+      "lines": [
+        {
+          "id": "l11_ac",
+          "cast_key": "alice",
+          "speaker": "Alice",
+          "start": 105.64,
+          "duration": 2.66,
+          "mood": "Trong sáng sâu lắng, kiên định đầy dũng khí như câu châm ngôn bất hủ trước khi cắt đen đột ngột",
+          "text": "Chẳng có sự dũng cảm nào mà không biết sợ hãi!"
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "id": "s10",
+      "act": "Outro",
+      "start": 108.6,
+      "end": 113.4,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "ALICE — TIỂU THẦN THIỆN LƯƠNG",
+    "question": "Theo bạn, điều khiến đối thủ khiếp sợ Alice nhất là quả cầu pháo cối phá đội hình, thân pháp không thể bắt hay áp lực nghẹt thở khi đứng cạnh chiến thần?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — Season 2B: Tập 6/9 Lauriel sắp lên sóng!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "DÒNG CHẢY THỜI KHÔNG",
+      "TIỂU CÔNG CHÚA ALICE"
+    ],
+    "thumbnail_kicker": "AOV · BÌNH NGUYÊN KÝ",
+    "summary": "Là thành viên hoàng tộc Norman và nữ tư tế nhỏ tuổi nhất Tháp Quang Minh, Alice sở hữu lối đánh áp đảo tâm lý bậc nhất Bình Nguyên: không khựng nhịp tụ lực, cầu ánh sáng vẽ vòng cung như pháo cối phá tan đội hình, thân pháp lanh lẹ không cần lướt khó lòng bắt kịp, lớp giáp phép thuật dày đặc công thủ toàn diện, và Dòng Chảy Thời Không câm lặng làm chậm tăng dần khiến mọi kẻ thù chỉ còn biết lui binh khi thấy nàng sát cánh cùng chiến thần!",
+    "alt_titles": [
+      "[Fan-Made] ALICE — Tiểu Thần Thiện Lương: Nỗi Khiếp Sợ Tâm Lý Đáng Sợ Nhất Khi Đứng Cạnh Chiến Thần! #LienQuanMobile #Shorts",
+      "[Fan-Made] Pháo Cối Cầu Vồng & Dòng Chảy Thời Không: Đừng Dại Chọc Giận Tiểu Công Chúa Alice! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Không Cần Lướt Vẫn Bất Khả Xâm Phạm: Quyền Năng Thời Không Của Alice! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Bản mở rộng đặc biệt dành tặng các cao thủ main Alice! Từ cầu ánh sáng pháo cối phá đội hình, thân pháp không cần lướt khó bắt nhất chiến trường, giáp phép thuật siêu dày đến Dòng Chảy Thời Không câm lặng làm chậm tăng dần — bạn sợ nhất khoảnh khắc Alice đứng cạnh tướng nào trong Bình Nguyên?"
+  }
+}

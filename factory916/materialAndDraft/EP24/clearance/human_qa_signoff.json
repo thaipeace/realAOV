@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP24",
+  "approved_by": "Chủ kênh",
+  "note": "Approved Staging",
+  "timestamp": "2026-12-19T17:33:15+0700",
+  "episode_json_sha256": "e97ce84e39aa6dc7c6ad16ce3cee75e934568b2ffb6e7a9685f64213061c0941",
+  "staging_mp4_sha256": "cdf03fb3258de8ac7fd631d25ec3c84b5e0e4c5a640b6219e6815b83b89a91aa",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

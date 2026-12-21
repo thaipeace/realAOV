@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP26",
+  "approved_by": "Chủ kênh",
+  "note": "Approved EP26 Ignis Staging (5/8 auto PASS, 11/11 TTS verified, 5/5 I2V + Face-Lock 10/10, Season 2B Finale 9/9)",
+  "timestamp": "2026-12-20T23:40:47+0700",
+  "episode_json_sha256": "86419210ee7cd31b09b9e73cbe364bab18a19e301a7c80c5f83b874b46b9f53f",
+  "staging_mp4_sha256": "b5675e40ee161fbc4fcecfd9c51909ca2c532cf43ba2bf93bf9319c26f62320f",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

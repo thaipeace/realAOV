@@ -1,0 +1,68 @@
+# KỊCH BẢN ĐIỆN ẢNH AI CINEMA — EP24: XENIEL (SỨ GIẢ THẦN KHẢI)
+**Hệ sinh thái:** `VẠN CHUYỆN (VCH)` · **Series:** `AOV - BÌNH NGUYÊN KÝ` (`[Fan-Made · Dựa trên & Phóng tác]`) · **Định dạng:** `9:16 Vertical Shorts`
+
+---
+
+## Bản Đồ Liên Hoàn Season Playlist (`aov-lore-continuity` — Tập Đơn Tuyến `S2B [7/9]`)
+- **Season Playlist & Vị trí:**
+  - `S2B` `[7/9]` — *Season 2B: Thánh Chiến Tháp Quang Minh — Lôi Thần, Thiên Sứ & Thánh Hỏa* (Nối tiếp trực tiếp sau `EP23 Lauriel` `[6/9]`, mở đường trực tiếp sang `Jinna` `[8/9]`)
+- **Loại Kết Mở:** **Đơn tuyến `S2B` (nối thẳng → `Jinna` `[8/9]`)** — khép lại màn tử thủ phòng tuyến Thánh Sơn bằng khoảnh khắc tấm khiên ánh sáng của Xeniel giữ thông lối hành hương cho **Đại Thiền Sư Jinna** mang chuỗi **Linh Châu** nhuốm tà khí tiến lên Tháp Quang Minh thanh tẩy.
+- **Dấu vết hồi đáp (`Incoming`):**
+  - `S2B ← Lauriel` (`s00`, `s02`): Hồi đáp trực tiếp màn giáng phàm sát cánh cùng **Lauriel** trước bậc thềm Điện Gospel ở cuối `EP23` khi đại quân Vực Thẳm do **Maloch** dẫn đầu áp sát chân Thánh Sơn.
+- **Dấu vết mở đường (`Outgoing`):**
+  - `S2B → Jinna` (`s08`): Phía dưới con đường đá hành hương ngập khói tàn quân Vực Thẳm, vị thiền sư vạm vỡ mang chuỗi **Linh Châu** phát sáng cổ xưa (**Jinna** — khóa mới `jinna_master_9x16.jpg` & giọng vang thần khí `Umbriel` dùng chung cho `EP25`) cất lời ngắn gọn qua âm vang thần khí trên đường lên Tháp Quang Minh thanh tẩy.
+- **Kiểm tra Khóa Thời Gian & Cam Kết Dựa Trên – Phóng Tác:**
+  - ✅ Tướng gốc AOV hợp lệ (`xeniel`, thuộc `124/124` tướng gốc, không thuộc 5 Collab ngoài).
+  - ✅ Tuân thủ tuyệt đối khóa nhân–quả (`continuity_check.py xeniel` & `jinna`): diễn ra **SAU** màn tử thủ Điện Gospel của `Lauriel` (`EP23`) và **TRƯỚC** hành trình thanh tẩy Linh Châu / tu Thiền của `Jinna` (`S2B [8/9]`). Không spoil `Airi` (`S8B`) hay `Rouie` / Tiểu đội Ánh Sáng (`S7A`). Giữ chuẩn Profile `Jinna` giao tiếp ngắn gọn bằng âm thanh vang vọng phát ra từ thần khí Linh Châu.
+  - ✅ **Nguồn nền tảng canon (đối chiếu canon gốc *Xeniel — The Immaculate / Đấng Cứu Tinh Cung Điện Ánh Sáng* + cross-lore `Rouie` vì `aov_heroes_master.json` trống `lore`/`profile`):** Bám sát thân thế vị tín đồ sùng đạo có thể chất cường tráng và ý chí sắt đá, được Nữ Thần **Ilumia** cất nhắc làm **Tổng Lãnh Thánh Điện / Sứ Giả Thần Khải** và ban cho đôi cánh trắng uy nghiêm; cầm **Chùy Thần Lực** và **Khiên Thánh Tích** (*Sách Thánh Tích*), luôn khiêm nhường đặt sự sống còn của đồng đội lên trên hết; tái hiện khoảnh khắc lịch sử **giáng phàm từ bầu trời chắn đòn ám sát thay Ilumia giữa cuộc tổng tiến công của Maloch, đôi cánh trắng nhuốm máu vẫn đứng sừng sững như bức tường sắt** — kết hợp **phóng tác điện ảnh** màn giải vây phòng tuyến Thánh Sơn phô diễn trọn vẹn 4 kỹ năng (*Sách Thánh Tích*, *Thần Hộ Thể*, *Chùy Thần Lực*, *Sứ Mệnh Cứu Thể*) hoàn toàn bằng thực chiến, **0% liệt kê chiêu**.
+  - ✅ Không chứa từ khóa mạo danh (`official`, `chính thức`...) trong tiêu đề, lời thoại hay metadata.
+
+---
+
+## Bản Đồ Cài – Trả (Setup & Payoff) — Tấm Khiên Sống Bất Hoại, 0% Liệt Kê Chiêu
+1. **Setup (`s00`–`s04`):** Mở màn `00:00` In-Media-Res giữa **Cổng Phòng Tuyến Thánh Sơn** rực lửa địa ngục ngay sau `EP23`: đại quân Vực Hỗn Mang của **Maloch** tràn lên bậc đá; trên đài tiền tuyến, **Nữ Thần Ilumia** vừa xuất hiện trấn an sĩ khí thì hai mũi thích khách bóng tối xé khói lao vào điểm mù ám sát, khiến **Maloch** cười gầm ngạo mạn (`s00`). Cận mặt **Xeniel** (`s01`) giữa tầng mây rực thánh quang trên cao, ánh mắt thép khóa chặt chiến trường, tuyên bố kẻ nào muốn chạm tới ánh sáng phải bước qua tấm khiên của anh! Hồi ức hai nhịp (`s02`–`s03`) gợi lại ngày anh được **Ilumia** ban đôi cánh trắng, sát cánh bên **Lauriel** tại Điện Gospel (`S2B ← Lauriel`), và lời thề khiêm nhường trước Thánh Điển bên **Chùy Thần Lực** và **Khiên Thánh Tích** — lấy thân xác mình làm lá chắn cho đồng đội.
+2. **Payoff 1 — Đỡ Đòn Chí Mạng, Kích Nổ `Thần Hộ Thể`, Ấn `Sách Thánh Tích` & Đập Choáng `Chùy Thần Lực` (`s04`–`s06`):**
+   - `s04` (`slow_pull_out_firelight`): Giây phút lưỡi đao bóng tối kề sát **Ilumia**, một **vòng hào quang vàng kim cứu thế** bất ngờ xé mây bao bọc lấy Nữ Thần!
+   - `s05` (`ai_i2v_xeniel_shield` + `DivineShieldCombatField("shield")` 1080p + Face-Lock): **Xeniel** chắn thẳng trước mặt Ilumia, vòm khiên vàng–trắng **`Thần Hộ Thể`** đỡ trọn song đao bóng tối tóe lửa rồi chủ động **kích nổ lớp giáp ánh sáng** đánh văng làm chậm địch, tiếp nối cú nện búa thứ ba rực kinh văn **`Sách Thánh Tích`**!
+   - `s06` (`ai_i2v_xeniel_hammer` + `DivineShieldCombatField("hammer")` 1080p + Face-Lock): Quân ma tộc đánh ập hai cánh làm đôi cánh trắng và giáp vai Xeniel hằn vết máu chiến trận — nhưng anh không lùi nửa bước, bật nhảy giáng cú **`Chùy Thần Lực`** bùng sấm sét vàng làm choáng cứng cả đội hình tiên phong, khiến **Maloch** phải gầm lên kinh ngạc trước *"bức tường sắt"*!
+3. **Payoff 2 — Cao Trào 3 Nhịp Huyền Thoại `Sứ Mệnh Cứu Thể` (`s07a`–`s07c`):**
+   - `s07a` (`xeniel_splendor_1080p` + `AngelicSplendorField` 1080p): Khi đội hộ vệ Tháp Quang Minh dưới bậc thềm bị quân ma tộc ép sát bờ vực, toàn thân **Xeniel** ở khung dọc `1080p` sắc nét tung đôi cánh ánh sáng khổng lồ bay vút lên mây bão, giơ cao Chùy Thần Lực kết nối vòng hào quang khổng lồ bao phủ đồng đội bên dưới!
+   - `s07b` (`ai_i2v_xeniel_descent` + `DivineShieldCombatField("descent")` 1080p, **Im Lặng `4.0s`**): Cột ánh sáng thiên đường khổng lồ bổ dọc từ bầu trời giáng thẳng xuống trung tâm vòng vây! **Xeniel** đáp xuống bằng cú nện chấn động trời đất tạo sóng xung kích vàng–trắng hất tung hàng loạt ma binh văng khỏi bậc đá, đồng thời vòng hồi phục thánh quang bùng sáng vực dậy toàn bộ chiến binh ánh sáng!
+   - `s07c` (`xeniel_aftermath_zoomout`): Toàn cảnh aerial Thánh Sơn rực sáng nắng vàng xuyên mây đen, đại quân Vực Hỗn Mang bị đẩy lùi hỗn loạn xuống sườn núi ngập khói, ở tâm bậc đá nứt toác **Xeniel** sừng sững giương cao Chùy Thần Lực và Khiên Thánh Tích giữa mưa lông vũ vàng kim!
+4. **Payoff 3 — Kết Mở Đơn Tuyến `S2B → Jinna [8/9]` (`s08`–`s09`):** Hồi 4 gọn `≤ 8.5s` — nhìn xuống con đường đá hành hương dưới chân Thánh Sơn vừa được tấm khiên ánh sáng giữ thông, **Đại Thiền Sư Jinna** (`jinna_master_9x16.jpg`) mang chuỗi **Linh Châu** rực ánh sáng cổ xưa vừa đẩy lùi tàn quân ma tộc tiến về phía Tháp Quang Minh, âm vang trầm tĩnh từ chuỗi thần khí cất lên cảm tạ (`s08`) → Cận mặt biểu tượng **Xeniel** uy nghi kiên định giữa nắng sớm xuyên mây (`12 từ`) → **Cắt đen đột ngột!**
+
+---
+
+## Phân Cảnh & Lời Thoại (`13 cảnh · 11 thoại Gemini TTS · ~85s` — 0% Liệt Kê Chiêu)
+
+| Cảnh | Hồi / Nhịp | Motion | Nhân vật & Thoại (Phương ngữ miền Nam, ≤ 20 từ/câu) |
+| :-: | :--- | :-: | :--- |
+| **s00** | Hook 00:00 — Phòng Tuyến Thánh Sơn ngập lửa hắc ám: đại quân **Maloch** tràn lên bậc đá; trên đài tiền tuyến **Nữ Thần Ilumia** nâng cầu sáng thì hai thích khách bóng tối xé khói lao tới ám sát | `B` (`rack_focus_drift`) | **Maloch (`maloch`):** *"Nữ thần đứng ngay tiền tuyến mà không một kẻ nào kịp cứu, hôm nay Tháp Quang Minh sụp đổ!"* |
+| **s01** | Hook — Cận mặt **Xeniel** giữa tầng mây rực thánh quang trên cao, đôi cánh trắng–vàng bung rộng, ánh nhìn thép khóa chặt chiến trường, Khiên Thánh Tích phát sáng | `D` (`ai_i2v`) | **Xeniel (`xeniel`):** *"Khiến thần linh phải lùi bước sao? Hãy bước qua tấm khiên của ta trước đã!"* |
+| **s02** | Hồi 1 — Hồi ức phong chức & Dấu vết **`S2B ← Lauriel`**: ánh nắng Thánh Đường ngày **Xeniel** được **Ilumia** ban đôi cánh thánh, nối liền cảnh sát cánh cùng **Lauriel** trước Điện Gospel | `B` (`pan_right_flashback`) | **Dẫn truyện (`nguoi_dan`):** *"Bằng lòng sùng đạo tuyệt đối, anh được Ilumia ban cánh thánh, sát cánh cùng Lauriel giữ vững Điện Gospel."* |
+| **s03** | Hồi 1 — Điện Thánh Điển (`Canon`): ánh sáng quét ngang thân ảnh **Xeniel** trầm mặc đặt tay lên **Chùy Thần Lực** và **Khiên Thánh Tích** khắc kinh văn, lời thề lấy thân che chở đồng đội | `C` (`static_hold_light_sweep`) | **Dẫn truyện (`nguoi_dan`):** *"Nắm búa thánh và khiên kinh văn, anh chẳng màng vinh quang, chỉ thề lấy thân che chở đồng đội!"* |
+| **s04** | Hồi 2 — Trở lại Phòng Tuyến Thánh Sơn: lưỡi đao hai thích khách bóng tối kề sát **Ilumia** giữa màn khói lửa — bỗng **vòng hào quang cứu thế vàng kim** bùng sáng bao bọc lấy Nữ Thần! | `B` (`slow_pull_out_firelight`) | **Dẫn truyện (`nguoi_dan`):** *"Đúng khoảnh khắc lưỡi đao bóng tối kề sát Ilumia, vầng hào quang cứu thế bất ngờ xé toạc bầu trời!"* |
+| **s05** | Hồi 2 — Thực chiến **`Thần Hộ Thể` & `Sách Thánh Tích`**: **Xeniel** chắn trước Ilumia bung vòm khiên vàng chặn đứng song đao rồi **kích nổ giáp ánh sáng** đánh văng địch và vung búa rực kinh văn phản công *(+ `DivineShieldCombatField` + Face-Lock)* | `D` (`ai_i2v_xeniel_shield` + Face-Lock) | **Xeniel (`xeniel`):** *"Bóng tối muốn xuyên qua lớp giáp này sao? Chính tấm khiên ánh sáng sẽ nghiền nát các ngươi!"* |
+| **s06** | Hồi 2 — Thực chiến **`Chùy Thần Lực` & Đôi Cánh Nhuốm Máu**: giáp vai và đôi cánh trắng dính vết máu chiến trận nhưng Xeniel bật nhảy giáng cú đập búa sấm vàng làm choáng cứng hàng ma binh khiến **Maloch** phía xa kinh ngạc *(+ `DivineShieldCombatField` + Face-Lock)* | `D` (`ai_i2v_xeniel_hammer` + Face-Lock) | **Maloch (`maloch`):** *"Cánh đã nhuốm máu mà vẫn không lùi nửa bước?! Tên thiên sứ này làm bằng sắt thép sao?!"* |
+| **s07a** | Cao trào 1 — Triệu hồi **`Sứ Mệnh Cứu Thể`**: toàn thân **Xeniel** tung đôi cánh trắng–vàng khổng lồ bay vút lên tầng mây bão lửa, giơ cao Chùy Thần Lực chiếu vòng hào quang khổng lồ bảo hộ đội chiến binh bên dưới *(+ `AngelicSplendorField` 1080p)* | `B` (`xeniel_splendor_1080p`) | **Xeniel (`xeniel`):** *"Đừng gục ngã, hỡi chiến binh ánh sáng! Sứ mệnh cứu thế này, ta tự mình giáng xuống!"* |
+| **s07b** | Cao trào 2 — **Cột Sáng Thiên Đường Giáng Phàm & Sóng Xung Kích Cứu Viện** *(Im lặng `4.0s`)*: cột sáng trắng–vàng bổ dọc từ trời xuống tâm vòng vây, cú nện búa hất tung hàng loạt trọng giáp ma tộc đồng thời vòng hồi phục sáng rực vực dậy đồng minh *(+ `DivineShieldCombatField`)* | `D` (`ai_i2v_xeniel_descent`) | *(Không thoại — tiếng kèn đồng thánh đường vang dội, cột sáng thiên đường xé mây bổ xuống và cú chấn động nghiền nát vòng vây ma tộc!)* |
+| **s07c** | Cao trào 3 — Toàn cảnh Phòng Tuyến Thánh Sơn từ trên cao: mây đen rẽ lối nắng vàng rực rỡ, đại quân Vực Hỗn Mang tháo lui hỗn loạn khỏi bậc đá, **Xeniel** sừng sững giữa mưa lông vũ vàng kim *(+ `xeniel_aftermath_zoomout`)* | `B` (`xeniel_aftermath_zoomout`) | **Dẫn truyện (`nguoi_dan`):** *"Từ trên trời giáng xuống giữa biển lửa, Đấng Cứu Tinh giữ vững toàn bộ phòng tuyến Tháp Quang Minh!"* |
+| **s08** | Hồi 4 (`≤ 8.5s`) — Mở đường **`S2B → Jinna [8/9]`**: nhìn xuống lối đá hành hương ngập khói dưới chân Thánh Sơn, **Đại Thiền Sư Jinna** mang chuỗi **Linh Châu** phát sáng cổ xưa tiến lên Tháp Quang Minh, âm thanh trầm vang phát ra từ thần khí | `B` (`slow_pull_out_ash`) | **Jinna (`jinna` — âm vang từ thần khí Linh Châu):** *"Cảm tạ tấm khiên giữ lối… Linh Châu nhuốm tà khí, ta phải đưa lên Tháp Quang Minh thanh tẩy!"* |
+| **s09** | Kết mở đơn tuyến **`S2B → Jinna`** — Cận mặt **Xeniel** uy nghi kiên định giữa nắng sớm xuyên mây và lông vũ vàng kim (`12 từ`) → **Cắt đen đột ngột** | `D` (`ai_i2v`) | **Xeniel (`xeniel`):** *"Ánh sáng còn đó, bức tường này mãi mãi bất khả xâm phạm!"* |
+| **s10** | Outro Card `VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ` + `[AOV Fan-Made · Dựa trên & Phóng tác]` + CTA `Season 2B: Tập 8/9 Jinna` | `A` (`static_hold`) | *(CTA chuẩn Season 2B)* |
+
+---
+
+## Kế Hoạch Tài Nguyên Sản Xuất (Triển Khai Sau Khi Duyệt Kịch Bản)
+- **Master Character Sheets (`02_CAST/character_sheets/`):**
+  - *Đã khóa sẵn (tận dụng 100%):* `xeniel_master_9x16.jpg` ✅ *(khóa chuẩn từ EP23)* · `ilumia_master_9x16.jpg` ✅ · `lauriel_master_9x16.jpg` ✅ · `maloch_master_9x16.jpg` ✅.
+  - *Tạo mới & khóa chuẩn lâu dài cho Season 2B (`S2B [8/9]`):*
+    1. **`jinna_master_9x16.jpg`** — Đại Thiền Sư *(vị thiền sư chiến binh đầu trọc vạm vỡ cường tráng của Vương quốc Okka / Tháp Quang Minh, khuôn mặt uy nghiêm điềm tĩnh trầm mặc, khoác áo cà sa vàng–nâu cổ kính hở vai săn chắc quấn băng vải cổ tự, cổ và cánh tay đeo chuỗi tràng hạt **Linh Châu** bằng ngọc cổ tỏa ánh sáng vàng–lam huyền bí xen lẫn vệt khói tà khí mờ bị phong ấn — dùng trực tiếp cho tập chính `EP25 Jinna`!)*.
+- **Bảng giọng Gemini TTS (`02_CAST/cast.json` — `gemini-3.8-flash-tts`, 4 GIỌNG TÁCH BIỆT HOÀN TOÀN):**
+  - *Đã khóa sẵn:* `xeniel` (`Iapetus`) ✅ · `maloch` (`Sadaltager`) ✅ · `nguoi_dan` (`Charon`) ✅.
+  - *Khóa mới lâu dài cho Season 2B (`EP25 Jinna`):*
+    - **`jinna` (`Umbriel`)** — giọng nam thiền sư trầm tĩnh, sâu lắng, ngắn gọn súc tích có độ cộng hưởng vang nhẹ đặc trưng như âm thanh phát ra từ thần khí Linh Châu *(dùng chung cho `EP25 Jinna`, không dùng `asetrate`/`atempo`)*.
+- **Hiệu ứng Thánh Khiên & Giáng Phàm 1080p độc quyền (`03_ENGINE/gate4_compositor.py` & `gate3_audio.py`):**
+  - `AngelicSplendorField` (`xeniel_splendor_1080p`) — vòng hào quang Sứ Mệnh Cứu Thể vàng–trắng khổng lồ xoay ngược chiều khắc kinh văn Thánh Tích, cột ánh sáng nối trời–đất & mưa lông vũ vàng rực quanh Xeniel ở `s07a`.
+  - `DivineShieldCombatField` (`ai_i2v_xeniel_shield`, `ai_i2v_xeniel_hammer`, `ai_i2v_xeniel_descent`, `xeniel_aftermath_zoomout`) — vòm khiên lục giác Thần Hộ Thể bùng nổ sóng xung kích (`s05`), tia sét vàng từ cú đập Chùy Thần Lực (`s06`), cột sáng thiên đường bổ dọc + sóng xung kích chấn động 2 nhịp & vòng hào quang hồi phục (`s07b`), và mưa lông vũ thánh quang (`s07c`).
+  - Âm thanh chuyên biệt (tiếng kèn đồng thánh đường + tiếng khiên ánh sáng chắn đao & kích nổ + tiếng búa thánh giáng sét trong `gate3_audio.py`) + BGM procedural sạch bản quyền `assets/audio/bgm_xeniel_divine_shield.wav`.

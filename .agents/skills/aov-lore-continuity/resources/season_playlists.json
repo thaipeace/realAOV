@@ -1054,8 +1054,8 @@
     },
     "jinna": {
       "name": "Jinna",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP25",
+      "status": "gate6_done",
       "lore_status": "full_lore",
       "canon_anchor": "Mang Linh Châu gia tộc bị tà khí ăn mòn lên Tháp Quang Minh thanh tẩy, bị thuộc hạ của Maloch phục kích trọng thương; trong giây phút tuyệt vọng, hồn tổ tiên trong Linh Châu thức tỉnh đánh lui địch, giúp anh đến được Tháp và chịu đựng khổ luyện Thiền tông cùng Lauriel.",
       "incoming_clues": [
@@ -1078,8 +1078,8 @@
     },
     "ignis": {
       "name": "Ignis",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP26",
+      "status": "gate6_done",
       "lore_status": "full_lore",
       "canon_anchor": "Học giả Tháp Trầm Tư tìm ra cổ pháp điều khiển Thánh Hỏa đã tắt cả trăm năm; khi quân đoàn Chúa Tể Hắc Ám đốt cháy Tháp Trầm Tư, Ignis thà chết ôm cổ thư trong biển lửa — lòng thành chuyển hóa lửa địa ngục thành Thánh Hỏa trắng thiêu rụi quân xâm lược.",
       "incoming_clues": [
@@ -2514,8 +2514,8 @@
     },
     "alice": {
       "name": "Alice",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP22",
+      "status": "gate6_done",
       "lore_status": "full_lore",
       "canon_anchor": "Thành viên hoàng tộc Norman và nữ tư tế nhỏ tuổi nhất Tháp Quang Minh; rời thánh đường tham gia kháng chiến chống quân Sa Đọa với quyền năng chấn động bất chấp vóc dáng nhỏ bé ('Không có dũng cảm nếu không có nỗi sợ').",
       "incoming_clues": [
@@ -2706,8 +2706,8 @@
     },
     "yorn": {
       "name": "Yorn",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP21",
+      "status": "gate6_done",
       "lore_status": "profile_and_cross_lore",
       "canon_anchor": "Thánh đồ kiên định luyện bắn 10 tiếng mỗi ngày, từng cùng Aleister là cặp 'Con của Ánh Sáng', nhận cây cung do Ilumia ban tặng; đau đớn trước sự phản bội của người đồng đội cũ, trân quý ký ức thuở làm bạn cùng Alice trên Thánh Sơn và khiêm tốn trước danh hiệu Mũi Tên Mặt Trời mà Jinna gọi.",
       "incoming_clues": [
@@ -2735,8 +2735,8 @@
     },
     "lauriel": {
       "name": "Lauriel",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP23",
+      "status": "gate6_done",
       "lore_status": "profile_and_cross_lore",
       "canon_anchor": "Đại Thiên Sứ chủ điện Gospel — bán thần gần gũi nhất trên Thánh Sơn nhưng tuyệt đối nghiêm khắc trước kẻ phá luật; khác tính cách với Ilumia nhưng đồng lòng chống Vực Hỗn Mang, nâng đỡ Alice, dẫn dắt Jinna tu Thiền, chữa lành linh hồn cho Raz và từng giúp Rouie hòa nhập.",
       "incoming_clues": [
@@ -2769,8 +2769,8 @@
     },
     "xeniel": {
       "name": "Xeniel",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP24",
+      "status": "gate6_done",
       "lore_status": "profile_and_cross_lore",
       "canon_anchor": "Sứ Giả Thần Thánh canh giữ Thánh Điển và phòng tuyến Tháp Quang Minh, sẵn sàng giáng phàm từ bầu trời che chắn cho đồng minh bằng vòng hào quang Sứ Mệnh Cứu Thế.",
       "incoming_clues": [

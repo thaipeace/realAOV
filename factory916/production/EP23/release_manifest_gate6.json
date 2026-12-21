@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP23",
+  "packaged_at": "2026-12-19T15:21:22+0700",
+  "title": "[Fan-Made] LAURIEL — Đại Thiên Sứ: Vũ Điệu Đại Phán Xét Một Cân Năm Tại Điện Gospel | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP23/EP23_Lauriel_DaiThienSu_916_FanMade.mp4",
+      "sha256": "0bfdcd6ed2b57daded73552890d486346729cb2312be964c65fddda49544f51f"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP23_Lauriel_DaiThienSu_916_FanMade.mp4",
+      "sha256": "0bfdcd6ed2b57daded73552890d486346729cb2312be964c65fddda49544f51f"
+    },
+    "srt": {
+      "path": "factory916/production/EP23/EP23_Lauriel_DaiThienSu_916.srt",
+      "sha256": "69875f3618ee6e8bfa4a60b2b89766939db83172a35bbb155cf074f89a4d9a16"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP23/EP23_cover_1080x1920.jpg",
+      "sha256": "ffb836ece8f6f16768f61f240b69ba93f5d405b9f87086c3563ef5858b6d2da3"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP23/PUBLISH_PACKAGE_EP23.md",
+      "sha256": "07eb8e91576dbab85badae04472b1be89d148ed51a80c52c7bf3b848c9189295"
+    }
+  }
+}

@@ -1,0 +1,406 @@
+{
+  "episode_id": "EP25",
+  "slug": "Jinna_DaiThienSu_916",
+  "title": "[Fan-Made] JINNA — Đại Thiền Sư: Kết Giới Xá Lợi Càn Quét Giữa Vòng Vây Ma Tộc | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Jinna (Đại Thiền Sư)",
+  "theme_accent_rgb": [
+    255,
+    220,
+    132
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 97.66,
+  "bgm": "assets/audio/bgm_jinna_zen_relics.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Sân Thiền Định Rực Lửa: Quân Đoàn Maloch Đòi Nộp Linh Châu",
+      "start": 0.0,
+      "end": 7.07,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "SÂN THIỀN ĐỊNH · THÁP QUANG MINH",
+      "lines": [
+        {
+          "id": "l01_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Vực Thẳm",
+          "start": 0.36,
+          "duration": 6.35,
+          "mood": "Quát trầm dày hung hãn đầy uy áp khi dẫn đội trọng giáp vây kín vị tăng lữ đang tĩnh tọa giữa sân thiền, vào thẳng lời thoại không cười dài mở đầu",
+          "text": "Mùi tà khí Linh Châu dẫn bọn ta tới tận đây, tên tăng lữ kia, giao thần khí ra ngay!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Tiếng Vang Từ Thần Khí Linh Châu",
+      "start": 7.07,
+      "end": 16.32,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2501,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dramatic high-fantasy AAA CGI vertical close-up portrait surrounded by drifting dark battle smoke and glowing golden embers (solo character, strictly NO distant small people): solemn muscular bald warrior-monk Jinna with glowing golden forehead zen-rune, sacred golden shoulder script markings, saffron-gold robe, and oversized carved ivory prayer beads gazes calmly and piercingly straight into the camera as the two luminous golden-amber Spirit Orbs hovering beside his shoulders gently bob and emit shimmering concentric golden sonic resonance ripples.",
+      "lines": [
+        {
+          "id": "l02_jn",
+          "cast_key": "jinna",
+          "speaker": "Jinna",
+          "start": 7.43,
+          "duration": 8.53,
+          "mood": "Trầm tĩnh sâu lắng súc tích đầy triết lý và uy nghiêm lạnh gáy như âm thanh linh thiêng cộng hưởng phát ra từ chuỗi Linh Châu",
+          "text": "Thần khí không thuộc về bóng tối. Bước thêm một bước, nghiệp chướng sẽ tự thiêu rụi các ngươi."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức Đường Hành Hương: Phục Kích Của Maloch & Hồn Tổ Tiên Thức Tỉnh",
+      "start": 16.32,
+      "end": 25.47,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 16.68,
+          "duration": 8.43,
+          "mood": "Trầm hùng xúc động bi tráng khi kể lại khoảnh khắc Jinna trọng thương giữa vòng phục kích của Maloch và hồn tổ tiên trong Linh Châu thức tỉnh",
+          "text": "Trọng thương dưới vòng phục kích của Maloch, hồn tổ tiên trong Linh Châu thức tỉnh mở đường lên Thánh Sơn."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Khổ Luyện Thiền Tông Cùng Đại Thiên Sứ Lauriel (S2B ← Xeniel & Lauriel)",
+      "start": 25.47,
+      "end": 34.14,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 25.83,
+          "duration": 7.95,
+          "mood": "Trang nghiêm sâu lắng đầy kính trọng khi khắc họa ý chí chịu đau khổ luyện Thiền tông không một tiếng than cùng Lauriel",
+          "text": "Qua lối Xeniel giữ, anh khổ luyện Thiền tông cùng Lauriel không một tiếng than để thanh tẩy tà khí!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Trở Lại Sân Thiền Định: Chuỗi Linh Châu Thanh Tịnh Đối Đầu Vòng Vây",
+      "start": 34.14,
+      "end": 41.04,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "lines": [
+        {
+          "id": "l05_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 34.5,
+          "duration": 6.18,
+          "mood": "Căng thẳng dứt khoát hào hùng khi đội quân ma tộc siết vòng vây nhầm tưởng Đại Thiền Sư là pháp sư yếu đuối",
+          "text": "Nay Linh Châu đã thanh tịnh, nhưng lũ ma tộc vẫn nhầm tưởng Đại Thiền Sư là pháp sư yếu đuối!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Thực Chiến Loạn Hạt Nảy Lan & Kình Lực Ấn Chú Xuyên Khiên",
+      "start": 41.04,
+      "end": 51.11,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_jinna_beads",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 24,
+      "face_lock": {
+        "max_frame": 24,
+        "ellipse": [
+          0.382,
+          0.258,
+          0.068,
+          0.044
+        ],
+        "track_box": [
+          0.27,
+          0.19,
+          0.49,
+          0.34
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2505,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring Jinna's face. Kinetic high-fantasy AAA CGI combat continuation of the exact starting frame on the fire-lit Meditation Courtyard: bald warrior-monk Jinna holds steady upper-left with his calm intense face clearly visible as golden Spirit Orbs orbit and arc crisp golden lightning across the background horned Abyssal knight while the blazing golden Zen energy beam blasts straight through the lower-right knight's cracked dark iron tower shield sending glowing golden sparks and stone splinters flying outward.",
+      "lines": [
+        {
+          "id": "l06_jn",
+          "cast_key": "jinna",
+          "speaker": "Jinna",
+          "start": 41.4,
+          "duration": 9.35,
+          "mood": "Trầm tĩnh uy lực vang vọng như tiếng chuông đồng khi phóng chuỗi hạt Loạn Hạt nảy lan và kình lực Ấn Chú xuyên thủng khiên sắt",
+          "text": "Loạn tâm sinh diệt! Mỗi hạt châu nảy qua, tà niệm càng vỡ vụn trước kình lực xuyên thấu!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Thực Chiến Hàng Yêu Phục Ma: Pháp Sư Càn Lướt Lao Thẳng Vào Giữa",
+      "start": 51.11,
+      "end": 57.13,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_jinna_banish",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 11,
+      "face_lock": {
+        "max_frame": 11,
+        "ellipse": [
+          0.506,
+          0.32,
+          0.056,
+          0.036
+        ],
+        "track_box": [
+          0.4,
+          0.25,
+          0.61,
+          0.4
+        ]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2506,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring Jinna's face. Kinetic high-fantasy AAA CGI combat continuation of the exact starting frame on the shattered white-gold Meditation Courtyard: muscular bald warrior-monk Jinna holds firm center-frame with his calm fierce face razor-sharp as both open palms press golden Zen force outward expanding the glowing circular golden mantra shockwave across the cracked flagstones, visibly staggering and weighing down the dark horned Abyssal knights in the foreground amid rising dust and drifting embers.",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Vực Thẳm",
+          "start": 51.47,
+          "duration": 5.3,
+          "mood": "Kinh hoàng thất sắc gào lên khi thấy Jinna không lùi mà lao thẳng vào giữa đội hình tung sóng kình lực khóa cứng bước chân",
+          "text": "Cái gì?! Hắn không lùi mà lao thẳng vào giữa?! Kình lực gì nặng trĩu khóa cứng bước chân thế này?!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào 1 — Khai Mở Kết Giới Xá Lợi: Càng Đông Địch Càng Bất Hoại",
+      "start": 57.13,
+      "end": 66.09,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "jinna_sanctum_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "lines": [
+        {
+          "id": "l08_jn",
+          "cast_key": "jinna",
+          "speaker": "Jinna",
+          "start": 57.49,
+          "duration": 8.24,
+          "mood": "Trầm hùng uy nghiêm vang rền như chuông thiền tự khi lao vào tâm vòng vây khai mở Kết Giới Xá Lợi bất khả xâm phạm",
+          "text": "Càng nhiều kẻ vây quanh, kết giới xá lợi càng bất hoại! Hãy chứng kiến ánh sáng thanh tẩy!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào 2 — 10 Đợt Kết Giới Xá Lợi Càn Quét Giữa Tâm Địch (Im Lặng 4.0s)",
+      "start": 66.09,
+      "end": 70.09,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_jinna_vortex",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v_facelock/s07b.mp4",
+      "max_frame": 28,
+      "face_lock": {
+        "max_frame": 28,
+        "ellipse": [
+          0.5,
+          0.362,
+          0.046,
+          0.03
+        ],
+        "track_box": [
+          0.41,
+          0.3,
+          0.59,
+          0.43
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "sfx_gain": 0.44,
+      "sfx_offset": 0.16,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2579,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO overexposed whiteout covering Jinna's face. Epic slow-motion high-fantasy AAA CGI combat continuation of the exact starting frame on Mount Orphean's shattered courtyard: calm immovable bald warrior-monk Jinna stands rock-solid at center inside his spinning sphere of ten blazing golden Relic Orbs as the dark horned commander's shattered greatsword sparks violently off the golden barrier and the five airborne armored Abyssal knights tumble farther backward in slow motion amid swirling golden mantra streaks, sparks, and drifting stone debris.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào 3 — Toàn Cảnh Sân Thiền Định Thanh Tịnh & Điềm Báo Tháp Trầm Tư",
+      "start": 70.09,
+      "end": 79.26,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "jinna_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 70.45,
+          "duration": 8.45,
+          "mood": "Trầm hùng tráng lệ đầy thán phục khi toàn cảnh sân thiền bừng sáng mạn đà la thanh tẩy và cả đội tiên phong hắc ám gục tan tác",
+          "text": "Giữa vòng vây ma tộc, Đại Thiền Sư đứng bất động như đỉnh núi, nghiền nát cả mũi tiên phong hắc ám!"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Mở Đường Chốt Mùa S2B → Ignis [9/9]: Biển Lửa Đỏ Nuốt Chửng Tháp Trầm Tư",
+      "start": 79.26,
+      "end": 87.11,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_ig",
+          "cast_key": "ignis",
+          "speaker": "Ignis",
+          "start": 79.62,
+          "duration": 7.21,
+          "mood": "Trầm ấm uyên bác mà đanh thép bất khuất đầy khí phách tử thủ khi lão học giả ôm chặt cổ thư giữa biển lửa đỏ Tháp Trầm Tư",
+          "text": "Mau rút đi! Dù biển lửa thiêu rụi Tháp Trầm Tư, ta thà chết chứ không bỏ lại cổ thư!"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở Đơn Tuyến S2B → Ignis [9/9] — Biển Lửa Tháp Trầm Tư",
+      "start": 87.11,
+      "end": 92.86,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2509,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic dramatic dusk photorealistic high-fantasy AAA CGI vertical close-up portrait (solo character, strictly NO distant small people): solemn bald Grand Zen Master Jinna with glowing golden forehead zen-rune, saffron-gold robes, and carved ivory prayer beads gazes gravely straight into the camera as his two pure spotless radiant golden Spirit Orbs hover steadily beside his shoulders while orange-red flames and drifting dark smoke billow silently from the burning distant Tower of Contemplation behind him amid falling embers.",
+      "lines": [
+        {
+          "id": "l11_jn",
+          "cast_key": "jinna",
+          "speaker": "Jinna",
+          "start": 87.47,
+          "duration": 5.11,
+          "mood": "Trầm lắng nặng trĩu dự cảm bão tố như âm vang thiêng từ chuỗi Linh Châu trước khi cắt đen đột ngột",
+          "text": "Bóng tối chưa dừng — biển lửa đang nuốt chửng Tháp Trầm Tư!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 92.86,
+      "end": 97.66,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "JINNA — ĐẠI THIỀN SƯ",
+    "question": "Bạn ấn tượng nhất pha Jinna lao thẳng vào tâm đội hình bật Kết Giới Xá Lợi hay lời thề tử thủ cổ thư của lão học giả Ignis? Tập cuối Season 2B sắp lên sóng!",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — Season 2B: Tập cuối 9/9 Ignis sắp lên sóng!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "KẾT GIỚI XÁ LỢI",
+      "ĐẠI THIỀN SƯ JINNA"
+    ],
+    "thumbnail_kicker": "AOV · BÌNH NGUYÊN KÝ",
+    "summary": "Mang chuỗi Linh Châu gia tộc nhuốm tà khí lên Tháp Quang Minh thanh tẩy, Jinna từng trọng thương dưới vòng phục kích của thuộc hạ Maloch cho tới khi hồn tổ tiên thức tỉnh mở lối qua tấm khiên Xeniel, rồi chịu khổ luyện Thiền tông cùng Đại Thiên Sứ Lauriel không một tiếng than! Khi đội đột kích hắc ám xông vào Sân Thiền Định tưởng anh chỉ là pháp sư máu mỏng, Đại Thiền Sư tung trọn Loạn Hạt, Ấn Chú xuyên khiên, Hàng Yêu Phục Ma lướt thẳng vào giữa đội hình và Kết Giới Xá Lợi càng đông địch càng bất hoại — trước khi biển lửa đỏ bất ngờ nuốt chửng Tháp Trầm Tư của lão học giả Ignis!",
+    "alt_titles": [
+      "[Fan-Made] JINNA — Đại Thiền Sư: Kết Giới Xá Lợi Càn Quét Giữa Vòng Vây Ma Tộc! #LienQuanMobile #Shorts",
+      "[Fan-Made] Pháp Sư Càn Lướt Đáng Sợ Nhất Tháp Quang Minh: Đại Thiền Sư Jinna! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Càng Đông Địch Càng Bất Hoại: 10 Đợt Kết Giới Xá Lợi Của Jinna! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Pháp sư duy nhất trên Bình Nguyên không thèm chạy mà lao thẳng vào giữa vòng vây bật Kết Giới Xá Lợi — càng đông kẻ địch lại càng trâu! Bạn đã sẵn sàng cho tập đại kết cục 9/9 của Season 2B: Lão học giả Ignis và kỳ tích Thánh Hỏa trắng chưa?"
+  }
+}

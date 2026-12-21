@@ -1,0 +1,391 @@
+{
+  "episode_id": "EP21",
+  "slug": "Yorn_MuiTenMatTroi_916",
+  "title": "[Fan-Made] YORN — Mũi Tên Mặt Trời: Mười Ngàn Giờ Rèn Cung & Tên Thần Xuyên Mây | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Yorn (Mũi Tên Mặt Trời)",
+  "theme_accent_rgb": [
+    255,
+    214,
+    92
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 83.81,
+  "bgm": "assets/audio/bgm_solar_archer_cinema.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Thung Lũng Dưới Chân Thánh Sơn & Lời Chế Giễu Vết Bẫy Aleister",
+      "start": 0.0,
+      "end": 6.41,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "DƯỚI CHÂN THÁNH SƠN ORPHEAN · ĐƯỜNG VÀO THÁNH ĐƯỜNG",
+      "lines": [
+        {
+          "id": "l01_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Hắc Ám",
+          "start": 0.36,
+          "duration": 5.69,
+          "mood": "Khinh khỉnh chế giễu đầy uy áp khi chỉ vào vết cháy xém từ bẫy xiềng sét của Aleister trên cổ tay Yorn giữa vòng phục kích",
+          "text": "Cổ tay vẫn còn vết cháy từ cái bẫy của Aleister kia à? Kỵ sĩ Thánh Điện chỉ có vậy thôi sao?"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Ánh Mắt Chính Trực & Lời Thề Của Thánh Đồ Yorn",
+      "start": 6.41,
+      "end": 13.48,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2101,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dramatic high-fantasy AAA CGI vertical close-up portrait illuminated by blazing golden sunrise light and drifting battlefield embers (solo character, strictly NO distant small people): noble golden-haired Veda archer Yorn with wavy sunlit blonde hair, sculpted resolute handsome features, intense burning amber-gold eyes, white-and-gold winged knight armor with faint battle dust, crimson shoulder cape, and a faint scorched lightning scar on his raised gloved wrist draws back the glowing golden energy bowstring of his ornate white-and-gold Solar Bow as radiant golden sun sparks ignite along the nocked arrow tip. Steady fierce breathing and gently swaying golden hair.",
+      "lines": [
+        {
+          "id": "l02_yn",
+          "cast_key": "yorn",
+          "speaker": "Yorn",
+          "start": 6.77,
+          "duration": 6.35,
+          "mood": "Chính trực đanh thép, nén nỗi đau bị phản bội thành quyết tâm sắt đá khi siết chặt Cung Ánh Sáng bảo vệ lối vào Thánh Đường",
+          "text": "Hắn phản bội ánh sáng là chuyện của hắn! Còn ta, chừng nào tay còn cầm cung, các ngươi đừng hòng qua!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức Thánh Điện Veda: Ilumia Ban Tặng Cung Ánh Sáng",
+      "start": 13.48,
+      "end": 22.1,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_il",
+          "cast_key": "ilumia",
+          "speaker": "Ilumia",
+          "start": 13.84,
+          "duration": 7.9,
+          "mood": "Cao quý trang nghiêm đầy trân trọng khi ban tặng Cung Ánh Sáng cho người phàm có ý chí bất khuất nhất Tháp Quang Minh",
+          "text": "Không mang dòng máu thần linh, nhưng ý chí bất khuất của ngươi xứng đáng nắm giữ cây cung mặt trời này."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Mười Tiếng Rèn Cung Mỗi Ngày & Lời Khen Của Thiền Sư (S2B → Jinna)",
+      "start": 22.1,
+      "end": 32.08,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 22.46,
+          "duration": 9.26,
+          "mood": "Trầm ấm đầy kính phục trước kỷ luật mười tiếng mỗi ngày và sự khiêm tốn hiếm có của chàng xạ thủ Thánh Điện",
+          "text": "Mười tiếng mỗi ngày không nghỉ — ngay cả danh hiệu Mũi Tên Mặt Trời thiền sư trao tặng, chàng cũng chẳng dám nhận."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Trở Lại Thung Lũng Thánh Sơn: Đội Thiết Giáp Hắc Ám Áp Sát",
+      "start": 32.08,
+      "end": 39.25,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "lines": [
+        {
+          "id": "l05_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 32.44,
+          "duration": 6.45,
+          "mood": "Trầm hùng bùng lửa chiến đấu đẩy mạnh cao trào khi toán thiết giáp Hắc Ám lao ập xuống đối mặt đôi tay chai sạn của Yorn",
+          "text": "Nhưng khi bóng tối đe dọa Thánh Sơn, đôi tay rướm máu ấy lại hóa thành ngọn lửa mặt trời!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Thực Chiến Xạ Thủ 14m: Mũi Tên Nổ Hất Khiên & Chuỗi 7 Tia Liên Thanh",
+      "start": 39.25,
+      "end": 45.36,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_solar_burst",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 24,
+      "face_lock": {
+        "max_frame": 24,
+        "ellipse": [
+          0.368,
+          0.244,
+          0.044,
+          0.032
+        ],
+        "track_box": [
+          0.27,
+          0.19,
+          0.46,
+          0.33
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2105,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Explosive high-fantasy AAA CGI ranged marksman combat continuation of the exact starting frame on the rocky mountain steps: golden-haired Veda archer Yorn anchored dynamically upper-left at 14 meters range with his crimson cape whipping violently fires a rapid golden volley of radiant light arrows from his blazing Solar Bow as an erupting golden solar blast shatters the heavy dark-iron shield and blows the charging black-armored Abyssal spear-knights violently backward in mid-air amid flying molten sparks, splintered armor plates, and shattered stone debris.",
+      "lines": [
+        {
+          "id": "l06_yn",
+          "cast_key": "yorn",
+          "speaker": "Yorn",
+          "start": 39.61,
+          "duration": 5.39,
+          "mood": "Hào hùng đanh thép đầy tự hào kỷ luật khi tung mũi tên nổ hất văng đại khiên và liên xạ xé toạc giáp sắt địch",
+          "text": "Dùng giáp sắt chặn ánh mặt trời sao? Đừng khinh thường mười ngàn giờ rèn cung của ta!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Thực Chiến Áp Đảo: Cơn Mưa Tên Ánh Sáng Nghiền Nát Kết Giới Bóng Tối",
+      "start": 45.36,
+      "end": 51.68,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_solar_rain",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 22,
+      "face_lock": {
+        "max_frame": 22,
+        "ellipse": [
+          0.722,
+          0.244,
+          0.044,
+          0.03
+        ],
+        "track_box": [
+          0.63,
+          0.19,
+          0.81,
+          0.32
+        ]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2106,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Visceral explosive high-fantasy AAA CGI combat continuation of the exact starting frame on the canyon causeway: golden-haired archer Yorn poised firmly upper-right releasing rapid glowing golden arrows while a torrential rain of dozens of blazing golden sun-arrows plunges relentlessly from the stormy sky, shattering the hooded Abyssal mage's purple-black barrier dome into glowing shards and hammering violently down onto the cowering black-armored Abyssal commander and heavy knights below amid erupting golden impact flares and flying rubble.",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Hắc Ám",
+          "start": 45.72,
+          "duration": 5.6,
+          "mood": "Hoảng loạn kinh hãi gào thét giữa mưa tên vàng rực đổ ập xuống xé nát kết giới và xuyên thủng đại giáp sắt",
+          "text": "Trời sập rồi sao?! Tên từ trên cao đổ xuống không dứt — giáp nặng cũng bị bắn nát hết rồi!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào — Hội Tụ Ánh Thái Dương Triệu Hồi Chiêu Cuối Tên Thần (Nhịp 1)",
+      "start": 51.68,
+      "end": 57.27,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "solar_arrow_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "lines": [
+        {
+          "id": "l08_yn",
+          "cast_key": "yorn",
+          "speaker": "Yorn",
+          "start": 52.04,
+          "duration": 4.87,
+          "mood": "Uy nghi vang rền đầy chính nghĩa bất khuất khi kéo căng Cung Ánh Sáng hội tụ cả mặt trời tung chiêu cuối Tên Thần",
+          "text": "Không một bóng tối nào được phép bước qua Thánh Sơn này — Tên Thần, xuyên mây!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào — Mũi Tên Thần Xé Bầu Trời Đâm Xuyên Tàn Quân (Im Lặng 4.0s)",
+      "start": 57.27,
+      "end": 61.27,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_solar_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "max_frame": 28,
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "sfx_gain": 0.44,
+      "sfx_offset": 0.18,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2172,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO solid whiteout blinding the screen, strictly NO green or rainbow color artifacts. Visceral epic slow-motion high-fantasy AAA CGI combat continuation of the exact starting frame in the shadowed mountain canyon pass: a colossal blazing golden-white Solar Arrow forged of condensed sunlight streaks fiercely forward from upper-left straight into the center black-armored Abyssal Commander, erupting in a raging golden-amber solar shockwave ring that blows the screaming heavy-armored warlord and fleeing dark soldiers violently airborne amid shattering stone boulders, molten sparks, and billowing canyon smoke.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào — Toàn Cảnh Thung Lũng Rực Nắng Bình Minh: Xé Tan Đêm Tối",
+      "start": 61.27,
+      "end": 68.82,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "solar_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 61.63,
+          "duration": 6.83,
+          "mood": "Trầm hùng tráng lệ đầy tự hào khi toàn cảnh thung lũng ngập nắng bình minh phơi bày vệt hào quang dài cắt ngang mây đen",
+          "text": "Một mũi tên xuyên mây xé tan đêm tối — xứng danh Mũi Tên Mặt Trời trấn giữ Thánh Sơn!"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Nắng Sớm Bên Thánh Đường & Ký Ức Ấm Áp Cùng Alice (S2B → Alice [5/9])",
+      "start": 68.82,
+      "end": 74.93,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_ac",
+          "cast_key": "alice",
+          "speaker": "Alice",
+          "start": 69.18,
+          "duration": 5.39,
+          "mood": "Trong sáng ấm áp xen lẫn sự lanh lợi dũng cảm khi chạy tới đưa viên kẹo ngọt cho đôi tay trầy xước của anh Yorn",
+          "text": "Anh Yorn lại bắn tới rướm tay rồi! Ăn kẹo đi — lần tới, tới lượt Alice ra bảo vệ Thánh Sơn!"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở Đơn Tuyến S2B → Alice — Lời Thề Ánh Sáng Của Mũi Tên Mặt Trời",
+      "start": 74.93,
+      "end": 79.01,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2109,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic warm golden sunrise photorealistic high-fantasy AAA CGI vertical close-up portrait (solo character, strictly NO distant small people): noble golden-haired Veda archer Yorn with sunlit wavy blonde hair moving softly in the morning breeze, sculpted warm handsome features with faint battle dust, resolute glowing amber-gold eyes, white-and-gold winged armor, and crimson cape resting beside his shining golden Solar Bow gives a subtle calm hopeful smile as warm golden sunlight rays and luminous golden dust motes drift gently across the sky behind him.",
+      "lines": [
+        {
+          "id": "l11_yn",
+          "cast_key": "yorn",
+          "speaker": "Yorn",
+          "start": 75.29,
+          "duration": 3.42,
+          "mood": "Điềm tĩnh ấm áp mà kiên định bất khuất như ánh bình minh trước khi cắt đen đột ngột",
+          "text": "Chừng nào mặt trời còn mọc, ánh sáng sẽ chẳng bao giờ tắt!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 79.01,
+      "end": 83.81,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "YORN — MŨI TÊN MẶT TRỜI",
+    "question": "Theo bạn, sau khi Yorn chặn đứng cuộc phục kích dưới chân Thánh Sơn, Tiểu Thần Alice sẽ bảo vệ Thánh Đường bằng quyền năng gì ở tập kế tiếp?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — Season 2B: Tập 5/9 Alice sắp lên sóng!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "TÊN THẦN XUYÊN MÂY",
+      "MŨI TÊN MẶT TRỜI"
+    ],
+    "thumbnail_kicker": "AOV · BÌNH NGUYÊN KÝ",
+    "summary": "Không sinh ra với dòng máu thần linh, Yorn dùng kỷ luật rèn cung hơn 10 tiếng mỗi ngày để nhận lấy Cung Ánh Sáng từ Nữ Thần Ilumia — và dù mang vết thương lòng từ cú phản bội của đồng đội cũ Aleister, chàng vẫn đứng vững nơi tuyến đầu dưới chân Thánh Sơn. Trước vòng phục kích thiết giáp Vực Hỗn Mang, Thánh Đồ Yorn phô diễn uy lực mũi tên nổ hất tung đại khiên, cơn mưa tên ánh sáng nghiền nát kết giới và chiêu cuối Tên Thần xuyên mây xé tan đêm tối, giữ vẹn bình yên cho những người bạn trên Thánh Sơn như Tiểu Thần Alice!",
+    "alt_titles": [
+      "[Fan-Made] YORN — Mũi Tên Mặt Trời: Mười Ngàn Giờ Rèn Cung & Tên Thần Xuyên Mây! #LienQuanMobile #Shorts",
+      "[Fan-Made] Không Dòng Máu Thần Linh: Ý Chí Thép Của Thánh Đồ Yorn Chặn Đứng Quân Hắc Ám! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Từ Vết Bẫy Aleister Đến Cú Tên Thần Xé Bầu Trời Của Yorn! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Yorn không sinh ra đã mang dòng máu thần linh — tất cả sức mạnh của Mũi Tên Mặt Trời đều đến từ 10 tiếng rèn cung mỗi ngày không nghỉ! Bạn ấn tượng nhất pha mưa tên xuyên kết giới hay cú Tên Thần xé mây kết liễu?"
+  }
+}

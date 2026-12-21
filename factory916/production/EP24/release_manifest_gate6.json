@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP24",
+  "packaged_at": "2026-12-19T17:33:18+0700",
+  "title": "[Fan-Made] XENIEL — Sứ Giả Thần Khải: Cánh Nhuốm Máu Giáng Phàm Cứu Ilumia Tại Thánh Sơn | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP24/EP24_Xeniel_SuGiaThanKhai_916_FanMade.mp4",
+      "sha256": "cdf03fb3258de8ac7fd631d25ec3c84b5e0e4c5a640b6219e6815b83b89a91aa"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP24_Xeniel_SuGiaThanKhai_916_FanMade.mp4",
+      "sha256": "cdf03fb3258de8ac7fd631d25ec3c84b5e0e4c5a640b6219e6815b83b89a91aa"
+    },
+    "srt": {
+      "path": "factory916/production/EP24/EP24_Xeniel_SuGiaThanKhai_916.srt",
+      "sha256": "5b458be6624e24dbb2d9c2566b0fd4699a386117134f1520de12eaf008e7a582"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP24/EP24_cover_1080x1920.jpg",
+      "sha256": "5310276f5e18ec8e53f15f78a32a179941cad48617782ac3f95008cd17ad0223"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP24/PUBLISH_PACKAGE_EP24.md",
+      "sha256": "854afbc97e4d4b9fd57e6ae00f5f4d4648d7c0ebbeabea54d4defd7f6d326643"
+    }
+  }
+}

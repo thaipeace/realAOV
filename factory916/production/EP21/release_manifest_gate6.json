@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP21",
+  "packaged_at": "2026-12-19T10:40:00+0700",
+  "title": "[Fan-Made] YORN — Mũi Tên Mặt Trời: Mười Ngàn Giờ Rèn Cung & Tên Thần Xuyên Mây | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP21/EP21_Yorn_MuiTenMatTroi_916_FanMade.mp4",
+      "sha256": "a0bd670e6db6c37f2ad75dce2f84f0d8db2ac68dd15d947788f03679c82c484f"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP21_Yorn_MuiTenMatTroi_916_FanMade.mp4",
+      "sha256": "a0bd670e6db6c37f2ad75dce2f84f0d8db2ac68dd15d947788f03679c82c484f"
+    },
+    "srt": {
+      "path": "factory916/production/EP21/EP21_Yorn_MuiTenMatTroi_916.srt",
+      "sha256": "f896ee71418dcf2f277990dc497894b256b763ad0e02d2610e671fde910400cd"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP21/EP21_cover_1080x1920.jpg",
+      "sha256": "97e6893e96c2f30640ab6ab668b89c8c9beedee8e18cf9aa3dc00b41618423ec"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP21/PUBLISH_PACKAGE_EP21.md",
+      "sha256": "3e8e1cad139aac68aa85e9c8b762ae8f71e1faa8c4bd150f39d68d99651634c7"
+    }
+  }
+}

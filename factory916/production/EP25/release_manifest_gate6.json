@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP25",
+  "packaged_at": "2026-12-20T22:56:14+0700",
+  "title": "[Fan-Made] JINNA — Đại Thiền Sư: Kết Giới Xá Lợi Càn Quét Giữa Vòng Vây Ma Tộc | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP25/EP25_Jinna_DaiThienSu_916_FanMade.mp4",
+      "sha256": "ebf24c95726ad5ac5b132c91c5210dd2c632e5332189247a0dc74207389cf61f"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP25_Jinna_DaiThienSu_916_FanMade.mp4",
+      "sha256": "ebf24c95726ad5ac5b132c91c5210dd2c632e5332189247a0dc74207389cf61f"
+    },
+    "srt": {
+      "path": "factory916/production/EP25/EP25_Jinna_DaiThienSu_916.srt",
+      "sha256": "8da5d9ad8e90e8798a5a8f8f0f757c86a2f2c27bbf9a0d6e8f9d6039e43627c6"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP25/EP25_cover_1080x1920.jpg",
+      "sha256": "d3a7ed1dfd4aa4a516ea30edb21a8907f16da3e8ef160b95642339bfb6bc7546"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP25/PUBLISH_PACKAGE_EP25.md",
+      "sha256": "d8660a65c9ed1eaefc767e0dd7e0b56068d393bc7e46e731992c1ca3d33c92e7"
+    }
+  }
+}

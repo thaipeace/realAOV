@@ -1,0 +1,406 @@
+{
+  "episode_id": "EP26",
+  "slug": "Ignis_SuGiaLuaThieng_916",
+  "title": "[Fan-Made] IGNIS — Sứ Giả Lửa Thiêng: Lửa Địa Ngục Hóa Thánh Hỏa Trắng Chốt Mùa Tháp Quang Minh | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Ignis (Sứ Giả Lửa Thiêng)",
+  "theme_accent_rgb": [
+    235,
+    244,
+    255
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 96.04,
+  "bgm": "assets/audio/bgm_ignis_holy_flame.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Tháp Trầm Tư Ngập Lửa Đỏ Địa Ngục: Lão Học Giả Tay Không Phép Lửa",
+      "start": 0.0,
+      "end": 7.68,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "THÁP TRẦM TƯ · THÁP QUANG MINH",
+      "lines": [
+        {
+          "id": "l01_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Hắc Ám",
+          "start": 0.36,
+          "duration": 6.96,
+          "mood": "Quát trầm dày khinh miệt và hung hãn khi dẫn ma binh xông vào thư viện rực lửa đỏ chế nhạo lão học giả tay không phép lửa, vào thẳng câu thoại không cười dài mở đầu",
+          "text": "Tháp Trầm Tư sắp hóa tro bụi, lão học giả không chút phép lửa kia còn ôm sách chịu chết sao?!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Lời Nguyện Trong Vương Quốc Chân Lý",
+      "start": 7.68,
+      "end": 16.35,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2601,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dramatic high-fantasy AAA CGI vertical close-up portrait inside the burning red-lit library surrounded strictly by roaring red-orange hellfire flames, rising smoke, and glowing red embers (solo character, strictly NO white fire yet, strictly NO distant small people): noble soot-smudged elderly scholar Ignis with silver-white hair and long white beard swaying slightly in the hot draft clutches his ancient leather sacred tome tightly against his chest, gazing straight into the camera with serene unshakable devotion.",
+      "lines": [
+        {
+          "id": "l02_ig",
+          "cast_key": "ignis",
+          "speaker": "Ignis",
+          "start": 8.04,
+          "duration": 7.95,
+          "mood": "Trầm ấm trang nghiêm sâu lắng mà kiên định bất khuất như lời cầu nguyện chân thành giữa biển lửa đỏ",
+          "text": "Nếu đây là số mệnh, hãy chôn vùi ta cùng những trang cổ thư này trong Vương Quốc Chân Lý!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức Tháp Trầm Tư: Cổ Pháp Thánh Hỏa Đã Tắt Một Trăm Năm",
+      "start": 16.35,
+      "end": 25.16,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 16.71,
+          "duration": 8.09,
+          "mood": "Trầm ấm hoài niệm đầy tôn kính khi kể về cả đời đọc cổ thư của Ignis bên lò Thánh Hỏa đã tắt suốt trăm năm",
+          "text": "Suốt đời tìm chân lý nơi Tháp Trầm Tư, ông khai mở cổ pháp Thánh Hỏa đã tắt trăm năm!"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Biển Lửa Đỏ Thiêu Thân & Tia Sáng Đầu Tiên Của Lòng Thành",
+      "start": 25.16,
+      "end": 33.57,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 25.52,
+          "duration": 7.69,
+          "mood": "Xúc động trang trọng dâng trào khi kể Ignis chấp nhận lửa địa ngục thiêu thân giữa lúc mọi học giả tháo chạy",
+          "text": "Học giả chạy tán loạn, riêng ông chấp nhận lửa địa ngục thiêu thân để giữ trọn tri thức cổ xưa!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Kỳ Tích Trăm Năm: Lửa Đỏ Địa Ngục Hóa Thánh Hỏa Trắng",
+      "start": 33.57,
+      "end": 41.61,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "lines": [
+        {
+          "id": "l05_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 33.93,
+          "duration": 7.32,
+          "mood": "Hào hùng kinh ngạc vỡ òa khi chứng kiến kỳ tích biển lửa đỏ địa ngục hóa thành Thánh Hỏa trắng chói lòa",
+          "text": "Lòng thành cảm động trời cao — lửa đỏ địa ngục tức khắc chuyển hóa thành Thánh Hỏa trắng rực sáng!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Thực Chiến Tầm Xa Hỏa Cầu & Ấn Hỏa Hồn Kèm Lá Chắn Thánh Hỏa",
+      "start": 41.61,
+      "end": 49.36,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_ignis_fireball",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 24,
+      "face_lock": {
+        "max_frame": 24,
+        "ellipse": [
+          0.232,
+          0.354,
+          0.044,
+          0.028
+        ],
+        "track_box": [
+          0.15,
+          0.3,
+          0.32,
+          0.42
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2605,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO whiteout flash hiding Ignis's face. Kinetic high-fantasy AAA CGI ranged mage combat continuation of the exact starting frame on the marble steps of the Tower of Contemplation: elderly grand scholar Ignis holds firm upper-left inside his translucent white flame shield with his face razor-sharp as his blazing lantern staff pours a fierce diagonal jet and cone explosion of pure white-silver Holy Flame down onto the two recoiling dark horned Abyssal knights below amid flying marble chips and glowing white rune sparks seared onto their black armor.",
+      "lines": [
+        {
+          "id": "l06_ig",
+          "cast_key": "ignis",
+          "speaker": "Ignis",
+          "start": 41.97,
+          "duration": 7.03,
+          "mood": "Uy nghiêm đanh thép vang vọng đầy phẫn nộ thánh thiện khi tung Hỏa Cầu Thánh Hỏa trắng trừng phạt quân xâm lược",
+          "text": "Kẻ xâm lược sẽ bị hủy diệt! Ngọn lửa thanh tẩy này sẽ thiêu rụi mọi dấu vết hắc ám!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Thực Chiến Tầm Xa Hỏa Hoạn: Mưa Lửa Trắng Làm Choáng Toàn Đội Tiên Phong",
+      "start": 49.36,
+      "end": 56.36,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_ignis_rain",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 24,
+      "face_lock": {
+        "max_frame": 24,
+        "ellipse": [
+          0.264,
+          0.306,
+          0.044,
+          0.028
+        ],
+        "track_box": [
+          0.18,
+          0.25,
+          0.35,
+          0.37
+        ]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2606,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring Ignis's face. Kinetic high-fantasy AAA CGI ranged combat continuation of the exact starting frame on the marble Tower balcony and lower courtyard: elderly scholar Ignis stands steady upper-left on the balcony with his face clearly visible and raised blazing lantern staff steady while cascading streaks and torrents of pure white-silver Holy Fire rain relentlessly down from the dark storm sky across the right courtyard, locking the horned Abyssal commander and three dark knights frozen inside blazing white stun rune rings.",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Hắc Ám",
+          "start": 49.72,
+          "duration": 6.28,
+          "mood": "Hoảng loạn kinh hãi gào lên mất bình tĩnh khi thấy lửa địa ngục hóa thành lửa trắng làm choáng cứng cả đội tiên phong",
+          "text": "Không thể nào?! Lửa địa ngục hóa lửa trắng nghe lệnh hắn?! Cả đội tiên phong bị choáng cứng rồi!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào 1 — Khai Mở Hỏa Trận Thánh Hỏa Trắng Toàn Quảng Trường",
+      "start": 56.36,
+      "end": 63.77,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "ignis_holyflame_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "lines": [
+        {
+          "id": "l08_ig",
+          "cast_key": "ignis",
+          "speaker": "Ignis",
+          "start": 56.72,
+          "duration": 6.69,
+          "mood": "Dõng dạc hào hùng vang rền bầu trời đầy quyền uy tối thượng khi triệu hồi Hỏa Trận Thánh Hỏa sát thương chuẩn",
+          "text": "Trước chân lý tuyệt đối, mọi giáp ma đều vô nghĩa! Tan biến trong Hỏa Trận Thánh Hỏa!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào 2 — Cột Thánh Hỏa Trắng Hỏa Trận Thanh Tẩy Toàn Quân (Im Lặng 4.0s)",
+      "start": 63.77,
+      "end": 67.77,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_ignis_purify",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v_facelock/s07b.mp4",
+      "max_frame": 13,
+      "face_lock": {
+        "max_frame": 13,
+        "ellipse": [
+          0.506,
+          0.306,
+          0.046,
+          0.03
+        ],
+        "track_box": [
+          0.42,
+          0.25,
+          0.59,
+          0.37
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "sfx_gain": 0.42,
+      "sfx_offset": 0.16,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2679,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO overexposed whiteout covering Ignis's face. Epic slow-motion high-fantasy AAA CGI climax continuation of the exact starting frame on the shattered marble staircase: elderly grand scholar Ignis stands rock-solid center-frame with his face sharp and crimson-ivory cloak billowing as the two towering flanking pillars of pure white-silver Holy Flame roar skyward and the glowing white floor rune circle blasts the five horned dark Abyssal knights and commander tumbling violently backward down the steps amid shattered stone and white sparks while white-armored Temple of Light guards charge triumphantly behind him.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào 3 — Toàn Cảnh Tháp Quang Minh Đứng Vững Trong Bình Minh Thánh Hỏa Trắng",
+      "start": 67.77,
+      "end": 76.94,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "ignis_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 68.13,
+          "duration": 8.45,
+          "mood": "Trầm hùng tráng lệ đầy tự hào hào sảng chốt lại đại thắng Tháp Quang Minh trong Season 2B",
+          "text": "Thánh Hỏa tắt trăm năm đã hồi sinh — Sứ Giả Lửa Thiêng xoay chuyển càn khôn, giữ vẹn Tháp Quang Minh!"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Khép Season 2B & Mở Đường S3A → Tel'Annas: Chiến Hỏa Lan Tới Rừng Nguyên Sinh",
+      "start": 76.94,
+      "end": 85.67,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_il",
+          "cast_key": "ilumia",
+          "speaker": "Ilumia",
+          "start": 77.3,
+          "duration": 8.09,
+          "mood": "Trang nghiêm cao quý thánh thót mà đầy lo âu tầm vóc vĩ mô khi cùng Ignis nhìn về chân trời Rừng Nguyên Sinh Afata rực khói chiến hỏa",
+          "text": "Tháp Quang Minh đã đứng vững trong Thánh Hỏa trắng… nhưng chiến hỏa Hắc Ám đang lan tới Rừng Nguyên Sinh!"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở Chốt Mùa Season 2B [9/9] — Lời Khiêm Nhường Trước Chân Lý",
+      "start": 85.67,
+      "end": 91.24,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2609,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic serene golden-morning photorealistic high-fantasy AAA CGI vertical close-up portrait (solo character, strictly NO distant small people): noble elderly Grand Scholar Ignis with silver-white hair and long beard swaying softly in the gentle morning breeze gazes calmly and humbly straight into the camera as the pure white-silver Holy Flame flickers peacefully inside the golden-bronze lantern cage beside his right shoulder amidst softly drifting luminous white embers and sunlit marble arches of the restored Tower of Contemplation.",
+      "lines": [
+        {
+          "id": "l11_ig",
+          "cast_key": "ignis",
+          "speaker": "Ignis",
+          "start": 86.03,
+          "duration": 4.93,
+          "mood": "Trầm ấm khiêm nhường sâu lắng thấm đẫm triết lý như câu chốt sử thi khép lại Season 2B trước khi cắt đen đột ngột",
+          "text": "Trước chân lý, tri thức của ta chỉ là một giọt nước!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 91.24,
+      "end": 96.04,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "IGNIS — SỨ GIẢ LỬA THIÊNG",
+    "question": "Trọn vẹn 9/9 tập Season 2B: Thánh Chiến Tháp Quang Minh! Bạn ấn tượng nhất khoảnh khắc nào của đội hình Ánh Sáng?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — Khép lại Season 2B (9/9), đón chờ Season 2C & 3A!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "THÁNH HỎA TRẮNG",
+      "SỨ GIẢ LỬA THIÊNG IGNIS"
+    ],
+    "thumbnail_kicker": "CHỐT MÙA SEASON 2B · 9/9",
+    "summary": "Tập đại kết cục 9/9 của Season 2B: Thánh Chiến Tháp Quang Minh! Cả đời đọc cổ thư tại Tháp Trầm Tư, lão học giả Ignis tìm ra cổ pháp điều khiển Thánh Hỏa đã tắt suốt một trăm năm. Khi quân đoàn bóng tối đổ lửa đỏ địa ngục đốt cháy Tháp Trầm Tư và mọi học giả chạy tán loạn, ông thà chết ôm cổ thư trong biển lửa — lòng thành cảm động trời cao biến lửa đỏ địa ngục thành Thánh Hỏa trắng chói lòa! Từ bậc thềm cao, Sứ Giả Lửa Thiêng tung trọn Hỏa Cầu, ấn Hỏa Hồn, mưa lửa Hỏa Hoạn làm choáng cứng tiên phong và đại pháp trận Hỏa Trận sát thương chuẩn giữ vẹn Tháp Quang Minh, trước khi chiến hỏa Hắc Ám lan về phía Rừng Nguyên Sinh Afata!",
+    "alt_titles": [
+      "[Fan-Made] IGNIS — Sứ Giả Lửa Thiêng: Lửa Địa Ngục Hóa Thánh Hỏa Trắng Chốt Mùa 2B! #LienQuanMobile #Shorts",
+      "[Fan-Made] Tay Không Phép Lửa Đến Kỳ Tích Thánh Hỏa Trắng Trăm Năm: Lão Học Giả Ignis! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Chốt Trọn 9/9 Thánh Chiến Tháp Quang Minh: Hỏa Trận Thánh Hỏa Của Ignis! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Khép lại trọn vẹn 9/9 tập Season 2B: Thánh Chiến Tháp Quang Minh! Từ một lão học giả tay không phép lửa thà chết ôm cổ thư giữa biển lửa đỏ đến kỳ tích Thánh Hỏa trắng trăm năm hồi sinh — bạn muốn VẠN CHUYỆN khai hỏa Season 2C (Quân Đoàn Vực Thẳm) hay Season 3A (Rừng Nguyên Sinh Afata) tiếp theo?"
+  }
+}

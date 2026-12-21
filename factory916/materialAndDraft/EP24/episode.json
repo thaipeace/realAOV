@@ -1,0 +1,440 @@
+{
+  "episode_id": "EP24",
+  "slug": "Xeniel_SuGiaThanKhai_916",
+  "title": "[Fan-Made] XENIEL — Sứ Giả Thần Khải: Cánh Nhuốm Máu Giáng Phàm Cứu Ilumia Tại Thánh Sơn | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Xeniel (Sứ Giả Thần Khải)",
+  "theme_accent_rgb": [
+    255,
+    226,
+    150
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 93.11,
+  "bgm": "assets/audio/bgm_xeniel_divine_shield.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Phòng Tuyến Thánh Sơn Rực Lửa: Đại Quân Maloch Ám Sát Ilumia",
+      "start": 0.0,
+      "end": 9.84,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "PHÒNG TUYẾN THÁNH SƠN · THÁP QUANG MINH",
+      "lines": [
+        {
+          "id": "l01_ml",
+          "cast_key": "maloch",
+          "speaker": "Maloch",
+          "start": 0.36,
+          "duration": 9.12,
+          "mood": "Gầm giọng cực trầm dày ngạo mạn và dứt khoát đầy uy áp khi chỉ đạo hai thích khách bóng tối tập kích Nữ Thần Ilumia ngay tiền tuyến Thánh Sơn, vào thẳng lời thoại không cười dài mở đầu",
+          "text": "Nữ thần đứng ngay tiền tuyến mà không một kẻ nào kịp cứu, hôm nay Tháp Quang Minh sụp đổ!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Ánh Nhìn Bất Khuất Của Sứ Giả Thần Khải",
+      "start": 9.84,
+      "end": 14.94,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2401,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dramatic high-fantasy AAA CGI vertical close-up portrait surrounded by drifting golden feathers, burning embers, and piercing heaven sunbeams through dark storm clouds (solo character, strictly NO distant small people): majestic male warrior-angel Xeniel with swept-back silver-blonde hair, ornate golden winged brow circlet, battle-dusted white-silver and gold heavy celestial plate armor, colossal white-gold feathered wings fanning powerfully behind his shoulders, and glowing rune-engraved golden kite shield raised in the lower-right foreground gazes straight into the camera with iron unyielding resolve as sacred golden runes pulse steadily across his shield.",
+      "lines": [
+        {
+          "id": "l02_xn",
+          "cast_key": "xeniel",
+          "speaker": "Xeniel",
+          "start": 10.2,
+          "duration": 4.38,
+          "mood": "Trầm vang chính trực đanh thép như bức tường thành bất hoại đáp trả lời khiêu khích của Ma Vương",
+          "text": "Khiến thần linh phải lùi bước sao? Hãy bước qua tấm khiên của ta trước đã!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức Phong Chức & Sát Cánh Cùng Lauriel Tại Điện Gospel (S2B ← Lauriel)",
+      "start": 14.94,
+      "end": 23.96,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 15.3,
+          "duration": 8.3,
+          "mood": "Trầm ấm trang nghiêm tôn kính khi kể về lòng sùng đạo tuyệt đối của Xeniel được Ilumia ban cánh và sát cánh bên Lauriel",
+          "text": "Bằng lòng sùng đạo tuyệt đối, anh được Ilumia ban cánh thánh, sát cánh cùng Lauriel giữ vững Điện Gospel."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Điện Thánh Điển: Lời Thề Khiêm Nhường Của Tấm Khiên Sống",
+      "start": 23.96,
+      "end": 32.84,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 24.32,
+          "duration": 8.16,
+          "mood": "Sâu lắng giàu nội lực đầy kính trọng khi khắc họa phẩm chất khiêm nhường lấy thân che chở đồng đội của Xeniel",
+          "text": "Nắm búa thánh và khiên kinh văn, anh chẳng màng vinh quang, chỉ thề lấy thân che chở đồng đội!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Trở Lại Thánh Sơn: Khoảnh Khắc Ám Sát & Hào Quang Cứu Thế Bùng Lên",
+      "start": 32.84,
+      "end": 41.17,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "lines": [
+        {
+          "id": "l05_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 33.2,
+          "duration": 7.61,
+          "mood": "Căng thẳng kịch tính dồn dập rồi bùng nổ hy vọng khi vầng hào quang cứu thế xé toạc bầu trời quanh Ilumia",
+          "text": "Đúng khoảnh khắc lưỡi đao bóng tối kề sát Ilumia, vầng hào quang cứu thế bất ngờ xé toạc bầu trời!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Thực Chiến Thần Hộ Thể & Sách Thánh Tích: Kích Nổ Giáp Ánh Sáng",
+      "start": 41.17,
+      "end": 47.64,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_xeniel_shield",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 11,
+      "face_lock": {
+        "max_frame": 11,
+        "ellipse": [
+          0.482,
+          0.342,
+          0.056,
+          0.036
+        ],
+        "track_box": [
+          0.37,
+          0.27,
+          0.59,
+          0.42
+        ],
+        "extra_faces": [
+          {
+            "label": "ilumia",
+            "ellipse": [
+              0.218,
+              0.275,
+              0.038,
+              0.025
+            ],
+            "track_box": [
+              0.14,
+              0.22,
+              0.3,
+              0.34
+            ]
+          }
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2405,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO whiteout flash covering Xeniel's or Ilumia's face. Kinetic high-fantasy AAA CGI combat continuation of the exact starting frame on the blazing Mount Orphean marble stairs: warrior-angel Xeniel holds steady at center with his determined face clearly visible and Goddess Ilumia safe behind his left wing as his glowing golden spherical dome shield pulses outward in a sharp blast of golden sparks, forcefully knocking the two dark spiked Abyssal assassins backward down the cracked marble steps while Xeniel's blazing golden Hammer of Penance charges forward in a sweeping arc.",
+      "lines": [
+        {
+          "id": "l06_xn",
+          "cast_key": "xeniel",
+          "speaker": "Xeniel",
+          "start": 41.53,
+          "duration": 5.75,
+          "mood": "Trầm vang uy nghiêm rắn rỏi đầy khí phách khi bung vòm khiên Thần Hộ Thể chắn song đao rồi kích nổ giáp ánh sáng phản công",
+          "text": "Bóng tối muốn xuyên qua lớp giáp này sao? Chính tấm khiên ánh sáng sẽ nghiền nát các ngươi!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Thực Chiến Chùy Thần Lực & Đôi Cánh Nhuốm Máu Bất Khuất",
+      "start": 47.64,
+      "end": 55.44,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_xeniel_hammer",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 24,
+      "face_lock": {
+        "max_frame": 24,
+        "ellipse": [
+          0.55,
+          0.362,
+          0.052,
+          0.034
+        ],
+        "track_box": [
+          0.44,
+          0.29,
+          0.66,
+          0.44
+        ],
+        "extra_faces": [
+          {
+            "label": "maloch",
+            "ellipse": [
+              0.302,
+              0.098,
+              0.036,
+              0.024
+            ],
+            "track_box": [
+              0.22,
+              0.05,
+              0.38,
+              0.16
+            ]
+          }
+        ]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2406,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring Xeniel's face. Intense high-fantasy AAA CGI combat continuation of the exact starting frame on the shattered Mount Orphean marble stairs: blood-streaked white-gold wings flaring steadily behind him and fierce face sharp, warrior-angel Xeniel drives his blazing golden Hammer of Penance deeper into the cracking marble floor sending jagged golden lightning shockwaves across the steps that jolt and throw back the horned dark Abyssal vanguard soldiers in the lower foreground amid flying stone debris and drifting feathers, while towering Maloch watches grimly from the flaming upper ridge.",
+      "lines": [
+        {
+          "id": "l07_ml",
+          "cast_key": "maloch",
+          "speaker": "Maloch",
+          "start": 48.0,
+          "duration": 7.08,
+          "mood": "Gầm lên trầm dày pha lẫn kinh ngạc và phẫn nộ khi thấy đôi cánh trắng đã nhuốm máu mà Xeniel vẫn không lùi nửa bước",
+          "text": "Cánh đã nhuốm máu mà vẫn không lùi nửa bước?! Tên thiên sứ này làm bằng sắt thép sao?!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào 1 — Triệu Hồi Sứ Mệnh Cứu Thể Trên Tầng Mây Bão Lửa",
+      "start": 55.44,
+      "end": 62.52,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "xeniel_splendor_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "lines": [
+        {
+          "id": "l08_xn",
+          "cast_key": "xeniel",
+          "speaker": "Xeniel",
+          "start": 55.8,
+          "duration": 6.36,
+          "mood": "Dõng dạc hào hùng vang rền bầu trời đầy khí phách xả thân khi dang rộng đôi cánh kích hoạt Sứ Mệnh Cứu Thể",
+          "text": "Đừng gục ngã, hỡi chiến binh ánh sáng! Sứ mệnh cứu thế này, ta tự mình giáng xuống!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào 2 — Cột Sáng Thiên Đường Giáng Phàm & Sóng Xung Kích Cứu Viện (Im Lặng 4.0s)",
+      "start": 62.52,
+      "end": 66.52,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_xeniel_descent",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v_facelock/s07b.mp4",
+      "max_frame": 28,
+      "face_lock": {
+        "max_frame": 28,
+        "ellipse": [
+          0.505,
+          0.592,
+          0.044,
+          0.028
+        ],
+        "track_box": [
+          0.41,
+          0.53,
+          0.6,
+          0.66
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "sfx_gain": 0.44,
+      "sfx_offset": 0.16,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2479,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO overexposed whiteout hiding Xeniel's face. Epic slow-motion high-fantasy AAA CGI impact continuation of the exact starting frame on Mount Orphean's shattered marble courtyard: the colossal vertical golden pillar of heavenly light blazes steadily behind kneeling warrior-angel Xeniel as his massive white-gold wings flare wider and an expanding circular golden shockwave radiates from his planted Hammer of Penance across the rune ring, blasting the five airborne dark spiked Abyssal demons farther outward in slow motion amid tumbling marble debris, golden sparks, and drifting white feathers while golden-haloed Temple soldiers rise energized behind him.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào 3 — Toàn Cảnh Phòng Tuyến Thánh Sơn Vững Bàn Thạch",
+      "start": 66.52,
+      "end": 73.53,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "xeniel_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 66.88,
+          "duration": 6.29,
+          "mood": "Trầm hùng tráng lệ đầy tự hào thán phục khi toàn cảnh Thánh Sơn bừng nắng chiến thắng và đại quân Vực Thẳm tháo lui",
+          "text": "Từ trên trời giáng xuống giữa biển lửa, Đấng Cứu Tinh giữ vững toàn bộ phòng tuyến Tháp Quang Minh!"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Mở Đường S2B → Jinna [8/9]: Lối Hành Hương Lên Thánh Sơn",
+      "start": 73.53,
+      "end": 82.91,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_jn",
+          "cast_key": "jinna",
+          "speaker": "Jinna",
+          "start": 73.89,
+          "duration": 8.74,
+          "mood": "Trầm tĩnh sâu lắng ngắn gọn đầy kính trọng như âm thanh linh thiêng vang vọng phát ra từ chuỗi thần khí Linh Châu",
+          "text": "Cảm tạ tấm khiên giữ lối… Linh Châu nhuốm tà khí, ta phải đưa lên Tháp Quang Minh thanh tẩy!"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở Đơn Tuyến S2B → Jinna — Bức Tường Bất Khả Xâm Phạm",
+      "start": 82.91,
+      "end": 88.31,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2409,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic luminous golden-dawn photorealistic high-fantasy AAA CGI vertical close-up portrait (solo character, strictly NO distant small people): noble battle-dusted warrior-angel Xeniel with swept-back silver-blonde hair swaying gently in the mountain wind, golden winged circlet, sculpted white-gold plate armor, and colossal luminous white-gold feathered wings catching warm sunrise rays gazes calmly and resolutely straight into the camera as glowing white-gold feathers and sunbeams drift softly across parting storm clouds behind him.",
+      "lines": [
+        {
+          "id": "l11_xn",
+          "cast_key": "xeniel",
+          "speaker": "Xeniel",
+          "start": 83.27,
+          "duration": 4.76,
+          "mood": "Trầm vang điềm tĩnh kiên định như lời thề bất diệt của bức tường thành bảo hộ Tháp Quang Minh trước khi cắt đen đột ngột",
+          "text": "Ánh sáng còn đó, bức tường này mãi mãi bất khả xâm phạm!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 88.31,
+      "end": 93.11,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "XENIEL — SỨ GIẢ THẦN KHẢI",
+    "question": "Bạn ấn tượng nhất pha kích nổ Thần Hộ Thể cứu Ilumia hay cú giáng phàm Sứ Mệnh Cứu Thể của Xeniel? Chờ đón Đại Thiền Sư Jinna ở tập tới nhé!",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — Season 2B: Tập 8/9 Jinna sắp lên sóng!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "SỨ MỆNH CỨU THỂ",
+      "ĐẤNG CỨU TINH XENIEL"
+    ],
+    "thumbnail_kicker": "AOV · BÌNH NGUYÊN KÝ",
+    "summary": "Xuất thân từ một tín đồ sùng đạo khiêm nhường được Nữ Thần Ilumia ban cho đôi cánh thánh và danh vị Tổng Lãnh Thánh Điện, Xeniel luôn thề lấy thân mình làm tấm khiên sống che chở đồng đội! Khi đại quân Maloch tràn lên Thánh Sơn và tung thích khách bóng tối tập kích Ilumia ngay tiền tuyến, Sứ Giả Thần Khải giáng phàm kích nổ Thần Hộ Thể, vung Chùy Thần Lực với đôi cánh nhuốm máu không lùi nửa bước và khai mở Sứ Mệnh Cứu Thể giữ vững toàn bộ phòng tuyến Tháp Quang Minh — mở lối hành hương cho Đại Thiền Sư Jinna tiến lên thanh tẩy Linh Châu!",
+    "alt_titles": [
+      "[Fan-Made] XENIEL — Sứ Giả Thần Khải: Cánh Nhuốm Máu Giáng Phàm Cứu Ilumia! #LienQuanMobile #Shorts",
+      "[Fan-Made] Đấng Cứu Tinh Tháp Quang Minh: Sứ Mệnh Cứu Thể Chặn Đứng Đại Quân Maloch! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Bức Tường Sắt Bất Hoại Của Thánh Sơn: Xeniel Giáng Phàm Cứu Viện! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Cánh đã nhuốm máu mà vẫn không lùi nửa bước, sẵn sàng bay từ bầu trời giáng xuống cứu đồng đội ở bất cứ góc nào của bản đồ — đó mới đúng chất Sứ Giả Thần Khải Xeniel! Bạn thích nhất pha chắn đòn cứu Ilumia hay màn mở lối cho Đại Thiền Sư Jinna?"
+  }
+}
