@@ -180,7 +180,7 @@
     }
   ],
   "feature_movie_169": {
-    "episode_id": "S3_MOVIE",
+    "episode_id": "S2B_MOVIE",
     "type": "standalone_169_feature_movie",
     "production_note": "Phim điện ảnh 16:9 dựng mới hoàn toàn theo cấu trúc sử thi 3 Chương đa tuyến + Mở màn + Hồi kết & Post-Credit (29 keyframe 16:9 mới khóa 11 Master Character Sheets, 9 clip AI Video I2V 16:9 + Multi-Face Face-Lock 1080p trên 10 khuôn mặt, 14 chủ đề nhạc giao hưởng đa Chương và 2 lớp VFX đại cao trào ThunderSolarChronoField & HolyWarSanctuaryClimaxField) — KHÔNG phải bản ghép lại 9 tập Short 9:16.",
     "format": "16:9 Full HD Cinema (1920x1080, 24fps)",
@@ -200,18 +200,18 @@
     ],
     "summary": "Bộ phim điện ảnh AI 16:9 trọn vẹn của Season 2B — Thánh Chiến Tháp Quang Minh: Lôi Thần, Thiên Sứ & Thánh Hỏa! Dựng mới hoàn toàn cho khung ngang 1920×1080 theo cấu trúc sử thi 3 Chương đa tuyến: từ cú mê hoặc của Veera kéo thiên tài Aleister sa ngã lập bẫy Ngục Tù Vĩnh Hằng tại Hẻm Đá Đoạn Hồn, cơn thịnh nộ Lôi Điểu của Hoàng Tử Lôi Quang Tulen, mũi Tên Thần phàm nhân của Yorn, vòng xoáy Dòng Chảy Thời Không ấm áp mà đáng sợ của tiểu công chúa Alice, vũ điệu 1 cân 5 Đôi Cánh Thuần Khiết của Đại Thiên Sứ Lauriel, đôi cánh nhuốm máu Sứ Mệnh Cứu Thể của Xeniel, Kết Giới Xá Lợi bất hoại của Đại Thiền Sư Jinna — cho tới kỳ tích lửa đỏ địa ngục hóa Thánh Hỏa trắng sau 100 năm của lão học giả Ignis hội tụ cả 7 vị thủ hộ đánh tan đại quân Ma Vương Maloch!",
     "pinned_comment": "Trong 9 huyền thoại của Thánh Chiến Tháp Quang Minh (Veera, Aleister, Tulen, Yorn, Alice, Lauriel, Xeniel, Jinna, Ignis), pha bùng nổ nào khiến bạn nổi da gà nhất? Comment ngay để đón Season 2C: Quân Đoàn Vực Thẳm & Season 3A: Rừng Nguyên Sinh Afata nhé!",
-    "video_path": "06_RENDERED_VIDEOS/S3_MOVIE_Season2B_ThanhChienThapQuangMinh_LoiThanThienSuThanhHoa_169_FanMade.mp4",
-    "production_mp4_path": "factory169/production/S3_MOVIE/S3_MOVIE_Season2B_ThanhChienThapQuangMinh_LoiThanThienSuThanhHoa_169_FanMade.mp4",
-    "thumbnail_path": "factory169/production/S3_MOVIE/S3_MOVIE_thumbnail_1280x720.jpg",
-    "srt_path": "factory169/production/S3_MOVIE/S3_MOVIE_Season2B_ThanhChienThapQuangMinh_LoiThanThienSuThanhHoa_169.srt",
-    "publish_package": "factory169/production/S3_MOVIE/PUBLISH_PACKAGE_S3_MOVIE.md",
-    "release_manifest": "factory169/production/S3_MOVIE/release_manifest_gate6.json",
+    "video_path": "06_RENDERED_VIDEOS/S2B_MOVIE_Season2B_ThanhChienThapQuangMinh_LoiThanThienSuThanhHoa_169_FanMade.mp4",
+    "production_mp4_path": "factory169/production/S2B_MOVIE/S2B_MOVIE_Season2B_ThanhChienThapQuangMinh_LoiThanThienSuThanhHoa_169_FanMade.mp4",
+    "thumbnail_path": "factory169/production/S2B_MOVIE/S2B_MOVIE_thumbnail_1280x720.jpg",
+    "srt_path": "factory169/production/S2B_MOVIE/S2B_MOVIE_Season2B_ThanhChienThapQuangMinh_LoiThanThienSuThanhHoa_169.srt",
+    "publish_package": "factory169/production/S2B_MOVIE/PUBLISH_PACKAGE_S2B_MOVIE.md",
+    "release_manifest": "factory169/production/S2B_MOVIE/release_manifest_gate6.json",
     "mp4_sha256": "972b1805799cd2365fcb9464f3ab9460ab71357c2827b3ac744a9767fdea4ea9",
     "release_notes": {
       "recommended_platform": "YouTube Long-Form (16:9) & Facebook Watch",
       "release_timing": "Phát hành chốt hạ mùa sau Tập 9/9 (Ignis) từ 1–2 ngày vào khung giờ vàng 19:30–20:30 (T6/T7/CN) để gom toàn bộ khán giả 9 tập Shorts sang xem bản Điện Ảnh 16:9.",
       "youtube_playlist_placement": "Thêm vào cuối Playlist YouTube Season 2B (vị trí 10/10 — Bản Điện Ảnh Trọn Mùa) hoặc ghim làm video nổi bật trên Trang chủ kênh.",
-      "shorts_to_movie_funnel": "Sau khi công chiếu S3_MOVIE, cập nhật mục Related Video (Video liên quan) trên các tập YouTube Shorts Season 2B (ưu tiên Tập 8 Jinna & Tập 9 Ignis) trỏ thẳng sang S3_MOVIE để kéo Watch Time sang video ngang 16:9.",
+      "shorts_to_movie_funnel": "Sau khi công chiếu S2B_MOVIE, cập nhật mục Related Video (Video liên quan) trên các tập YouTube Shorts Season 2B (ưu tiên Tập 8 Jinna & Tập 9 Ignis) trỏ thẳng sang S2B_MOVIE để kéo Watch Time sang video ngang 16:9.",
       "voice_note": "100% giọng miền Nam chuẩn model gemini-3.8-flash-tts (42 câu thoại điện ảnh đồng bộ toàn bộ dàn cast gốc 9 tướng Season 2B + Ilumia & Maloch)."
     }
   }

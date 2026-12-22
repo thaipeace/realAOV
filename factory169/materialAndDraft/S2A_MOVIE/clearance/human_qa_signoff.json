@@ -1,9 +1,9 @@
 {
-  "episode_id": "S2_MOVIE",
+  "episode_id": "S2A_MOVIE",
   "approved_by": "Chủ kênh",
-  "note": "Approved S2_MOVIE 16:9 Staging -> Production",
+  "note": "Approved S2A_MOVIE 16:9 Staging -> Production",
   "timestamp": "2026-12-21T09:19:52+0700",
-  "episode_json_sha256": "639b2a061e5d278f0e1c9a4aee229da9887e5be196f963cecaeaba2190156d90",
+  "episode_json_sha256": "9592b1eaeb22d04bc32b88f820a2f2d949b0564bf1ec92c72901c0b7ec7b00af",
   "staging_mp4_sha256": "662a1d0413441863249395b442855d2ff07252b7ca9239558b7088cfe27617f3",
   "points_approved": [
     2,

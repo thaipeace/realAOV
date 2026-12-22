@@ -1,7 +1,7 @@
-# GÓI XUẤT BẢN YOUTUBE (16:9) — VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ · SEASON 2A MOVIE (S2_MOVIE)
-- **Master MP4:** `06_RENDERED_VIDEOS/S2_MOVIE_Season2A_KhoiNguyenThanMa_ThanMaPhanLy_169_FanMade.mp4`
-- **Thumbnail 1280×720:** `factory169/production/S2_MOVIE/S2_MOVIE_thumbnail_1280x720.jpg`
-- **Phụ đề SRT:** `factory169/production/S2_MOVIE/S2_MOVIE_Season2A_KhoiNguyenThanMa_ThanMaPhanLy_169.srt`
+# GÓI XUẤT BẢN YOUTUBE (16:9) — VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ · SEASON 2A MOVIE (S2A_MOVIE)
+- **Master MP4:** `06_RENDERED_VIDEOS/S2A_MOVIE_Season2A_KhoiNguyenThanMa_ThanMaPhanLy_169_FanMade.mp4`
+- **Thumbnail 1280×720:** `factory169/production/S2A_MOVIE/S2A_MOVIE_thumbnail_1280x720.jpg`
+- **Phụ đề SRT:** `factory169/production/S2A_MOVIE/S2A_MOVIE_Season2A_KhoiNguyenThanMa_ThanMaPhanLy_169.srt`
 
 ## 1. Phương án Tiêu đề (Bắt buộc nhãn `[Fan-Made]`)
 - **PA 1:** `[Fan-Made] SEASON 2A MOVIE — Khởi Nguyên Thần Ma: Edras, Volkath & Bốn Bóng Hồng Đọa Lạc | AOV Bình Nguyên Ký (16:9)`

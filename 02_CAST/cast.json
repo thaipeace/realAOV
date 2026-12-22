@@ -298,6 +298,15 @@
       "style": "Giọng lão học giả miền Nam Sài Gòn khoảng 65 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc trầm ấm uyên bác, khoan thai trang trọng nhưng ẩn chứa ý chí sắt đá kiên định sẵn sàng tử thủ bảo vệ tri thức Tháp Trầm Tư đến hơi thở cuối cùng; giữ cố định một tông giọng duy nhất, giàu cảm xúc điện ảnh.",
       "subtitle_rgb": [255, 244, 210],
       "af": "highpass=f=70,equalizer=f=150:width_type=o:width=1.2:g=2.1,acompressor=threshold=-18dB:ratio=2.5:attack=9:release=115:makeup=2dB,alimiter=limit=0.92"
+    },
+    "gildur": {
+      "label": "Gildur — Vua Hoàng Kim / Thánh Đồ Tháp Quang Minh (Nam ~48t, trầm vang sang trọng, ngạo mạn thực dụng đầy uy quyền)",
+      "label_short": "GILDUR",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Schedar",
+      "style": "Giọng nam trung niên quý tộc miền Nam Sài Gòn khoảng 48 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc trầm vang sang trọng, lạnh lùng ngạo mạn, thực dụng sắc bén và đầy uy quyền áp đảo của một đại phú ông thành Bạch Xích hóa thân thành Thánh Đồ Vua Hoàng Kim khát khao quyền lực và bất tử; giữ cố định một tông giọng duy nhất, ngắt nghỉ đĩnh đạc kiêu hãnh không cười cợt sáo rỗng.",
+      "subtitle_rgb": [255, 224, 128],
+      "af": "highpass=f=68,equalizer=f=152:width_type=o:width=1.2:g=2.2,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=115:makeup=2dB,alimiter=limit=0.92"
     }
   }
 }

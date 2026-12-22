@@ -1,5 +1,5 @@
 {
-  "episode_id": "S3_MOVIE",
+  "episode_id": "S2B_MOVIE",
   "slug": "Season2B_ThanhChienThapQuangMinh_LoiThanThienSuThanhHoa_169",
   "title": "[Fan-Made] SEASON 2B MOVIE — Thánh Chiến Tháp Quang Minh: Lôi Thần, Thiên Sứ & Thánh Hỏa | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
   "hero": "Veera · Aleister · Tulen · Yorn · Alice · Lauriel · Xeniel · Jinna · Ignis",
@@ -12,7 +12,7 @@
     "series_name": "AOV - BÌNH NGUYÊN KÝ · SEASON 2B MOVIE"
   },
   "duration_sec": 335.88,
-  "bgm": "assets/audio/bgm_s3_movie_cinema.wav",
+  "bgm": "assets/audio/bgm_s2b_movie_cinema.wav",
   "scenes": [
     {
       "index": 0,

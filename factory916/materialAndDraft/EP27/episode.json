@@ -1,0 +1,406 @@
+{
+  "episode_id": "EP27",
+  "slug": "Gildur_VuaHoangKim_916",
+  "title": "[Fan-Made] GILDUR — Vua Hoàng Kim: Thánh Đồ Dát Vàng Châm Ngòi Cơn Phẫn Nộ Phương Bắc | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Gildur (Vua Hoàng Kim)",
+  "theme_accent_rgb": [
+    255,
+    212,
+    86
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 95.65,
+  "bgm": "assets/audio/bgm_gildur_golden_kingdom.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Tiền Đồn Biên Ải Phương Bắc Ngập Lửa: Cú Đột Kích Vào Kho Vàng Veda",
+      "start": 0.0,
+      "end": 6.14,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "BIÊN ẢI PHƯƠNG BẮC · TIỀN ĐỒN HOÀNG KIM",
+      "lines": [
+        {
+          "id": "l01_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Sa Đọa",
+          "start": 0.36,
+          "duration": 5.42,
+          "mood": "Quát trầm dày khinh miệt và hung hãn khi dẫn quân Sa Đọa đập vỡ xe vàng ròng sỉ nhục gã Thánh Đồ thành Bạch Xích, vào thẳng câu thoại không cười dài",
+          "text": "Tên phú ông thành Bạch Xích mua chức kia! Ngươi tưởng đống vàng này cản nổi quân phương Bắc sao?!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Bản Chất Thực Dụng Của Vua Hoàng Kim",
+      "start": 6.14,
+      "end": 14.02,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2701,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dramatic dark-fantasy AAA CGI vertical close-up portrait at the gilded stone archway of a snowy northern fortress amid drifting snow and warm firelight embers (solo character, strictly NO distant small people): imposing middle-aged royal Archon Gildur in ornate pure-gold armor and golden crown with silver-white beard swaying slightly in the cold wind looks directly into the camera with cold, calculating aristocratic arrogance as molten golden sparks glimmer off his massive raised golden gauntlet.",
+      "lines": [
+        {
+          "id": "l02_gi",
+          "cast_key": "gildur",
+          "speaker": "Gildur",
+          "start": 6.5,
+          "duration": 7.16,
+          "mood": "Trầm vang sang trọng, lạnh lùng ngạo mạn và thực dụng sắc bén như lời tuyên ngôn của bậc đế vương nắm giữ hoàng kim",
+          "text": "Lũ thiển cận mới tưởng ta ham tiền. Vàng ròng chỉ là bậc thang tới quyền lực và bất tử!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức Thành Bạch Xích & Tháp Quang Minh: Biển Vàng Mở Lối Thánh Đồ",
+      "start": 14.02,
+      "end": 22.31,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 14.38,
+          "duration": 7.57,
+          "mood": "Trầm ấm sử thi trang trọng khi kể về quá khứ phú ông thành Bạch Xích dùng biển vàng tiến vào hàng ngũ Thánh Đồ Tháp Quang Minh",
+          "text": "Từ phú ông thành Bạch Xích, Gildur dùng biển vàng bước lên hàng Thánh Đồ truy cầu quyền lực bất tử."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — S2B ← Jinna: Nỗi Bẽ Bàng Khi Rương Vàng Không Mua Nổi Lời Tiên Tri",
+      "start": 22.31,
+      "end": 32.35,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_jn",
+          "cast_key": "jinna",
+          "speaker": "Jinna",
+          "start": 22.67,
+          "duration": 9.32,
+          "mood": "Trầm tĩnh sâu lắng súc tích đầy uy nghiêm siêu thoát vang từ chuỗi Linh Châu khi điềm nhiên khước từ rương vàng ròng của Gildur",
+          "text": "Vàng ròng của ngươi mua được ghế cao, nhưng không bao giờ mua nổi một lời tiên tri từ chân lý!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Bàn Tay Vàng Khai Mở: Uy Áp Hoàng Kim Trên Biên Ải Tuyết Trắng",
+      "start": 32.35,
+      "end": 40.45,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "lines": [
+        {
+          "id": "l05_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 32.71,
+          "duration": 7.38,
+          "mood": "Sắc lạnh kịch tính đẩy cao căng thẳng khi Gildur siết găng vàng bật lá chắn hoàng kim áp chế biên ải phương Bắc",
+          "text": "Bị Jinna khước từ, Vua Hoàng Kim càng ngạo mạn hơn, dùng pháp thuật vàng ròng áp chế biên ải phương Bắc."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Thực Chiến Tầm Xa Vụ Nổ Vàng & Lá Chắn Bàn Tay Vàng",
+      "start": 40.45,
+      "end": 49.26,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_gildur_blast",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 24,
+      "face_lock": {
+        "max_frame": 24,
+        "ellipse": [
+          0.362,
+          0.218,
+          0.046,
+          0.032
+        ],
+        "track_box": [
+          0.27,
+          0.16,
+          0.45,
+          0.29
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2705,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash hiding Gildur's face. Kinetic dark-fantasy AAA CGI ranged combat continuation of the exact starting frame in the snowy northern fortress courtyard: golden-armored Archon Gildur holds steady upper-left behind his shimmering translucent golden barrier shield deflecting incoming dark arrows with his face sharp as his extended pure-gold gauntlet unleashes a blazing molten-gold energy blast diagonally across the courtyard, exploding in liquid gold sparks and stunning three dark horned Abyssal raiders amid flying snow and molten gold fire.",
+      "lines": [
+        {
+          "id": "l06_gi",
+          "cast_key": "gildur",
+          "speaker": "Gildur",
+          "start": 40.81,
+          "duration": 8.09,
+          "mood": "Ngạo mạn lạnh lùng đầy uy quyền áp đảo khi tung chưởng lực Vụ Nổ Vàng tầm xa và bật lá chắn hoàng kim chặn sạch tên địch",
+          "text": "Nếm thử giá trị của vàng ròng đi! Trước lá chắn hoàng kim này, mọi mũi tên đều vô nghĩa!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Đột Kích Cận Chiến Quả Đấm Vàng & Cú Đẩy Lùi Bàn Tay Vàng",
+      "start": 49.26,
+      "end": 55.99,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_gildur_punch",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 24,
+      "face_lock": {
+        "max_frame": 24,
+        "ellipse": [
+          0.424,
+          0.365,
+          0.048,
+          0.034
+        ],
+        "track_box": [
+          0.33,
+          0.3,
+          0.52,
+          0.44
+        ]
+      },
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2706,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring Gildur's face. Kinetic dark-fantasy AAA CGI melee impact continuation of the exact starting frame on the snow-dusted stone courtyard: golden-armored Archon Gildur lunges forward from the left with his crimson-ivory cape billowing and his face razor-sharp as his massive glowing pure-gold left gauntlet drives forcefully into the heavy spiked black-iron tower shield of the horned Abyssal commander on the right, bursting golden sparks and an expanding golden floor shockwave ring that blasts the commander and two dark warriors staggering backward through kicked-up snow.",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Sa Đọa",
+          "start": 49.62,
+          "duration": 6.01,
+          "mood": "Hoảng loạn kinh hãi gào lên khi bị Gildur bất ngờ lướt Quả Đấm Vàng hất văng cả tấm khiên sắt lẫn đội cận vệ",
+          "text": "Cái gì?! Hắn không đứng xa mà lướt thẳng tới?! Cú đấm vàng gì hất văng cả đội khiên thế này?!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào 1 — Khai Mở Vương Quốc Vàng: Niệm Chú Bất Động Giữa Tâm Vòng Vây",
+      "start": 55.99,
+      "end": 64.4,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "gildur_kingdom_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "lines": [
+        {
+          "id": "l08_gi",
+          "cast_key": "gildur",
+          "speaker": "Gildur",
+          "start": 56.35,
+          "duration": 7.69,
+          "mood": "Vang rền uy nghi tối thượng đầy quyền lực đế vương khi đứng bất động giang tay khai mở đại pháp trận Vương Quốc Vàng",
+          "text": "Cứ xông lên hết đi! Trong Vương Quốc Vàng của ta, mọi kẻ phản loạn đều phải quỳ gối bất động!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào 2 — Mưa Sóng Vương Quốc Vàng Choáng Liên Hoàn Càn Quét (Im Lặng 4.0s)",
+      "start": 64.4,
+      "end": 68.4,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_gildur_kingdom",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v_facelock/s07b.mp4",
+      "max_frame": 16,
+      "face_lock": {
+        "max_frame": 16,
+        "ellipse": [
+          0.5,
+          0.333,
+          0.044,
+          0.03
+        ],
+        "track_box": [
+          0.41,
+          0.28,
+          0.59,
+          0.4
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "sfx_gain": 0.42,
+      "sfx_offset": 0.16,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2779,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO blinding flash covering Gildur's face. Epic slow-motion dark-fantasy AAA CGI climax continuation of the exact starting frame inside the snow-covered northern fortress courtyard: golden-armored Archon Gildur stands rock-solid motionless center-frame with arms spread wide and face razor-sharp as pulsating concentric golden shockwave rings and descending beams of molten gold energy hammer the surrounding five horned dark Abyssal armored warriors, stunning them rigid and hurling shattered dark armor and snow violently outward in a dazzling storm of liquid gold sparks.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào 3 — Toàn Cảnh Tiền Đồn Phủ Bụi Vàng Nóng Chảy Trên Nền Tuyết Xám",
+      "start": 68.4,
+      "end": 76.97,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "gildur_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 68.76,
+          "duration": 7.85,
+          "mood": "Trầm hùng sắc lạnh báo hiệu bão giông khi Gildur nghiền nát đội đột kích nhưng châm ngòi cơn cuồng nộ của phương Bắc",
+          "text": "Bão hoàng kim nghiền nát cả mũi đột kích, nhưng sự ngạo mạn của Gildur đã châm ngòi cơn cuồng nộ!"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Mở Đường S2C → Taara [2/9]: Cơn Cuồng Nộ Trên Dãy Núi Thép Phương Bắc",
+      "start": 76.97,
+      "end": 85.16,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_ta",
+          "cast_key": "taara",
+          "speaker": "Taara",
+          "start": 77.33,
+          "duration": 7.55,
+          "mood": "Giọng nữ chiến tướng đanh thép sắc bén, dữ dội bừng lửa căm thù cuồng chiến khi vác đại chùy thép đen trên đỉnh Dãy Núi Thép thề nghiền nát Gildur",
+          "text": "Gildur! Gã Thánh Đồ giả dối kia! Đại chùy thép đen phương Bắc sẽ đập tan vương quốc vàng của ngươi!"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở Đơn Tuyến S2C → Taara [2/9] — Mãnh Thú Tham Vọng Chưa Dừng Lại",
+      "start": 85.16,
+      "end": 90.85,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2709,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic ominous storm-lit photorealistic dark-fantasy AAA CGI vertical close-up portrait (solo character, strictly NO distant small people): imposing golden-armored Archon Gildur with silver-white beard and crimson-ivory cloak fluttering in the icy northern gale gazes coldly straight into the camera as crimson-lit snowstorm clouds gather over distant black iron mountains behind him and his raised pure-gold gauntlet slowly clenches shut radiating molten golden embers.",
+      "lines": [
+        {
+          "id": "l11_gi",
+          "cast_key": "gildur",
+          "speaker": "Gildur",
+          "start": 85.52,
+          "duration": 5.05,
+          "mood": "Trầm lạnh kiêu ngạo đầy sát khí dứt khoát như tuyên ngôn tham vọng bất tận trước khi cắt đen đột ngột",
+          "text": "Tham vọng ta như mãnh thú sổ lồng — ta chưa dừng lại!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 90.85,
+      "end": 95.65,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "GILDUR — VUA HOÀNG KIM",
+    "question": "Mở màn Season 2C: Quân Đoàn Vực Thẳm! Theo bạn, đại chùy thép đen của Taara có đập nát nổi Vương Quốc Vàng của Gildur?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — Season 2C (1/9), Tập 2/9 Taara sắp lên sóng!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "VƯƠNG QUỐC VÀNG",
+      "VUA HOÀNG KIM GILDUR"
+    ],
+    "thumbnail_kicker": "MỞ MÀN SEASON 2C · 1/9",
+    "summary": "Tập mở màn 1/9 của Season 2C: Quân Đoàn Vực Thẳm — Phẫn Nộ Phương Bắc & Điệp Viên Norman! Từ cựu đại phú ông thành Bạch Xích mang toàn thân vàng ròng, Gildur dâng biển vàng bước lên hàng ngũ Thánh Đồ Tháp Quang Minh để truy cầu quyền lực và sự bất tử. Dù từng bẽ bàng bị Đại Thiền Sư Jinna khước từ lời tiên tri, Vua Hoàng Kim vẫn dùng uy áp vàng ròng trấn giữ biên ải phương Bắc — tung trọn Vụ Nổ Vàng tầm xa, lá chắn Bàn Tay Vàng, cú lướt Quả Đấm Vàng và đại pháp trận Vương Quốc Vàng choáng liên hoàn nghiền nát đội đột kích Sa Đọa, vô tình châm ngòi cơn cuồng nộ khôn nguôi của nữ chiến tướng Taara trên đỉnh Dãy Núi Thép!",
+    "alt_titles": [
+      "[Fan-Made] GILDUR — Vua Hoàng Kim: Vương Quốc Vàng Châm Ngòi Cơn Phẫn Nộ Của Taara! #LienQuanMobile #Shorts",
+      "[Fan-Made] Mặt Trái Tháp Quang Minh: Gildur Dùng Biển Vàng Truy Cầu Quyền Lực & Bất Tử! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Mở Màn Season 2C Quân Đoàn Vực Thẳm: Vua Hoàng Kim Gildur Đại Chiến Biên Ải Phương Bắc! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Khai hỏa ngay Season 2C: Quân Đoàn Vực Thẳm — Phẫn Nộ Phương Bắc & Điệp Viên Norman (9 tập mới)! Từ gã Thánh Đồ dát vàng kiêu ngạo Gildur tới cơn căm thù cháy bỏng của Taara trên đỉnh Dãy Núi Thép — bạn mong chờ vị tướng nào nhất trong 9 tập Season 2C (Gildur, Taara, Ormarr, Preyta, Natalya, Omen, Zephys, Enzo, Raz)?"
+  }
+}

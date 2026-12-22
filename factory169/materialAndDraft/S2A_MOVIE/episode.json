@@ -1,5 +1,5 @@
 {
-  "episode_id": "S2_MOVIE",
+  "episode_id": "S2A_MOVIE",
   "slug": "Season2A_KhoiNguyenThanMa_ThanMaPhanLy_169",
   "title": "[Fan-Made] SEASON 2A MOVIE — Khởi Nguyên Thần Ma: Edras, Volkath & Bốn Bóng Hồng Đọa Lạc | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
   "hero": "Edras · Tamyn · Volkath · Marja · Kahlii · Ilumia · Veera · Maloch",
@@ -12,7 +12,7 @@
     "series_name": "AOV - BÌNH NGUYÊN KÝ · SEASON 2A MOVIE"
   },
   "duration_sec": 351.84,
-  "bgm": "assets/audio/bgm_s2_movie_cinema.wav",
+  "bgm": "assets/audio/bgm_s2a_movie_cinema.wav",
   "scenes": [
     {
       "index": 0,

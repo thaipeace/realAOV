@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP27",
+  "packaged_at": "2026-12-21T15:36:02+0700",
+  "title": "[Fan-Made] GILDUR — Vua Hoàng Kim: Thánh Đồ Dát Vàng Châm Ngòi Cơn Phẫn Nộ Phương Bắc | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP27/EP27_Gildur_VuaHoangKim_916_FanMade.mp4",
+      "sha256": "0443b297b6018e3d9d9501d5a8aaead825a06e17f6c023870276bbd05d864f41"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP27_Gildur_VuaHoangKim_916_FanMade.mp4",
+      "sha256": "0443b297b6018e3d9d9501d5a8aaead825a06e17f6c023870276bbd05d864f41"
+    },
+    "srt": {
+      "path": "factory916/production/EP27/EP27_Gildur_VuaHoangKim_916.srt",
+      "sha256": "e4d2eb6007fc3f355f8d75f000a6eca608d5b8146b4138b519b52fefcc2d6f8b"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP27/EP27_cover_1080x1920.jpg",
+      "sha256": "2507edd31107fb90ca890a569aabcbdcf8c5eb7c356a73045e17ec3762f2bff7"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP27/PUBLISH_PACKAGE_EP27.md",
+      "sha256": "8220e6663312ee52a0cd906d6b1e522788038f27f60bd1fe69c2ed41bf3fc703"
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # HƯỚNG DẪN ĐĂNG TẢI & VẬN HÀNH PLAYLIST SEASON 2B (YOUTUBE SHORTS · TIKTOK · FACEBOOK REELS)
 
-Tài liệu này là **cẩm nang vận hành đăng tải trực tiếp** cho **Season 2B: Thánh Chiến Tháp Quang Minh — Lôi Thần, Thiên Sứ & Thánh Hỏa** (**HOÀN TẤT 100% — trọn bộ `9/9` tập Short 9:16 + 1 Phim Điện Ảnh Trọn Mùa 16:9 `S3_MOVIE` chuẩn Gate 6 Production**) thuộc kênh **`VẠN CHUYỆN (VCH) · AOV - BÌNH NGUYÊN KÝ`**.
+Tài liệu này là **cẩm nang vận hành đăng tải trực tiếp** cho **Season 2B: Thánh Chiến Tháp Quang Minh — Lôi Thần, Thiên Sứ & Thánh Hỏa** (**HOÀN TẤT 100% — trọn bộ `9/9` tập Short 9:16 + 1 Phim Điện Ảnh Trọn Mùa 16:9 `S2B_MOVIE` chuẩn Gate 6 Production**) thuộc kênh **`VẠN CHUYỆN (VCH) · AOV - BÌNH NGUYÊN KÝ`**.
 
 ---
 
@@ -139,11 +139,11 @@ Cam kết nội dung & Miễn trừ trách nhiệm (Disclaimer): Video này là 
 
 ---
 
-### 🎬 PHIM ĐIỆN ẢNH TRỌN MÙA 16:9 — `SEASON 2B MOVIE` (`S3_MOVIE` · YouTube Long-Form & Facebook Watch)
-- **Video Master 16:9:** `06_RENDERED_VIDEOS/S3_MOVIE_Season2B_ThanhChienThapQuangMinh_LoiThanThienSuThanhHoa_169_FanMade.mp4` (`335.88s` · `5p36s` · `313.77 MB`)
-- **Thumbnail 1280×720:** `factory169/production/S3_MOVIE/S3_MOVIE_thumbnail_1280x720.jpg`
-- **Phụ đề SRT:** `factory169/production/S3_MOVIE/S3_MOVIE_Season2B_ThanhChienThapQuangMinh_LoiThanThienSuThanhHoa_169.srt`
-- **Gói đăng tải chi tiết (đủ 29 mốc Chapters):** `factory169/production/S3_MOVIE/PUBLISH_PACKAGE_S3_MOVIE.md`
+### 🎬 PHIM ĐIỆN ẢNH TRỌN MÙA 16:9 — `SEASON 2B MOVIE` (`S2B_MOVIE` · YouTube Long-Form & Facebook Watch)
+- **Video Master 16:9:** `06_RENDERED_VIDEOS/S2B_MOVIE_Season2B_ThanhChienThapQuangMinh_LoiThanThienSuThanhHoa_169_FanMade.mp4` (`335.88s` · `5p36s` · `313.77 MB`)
+- **Thumbnail 1280×720:** `factory169/production/S2B_MOVIE/S2B_MOVIE_thumbnail_1280x720.jpg`
+- **Phụ đề SRT:** `factory169/production/S2B_MOVIE/S2B_MOVIE_Season2B_ThanhChienThapQuangMinh_LoiThanThienSuThanhHoa_169.srt`
+- **Gói đăng tải chi tiết (đủ 29 mốc Chapters):** `factory169/production/S2B_MOVIE/PUBLISH_PACKAGE_S2B_MOVIE.md`
 - **Ghi chú phát hành:** Bản điện ảnh 16:9 dựng mới hoàn toàn theo cấu trúc 3 Chương đa tuyến (KHÔNG phải cắt ghép lại 9 tập Short 9:16), có thẻ chuyển Chương, thẻ địa danh, 14 chủ đề nhạc giao hưởng riêng, 2 lớp VFX đại cao trào **`ThunderSolarChronoField`** & **`HolyWarSanctuaryClimaxField`** hội tụ cả 7 vị thủ hộ Tháp Quang Minh, và Post-Credit mở đường đa tuyến **`S2C`**, **`S3A`** & **`S7B`**.
 - **Tiêu đề chính (PA 1 — Khuyến nghị YouTube):**
   `[Fan-Made] SEASON 2B MOVIE — Thánh Chiến Tháp Quang Minh: Lôi Thần, Thiên Sứ & Thánh Hỏa | AOV Bình Nguyên Ký (16:9)`
@@ -153,4 +153,4 @@ Cam kết nội dung & Miễn trừ trách nhiệm (Disclaimer): Video này là 
 - **Hashtags:** `#VanChuyen #BinhNguyenKy #LienQuanMobile #AOVLore #AOVFanMade #Season2BMovie #ThanhChienThapQuangMinh`
 - **Bình luận ghim (Pinned Comment):**
   > Trong 9 huyền thoại của Thánh Chiến Tháp Quang Minh (Veera, Aleister, Tulen, Yorn, Alice, Lauriel, Xeniel, Jinna, Ignis), pha bùng nổ nào khiến bạn nổi da gà nhất? Comment ngay để đón Season 2C: Quân Đoàn Vực Thẳm & Season 3A: Rừng Nguyên Sinh Afata nhé!
-- **Lưu ý End Screen trên YouTube (6 giây cuối thẻ Outro):** Đặt 1 thẻ **Playlist Season 2B (9 tập Shorts chi tiết từng tướng)** ở góc trái và 1 thẻ **Season 2A Movie / Season tiếp theo (`S2C` & `S3A`)** ở góc phải, đồng thời trỏ **Related Video** từ các tập Shorts `S2B` sang `S3_MOVIE`.
+- **Lưu ý End Screen trên YouTube (6 giây cuối thẻ Outro):** Đặt 1 thẻ **Playlist Season 2B (9 tập Shorts chi tiết từng tướng)** ở góc trái và 1 thẻ **Season 2A Movie / Season tiếp theo (`S2C` & `S3A`)** ở góc phải, đồng thời trỏ **Related Video** từ các tập Shorts `S2B` sang `S2B_MOVIE`.

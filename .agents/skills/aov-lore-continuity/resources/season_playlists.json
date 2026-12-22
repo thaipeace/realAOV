@@ -2793,8 +2793,8 @@
     },
     "gildur": {
       "name": "Gildur",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP27",
+      "status": "gate6_done",
       "lore_status": "profile_and_cross_lore",
       "canon_anchor": "Cựu phú ông thành Bạch Xích mang toàn thân vàng ròng gia nhập Tháp Quang Minh để truy cầu quyền lực và bất tử; coi thường lời gièm pha mua chức, từng đem vàng cầu lời tiên tri nhưng bị Jinna từ chối, và trở thành cái gai bị Taara căm hận nhất.",
       "incoming_clues": [

@@ -229,6 +229,22 @@ def _white_flame_roar(dur_s: float = 1.9, seed: int = 2620) -> np.ndarray:
     return ((roar * 0.62 + shimmer) * env).astype(np.float32)
 
 
+def _golden_gong(dur_s: float = 2.4, base_hz: float = 164.81, seed: int = 2720) -> np.ndarray:
+    """Imperial molten-gold chime-gong strike + rich metallic coin-ring overtones for Gildur."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    strike = rng.standard_normal(n).astype(np.float32) * np.exp(-t * 32.0) * 0.34
+    gong = (
+        0.52 * np.sin(2 * np.pi * base_hz * t) * np.exp(-t * 1.45)
+        + 0.30 * np.sin(2 * np.pi * base_hz * 1.998 * t) * np.exp(-t * 2.30)
+        + 0.20 * np.sin(2 * np.pi * base_hz * 3.015 * t) * np.exp(-t * 3.55)
+        + 0.14 * np.sin(2 * np.pi * base_hz * 4.78 * t) * np.exp(-t * 5.20)
+        + 0.09 * np.sin(2 * np.pi * base_hz * 6.92 * t) * np.exp(-t * 7.80)
+    )
+    return ((strike + gong) * _env(n, 0.006, 0.24)).astype(np.float32)
+
+
 def run_gate3(ep: Episode) -> Path:
     total_dur = float(ep.data["duration_sec"])
     n_total = int(total_dur * SR)
@@ -440,7 +456,7 @@ def run_gate3(ep: Episode) -> Path:
             # Delayed soft atmospheric coda chord after the 0.40s hard-black-cut silence
             _add(bgm, _pad([73.42, 146.83, 220.0, 293.66], max(0.6, dur - 0.45), 0.70, 1.2, shimmer=0.05), st + 0.40, 0.16)
         elif mtheme == "s3_prologue_betrayal":
-            # S3_MOVIE Opening Omen: Temple of Light storm breach & Aleister's golden-violet crackle
+            # S2B_MOVIE Opening Omen: Temple of Light storm breach & Aleister's golden-violet crackle
             _add(bgm, _pad([73.42, 110.0, 146.83, 174.61, 220.0], dur + 0.15, 0.40, 0.50, shimmer=0.08), st, 0.31)
             _add(sfx, _boom(2.0, 120.0, 30.0), st + 0.25, 0.36)
             _add(sfx, _lightning_crack(1.0, 3300 + int(sc.get("index", 0))), st + 0.75, 0.35, pan=0.20)
@@ -619,7 +635,7 @@ def run_gate3(ep: Episode) -> Path:
                 _add(bgm, drum, ts, 0.28)
             _add(sfx, _riser(min(2.6, max(1.0, dur - 0.3)), 95.0, 480.0), max(st, en - 2.6), 0.22)
         elif bt == "climax":
-            is_high = preset in ("starfall_summon_1080p", "blade_storm_1080p", "bullet_storm_1080p", "holy_judgment_1080p", "sanctuary_bloom_1080p", "excalibur_summon_1080p", "frost_axe_1080p", "floral_blade_1080p", "embertrail_sweep_1080p", "scatter_bolt_1080p", "dual_balance_1080p", "holy_spear_convergence_1080p", "immortal_steed_1080p", "shadow_swarm_1080p", "soul_legion_1080p", "cataclysm_array_1080p", "inferno_bats_1080p", "purgatory_leap_1080p", "magic_prison_1080p", "thunderbird_summon_1080p", "solar_arrow_1080p", "chrono_vortex_1080p", "chrono_mortar_1080p", "chrono_slow_crush_1080p", "chrono_duo_dread_1080p", "archangel_judgment_1080p", "xeniel_splendor_1080p", "jinna_sanctum_1080p", "ignis_holyflame_1080p", "ai_i2v_thunder_cone", "ai_i2v_thunder_blink", "ai_i2v_solar_burst", "ai_i2v_solar_rain", "ai_i2v_chrono_burst", "ai_i2v_chrono_glide", "ai_i2v_chrono_shield", "ai_i2v_archangel_path", "ai_i2v_archangel_wings", "ai_i2v_xeniel_shield", "ai_i2v_xeniel_hammer", "ai_i2v_jinna_beads", "ai_i2v_jinna_banish", "ai_i2v_ignis_fireball", "ai_i2v_ignis_rain", "ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact", "ai_i2v_cataclysm_impact", "ai_i2v_inferno_impact", "ai_i2v_purgatory_impact", "ai_i2v_prison_impact", "ai_i2v_thunderbird_impact", "ai_i2v_solar_impact", "ai_i2v_chrono_impact", "ai_i2v_archangel_impact", "ai_i2v_xeniel_descent", "ai_i2v_jinna_vortex", "ai_i2v_ignis_purify", "battlefield_epic_zoomout", "battlefield_breakout_zoomout", "thunder_aftermath_zoomout", "solar_aftermath_zoomout", "chrono_aftermath_zoomout", "archangel_aftermath_zoomout", "xeniel_aftermath_zoomout", "jinna_aftermath_zoomout", "ignis_aftermath_zoomout")
+            is_high = preset in ("starfall_summon_1080p", "blade_storm_1080p", "bullet_storm_1080p", "holy_judgment_1080p", "sanctuary_bloom_1080p", "excalibur_summon_1080p", "frost_axe_1080p", "floral_blade_1080p", "embertrail_sweep_1080p", "scatter_bolt_1080p", "dual_balance_1080p", "holy_spear_convergence_1080p", "immortal_steed_1080p", "shadow_swarm_1080p", "soul_legion_1080p", "cataclysm_array_1080p", "inferno_bats_1080p", "purgatory_leap_1080p", "magic_prison_1080p", "thunderbird_summon_1080p", "solar_arrow_1080p", "chrono_vortex_1080p", "chrono_mortar_1080p", "chrono_slow_crush_1080p", "chrono_duo_dread_1080p", "archangel_judgment_1080p", "xeniel_splendor_1080p", "jinna_sanctum_1080p", "ignis_holyflame_1080p", "gildur_kingdom_1080p", "ai_i2v_thunder_cone", "ai_i2v_thunder_blink", "ai_i2v_solar_burst", "ai_i2v_solar_rain", "ai_i2v_chrono_burst", "ai_i2v_chrono_glide", "ai_i2v_chrono_shield", "ai_i2v_archangel_path", "ai_i2v_archangel_wings", "ai_i2v_xeniel_shield", "ai_i2v_xeniel_hammer", "ai_i2v_jinna_beads", "ai_i2v_jinna_banish", "ai_i2v_ignis_fireball", "ai_i2v_ignis_rain", "ai_i2v_gildur_blast", "ai_i2v_gildur_punch", "ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact", "ai_i2v_cataclysm_impact", "ai_i2v_inferno_impact", "ai_i2v_purgatory_impact", "ai_i2v_prison_impact", "ai_i2v_thunderbird_impact", "ai_i2v_solar_impact", "ai_i2v_chrono_impact", "ai_i2v_archangel_impact", "ai_i2v_xeniel_descent", "ai_i2v_jinna_vortex", "ai_i2v_ignis_purify", "ai_i2v_gildur_kingdom", "battlefield_epic_zoomout", "battlefield_breakout_zoomout", "thunder_aftermath_zoomout", "solar_aftermath_zoomout", "chrono_aftermath_zoomout", "archangel_aftermath_zoomout", "xeniel_aftermath_zoomout", "jinna_aftermath_zoomout", "ignis_aftermath_zoomout", "gildur_aftermath_zoomout")
             ch = [98.0, 196.0, 293.66, 392.0, 587.33] if is_high else [73.42, 146.83, 220.0, 293.66, 349.23]
             _add(bgm, _pad(ch, dur + 0.15, 0.15, 0.35, shimmer=0.12 if is_high else 0.08), st, 0.45 if is_high else 0.40)
             for ts in np.arange(st + 0.1, en - 0.2, 0.625):
@@ -627,7 +643,7 @@ def run_gate3(ep: Episode) -> Path:
             arp = [587.33, 698.46, 880.0, 1174.66, 880.0, 698.46]
             for k, ts in enumerate(np.arange(st + 0.15, en - 0.2, 0.3125)):
                 _add(bgm, _note(arp[k % len(arp)], 0.32, 0.0), ts, 0.05, pan=0.25 if k % 2 else -0.25)
-            if preset in ("starfall_summon_1080p", "blade_storm_1080p", "bullet_storm_1080p", "holy_judgment_1080p", "sanctuary_bloom_1080p", "excalibur_summon_1080p", "frost_axe_1080p", "floral_blade_1080p", "embertrail_sweep_1080p", "scatter_bolt_1080p", "dual_balance_1080p", "holy_spear_convergence_1080p", "immortal_steed_1080p", "shadow_swarm_1080p", "soul_legion_1080p", "cataclysm_array_1080p", "inferno_bats_1080p", "purgatory_leap_1080p", "magic_prison_1080p", "thunderbird_summon_1080p", "solar_arrow_1080p", "chrono_vortex_1080p", "chrono_mortar_1080p", "chrono_slow_crush_1080p", "chrono_duo_dread_1080p", "archangel_judgment_1080p", "xeniel_splendor_1080p", "jinna_sanctum_1080p", "ignis_holyflame_1080p"):
+            if preset in ("starfall_summon_1080p", "blade_storm_1080p", "bullet_storm_1080p", "holy_judgment_1080p", "sanctuary_bloom_1080p", "excalibur_summon_1080p", "frost_axe_1080p", "floral_blade_1080p", "embertrail_sweep_1080p", "scatter_bolt_1080p", "dual_balance_1080p", "holy_spear_convergence_1080p", "immortal_steed_1080p", "shadow_swarm_1080p", "soul_legion_1080p", "cataclysm_array_1080p", "inferno_bats_1080p", "purgatory_leap_1080p", "magic_prison_1080p", "thunderbird_summon_1080p", "solar_arrow_1080p", "chrono_vortex_1080p", "chrono_mortar_1080p", "chrono_slow_crush_1080p", "chrono_duo_dread_1080p", "archangel_judgment_1080p", "xeniel_splendor_1080p", "jinna_sanctum_1080p", "ignis_holyflame_1080p", "gildur_kingdom_1080p"):
                 _add(sfx, _riser(max(2.0, dur - 0.6), 120.0, 760.0), st + 0.5, 0.28)
                 if preset == "thunderbird_summon_1080p":
                     _add(sfx, _lightning_crack(1.2, 2070), st + 0.25, 0.48, pan=-0.20)
@@ -678,6 +694,13 @@ def run_gate3(ep: Episode) -> Path:
                     _add(sfx, _chrono_chime(1.8, 659.25), st + max(1.0, dur - 1.8), 0.38, pan=0.20)
                     _add(sfx, _pad([146.83, 293.66, 440.0, 587.33, 880.0], max(1.8, dur - 0.35), 0.35, 0.65, shimmer=0.26), st + 0.24, 0.30)
                     _add(sfx, _boom(1.8, 160.0, 28.0), st + 0.30, 0.40)
+                elif preset == "gildur_kingdom_1080p":
+                    # Imperial Vương Quốc Vàng golden gong resonance + heavy brass fanfare + molten gold aura hum
+                    _add(sfx, _golden_gong(2.8, 164.81, 2707), st + 0.10, 0.48)
+                    _add(sfx, _celestial_horn(2.4, 130.81), st + 0.22, 0.42, pan=-0.18)
+                    _add(sfx, _chrono_chime(1.8, 659.25), st + max(1.0, dur - 1.8), 0.38, pan=0.20)
+                    _add(sfx, _pad([130.81, 196.0, 261.63, 392.0, 523.25], max(1.8, dur - 0.35), 0.35, 0.65, shimmer=0.26), st + 0.24, 0.30)
+                    _add(sfx, _boom(1.8, 165.0, 26.0), st + 0.30, 0.42)
             elif preset == "ai_i2v_thunder_cone":
                 for k, pn in enumerate((-0.35, 0.0, 0.35)):
                     _add(sfx, _lightning_crack(0.75, 2050 + k), st + 0.22 + k * 0.14, 0.50, pan=pn)
@@ -778,7 +801,20 @@ def run_gate3(ep: Episode) -> Path:
                     _add(sfx, _whoosh(0.35, 2661 + k, 0.88), t_r, 0.36, pan=pn)
                     _add(sfx, _boom(0.85, 220.0 - k * 10.0, 28.0), t_r + 0.06, 0.30, pan=pn)
                 _add(sfx, _chrono_chime(1.2, 880.0), st + 0.48, 0.34)
-            elif preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact", "ai_i2v_cataclysm_impact", "ai_i2v_inferno_impact", "ai_i2v_purgatory_impact", "ai_i2v_prison_impact", "ai_i2v_thunderbird_impact", "ai_i2v_solar_impact", "ai_i2v_chrono_impact", "ai_i2v_archangel_impact", "ai_i2v_xeniel_descent", "ai_i2v_jinna_vortex", "ai_i2v_ignis_purify"):
+            elif preset == "ai_i2v_gildur_blast":
+                # Vụ Nổ Vàng ranged molten-gold blast detonation + Bàn Tay Vàng golden barrier arrow deflect
+                _add(sfx, _shield_clang(1.1, 440.0, 2750), st + 0.08, 0.46, pan=-0.24)
+                _add(sfx, _whoosh(0.45, 2751, 0.96), st + 0.18, 0.56)
+                _add(sfx, _golden_gong(1.8, 220.0, 2752), st + 0.28, 0.46, pan=0.22)
+                _add(sfx, _boom(1.9, 255.0, 26.0), st + 0.30, 0.58)
+                _add(sfx, _chrono_chime(1.0, 783.99), st + 0.42, 0.34, pan=0.26)
+            elif preset == "ai_i2v_gildur_punch":
+                # Quả Đấm Vàng golden flash dash -> heavy reinforced Bàn Tay Vàng iron-shield knockback smash
+                _add(sfx, _whoosh(0.38, 2760, 1.0), st + 0.06, 0.62, pan=-0.26)
+                _add(sfx, _shield_clang(1.35, 349.23, 2761), st + 0.22, 0.64, pan=0.12)
+                _add(sfx, _boom(2.2, 290.0, 22.0), st + 0.24, 0.70)
+                _add(sfx, _golden_gong(1.6, 196.0, 2762), st + 0.30, 0.44, pan=0.20)
+            elif preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact", "ai_i2v_cataclysm_impact", "ai_i2v_inferno_impact", "ai_i2v_purgatory_impact", "ai_i2v_prison_impact", "ai_i2v_thunderbird_impact", "ai_i2v_solar_impact", "ai_i2v_chrono_impact", "ai_i2v_archangel_impact", "ai_i2v_xeniel_descent", "ai_i2v_jinna_vortex", "ai_i2v_ignis_purify", "ai_i2v_gildur_kingdom"):
                 _add(sfx, _whoosh(1.2, 91, 0.95), max(0.0, st - 0.25), 0.65)
                 if preset in ("ai_i2v_silver_impact", "ai_i2v_scatter_impact"):
                     for k in range(6):
@@ -944,6 +980,19 @@ def run_gate3(ep: Episode) -> Path:
                         _add(sfx, _chrono_chime(1.2, hz), st + 0.36 + k * 0.18, 0.28, pan=pn)
                     _add(sfx, _boom(1.9, 225.0, 24.0), st + 1.78, 0.42)
                     _add(sfx, _pad([146.83, 293.66, 440.0, 587.33, 880.0, 1174.66], 2.9, 0.08, 1.6, shimmer=0.28), st + 0.26, 0.34)
+                elif preset == "ai_i2v_gildur_kingdom":
+                    # Vương Quốc Vàng 6 rhythmic 0.48s cascading golden stun shockwaves + heavy imperial gong + shattering dark armor
+                    _add(sfx, _golden_gong(3.0, 164.81, 2770), st + 0.02, 0.52)
+                    _add(sfx, _celestial_horn(2.6, 130.81), st + 0.08, 0.42, pan=-0.22)
+                    _add(sfx, _boom(2.6, 300.0, 20.0), st + 0.22, 0.56)
+                    for k in range(6):
+                        pn = -0.44 + (k % 3) * 0.44
+                        t_p = st + 0.26 + k * 0.46
+                        if t_p < en - 0.12:
+                            _add(sfx, _shield_clang(0.75, 392.0 + (k % 3) * 75.0, 2771 + k), t_p, 0.34, pan=pn)
+                            _add(sfx, _chrono_chime(0.85, 659.25 + (k % 3) * 140.0), t_p + 0.02, 0.24, pan=-pn)
+                            _add(sfx, _boom(1.0, 250.0 - k * 10.0, 24.0), t_p + 0.04, 0.36, pan=pn)
+                    _add(sfx, _pad([130.81, 196.0, 261.63, 392.0, 523.25, 783.99], 2.9, 0.08, 1.6, shimmer=0.28), st + 0.24, 0.34)
                 elif preset == "ai_i2v_floral_impact":
                     for k in range(5):
                         _add(sfx, _note(987.77 + k * 140.0, 0.28, 0.0), st + 0.14 + k * 0.10, 0.16, pan=-0.40 + k * 0.20)
@@ -953,7 +1002,7 @@ def run_gate3(ep: Episode) -> Path:
                     _add(sfx, _boom(2.4, 240.0, 26.0), st + 0.26, 0.62)
                     _add(sfx, _pad([293.66, 440.0, 587.33, 880.0], 2.2, 0.08, 1.4, shimmer=0.16), st + 0.28, 0.32)
                 _add(sfx, _boom(2.0, 210.0, 28.0), st + 0.32, 0.55)
-            elif preset in ("battlefield_epic_zoomout", "battlefield_breakout_zoomout", "thunder_aftermath_zoomout", "solar_aftermath_zoomout", "chrono_aftermath_zoomout", "archangel_aftermath_zoomout", "xeniel_aftermath_zoomout", "jinna_aftermath_zoomout", "ignis_aftermath_zoomout"):
+            elif preset in ("battlefield_epic_zoomout", "battlefield_breakout_zoomout", "thunder_aftermath_zoomout", "solar_aftermath_zoomout", "chrono_aftermath_zoomout", "archangel_aftermath_zoomout", "xeniel_aftermath_zoomout", "jinna_aftermath_zoomout", "ignis_aftermath_zoomout", "gildur_aftermath_zoomout"):
                 for off in [0.25, 0.95, 1.65, 2.25]:
                     if st + off < en:
                         _add(sfx, _boom(1.4, 165.0, 32.0), st + off, 0.36)
@@ -980,6 +1029,10 @@ def run_gate3(ep: Episode) -> Path:
                     _add(sfx, _celestial_horn(2.8, 146.83), st + 0.18, 0.38)
                     _add(sfx, _white_flame_roar(2.4, 2680), st + 0.22, 0.32)
                     _add(sfx, _pad([146.83, 293.66, 440.0, 587.33, 880.0], min(3.8, dur), 0.35, 1.5, shimmer=0.26), st + 0.18, 0.30)
+                elif preset == "gildur_aftermath_zoomout":
+                    _add(sfx, _golden_gong(3.0, 164.81, 2780), st + 0.18, 0.44)
+                    _add(sfx, _celestial_horn(2.6, 130.81), st + 0.26, 0.34)
+                    _add(sfx, _pad([130.81, 196.0, 261.63, 392.0, 523.25], min(3.8, dur), 0.35, 1.5, shimmer=0.24), st + 0.18, 0.28)
                 _add(sfx, _whoosh(min(2.8, dur), 92, 0.60), st + 0.1, 0.55)
             elif sc["id"] == "s08":
                 _add(sfx, _boom(1.8, 150.0, 34.0), st + 0.05, 0.45)

@@ -1,7 +1,7 @@
-# GÓI XUẤT BẢN YOUTUBE (16:9) — VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ · SEASON 2B MOVIE (S3_MOVIE)
-- **Master MP4:** `06_RENDERED_VIDEOS/S3_MOVIE_Season2B_ThanhChienThapQuangMinh_LoiThanThienSuThanhHoa_169_FanMade.mp4`
-- **Thumbnail 1280×720:** `factory169/production/S3_MOVIE/S3_MOVIE_thumbnail_1280x720.jpg`
-- **Phụ đề SRT:** `factory169/production/S3_MOVIE/S3_MOVIE_Season2B_ThanhChienThapQuangMinh_LoiThanThienSuThanhHoa_169.srt`
+# GÓI XUẤT BẢN YOUTUBE (16:9) — VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ · SEASON 2B MOVIE (S2B_MOVIE)
+- **Master MP4:** `06_RENDERED_VIDEOS/S2B_MOVIE_Season2B_ThanhChienThapQuangMinh_LoiThanThienSuThanhHoa_169_FanMade.mp4`
+- **Thumbnail 1280×720:** `factory169/production/S2B_MOVIE/S2B_MOVIE_thumbnail_1280x720.jpg`
+- **Phụ đề SRT:** `factory169/production/S2B_MOVIE/S2B_MOVIE_Season2B_ThanhChienThapQuangMinh_LoiThanThienSuThanhHoa_169.srt`
 
 ## 1. Phương án Tiêu đề (Bắt buộc nhãn `[Fan-Made]`)
 - **PA 1:** `[Fan-Made] SEASON 2B MOVIE — Thánh Chiến Tháp Quang Minh: Lôi Thần, Thiên Sứ & Thánh Hỏa | AOV Bình Nguyên Ký (16:9)`

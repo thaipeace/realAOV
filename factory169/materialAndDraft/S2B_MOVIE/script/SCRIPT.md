@@ -1,4 +1,4 @@
-# KỊCH BẢN ĐIỆN ẢNH 16:9 — `S3_MOVIE`: SEASON 2B — THÁNH CHIẾN THÁP QUANG MINH: LÔI THẦN, THIÊN SỨ & THÁNH HỎA
+# KỊCH BẢN ĐIỆN ẢNH 16:9 — `S2B_MOVIE`: SEASON 2B — THÁNH CHIẾN THÁP QUANG MINH: LÔI THẦN, THIÊN SỨ & THÁNH HỎA
 
 - **Hệ sinh thái / Series:** `VẠN CHUYỆN` (`VCH`) · **`AOV - BÌNH NGUYÊN KÝ`** (`[AOV Fan-Made · Dựa trên & Phóng tác]`)
 - **Định dạng Master:** `1920×1080` (16:9 Full HD Cinema, `24fps`), âm thanh 48kHz chuẩn phát sóng (`-21.5..-14.5 dBFS`, peak `≤ -1.0 dB`)
@@ -9,7 +9,7 @@
 ---
 
 ## 1. Bản Đồ Liên Hoàn Season Playlist & Cam Kết Phóng Tác Điện Ảnh (`aov-lore-continuity`)
-- **Season Playlist tương ứng:** `S2B` (*Season 2B: Thánh Chiến Tháp Quang Minh — Lôi Thần, Thiên Sứ & Thánh Hỏa*, đã hoàn tất `9/9` tập Short 9:16 `EP17`, `EP19`–`EP26`), tiếp nối trực tiếp cảnh Post-Credit `Veera & Aleister` ở cuối `S2_MOVIE` (*Season 2A Movie*).
+- **Season Playlist tương ứng:** `S2B` (*Season 2B: Thánh Chiến Tháp Quang Minh — Lôi Thần, Thiên Sứ & Thánh Hỏa*, đã hoàn tất `9/9` tập Short 9:16 `EP17`, `EP19`–`EP26`), tiếp nối trực tiếp cảnh Post-Credit `Veera & Aleister` ở cuối `S2A_MOVIE` (*Season 2A Movie*).
 - **Nền tảng Canon (`01_LORE_MAP/aov_heroes_master.json`, `season_playlists.json` & đối chiếu canon chính thức cho nhóm lore JSON trống `veera`, `tulen`, `yorn`, `lauriel`, `xeniel`):**
   - Giữ vững toàn bộ dây chuyền nhân–quả Kỷ nguyên 1 → 2 của Tháp Quang Minh: `Veera` mê hoặc thiên tài yếu ý chí `Aleister` rời bỏ Veda → `Aleister` từng cùng `Yorn` mang danh *"Con của Ánh Sáng"* và được `Ilumia` giao kèm cặp thần đồng sấm sét `Tulen` nhưng đố kỵ giấu nghề → `Aleister` lật kèo cuộc ám sát của `Yorn` tại Hẻm Đá Đoạn Hồn bằng `Ngục Tù Vĩnh Hằng` để lại vết cháy xém cổ tay → `Tulen` cực ghét bị so sánh với `Aleister`, một mình dùng thiên lôi quét sạch tiền tuyến Thánh Sơn → phàm nhân rèn cung 10 tiếng/ngày `Yorn` giương `Cung Ánh Sáng` giữ thung lũng và gắn kết tình bạn chia kẹo với tiểu công chúa `Alice` → `Alice` tặng **tấm thiệp mời dự tiệc** cho Đại Thiên Sứ `Lauriel` rồi sát cánh cùng `Yorn` ép tan tâm lý địch bằng `Dòng Chảy Thời Không` → `Lauriel` (từng vượt qua nỗi sợ độ cao cứu bạn) múa 1 cân 5 giữ Quảng Trường Điện Gospel → `Xeniel` giáng phàm `Sứ Mệnh Cứu Thể` chắn đòn ám sát thay `Ilumia` giữa đợt tổng tấn công của `Maloch`, đôi cánh nhuốm máu giữ thông lối hành hương → `Jinna` (giao tiếp qua âm vang thần khí `Linh Châu`) khổ luyện Thiền tông cùng `Lauriel` tẩy sạch tà khí rồi càn lướt phá vòng vây bằng `Kết Giới Xá Lợi` → lão học giả `Ignis` **tay không chút phép lửa** thà chết ôm cổ thư giữa **biển lửa đỏ địa ngục** thiêu đốt Tháp Trầm Tư, lòng thành chuyển hóa thành **Thánh Hỏa trắng** đã tắt 100 năm xoay chuyển toàn cục Thánh Chiến!
 - **Tuân thủ tuyệt đối Khóa Thời Gian & Rào Chắn Canon (`causal_locks` + `continuity_check.py`):**
@@ -81,8 +81,8 @@
   - `nguoi_dan` (`Charon`) · `aleister` (`Algieba`) · `veera` (`Sulafat`) · `ilumia` (`Zephyr`) · `yorn` (`Achird`) · `tulen` (`Sadachbia`) · `alice` (`Autonoe`) · `lauriel` (`Erinome`) · `maloch` (`Sadaltager`) · `xeniel` (`Iapetus`) · `jinna` (`Umbriel` + cộng hưởng Linh Châu) · `ignis` (`Alnilam`).
 - **Hiệu Ứng 16:9 1080p Mới Bổ Sung Vào `03_ENGINE/gate4_compositor.py`:**
   - Kế thừa trọn bộ 9 hiệu ứng độc quyền đã có (`MagicPrisonField`, `ThunderbirdField`, `SolarArrowField`, `ChronoVortexField`, `ArchangelJudgmentField`, `AngelicSplendorField`, `RelicSanctumField`, `HolyFlameArrayField` + các lớp combat impact).
-  - Bổ sung 2 lớp đặc quyền 16:9 cho `S3_MOVIE`:
+  - Bổ sung 2 lớp đặc quyền 16:9 cho `S2B_MOVIE`:
     1. **`ThunderSolarChronoField` (`thunder_solar_chrono_1080p` — `s21`):** Hợp kích cánh trái `Alice + Tulen + Yorn` sắc nét 1080p nguyên khối (tránh lỗi Small-Face VAE khi có 3–4 tướng trong một khung rộng).
     2. **`HolyWarSanctuaryClimaxField` (`holy_war_sanctuary_climax_1080p` — `s23`) & `ai_i2v_holywar_impact` (`s24`):** Đại Cao Trào 16:9 hội tụ **Thánh Hỏa trắng** ở tâm cùng 6 vòng hào quang nguyên tố của 6 vị thủ hộ Tháp Quang Minh!
-- **Nhạc Nền Giao Hưởng Đa Chương Sạch Bản Quyền (`assets/audio/bgm_s3_movie_cinema.wav` trong `03_ENGINE/gate3_audio.py`):**
+- **Nhạc Nền Giao Hưởng Đa Chương Sạch Bản Quyền (`assets/audio/bgm_s2b_movie_cinema.wav` trong `03_ENGINE/gate3_audio.py`):**
   - 14 chủ đề chuyển sắc tự động theo Chương: từ giai điệu pizzicato mưu mô của Aleister (`s3_trickster_web`), nhịp sấm sét kiêu hãnh (`s3_thunder_pride`), kèn đồng bình minh (`s3_solar_oath`), hộp nhạc ấm áp (`s3_chrono_warmth`), hợp xướng thánh đường (`s3_gospel_wings`, `s3_divine_wall`), chuông thiền trầm hùng (`s3_zen_purify`), nỗi bi thương trong biển lửa đỏ (`s3_red_inferno_grief`) bùng vỡ thành giao hưởng kỳ tích Thánh Hỏa trắng (`s3_white_flame_miracle` → `s3_holy_war_climax`), lắng đọng ở bình minh (`s3_dawn_sanctuary`) và khép lại bằng hợp âm ranh mãnh ẩn ý Post-Credit (`s3_postcredit_afata`).

@@ -2,10 +2,10 @@
 
 - **Hệ sinh thái:** `VẠN CHUYỆN (VCH)` · **Series:** `AOV - BÌNH NGUYÊN KÝ` (`[Fan-Made · Dựa trên & Phóng tác]`)
 - **Kỷ nguyên Canon:** Kỷ nguyên 1 → 2 — Thánh Chiến Tháp Quang Minh (*Tháp Quang Minh Veda – Hẻm Đá Đoạn Hồn – Chiến Tuyến Thánh Sơn*)
-- **Trạng thái hiện tại:** ✅ **9 / 9 TẬP SHORT 9:16 + 1 PHIM ĐIỆN ẢNH TRỌN MÙA 16:9 (`S3_MOVIE`) — 100% GATE 6 PRODUCTION HOÀN TẤT** *(8/8 tiêu chí QA & 100% Copyright Guard PASS trên toàn bộ 9 tập Short và bản Movie 16:9)*
+- **Trạng thái hiện tại:** ✅ **9 / 9 TẬP SHORT 9:16 + 1 PHIM ĐIỆN ẢNH TRỌN MÙA 16:9 (`S2B_MOVIE`) — 100% GATE 6 PRODUCTION HOÀN TẤT** *(8/8 tiêu chí QA & 100% Copyright Guard PASS trên toàn bộ 9 tập Short và bản Movie 16:9)*
 - **Định dạng Master:**
   - **Series Shorts 9:16:** `1080×1920`, `24fps`, H.264 High Profile, tổng **`14 phút 12 giây` (`851.72s`)**, **`777.7 MB`** (`06_RENDERED_SHORTS/`), âm thanh `-19.5..-18.8 dBFS` (`peak ≤ -0.8 dB`).
-  - **Phim Điện Ảnh 16:9 (`S3_MOVIE`):** `1920×1080` Full HD Cinema, `24fps`, **`5 phút 36 giây` (`335.88s`)**, **`313.77 MB`** (`06_RENDERED_VIDEOS/`), âm thanh `-19.3 dB` (`peak -2.5 dB`).
+  - **Phim Điện Ảnh 16:9 (`S2B_MOVIE`):** `1920×1080` Full HD Cinema, `24fps`, **`5 phút 36 giây` (`335.88s`)**, **`313.77 MB`** (`06_RENDERED_VIDEOS/`), âm thanh `-19.3 dB` (`peak -2.5 dB`).
 
 ---
 
@@ -27,18 +27,18 @@
 
 ---
 
-## 1B. Phiên Bản Phim Điện Ảnh Trọn Mùa 16:9 (`S3_MOVIE` · `factory169/`)
+## 1B. Phiên Bản Phim Điện Ảnh Trọn Mùa 16:9 (`S2B_MOVIE` · `factory169/`)
 
-> **Điểm khác biệt cốt lõi:** `S3_MOVIE` **KHÔNG** phải bản ghép lại 9 tập Short 9:16 mà được **tái cấu trúc và dựng mới hoàn toàn cho khung ngang điện ảnh `1920×1080`** theo kịch bản sử thi 3 Chương đa tuyến (29 keyframe 16:9 mới khóa 11 Master Character Sheets + 9 clip AI Video I2V 16:9 + Multi-Face Face-Lock 1080p trên 10 khuôn mặt + 14 chủ đề nhạc nền giao hưởng đa Chương + thẻ chuyển Chương/địa danh + hai hiệu ứng hợp kích 16:9 độc quyền **`ThunderSolarChronoField`** & **`HolyWarSanctuaryClimaxField`** + Post-Credit **`Veera/Maloch` (`S2C & S3A`)** & **`Aleister cải trang` (`S7B`)**).
+> **Điểm khác biệt cốt lõi:** `S2B_MOVIE` **KHÔNG** phải bản ghép lại 9 tập Short 9:16 mà được **tái cấu trúc và dựng mới hoàn toàn cho khung ngang điện ảnh `1920×1080`** theo kịch bản sử thi 3 Chương đa tuyến (29 keyframe 16:9 mới khóa 11 Master Character Sheets + 9 clip AI Video I2V 16:9 + Multi-Face Face-Lock 1080p trên 10 khuôn mặt + 14 chủ đề nhạc nền giao hưởng đa Chương + thẻ chuyển Chương/địa danh + hai hiệu ứng hợp kích 16:9 độc quyền **`ThunderSolarChronoField`** & **`HolyWarSanctuaryClimaxField`** + Post-Credit **`Veera/Maloch` (`S2C & S3A`)** & **`Aleister cải trang` (`S7B`)**).
 
-| Mã SX | Định dạng | Thời lượng | Dung lượng | Video Master 16:9 (`06_RENDERED_VIDEOS/`) | Thumbnail & Gói xuất bản (`factory169/production/S3_MOVIE/`) |
+| Mã SX | Định dạng | Thời lượng | Dung lượng | Video Master 16:9 (`06_RENDERED_VIDEOS/`) | Thumbnail & Gói xuất bản (`factory169/production/S2B_MOVIE/`) |
 | :-: | :-: | :-: | :-: | :--- | :--- |
-| **`S3_MOVIE`** | `1920×1080` (16:9 Cinema) | **`335.88s`** (`5p36s`) | **`313.77 MB`** | `06_RENDERED_VIDEOS/S3_MOVIE_Season2B_ThanhChienThapQuangMinh_LoiThanThienSuThanhHoa_169_FanMade.mp4` | `S3_MOVIE_thumbnail_1280x720.jpg` · `PUBLISH_PACKAGE_S3_MOVIE.md` |
+| **`S2B_MOVIE`** | `1920×1080` (16:9 Cinema) | **`335.88s`** (`5p36s`) | **`313.77 MB`** | `06_RENDERED_VIDEOS/S2B_MOVIE_Season2B_ThanhChienThapQuangMinh_LoiThanThienSuThanhHoa_169_FanMade.mp4` | `S2B_MOVIE_thumbnail_1280x720.jpg` · `PUBLISH_PACKAGE_S2B_MOVIE.md` |
 
 ### Ghi chú phát hành bản Phim Điện Ảnh 16:9 (`Release Notes`)
 - **Cấu trúc 3 Chương cài–trả:** Mở màn (`s00–s01`: vết nứt chí mạng ngay trong Tháp Quang Minh & lời tuyên chiến của Aleister) → **Chương I: Bẫy Ác Thần & Bão Sét** (`s02–s08`: hồi ức *Con của Ánh Sáng* Yorn–Aleister & đố kỵ với Tulen · Veera mê hoặc Aleister · bẫy `Ngục Tù Vĩnh Hằng` tại Hẻm Đá Đoạn Hồn · Tulen tung `Lôi Điểu` · Yorn bắn `Tên Thần` · khoảng lặng ấm áp Alice chia kẹo cho Yorn & gửi thiệp dự tiệc cho Lauriel) → **Chương II: Thiên Sứ, Tấm Khiên & Thiền Tâm** (`s09–s17`: đại quân Maloch áp sát · Alice `Dòng Chảy Thời Không` sát cánh Yorn · Lauriel 1 cân 5 `Đại Phán Xét` · Xeniel cánh nhuốm máu `Sứ Mệnh Cứu Thể` cứu Ilumia giữ lối hành hương · Jinna khổ luyện Thiền tông cùng Lauriel thanh tẩy Linh Châu & bung `Kết Giới Xá Lợi` · bước ngoặt bi thương biển lửa đỏ địa ngục đốt cháy Tháp Trầm Tư cùng Ignis tay không ôm cổ thư) → **Chương III: Kỳ Tích Thánh Hỏa Trắng & Đại Cao Trào** (`s18–s25`: lửa đỏ hóa Thánh Hỏa trắng sau 100 năm · Ignis giáng mưa lửa trắng · Ilumia hiệu triệu 7 vị thủ hộ · hai cánh hợp kích `Alice+Tulen+Yorn` phá Ma Trận Aleister & `Xeniel+Lauriel+Jinna` chắn Quỷ Kiếm Maloch · **Đại Cao Trào 3 nhịp `HolyWarSanctuaryClimaxField`** thổi bay đại quân Maloch) → **Hồi Kết & Post-Credit** (`s26–s28`: lời khiêm nhường của Ignis bên Ilumia · bàn cờ Veera & Maloch hướng về phương Bắc `S2C` & Rừng Nguyên Sinh `S3A` · **Aleister cải trang** tiến về miền bão cát `S7B Helios`).
-- **Nâng cấp kỹ thuật mới đi kèm:** Hai lớp VFX 16:9 1080p độc quyền **`ThunderSolarChronoField`** (`thunder_solar_chrono_1080p`) và **`HolyWarSanctuaryClimaxField`** (`holy_war_sanctuary_climax_1080p`), xung kích **`ai_i2v_holywar_impact`** và bộ **14 chủ đề nhạc giao hưởng đa Chương** (`bgm_s3_movie_cinema.wav`) trong `03_ENGINE/gate3_audio.py` & `gate4_compositor.py`.
-- **Chiến lược phát hành chốt mùa:** Đăng trên YouTube (video ngang 16:9) & Facebook Watch **sau Tập 9/9 Ignis 1–2 ngày** (khung giờ vàng 19:30–20:30 cuối tuần), thêm vào vị trí kết Playlist Season 2B (`10/10`) và gắn **Related Video** từ các tập Shorts Season 2B trỏ thẳng sang `S3_MOVIE`.
+- **Nâng cấp kỹ thuật mới đi kèm:** Hai lớp VFX 16:9 1080p độc quyền **`ThunderSolarChronoField`** (`thunder_solar_chrono_1080p`) và **`HolyWarSanctuaryClimaxField`** (`holy_war_sanctuary_climax_1080p`), xung kích **`ai_i2v_holywar_impact`** và bộ **14 chủ đề nhạc giao hưởng đa Chương** (`bgm_s2b_movie_cinema.wav`) trong `03_ENGINE/gate3_audio.py` & `gate4_compositor.py`.
+- **Chiến lược phát hành chốt mùa:** Đăng trên YouTube (video ngang 16:9) & Facebook Watch **sau Tập 9/9 Ignis 1–2 ngày** (khung giờ vàng 19:30–20:30 cuối tuần), thêm vào vị trí kết Playlist Season 2B (`10/10`) và gắn **Related Video** từ các tập Shorts Season 2B trỏ thẳng sang `S2B_MOVIE`.
 
 ---
 

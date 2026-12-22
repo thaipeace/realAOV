@@ -1,4 +1,4 @@
-# KỊCH BẢN ĐIỆN ẢNH 16:9 — `S2_MOVIE`: SEASON 2A — KHỞI NGUYÊN THẦN MA: THẦN MA PHÂN LY
+# KỊCH BẢN ĐIỆN ẢNH 16:9 — `S2A_MOVIE`: SEASON 2A — KHỞI NGUYÊN THẦN MA: THẦN MA PHÂN LY
 
 - **Hệ sinh thái / Series:** `VẠN CHUYỆN` (`VCH`) · **`AOV - BÌNH NGUYÊN KÝ`** (`[AOV Fan-Made · Dựa trên & Phóng tác]`)
 - **Định dạng Master:** `1920×1080` (16:9 Full HD Cinema, `24fps`), âm thanh 48kHz chuẩn phát sóng (`-21.5..-14.5 dBFS`, peak `≤ -1.0 dB`)
