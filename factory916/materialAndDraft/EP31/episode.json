@@ -1,0 +1,406 @@
+{
+  "episode_id": "EP31",
+  "slug": "Natalya_HiemHoaDiaNguc_916",
+  "title": "[Fan-Made] NATALYA — Hiểm Họa Địa Ngục: Tia Sáng Tử Vong Xé Nát Ngục Tối & Khúc Ru Bộ Tộc Xưa! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Natalya (Hiểm Họa Địa Ngục)",
+  "theme_accent_rgb": [
+    68,
+    255,
+    138
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 90.57,
+  "bgm": "assets/audio/bgm_natalya_nether_queen.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Sân Ngục Đá Tháp Quang Minh (S2C ← Preyta EP30 s08): Toán Giám Ngục Vây Chặn",
+      "start": 0.0,
+      "end": 5.17,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "NHÀ NGỤC THÁP QUANG MINH · ĐÊM PHÁ XÍCH",
+      "lines": [
+        {
+          "id": "l01_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Giám Ngục",
+          "start": 0.36,
+          "duration": 4.45,
+          "mood": "Quát gắt giận dữ báo động khi cổng ngục đá vừa bị phá toang và toán giám ngục ập tới hòng khóa chặt Natalya cùng Độc Nha Thú",
+          "text": "Cổng ngục vỡ rồi! Khóa chặt ả phù thủy dị giáo cùng con Độc Nha Thú lại!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Hiểm Họa Địa Ngục Đáp Trả Ánh Sáng Giả Tạo",
+      "start": 5.17,
+      "end": 12.54,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3101,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dramatic dark-fantasy AAA CGI vertical close-up portrait (solo character, strictly NO background soldiers): gothic mage Natalya in her spiked bronze crown and dark obsidian-bronze battle-mage armor gazes fiercely straight into the camera with luminous emerald-green eyes as neon-emerald nether flames curl smoothly upward behind broken iron dungeon bars while her obsidian-scaled Poison Fang Beast snarls gently with glowing green smoke leaking from its jaws behind her shoulder.",
+      "lines": [
+        {
+          "id": "l02_na",
+          "cast_key": "natalya",
+          "speaker": "Natalya",
+          "start": 5.53,
+          "duration": 6.65,
+          "mood": "Lạnh giá sắc bén đầy uy áp phán xét khi bước ra từ xích sắt ngục tối đáp trả sự đạo đức giả của Tháp Quang Minh",
+          "text": "Nhân danh ánh sáng, các ngươi nhốt ta trong bóng tối… giờ hãy nếm lửa địa ngục!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức Ngục Tối & Bài Đồng Dao Ru Con Bộ Tộc Xưa",
+      "start": 12.54,
+      "end": 20.85,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 12.9,
+          "duration": 7.59,
+          "mood": "Trầm ấm sâu lắng đầy xót xa khi kể về những ngày Natalya bị Tháp Quang Minh giam cầm nhưng vẫn ngân khúc ru con chờ tin bộ tộc cũ",
+          "text": "Từng bị Tháp Quang Minh giam cầm, Natalya vẫn lặng lẽ ngân khúc ru con chờ tin bộ tộc cũ."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Bàn Tay Giải Thoát Của Veera (S2A ← Veera) & Lời Hẹn Trà Chiều",
+      "start": 20.85,
+      "end": 31.08,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_ve",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 21.21,
+          "duration": 9.51,
+          "mood": "Trầm mượt ma mị quyến rũ đầy tự tin khi mở khóa ngục mời Natalya về Vực Hỗn Mang nuôi Độc Nha Thú lớn mạnh và hẹn bên tách trà chiều",
+          "text": "Vực Hỗn Mang sẽ nuôi Độc Nha Thú lớn mạnh… bước ra đi, ta đợi ngươi bên tách trà chiều!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Thức Tỉnh Âm Hỏa Trên Thềm Đá Ngục Đêm",
+      "start": 31.08,
+      "end": 39.18,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "lines": [
+        {
+          "id": "l05_na",
+          "cast_key": "natalya",
+          "speaker": "Natalya",
+          "start": 31.44,
+          "duration": 7.38,
+          "mood": "Lạnh lùng kiêu hãnh đầy sát khí khi ngọn Âm Hỏa thiêu chảy xiềng xích vàng và chuẩn bị dồn sát thương từ trên cao",
+          "text": "Xích vàng không thể khóa nổi Độc Nha Thú — càng chạm vào âm hỏa, giáp thánh càng cháy rụi!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Thực Chiến Tầm Xa 12m Ác Quỷ Tụ Hội: 5 Bóng Ma Âm Hỏa Đập Nát Khiên Vàng",
+      "start": 39.18,
+      "end": 46.39,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_natalya_spirits",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 20,
+      "face_lock": {
+        "max_frame": 20,
+        "ellipse": [
+          0.27,
+          0.238,
+          0.025,
+          0.02
+        ],
+        "track_box": [
+          0.19,
+          0.18,
+          0.35,
+          0.3
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3105,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash hiding Natalya's face. Kinetic dark-fantasy AAA CGI ranged magic combat continuation of the exact starting frame in the rainy gothic prison courtyard: mage Natalya holds steady atop the upper-left stone stairs with her face and spiked bronze crown razor-sharp as her cape flows in the rain while five blazing neon-emerald demonic skull-phantoms surge forward diagonally into the golden kite shields of the Veda guards below, exploding in intense green fire and flying sparks.",
+      "lines": [
+        {
+          "id": "l06_na",
+          "cast_key": "natalya",
+          "speaker": "Natalya",
+          "start": 39.54,
+          "duration": 6.49,
+          "mood": "Sắc lạnh kiêu kỳ đầy áp đảo từ thềm cao khi tung 5 linh hồn ác quỷ lục bảo lao xuyên bức tường khiên vàng",
+          "text": "Năm bóng ma âm hỏa đang lao tới — bức tường khiên vàng của các ngươi định chặn bằng gì?"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Thực Chiến Tầm Xa Quả Cầu Hắc Ám: Vòng Xoáy Choáng Hất Văng Đội Hình Veda",
+      "start": 46.39,
+      "end": 51.15,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_natalya_nova",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 14,
+      "face_lock": {
+        "max_frame": 14,
+        "ellipse": [
+          0.614,
+          0.123,
+          0.032,
+          0.024
+        ],
+        "track_box": [
+          0.53,
+          0.07,
+          0.7,
+          0.18
+        ]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3106,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring Natalya's face. Kinetic dark-fantasy AAA CGI ranged magic combat continuation of the exact starting frame in the rainy gothic prison courtyard: mage Natalya stands steadily atop the upper-center stone balcony with her face and crown razor-sharp channeling dark-green energy downward as golden arrows streak harmlessly past below while the giant obsidian-and-emerald Arcane Nova vortex sphere in the courtyard spins furiously and expands in crackling green lightning rings, blasting the Veda Captain and golden guards further backward across wet cobblestones.",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Giám Ngục",
+          "start": 46.75,
+          "duration": 4.04,
+          "mood": "Hoảng loạn thất thanh khi Quả Cầu Hắc Ám xoay cuồng khóa cứng và hất văng toàn bộ đội hình giám ngục",
+          "text": "Quả cầu hắc ám hút kẹt cả đội hình rồi — phòng tuyến không cử động được nữa!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào 1 — Khai Mở Tia Sáng Tử Vong: Lá Chắn Lục Bảo Chặn Tên & Nén Lõi Hủy Diệt",
+      "start": 51.15,
+      "end": 58.99,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "natalya_beam_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "lines": [
+        {
+          "id": "l08_na",
+          "cast_key": "natalya",
+          "speaker": "Natalya",
+          "start": 51.51,
+          "duration": 7.12,
+          "mood": "Dứt khoát bùng nổ uy quyền tối thượng khi gọi Độc Nha Thú hợp lực khai mở lá chắn và nén Tia Sáng Tử Vong xé nát bức tường đạo đức giả",
+          "text": "Độc Nha Thú, mở màn đi! Để tia sáng tử vong này xé toạc cả bức tường đạo đức giả!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào 2 — Chùm Tia Sáng Tử Vong Quét Nát Cột Đá & Toán Giám Ngục (Im Lặng 4.0s)",
+      "start": 58.99,
+      "end": 62.99,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_natalya_beam",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v_facelock/s07b.mp4",
+      "max_frame": 13,
+      "face_lock": {
+        "max_frame": 13,
+        "ellipse": [
+          0.536,
+          0.166,
+          0.027,
+          0.021
+        ],
+        "track_box": [
+          0.45,
+          0.11,
+          0.62,
+          0.23
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "sfx_gain": 0.44,
+      "sfx_offset": 0.14,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3179,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO blinding glare covering Natalya's face. Epic slow-motion dark-fantasy AAA CGI climax continuation of the exact starting frame in the rainy gothic prison courtyard: mage Natalya hovers steadily inside her shimmering emerald protective sphere with her face and crown razor-sharp channeling power into her roaring Poison Fang Beast as the colossal white-core neon-emerald Death Laser Beam surges violently downward, shattering stone pillars into flying rubble and blasting the crimson-cloaked Veda Captain and five golden-armored guards further outward amid rain and blazing green fire.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào 3 — Sân Ngục Cháy Vết Tia Xanh & Bước Vào Vực Hỗn Mang Bên Veera và Taara",
+      "start": 62.99,
+      "end": 71.61,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "natalya_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 63.35,
+          "duration": 7.9,
+          "mood": "Trầm ấm sâu lắng khi khép lại màn phá ngục rực lửa và đưa Natalya bước vào Vực Hỗn Mang hòa hợp bên Veera và Taara",
+          "text": "Ngục tối tan thành tro bụi — giữa Vực Hỗn Mang, Natalya hòa hợp bên Veera và Taara."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Mở Đường S2C → Omen [6/9]: Lời Cảnh Báo Của Taara Về Hang Shadow",
+      "start": 71.61,
+      "end": 79.81,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_ta",
+          "cast_key": "taara",
+          "speaker": "Taara",
+          "start": 71.97,
+          "duration": 7.54,
+          "mood": "Trầm khàn nghiêm trọng mang nét thân tình dặn dò sâu sắc khi chào đón Natalya vào Vực Hỗn Mang nhưng cảnh báo tuyệt đối đừng bước nhầm xuống Hang Shadow",
+          "text": "Vực Hỗn Mang đón ngươi, Natalya… nhưng nhớ kỹ, đừng bao giờ bước nhầm vào Hang Shadow phía dưới!"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở Đơn Tuyến S2C → Omen [6/9] — Dư Âm Khúc Ru Bộ Tộc Giữa Biển Âm Hỏa",
+      "start": 79.81,
+      "end": 85.77,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3109,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic bittersweet storm-lit photorealistic dark-fantasy AAA CGI vertical close-up portrait (solo character, strictly NO background soldiers): gothic mage Natalya in her spiked bronze crown gazes calmly straight into the camera with luminous emerald-green eyes filled with quiet nostalgic sorrow as glowing emerald embers drift gently across the dark twilight air and her loyal Poison Fang Beast breathes softly resting beside her shoulder.",
+      "lines": [
+        {
+          "id": "l11_na",
+          "cast_key": "natalya",
+          "speaker": "Natalya",
+          "start": 80.17,
+          "duration": 5.1,
+          "mood": "Trầm lắng dịu buồn sâu thẳm nhưng kiên định trước khi cắt đen đột ngột, ngân nhẹ dư âm khúc ru bộ tộc xưa",
+          "text": "Âm hỏa thiêu rụi xích sắt — chỉ khúc ru xưa còn mãi."
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 85.77,
+      "end": 90.57,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "NATALYA — HIỂM HỌA ĐỊA NGỤC",
+    "question": "Season 2C (5/9): Dưới lớp vỏ Hiểm Họa Địa Ngục là khúc ru bộ tộc xưa — còn điều gì đang chờ sâu trong Hang Shadow của Omen?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — Season 2C (5/9), Tập 6/9 Omen sắp lên sóng!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "TIA SÁNG TỬ VONG",
+      "HIỂM HỌA NATALYA"
+    ],
+    "thumbnail_kicker": "SEASON 2C · TẬP 5/9",
+    "summary": "Tập 5/9 của Season 2C: Quân Đoàn Vực Thẳm — Phẫn Nộ Phương Bắc & Điệp Viên Norman! Nối thẳng từ giây cuối EP30 Preyta khi Veera phá khóa ngục Tháp Quang Minh: nữ pháp sư Natalya cùng Độc Nha Thú bị kết tội dị giáo suốt những năm tháng trong xích vàng nhưng vẫn lặng lẽ ngân bài đồng dao ru con chờ tin bộ tộc cũ. Đáp trả toán giám ngục giáp vàng bằng trọn bộ Âm Hỏa, Ác Quỷ Tụ Hội, Quả Cầu Hắc Ám và chùm Tia Sáng Tử Vong xé nát sân ngục đêm, Natalya tiến vào Vực Hỗn Mang bên Veera và Taara — để rồi nhận lời cảnh báo lạnh gáy về lãnh địa Hang Shadow của Quỷ Kiếm Dạ Xoa Omen!",
+    "alt_titles": [
+      "[Fan-Made] NATALYA — Hiểm Họa Địa Ngục: Bí Mật Khúc Ru Bộ Tộc Sau Chùm Tia Sáng Tử Vong! #LienQuanMobile #Shorts",
+      "[Fan-Made] Veera Giải Thoát Natalya & Màn Quét Sạch Ngục Tháp Quang Minh Bằng Độc Nha Thú! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Season 2C Tập 5/9: Natalya Gia Nhập Vực Hỗn Mang & Lời Cảnh Báo Về Hang Shadow Omen! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Dù mang danh Hiểm Họa Địa Ngục và thổi bay cả sân ngục Tháp Quang Minh, Natalya vẫn lặng lẽ ngân khúc ru con nhớ bộ tộc cũ — bạn có từng nghe chi tiết ẩn này chưa? Tập 6/9 tiếp theo sẽ bước vào Hang Shadow đón Quỷ Kiếm Dạ Xoa Omen!"
+  }
+}

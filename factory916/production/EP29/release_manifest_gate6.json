@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP29",
+  "packaged_at": "2026-12-22T16:20:00+0700",
+  "title": "[Fan-Made] ORMARR — Cuồng Chiến Rìu Máu: Đánh Gục Ta Đi Rồi Nhìn Ta Đứng Dậy! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP29/EP29_Ormarr_CuongChienRiuMau_916_FanMade.mp4",
+      "sha256": "6315cab69dadd0175b4b53bd6748d8211e0571c9dc5104538a7c13f1843370a5"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP29_Ormarr_CuongChienRiuMau_916_FanMade.mp4",
+      "sha256": "6315cab69dadd0175b4b53bd6748d8211e0571c9dc5104538a7c13f1843370a5"
+    },
+    "srt": {
+      "path": "factory916/production/EP29/EP29_Ormarr_CuongChienRiuMau_916.srt",
+      "sha256": "ecc04de815bb9a90f3c369c9e70adfab014a71c807665ba7a93a2c08ed116958"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP29/EP29_cover_1080x1920.jpg",
+      "sha256": "a204c2ab344d94ca2ec2c027f0d7f091c216c49329380e178f5102072a09a4cd"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP29/PUBLISH_PACKAGE_EP29.md",
+      "sha256": "ee33c8bd7d9388cf88a75503c5bfcadb67477d74e5c0c3f4e710fe5a342808ea"
+    }
+  }
+}

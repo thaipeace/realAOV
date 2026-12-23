@@ -1,0 +1,24 @@
+{
+  "episode_id": "EP32",
+  "slug": "Omen_QuyKiemDaXoa_916",
+  "title": "[Fan-Made] OMEN — Tiêu Đề Tập Phim | AOV Lore AI Cinema",
+  "hero": "Omen",
+  "duration_sec": 75.0,
+  "bgm": "assets/audio/bgm_ep32.wav",
+  "scenes": [],
+  "outro_card": {
+    "title": "OMEN — LORE AI CINEMA",
+    "question": "Bình luận vị tướng bạn muốn xem ở tập tiếp theo!",
+    "cta": "Theo dõi để đón xem tập mới của vũ trụ Athanor!"
+  },
+  "publish": {
+    "thumbnail_lines": [
+      "OMEN",
+      "TRỖI DẬY"
+    ],
+    "thumbnail_kicker": "LORE OMEN · AI CINEMA",
+    "alt_titles": [
+      "[Fan-Made] OMEN — Tiêu Đề | AOV Lore AI Cinema"
+    ]
+  }
+}

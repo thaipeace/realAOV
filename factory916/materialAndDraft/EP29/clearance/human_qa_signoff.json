@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP29",
+  "approved_by": "Chủ kênh",
+  "note": "Approved Staging",
+  "timestamp": "2026-12-22T16:19:57+0700",
+  "episode_json_sha256": "d6e78878228f049c93f3573b1ba262794d801dafe55cea77b80d2c9392af3e0a",
+  "staging_mp4_sha256": "6315cab69dadd0175b4b53bd6748d8211e0571c9dc5104538a7c13f1843370a5",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

@@ -307,6 +307,33 @@
       "style": "Giọng nam trung niên quý tộc miền Nam Sài Gòn khoảng 48 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc trầm vang sang trọng, lạnh lùng ngạo mạn, thực dụng sắc bén và đầy uy quyền áp đảo của một đại phú ông thành Bạch Xích hóa thân thành Thánh Đồ Vua Hoàng Kim khát khao quyền lực và bất tử; giữ cố định một tông giọng duy nhất, ngắt nghỉ đĩnh đạc kiêu hãnh không cười cợt sáo rỗng.",
       "subtitle_rgb": [255, 224, 128],
       "af": "highpass=f=68,equalizer=f=152:width_type=o:width=1.2:g=2.2,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=115:makeup=2dB,alimiter=limit=0.92"
+    },
+    "ormarr": {
+      "label": "Ormarr — Cuồng Chiến Rìu Máu (Nam Viking phương Bắc ~38t, trầm vang hào sảng, cuồng chiến bất khuất)",
+      "label_short": "ORMARR",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Alnilam",
+      "style": "Giọng nam chiến binh Viking phương Bắc miền Nam Sài Gòn khoảng 38 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc trầm vang rền rĩ hào sảng, bùng nổ khí phách cuồng chiến bất khuất và nghĩa khí thép của chiến binh bộ tộc Rìu Máu luôn xung phong đầu tiên; giữ cố định một tông giọng duy nhất, ngắt nghỉ mạnh mẽ rực lửa.",
+      "subtitle_rgb": [255, 208, 162],
+      "af": "highpass=f=68,equalizer=f=150:width_type=o:width=1.2:g=2.2,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=115:makeup=2dB,alimiter=limit=0.92"
+    },
+    "preyta": {
+      "label": "Preyta — Kỵ Sĩ Tai Ương / Cựu Tư Tế (Nam ~36t, trầm lạnh u uất bi phẫn, sắc lạnh phán xét)",
+      "label_short": "PREYTA",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Orus",
+      "style": "Giọng nam cựu tư tế miền Nam Sài Gòn khoảng 36 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc trầm lạnh, hơi khàn u uất nhưng điềm tĩnh sắc bén đầy bi phẫn trước sự vô cảm của thần linh — tuyệt đối không gào rú kiểu quái vật; giữ cố định một tông giọng duy nhất, ngắt nghỉ nặng trĩu phán xét.",
+      "subtitle_rgb": [168, 255, 198],
+      "af": "highpass=f=72,equalizer=f=165:width_type=o:width=1.2:g=2.0,aecho=0.85:0.75:42|88:0.18|0.09,acompressor=threshold=-18dB:ratio=2.5:attack=9:release=115:makeup=2dB,alimiter=limit=0.92"
+    },
+    "natalya": {
+      "label": "Natalya — Hiểm Họa Địa Ngục (Nữ pháp sư ~26t, sắc sảo trầm lắng bí ẩn, phảng phất nỗi nhớ bộ tộc)",
+      "label_short": "NATALYA",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Kore",
+      "style": "Giọng nữ pháp sư miền Nam Sài Gòn khoảng 26 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc sắc sảo trầm lắng bí ẩn, lạnh lùng uy lực nhưng ẩn chứa nét sâu lắng dịu buồn mỗi khi nhắc tới bộ tộc cũ và khúc hát ru con; giữ cố định một tông giọng duy nhất, ngắt nghỉ tinh tế giàu cảm xúc.",
+      "subtitle_rgb": [152, 255, 184],
+      "af": "highpass=f=78,equalizer=f=190:width_type=o:width=1.2:g=1.7,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
     }
   }
 }

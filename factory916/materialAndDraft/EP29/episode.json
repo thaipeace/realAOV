@@ -1,0 +1,406 @@
+{
+  "episode_id": "EP29",
+  "slug": "Ormarr_CuongChienRiuMau_916",
+  "title": "[Fan-Made] ORMARR — Cuồng Chiến Rìu Máu: Đánh Gục Ta Đi Rồi Nhìn Ta Đứng Dậy! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Ormarr (Cuồng Chiến Rìu Máu)",
+  "theme_accent_rgb": [
+    255,
+    182,
+    82
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 86.92,
+  "bgm": "assets/audio/bgm_ormarr_bloody_axe.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Cổng Pháo Đài Tộc Rìu Máu Giữa Bão Tuyết Đỏ Lửa (S2C ← Taara)",
+      "start": 0.0,
+      "end": 8.23,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "ĐỒNG BĂNG PHƯƠNG BẮC · PHÁO ĐÀI TỘC RÌU MÁU",
+      "lines": [
+        {
+          "id": "l01_ta",
+          "cast_key": "taara",
+          "speaker": "Taara",
+          "start": 0.36,
+          "duration": 7.51,
+          "mood": "Gầm trầm khàn ngạo mạn khinh miệt lũ man di tộc Rìu Máu bị lưu đày ra đồng băng khi dẫn tiên phong thép đen áp sát cổng thành",
+          "text": "Lũ man di Rìu Máu bị lưu đày ra đồng băng! Tường gỗ nát này cản nổi đại quân ta sao?!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Tuyên Ngôn Bất Khuất Của Cuồng Chiến Sĩ Rìu Máu",
+      "start": 8.23,
+      "end": 15.35,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2901,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dramatic dark-fantasy AAA CGI vertical close-up portrait atop a snowy Viking fortress battlement amid drifting blizzard snow and warm torch firelight embers (solo character, strictly NO distant small people): fierce battle-scarred northern Viking warrior Ormarr with frost-dusted braided reddish-brown beard, wolf-fur mantle, and blazing steel-blue eyes snarls with fearless defiance straight into the camera as wind sweeps his beard and he tightens his grip on his heavy weathered iron warhammer beside his right shoulder.",
+      "lines": [
+        {
+          "id": "l02_or",
+          "cast_key": "ormarr",
+          "speaker": "Ormarr",
+          "start": 8.59,
+          "duration": 6.4,
+          "mood": "Gầm vang hào sảng bất khuất rền rĩ đầy lửa cuồng chiến phương Bắc khi thách thức đại quân Vực Thẳm",
+          "text": "Cứ đánh gục ta đi rồi nhìn ta đứng dậy! Tộc Rìu Máu không bao giờ lùi nửa bước!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức Sai Lầm Quá Khứ: Vụ Cướp Lương & Án Lưu Đày Ra Đồng Băng",
+      "start": 15.35,
+      "end": 23.15,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 15.71,
+          "duration": 7.08,
+          "mood": "Trầm ấm sâu lắng mang nét bi tráng khi kể lại sai lầm nông nổi cướp lương đồng minh khiến cả bộ tộc Rìu Máu bị trục xuất ra đồng băng",
+          "text": "Từng nông nổi cướp lương đồng minh, Ormarr khiến tộc Rìu Máu mang tiếng man di bị đày ra băng giá."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Nghĩa Khí Bộ Tộc Rìu Máu: Đứng Sau Người Xung Phong Đầu Tiên",
+      "start": 23.15,
+      "end": 30.82,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 23.51,
+          "duration": 6.95,
+          "mood": "Ấm áp hào hùng đầy xúc động khi tộc nhân Rìu Máu vẫn sát cánh tin tưởng vị cuồng chiến luôn xung phong đầu tiên và rút lui sau cùng",
+          "text": "Nhưng tộc nhân chưa từng bỏ rơi gã cuồng chiến luôn xung phong đầu tiên, rút lui sau cùng!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Mở Cổng Pháo Đài Băng Giá: Trả Nợ Xưa Bằng Máu Hôm Nay",
+      "start": 30.82,
+      "end": 37.76,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "lines": [
+        {
+          "id": "l05_or",
+          "cast_key": "ormarr",
+          "speaker": "Ormarr",
+          "start": 31.18,
+          "duration": 6.22,
+          "mood": "Hô vang rực lửa hào sảng đầy nghĩa khí khi dẫn anh em bộ tộc Rìu Máu mở cổng thành lao thẳng ra chiến trận",
+          "text": "Nợ xưa ta trả bằng máu hôm nay! Theo ta giữ chặt pháo đài này tới hơi thở cuối cùng!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Thực Chiến Búa Cuồng & Man Lực: Hất Tung Tuyến Đầu Ác Quỷ",
+      "start": 37.76,
+      "end": 43.74,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_ormarr_charge",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 10,
+      "face_lock": {
+        "max_frame": 10,
+        "ellipse": [
+          0.532,
+          0.368,
+          0.056,
+          0.044
+        ],
+        "track_box": [
+          0.43,
+          0.29,
+          0.64,
+          0.44
+        ]
+      },
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2905,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash hiding Ormarr's face. Kinetic dark-fantasy AAA CGI melee combat continuation of the exact starting frame outside the snowy Viking timber fortress: roaring bearded Viking warrior Ormarr with his face razor-sharp lunges forward swinging his heavy iron warhammer fiercely upward in his right hand with crackling golden-amber stun lightning while gripping his broadsword in his left hand, launching the horned dark-iron Abyssal warrior higher airborne to the upper left and staggering the lower-left raider amid flying snow and shattered ice.",
+      "lines": [
+        {
+          "id": "l06_or",
+          "cast_key": "ormarr",
+          "speaker": "Ormarr",
+          "start": 38.12,
+          "duration": 5.26,
+          "mood": "Gầm vang cuồng chiến mãnh liệt khi lao xông pha tung nhát Búa Cuồng hất tung tuyến đầu ác quỷ",
+          "text": "Bước qua xác ta trước đã! Một nhát búa này đủ hất tung cả tuyến đầu ác quỷ!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Thực Chiến Búa Tạ & Chiến Dã: Sóng Sấm Man Lực Choáng Cứng Toàn Tuyến",
+      "start": 43.74,
+      "end": 49.86,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_ormarr_slam",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 20,
+      "face_lock": {
+        "max_frame": 20,
+        "ellipse": [
+          0.405,
+          0.365,
+          0.058,
+          0.044
+        ],
+        "track_box": [
+          0.3,
+          0.29,
+          0.51,
+          0.44
+        ]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2906,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring Ormarr's face. Kinetic dark-fantasy AAA CGI melee impact continuation of the exact starting frame on the snowy battlefield: bearded Viking warrior Ormarr with his face razor-sharp drives his massive Nordic iron warhammer harder into the cracked frozen ground as blazing amber-gold lightning fissures surge outward across the snow and shock the horned Abyssal Siege Captain and armored raiders on the right rigid in mid-stride amid flying ice stones and sparks.",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Ma Tộc",
+          "start": 44.1,
+          "duration": 5.4,
+          "mood": "Hoảng loạn kinh hãi gào lên khi búa của Ormarr nện rung đất tung sóng sấm làm choáng cứng cả đội tiên phong ma tộc",
+          "text": "Quái vật gì thế này?! Búa nện rung đất khiến cả tuyến đầu choáng cứng không nhúc nhích nổi?!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào 1 — Khai Mở Hiên Ngang: Phá Xiềng Bóng Tối, Cơn Lốc Song Khí Rìu Máu",
+      "start": 49.86,
+      "end": 56.45,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "ormarr_frenzy_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "lines": [
+        {
+          "id": "l08_or",
+          "cast_key": "ormarr",
+          "speaker": "Ormarr",
+          "start": 50.22,
+          "duration": 5.87,
+          "mood": "Gầm rền sảng khoái bùng nổ uy áp cuồng chiến bất khuất khi phá tan xiềng xích bóng tối khai mở cơn lốc song khí Hiên Ngang",
+          "text": "Lũ hèn cứ vây tới đi! Xiềng xích bóng tối không khóa nổi cơn lốc cuồng chiến Rìu Máu!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào 2 — Cơn Lốc Song Khí Hiên Ngang Xé Tan Vòng Vây Ma Tộc (Im Lặng 4.0s)",
+      "start": 56.45,
+      "end": 60.45,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_ormarr_frenzy",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v_facelock/s07b.mp4",
+      "max_frame": 18,
+      "face_lock": {
+        "max_frame": 18,
+        "ellipse": [
+          0.5,
+          0.395,
+          0.056,
+          0.042
+        ],
+        "track_box": [
+          0.4,
+          0.32,
+          0.6,
+          0.47
+        ]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "sfx_gain": 0.44,
+      "sfx_offset": 0.14,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2979,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO blinding flash covering Ormarr's face. Epic slow-motion dark-fantasy AAA CGI climax continuation of the exact starting frame outside the timber-and-stone Bloody Axe Ice Fortress: roaring bearded Viking warrior Ormarr holds center-frame with his face razor-sharp as blazing amber-gold steel whirlwind rings expand furiously from his massive warhammer and broadsword, snapping dark purple shadow chains to pieces and hurling five horned dark-iron Abyssal warriors violently outward through flying snow, shattered shields, and golden sparks.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào 3 — Pháo Đài Rìu Máu Đứng Vững Đón Viện Binh Xóa Sạch Tiếng Xấu Man Di",
+      "start": 60.45,
+      "end": 68.24,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "ormarr_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 60.81,
+          "duration": 7.07,
+          "mood": "Hào hùng ấm áp đầy tự hào khi pháo đài Rìu Máu đứng vững đón viện binh khắp phương Bắc xóa bỏ mãi mãi danh xưng man di",
+          "text": "Khí phách bất khuất kéo viện binh đổ về tiếp ứng — chẳng ai dám gọi họ là man di nữa!"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Mở Đường S2C → Preyta [4/9]: Cánh Đồng Xác Lạnh & Kỵ Sĩ Tai Ương",
+      "start": 68.24,
+      "end": 78.01,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_pr",
+          "cast_key": "preyta",
+          "speaker": "Preyta",
+          "start": 68.6,
+          "duration": 9.11,
+          "mood": "Trầm lạnh u uất bi phẫn đầy phán xét lạnh gáy khi cưỡi rồng xương nhìn cánh đồng xác lạnh nơi Tháp Quang Minh làm ngơ",
+          "text": "Bao xác lạnh ngã xuống, Tháp Quang Minh vẫn làm ngơ… vậy hãy để dịch bệnh phán xét tất cả!"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở Đơn Tuyến S2C → Preyta [4/9] — Khí Phách Chiến Binh Nơi Chiến Trường",
+      "start": 78.01,
+      "end": 82.12,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 2909,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic heroic storm-lit photorealistic dark-fantasy AAA CGI vertical close-up portrait (solo character, strictly NO distant small people): noble battle-scarred Viking warrior Ormarr with frost-dusted braided reddish-brown beard and piercing steel-blue eyes gazes straight into the camera with unbreakable warrior pride as northern snow and faint embers drift past his wolf-fur mantle while his powerful hands grip his Nordic iron warhammer and notched broadsword upright against dawn-streaked mountain clouds.",
+      "lines": [
+        {
+          "id": "l11_or",
+          "cast_key": "ormarr",
+          "speaker": "Ormarr",
+          "start": 78.37,
+          "duration": 3.25,
+          "mood": "Trầm vang đanh thép hào sảng đầy khí phách bất tử như lời thề của chiến binh Viking trước khi cắt đen đột ngột",
+          "text": "Chiến trường là nơi duy nhất để chiến binh ngã xuống!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 82.12,
+      "end": 86.92,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "ORMARR — CUỒNG CHIẾN RÌU MÁU",
+    "question": "Season 2C (3/9): Ormarr giữ vững pháo đài Rìu Máu, nhưng dịch bệnh của Preyta đang tràn tới — phương Bắc sẽ chống đỡ ra sao?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — Season 2C (3/9), Tập 4/9 Preyta sắp lên sóng!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "HIÊN NGANG BẤT KHUẤT",
+      "CUỒNG CHIẾN ORMARR"
+    ],
+    "thumbnail_kicker": "SEASON 2C · TẬP 3/9",
+    "summary": "Tập 3/9 của Season 2C: Quân Đoàn Vực Thẳm — Phẫn Nộ Phương Bắc & Điệp Viên Norman! Nối thẳng từ bão tuyết đỏ lửa của Taara ở EP28: từng vì sai lầm cướp lương đồng minh mà khiến cả bộ tộc Rìu Máu (Bloody Axe) mang tiếng man di bị lưu đày ra đồng băng phương Bắc, chiến binh cuồng chiến Ormarr vẫn được tộc nhân tin tưởng tuyệt đối. Trước đại quân Vực Thẳm áp sát pháo đài, người đàn ông luôn xung phong đầu tiên và rút lui sau cùng ấy tung trọn song khí búa–kiếm với Man Lực, Búa Cuồng, Búa Tạ và cơn lốc Hiên Ngang giữ vững thành lũy — khiến viện binh khắp nơi khâm phục đổ về tiếp ứng, xóa sạch mãi mãi tiếng xấu man di, ngay trước khi bóng đen dịch bệnh của Kỵ Sĩ Tai Ương Preyta phủ xuống cánh đồng xác lạnh!",
+    "alt_titles": [
+      "[Fan-Made] ORMARR — Cuồng Chiến Rìu Máu: Đánh Gục Ta Đi Rồi Nhìn Ta Đứng Dậy! #LienQuanMobile #Shorts",
+      "[Fan-Made] Từ Lũ Man Di Bị Lưu Đày Đến Tượng Đài Phương Bắc: Hiên Ngang Của Ormarr! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Season 2C Tập 3/9: Ormarr Thủ Pháo Đài Băng Giá & Dấu Hiệu Dịch Bệnh Preyta! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Từng mắc sai lầm kéo cả tộc bị đày ra đồng băng nhưng vẫn đứng lên trở thành bức tường thép phương Bắc — câu nói \"Đánh gục ta đi rồi nhìn ta đứng dậy!\" của Ormarr có làm bạn nổi da gà không? Tập 4/9 tiếp theo sẽ hé lộ bi kịch Kỵ Sĩ Tai Ương Preyta!"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP31",
+  "approved_by": "Chủ kênh",
+  "note": "Approved by user: lên prod",
+  "timestamp": "2026-12-23T17:10:58+0700",
+  "episode_json_sha256": "c402be2e11c1a2e629218eeac4285b52073558f398717baaa3471a006493b941",
+  "staging_mp4_sha256": "8588d11673099956a62a080887238579adf40c6f0d3a17c77ec8e8523d8a1030",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

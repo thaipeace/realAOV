@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP28",
+  "approved_by": "Chủ kênh",
+  "note": "Approved Staging",
+  "timestamp": "2026-12-22T11:43:51+0700",
+  "episode_json_sha256": "84388eecc7091053b567a5f27321b1076e5140d3dca4080a6eab01767e4b4f36",
+  "staging_mp4_sha256": "936884dd86c783ac3343424038ae852c8100f2e964415219d600ae21533e6c5a",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

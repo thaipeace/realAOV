@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP30",
+  "packaged_at": "2026-12-22T17:26:22+0700",
+  "title": "[Fan-Made] PREYTA — Kỵ Sĩ Tai Ương: Ánh Sáng Bỏ Rơi Nhân Loại, Dịch Bệnh Đòi Nợ Thay! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP30/EP30_Preyta_KySiTaiUong_916_FanMade.mp4",
+      "sha256": "2eef334d25d2460ace6a26ff0ff15656c2d18b1c7ce19e88332bf443a1cf0b15"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP30_Preyta_KySiTaiUong_916_FanMade.mp4",
+      "sha256": "2eef334d25d2460ace6a26ff0ff15656c2d18b1c7ce19e88332bf443a1cf0b15"
+    },
+    "srt": {
+      "path": "factory916/production/EP30/EP30_Preyta_KySiTaiUong_916.srt",
+      "sha256": "c4b2d5b4c50d7f79d47346905ac88523d6d8ebb06b7ea5df97f8e941dd58a56b"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP30/EP30_cover_1080x1920.jpg",
+      "sha256": "91892170c83038b63bf49101307602009780531dcedfb547e26dfef061f9ac70"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP30/PUBLISH_PACKAGE_EP30.md",
+      "sha256": "24aad854f24478d5687e63d8a29e158b45674b5fe4cf96f9b8c7b43aa8bc7de8"
+    }
+  }
+}

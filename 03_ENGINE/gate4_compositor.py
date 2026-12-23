@@ -2122,6 +2122,435 @@ class GoldenCombatField:
         return np.clip(bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 9.5) * 0.72 + cv2.GaussianBlur(core, (0, 0), 1.5) * 0.90, 0, 255).astype(np.uint8)
 
 
+class SteelBodyMoltenField:
+    """Incandescent Iron-Mountain Thân Thể Thép spiraling molten-forge aura, wound-sealing crimson helices & rising forge sparks for Taara (`s07a`)."""
+    def __init__(self, w: int, h: int, count: int = 52, seed: int = 2808):
+        self.w, self.h, self.count = w, h, count
+        rng = np.random.default_rng(seed)
+        self.xs = rng.uniform(0.08 * w, 0.92 * w, count).astype(np.float32)
+        self.ys = rng.uniform(0.12 * h, 0.96 * h, count).astype(np.float32)
+        self.ph = rng.uniform(0.0, 1.0, count).astype(np.float32)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        glow = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        core = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        cx, cy_base = int(self.w * 0.50), int(self.h * 0.86)
+        # Expanding crimson-lava ground regeneration rings around Taara's boots (avoiding her face at y~0.20)
+        for k in range(3):
+            cyc = (t * 1.25 + k * 0.333) % 1.0
+            rx, ry = int(self.w * (0.20 + 0.34 * cyc)), int(self.h * (0.05 + 0.08 * cyc))
+            al = math.sin(math.pi * cyc) * 0.96
+            cv2.ellipse(glow, (cx, cy_base), (rx, ry), 0, 0, 360, (28 * al, 96 * al, 255 * al), 14, cv2.LINE_AA)
+            cv2.ellipse(core, (cx, cy_base), (rx, ry), 0, 0, 360, (140 * al, 218 * al, 255 * al), 3, cv2.LINE_AA)
+        # Twin spiraling molten-steel regeneration ribbons rising from boots (0.86) to shoulders (0.28)
+        for strand in range(2):
+            pts = []
+            for s in range(22):
+                u = s / 21.0
+                ang = u * 3.4 * math.pi + t * 5.2 + strand * math.pi
+                rad = self.w * (0.26 - 0.06 * u)
+                px = int(cx + rad * math.cos(ang))
+                py = int(self.h * (0.86 - 0.58 * u))
+                pts.append([px, py])
+            al_h = 0.65 + 0.25 * math.sin(t * 4.2 + strand * 1.7)
+            arr = np.array(pts, np.int32)
+            cv2.polylines(glow, [arr], False, (32 * al_h, 112 * al_h, 255 * al_h), 12, cv2.LINE_AA)
+            cv2.polylines(core, [arr], False, (170 * al_h, 228 * al_h, 255 * al_h), 3, cv2.LINE_AA)
+        # Rising incandescent forge embers & crimson molten streaks
+        for i in range(self.count):
+            cyc = (t * 1.55 + self.ph[i]) % 1.0
+            px = int(self.xs[i] + math.sin(t * 3.4 + i) * 22.0)
+            py = int((self.ys[i] - cyc * self.h * 0.48) % self.h)
+            al = math.sin(math.pi * cyc) * 0.92
+            cv2.line(glow, (px, py), (px + int(math.sin(i) * 8), py - 48), (34 * al, 115 * al, 255 * al), 7, cv2.LINE_AA)
+            cv2.line(core, (px, py), (px + int(math.sin(i) * 8), py - 48), (185 * al, 232 * al, 255 * al), 2, cv2.LINE_AA)
+        return np.clip(bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 9.5) * 0.78 + cv2.GaussianBlur(core, (0, 0), 1.4) * 0.92, 0, 255).astype(np.uint8)
+
+
+class SteelBodyCombatField:
+    """Real-time 1080p Iron-Mountain Molten Steel combat VFX (`leap`, `whirlwind`, `rampage`, `aftermath`) for Taara (`EP28`)."""
+    def __init__(self, w: int, h: int, mode: str = "rampage", seed: int = 2850):
+        self.w, self.h, self.mode = w, h, mode
+        rng = np.random.default_rng(seed)
+        self.ph = rng.uniform(0.0, 1.0, 44).astype(np.float32)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        glow = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        core = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        if self.mode == "leap":
+            # Trăn Trối hammer impact lava crater shockwaves at (0.57, 0.83) + jagged fissures
+            cx, cy = int(self.w * 0.57), int(self.h * 0.83)
+            for k in range(3):
+                cyc = (t * 1.75 + k * 0.333) % 1.0
+                al = math.sin(math.pi * cyc) * 0.96
+                rx, ry = int(self.w * (0.12 + 0.40 * cyc)), int(self.h * (0.05 + 0.14 * cyc))
+                cv2.ellipse(glow, (cx, cy), (rx, ry), 0, 0, 360, (28 * al, 98 * al, 255 * al), 14, cv2.LINE_AA)
+                cv2.ellipse(core, (cx, cy), (rx, ry), 0, 0, 360, (165 * al, 224 * al, 255 * al), 3, cv2.LINE_AA)
+            for a_idx, ang in enumerate((-2.5, -1.9, -1.1, -0.4, 0.35, 2.75)):
+                cyc = (t * 1.9 + a_idx * 0.16) % 1.0
+                al = math.sin(math.pi * cyc) * 0.88
+                dist = self.w * (0.14 + 0.32 * cyc)
+                ex, ey = int(cx + dist * math.cos(ang)), int(cy + dist * 0.42 * math.sin(ang))
+                cv2.line(glow, (cx, cy), (ex, ey), (32 * al, 110 * al, 255 * al), 10, cv2.LINE_AA)
+                cv2.line(core, (cx, cy), (ex, ey), (195 * al, 236 * al, 255 * al), 3, cv2.LINE_AA)
+        elif self.mode == "whirlwind":
+            # Đập Tan + Chiến Ý sweeping crimson-molten whirlwind arc & shield-shatter burst at (0.76, 0.54)
+            cx, cy = int(self.w * 0.44), int(self.h * 0.58)
+            for k in range(2):
+                cyc = (t * 2.0 + k * 0.50) % 1.0
+                al = math.sin(math.pi * cyc) * 0.96
+                rx, ry = int(self.w * (0.32 + 0.14 * cyc)), int(self.h * (0.07 + 0.05 * cyc))
+                cv2.ellipse(glow, (cx, cy), (rx, ry), 8, 12, 195, (30 * al, 102 * al, 255 * al), 16, cv2.LINE_AA)
+                cv2.ellipse(core, (cx, cy), (rx, ry), 8, 12, 195, (180 * al, 232 * al, 255 * al), 4, cv2.LINE_AA)
+                # Shield impact crescent on the right at (0.76, 0.54)
+                irx, iry = int(self.w * (0.08 + 0.24 * cyc)), int(self.h * (0.08 + 0.20 * cyc))
+                cv2.ellipse(glow, (int(self.w * 0.76), int(self.h * 0.54)), (irx, iry), -12, -80, 80, (34 * al, 114 * al, 255 * al), 14, cv2.LINE_AA)
+                cv2.ellipse(core, (int(self.w * 0.76), int(self.h * 0.54)), (irx, iry), -12, -80, 80, (195 * al, 238 * al, 255 * al), 4, cv2.LINE_AA)
+        elif self.mode == "rampage":
+            # Thân Thể Thép cataclysmic gate-shattering shockwaves at (0.36, 0.85) + splintering spear sparks at shoulders
+            cx, cy = int(self.w * 0.36), int(self.h * 0.85)
+            for k in range(4):
+                cyc = (t * 2.1 + k * 0.25) % 1.0
+                rx, ry = int(self.w * (0.14 + 0.48 * cyc)), int(self.h * (0.06 + 0.16 * cyc))
+                al = math.sin(math.pi * cyc) * 0.98
+                cv2.ellipse(glow, (cx, cy), (rx, ry), 0, 0, 360, (28 * al, 96 * al, 255 * al), 16, cv2.LINE_AA)
+                cv2.ellipse(core, (cx, cy), (rx, ry), 0, 0, 360, (180 * al, 232 * al, 255 * al), 4, cv2.LINE_AA)
+            # Deflected golden-spear spark bursts off Taara's invincible iron shoulders (strictly clear of face at 0.50,0.40)
+            for idx, (sx_f, sy_f) in enumerate(((0.34, 0.47), (0.67, 0.43))):
+                cyc = (t * 2.8 + idx * 0.5) % 1.0
+                al = math.sin(math.pi * cyc) * 0.90
+                sx, sy = int(self.w * sx_f), int(self.h * sy_f)
+                for sp in range(5):
+                    ang = -2.2 + sp * 0.85 + idx * 0.4
+                    ln = 42 + 68 * cyc
+                    cv2.line(glow, (sx, sy), (int(sx + ln * math.cos(ang)), int(sy + ln * math.sin(ang))), (45 * al, 155 * al, 255 * al), 7, cv2.LINE_AA)
+                    cv2.line(core, (sx, sy), (int(sx + ln * math.cos(ang)), int(sy + ln * math.sin(ang))), (215 * al, 244 * al, 255 * al), 2, cv2.LINE_AA)
+        for i in range(30):
+            cyc = (t * 1.45 + self.ph[i]) % 1.0
+            px = int((self.w * ((i * 0.173) % 1.0) + math.sin(t * 3.1 + i) * 28.0) % self.w)
+            py = int(self.h * (0.95 - 0.84 * cyc))
+            al = math.sin(math.pi * cyc) * 0.90
+            cv2.circle(glow, (px, py), 8, (32 * al, 112 * al, 255 * al), -1, cv2.LINE_AA)
+            cv2.circle(core, (px, py), 2, (195 * al, 236 * al, 255 * al), -1, cv2.LINE_AA)
+        return np.clip(bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 9.5) * 0.74 + cv2.GaussianBlur(core, (0, 0), 1.5) * 0.90, 0, 255).astype(np.uint8)
+
+
+class FrenzyWhirlwindField:
+    """Heroic Nordic Hiên Ngang anti-CC amber-gold battle whirlwind, Man Lực stun sparks & vitality motes for Ormarr (`s07a`)."""
+    def __init__(self, w: int, h: int, count: int = 48, seed: int = 2908):
+        self.w, self.h, self.count = w, h, count
+        rng = np.random.default_rng(seed)
+        self.xs = rng.uniform(0.08 * w, 0.92 * w, count).astype(np.float32)
+        self.ys = rng.uniform(0.14 * h, 0.96 * h, count).astype(np.float32)
+        self.ph = rng.uniform(0.0, 1.0, count).astype(np.float32)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        glow = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        core = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        cx, cy_base = int(self.w * 0.50), int(self.h * 0.86)
+        # Expanding golden-amber Nordic battle shock rings around boots (clear of face at y~0.27)
+        for k in range(3):
+            cyc = (t * 1.30 + k * 0.333) % 1.0
+            rx, ry = int(self.w * (0.20 + 0.36 * cyc)), int(self.h * (0.05 + 0.08 * cyc))
+            al = math.sin(math.pi * cyc) * 0.95
+            cv2.ellipse(glow, (cx, cy_base), (rx, ry), 0, 0, 360, (48 * al, 178 * al, 255 * al), 14, cv2.LINE_AA)
+            cv2.ellipse(core, (cx, cy_base), (rx, ry), 0, 0, 360, (190 * al, 238 * al, 255 * al), 3, cv2.LINE_AA)
+        # Twin counter-rotating amber whirlwind wind-ribbons around torso & legs (y=0.45..0.85)
+        for strand in range(2):
+            pts = []
+            for s in range(22):
+                u = s / 21.0
+                ang = u * 3.2 * math.pi + t * 5.8 + strand * math.pi
+                rad = self.w * (0.34 - 0.06 * u)
+                px = int(cx + rad * math.cos(ang))
+                py = int(self.h * (0.85 - 0.42 * u))
+                pts.append([px, py])
+            al_h = 0.62 + 0.25 * math.sin(t * 4.5 + strand * 1.6)
+            arr = np.array(pts, np.int32)
+            cv2.polylines(glow, [arr], False, (52 * al_h, 184 * al_h, 255 * al_h), 12, cv2.LINE_AA)
+            cv2.polylines(core, [arr], False, (215 * al_h, 245 * al_h, 255 * al_h), 3, cv2.LINE_AA)
+        # Rising amber sparks & warm vitality motes
+        for i in range(self.count):
+            cyc = (t * 1.45 + self.ph[i]) % 1.0
+            px = int(self.xs[i] + math.sin(t * 3.0 + i) * 24.0)
+            py = int((self.ys[i] - cyc * self.h * 0.46) % self.h)
+            al = math.sin(math.pi * cyc) * 0.90
+            col = (95 * al, 240 * al, 180 * al) if i % 5 == 0 else (56 * al, 188 * al, 255 * al)
+            cv2.circle(glow, (px, py), 8, col, -1, cv2.LINE_AA)
+            cv2.circle(core, (px, py), 2, (225 * al, 248 * al, 255 * al), -1, cv2.LINE_AA)
+        return np.clip(bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 9.5) * 0.76 + cv2.GaussianBlur(core, (0, 0), 1.4) * 0.90, 0, 255).astype(np.uint8)
+
+
+class FrenzyCombatField:
+    """Real-time 1080p Nordic Man Lực & Hiên Ngang combat VFX (`charge`, `slam`, `frenzy`, `aftermath`) for Ormarr (`EP29`)."""
+    def __init__(self, w: int, h: int, mode: str = "frenzy", seed: int = 2950):
+        self.w, self.h, self.mode = w, h, mode
+        rng = np.random.default_rng(seed)
+        self.ph = rng.uniform(0.0, 1.0, 44).astype(np.float32)
+
+    def _bolt(self, glow: np.ndarray, core: np.ndarray, p0: tuple[int, int], p1: tuple[int, int], col: tuple[float, float, float], seed: int):
+        rng = np.random.default_rng(seed)
+        pts = [p0]
+        for s in range(1, 6):
+            u = s / 6.0
+            jx = int(rng.uniform(-22, 22))
+            jy = int(rng.uniform(-22, 22))
+            pts.append((int(p0[0] + (p1[0] - p0[0]) * u + jx), int(p0[1] + (p1[1] - p0[1]) * u + jy)))
+        pts.append(p1)
+        arr = np.array(pts, np.int32)
+        cv2.polylines(glow, [arr], False, col, 10, cv2.LINE_AA)
+        cv2.polylines(core, [arr], False, (220, 248, 255), 3, cv2.LINE_AA)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        glow = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        core = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        if self.mode == "charge":
+            # Búa Cuồng explosive upward hammer arc at (0.16, 0.28) + Man Lực golden stun burst onto airborne upper-left raider (0.25, 0.19)
+            for k in range(2):
+                cyc = (t * 1.9 + k * 0.50) % 1.0
+                al = math.sin(math.pi * cyc) * 0.96
+                rx, ry = int(self.w * (0.14 + 0.22 * cyc)), int(self.h * (0.12 + 0.14 * cyc))
+                cv2.ellipse(glow, (int(self.w * 0.19), int(self.h * 0.28)), (rx, ry), 25, -45, 135, (52 * al, 186 * al, 255 * al), 14, cv2.LINE_AA)
+                cv2.ellipse(core, (int(self.w * 0.19), int(self.h * 0.28)), (rx, ry), 25, -45, 135, (220 * al, 248 * al, 255 * al), 4, cv2.LINE_AA)
+            if int(t * 12) % 2 == 0:
+                self._bolt(glow, core, (int(self.w * 0.16), int(self.h * 0.28)), (int(self.w * 0.28), int(self.h * 0.18)), (55, 192, 255), int(t * 24) + 2951)
+                self._bolt(glow, core, (int(self.w * 0.16), int(self.h * 0.30)), (int(self.w * 0.10), int(self.h * 0.46)), (55, 192, 255), int(t * 24) + 2955)
+        elif self.mode == "slam":
+            # Búa Tạ seismic shockwave at (0.48, 0.84) + golden Man Lực stun arcs leaping to raiders at (0.79, 0.39) & (0.91, 0.52)
+            cx, cy = int(self.w * 0.48), int(self.h * 0.84)
+            for k in range(3):
+                cyc = (t * 1.85 + k * 0.333) % 1.0
+                al = math.sin(math.pi * cyc) * 0.96
+                rx, ry = int(self.w * (0.12 + 0.42 * cyc)), int(self.h * (0.05 + 0.14 * cyc))
+                cv2.ellipse(glow, (cx, cy), (rx, ry), 0, 0, 360, (52 * al, 188 * al, 255 * al), 14, cv2.LINE_AA)
+                cv2.ellipse(core, (cx, cy), (rx, ry), 0, 0, 360, (225 * al, 248 * al, 255 * al), 3, cv2.LINE_AA)
+            self._bolt(glow, core, (cx, cy), (int(self.w * 0.79), int(self.h * 0.42)), (56, 194, 255), int(t * 18) + 2961)
+            self._bolt(glow, core, (int(self.w * 0.68), int(self.h * 0.78)), (int(self.w * 0.90), int(self.h * 0.54)), (56, 194, 255), int(t * 18) + 2965)
+        elif self.mode == "frenzy":
+            # Hiên Ngang 360° dual-weapon cyclone rings centered at (0.50, 0.55) matching Ormarr's golden spin arc
+            cx, cy = int(self.w * 0.50), int(self.h * 0.55)
+            for k in range(3):
+                cyc = (t * 2.2 + k * 0.333) % 1.0
+                al = math.sin(math.pi * cyc) * 0.98
+                rx, ry = int(self.w * (0.34 + 0.22 * cyc)), int(self.h * (0.09 + 0.08 * cyc))
+                ang0 = int((t * 360.0 + k * 120.0) % 360)
+                cv2.ellipse(glow, (cx, cy), (rx, ry), 0, ang0, ang0 + 210, (54 * al, 190 * al, 255 * al), 16, cv2.LINE_AA)
+                cv2.ellipse(core, (cx, cy), (rx, ry), 0, ang0, ang0 + 210, (228 * al, 250 * al, 255 * al), 4, cv2.LINE_AA)
+            self._bolt(glow, core, (int(self.w * 0.16), int(self.h * 0.52)), (int(self.w * 0.28), int(self.h * 0.66)), (58, 196, 255), int(t * 20) + 2971)
+            self._bolt(glow, core, (int(self.w * 0.84), int(self.h * 0.54)), (int(self.w * 0.72), int(self.h * 0.68)), (58, 196, 255), int(t * 20) + 2975)
+        for i in range(28):
+            cyc = (t * 1.40 + self.ph[i]) % 1.0
+            px = int((self.w * ((i * 0.173) % 1.0) + math.sin(t * 3.0 + i) * 28.0) % self.w)
+            py = int(self.h * (0.94 - 0.82 * cyc))
+            al = math.sin(math.pi * cyc) * 0.88
+            cv2.circle(glow, (px, py), 8, (58 * al, 194 * al, 255 * al), -1, cv2.LINE_AA)
+            cv2.circle(core, (px, py), 2, (225 * al, 248 * al, 255 * al), -1, cv2.LINE_AA)
+        return np.clip(bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 9.5) * 0.74 + cv2.GaussianBlur(core, (0, 0), 1.5) * 0.90, 0, 255).astype(np.uint8)
+
+
+class PlagueSuperbugField:
+    """Luminous emerald-green Siêu Khuẩn protective barrier dome, orbiting spore rings & rising necrotic mist for Preyta (`s07a`)."""
+    def __init__(self, w: int, h: int, count: int = 52, seed: int = 3008):
+        self.w, self.h, self.count = w, h, count
+        rng = np.random.default_rng(seed)
+        self.xs = rng.uniform(0.06 * w, 0.94 * w, count).astype(np.float32)
+        self.ys = rng.uniform(0.10 * h, 0.95 * h, count).astype(np.float32)
+        self.ph = rng.uniform(0.0, 1.0, count).astype(np.float32)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        glow = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        core = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        cx, cy = int(self.w * 0.50), int(self.h * 0.52)
+        # Luminous Siêu Khuẩn protective barrier shell around Preyta & Plague Wyvern
+        sh_al = 0.58 + 0.24 * math.sin(t * 4.8)
+        cv2.ellipse(glow, (cx, cy), (int(self.w * 0.42), int(self.h * 0.34)), 0, 0, 360, (78 * sh_al, 255 * sh_al, 95 * sh_al), 14, cv2.LINE_AA)
+        cv2.ellipse(core, (cx, cy), (int(self.w * 0.42), int(self.h * 0.34)), 0, 0, 360, (205 * sh_al, 255 * sh_al, 215 * sh_al), 3, cv2.LINE_AA)
+        # Pulsing spore-wave halos expanding outward
+        for k in range(3):
+            cyc = (t * 1.2 + k * 0.333) % 1.0
+            rx, ry = int(self.w * (0.24 + 0.34 * cyc)), int(self.h * (0.14 + 0.22 * cyc))
+            al = math.sin(math.pi * cyc) * 0.88
+            ang0 = int((t * 180.0 + k * 120.0) % 360)
+            cv2.ellipse(glow, (cx, cy), (rx, ry), -12 if k % 2 == 0 else 12, ang0, ang0 + 210, (68 * al, 248 * al, 88 * al), 11, cv2.LINE_AA)
+            cv2.ellipse(core, (cx, cy), (rx, ry), -12 if k % 2 == 0 else 12, ang0, ang0 + 210, (210 * al, 255 * al, 220 * al), 2, cv2.LINE_AA)
+        # Drifting emerald plague spores & toxic miasma streaks
+        for i in range(self.count):
+            cyc = (t * 1.35 + self.ph[i]) % 1.0
+            px = int(self.xs[i] + math.sin(t * 2.6 + i) * 28.0)
+            py = int((self.ys[i] - cyc * self.h * 0.44) % self.h)
+            al = math.sin(math.pi * cyc) * 0.90
+            cv2.circle(glow, (px, py), 9, (72 * al, 252 * al, 92 * al), -1, cv2.LINE_AA)
+            cv2.circle(core, (px, py), 2, (218 * al, 255 * al, 228 * al), -1, cv2.LINE_AA)
+        return np.clip(bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 10.0) * 0.74 + cv2.GaussianBlur(core, (0, 0), 1.5) * 0.88, 0, 255).astype(np.uint8)
+
+
+class PlagueCombatField:
+    """Real-time 1080p Emerald Necrotic Plague combat VFX (`breath`, `bomb`, `plague`, `aftermath`) for Preyta (`EP30`)."""
+    def __init__(self, w: int, h: int, mode: str = "plague", seed: int = 3050):
+        self.w, self.h, self.mode = w, h, mode
+        rng = np.random.default_rng(seed)
+        self.ph = rng.uniform(0.0, 1.0, 44).astype(np.float32)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        glow = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        core = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        if self.mode == "breath":
+            # Hơi Độc Hại diagonal cascading emerald breath wave sweeping from wyvern jaws (0.58, 0.44) to Veda shields (0.81, 0.72)
+            for k in range(3):
+                cyc = (t * 1.8 + k * 0.333) % 1.0
+                al = math.sin(math.pi * cyc) * 0.95
+                x0, y0 = int(self.w * 0.58), int(self.h * 0.44)
+                x1, y1 = int(self.w * (0.58 + 0.24 * cyc)), int(self.h * (0.44 + 0.29 * cyc))
+                cv2.line(glow, (x0, y0), (x1, y1), (72 * al, 252 * al, 92 * al), 22, cv2.LINE_AA)
+                cv2.line(core, (x0, y0), (x1, y1), (218 * al, 255 * al, 226 * al), 5, cv2.LINE_AA)
+                rx, ry = int(self.w * (0.12 + 0.24 * cyc)), int(self.h * (0.05 + 0.11 * cyc))
+                cv2.ellipse(glow, (int(self.w * 0.81), int(self.h * 0.72)), (rx, ry), 0, 0, 360, (66 * al, 246 * al, 86 * al), 12, cv2.LINE_AA)
+        elif self.mode == "bomb":
+            # Bom Hoại Tử explosive emerald knockback blast rings centered on the exact necrotic orb at (0.62, 0.72)
+            cx, cy = int(self.w * 0.62), int(self.h * 0.72)
+            for k in range(3):
+                cyc = (t * 1.9 + k * 0.333) % 1.0
+                al = math.sin(math.pi * cyc) * 0.96
+                rx, ry = int(self.w * (0.10 + 0.38 * cyc)), int(self.h * (0.06 + 0.19 * cyc))
+                cv2.ellipse(glow, (cx, cy), (rx, ry), 0, 0, 360, (74 * al, 255 * al, 94 * al), 15, cv2.LINE_AA)
+                cv2.ellipse(core, (cx, cy), (rx, ry), 0, 0, 360, (220 * al, 255 * al, 228 * al), 4, cv2.LINE_AA)
+        elif self.mode == "plague":
+            # Siêu Khuẩn sky shield rim at (0.50, 0.32) + 4 cascading diagonal emerald plasma detonations across Veda line
+            sh_al = 0.52 + 0.22 * math.sin(t * 6.0)
+            cv2.ellipse(glow, (int(self.w * 0.50), int(self.h * 0.32)), (int(self.w * 0.34), int(self.h * 0.19)), 0, 0, 360, (78 * sh_al, 255 * sh_al, 98 * sh_al), 11, cv2.LINE_AA)
+            for k, (tx_f, ty_f) in enumerate(((0.29, 0.85), (0.80, 0.78), (0.45, 0.70), (0.10, 0.71))):
+                cyc = (t * 2.2 + k * 0.25) % 1.0
+                al = math.sin(math.pi * cyc) * 0.96
+                bx = int(self.w * (0.50 + (tx_f - 0.50) * cyc))
+                by = int(self.h * (0.46 + (ty_f - 0.46) * cyc))
+                cv2.line(glow, (int(self.w * 0.50), int(self.h * 0.46)), (bx, by), (72 * al, 252 * al, 92 * al), 14, cv2.LINE_AA)
+                cv2.line(core, (int(self.w * 0.50), int(self.h * 0.46)), (bx, by), (222 * al, 255 * al, 230 * al), 4, cv2.LINE_AA)
+                rx, ry = int(self.w * (0.09 + 0.22 * cyc)), int(self.h * (0.05 + 0.11 * cyc))
+                cv2.ellipse(glow, (int(self.w * tx_f), int(self.h * ty_f)), (rx, ry), 0, 0, 360, (70 * al, 250 * al, 90 * al), 12, cv2.LINE_AA)
+        for i in range(30):
+            cyc = (t * 1.35 + self.ph[i]) % 1.0
+            px = int((self.w * ((i * 0.173) % 1.0) + math.sin(t * 2.7 + i) * 30.0) % self.w)
+            py = int(self.h * (0.95 - 0.84 * cyc))
+            al = math.sin(math.pi * cyc) * 0.88
+            cv2.circle(glow, (px, py), 9, (74 * al, 252 * al, 94 * al), -1, cv2.LINE_AA)
+            cv2.circle(core, (px, py), 2, (220 * al, 255 * al, 228 * al), -1, cv2.LINE_AA)
+        return np.clip(bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 10.0) * 0.74 + cv2.GaussianBlur(core, (0, 0), 1.5) * 0.88, 0, 255).astype(np.uint8)
+
+
+class NetherLaserChargeField:
+    """Luminous emerald-obsidian hex barrier & converging Tia Sáng Tử Vong core charge for Natalya (`s07a`)."""
+    def __init__(self, w: int, h: int, count: int = 54, seed: int = 3108):
+        self.w, self.h, self.count = w, h, count
+        rng = np.random.default_rng(seed)
+        self.xs = rng.uniform(0.06 * w, 0.94 * w, count).astype(np.float32)
+        self.ys = rng.uniform(0.08 * h, 0.96 * h, count).astype(np.float32)
+        self.ph = rng.uniform(0.0, 1.0, count).astype(np.float32)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        glow = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        core = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        cx, cy = int(self.w * 0.50), int(self.h * 0.50)
+        ox, oy = int(self.w * 0.50), int(self.h * 0.46)
+        # Shimmering emerald protective hex barrier pulse matching s07a sphere
+        sh_al = 0.56 + 0.26 * math.sin(t * 5.2)
+        cv2.ellipse(glow, (cx, cy), (int(self.w * 0.47), int(self.h * 0.39)), 0, 0, 360, (86 * sh_al, 255 * sh_al, 108 * sh_al), 14, cv2.LINE_AA)
+        cv2.ellipse(core, (cx, cy), (int(self.w * 0.47), int(self.h * 0.39)), 0, 0, 360, (218 * sh_al, 255 * sh_al, 224 * sh_al), 3, cv2.LINE_AA)
+        # Converging energy streams pulling inward into the blazing palm core at (0.50, 0.46)
+        for k in range(6):
+            cyc = (t * 1.65 + k * 0.166) % 1.0
+            ang = k * (math.pi / 3.0) + t * 0.85
+            r_out = 1.0 - cyc
+            sx = int(ox + math.cos(ang) * self.w * 0.40 * r_out)
+            sy = int(oy + math.sin(ang) * self.h * 0.28 * r_out)
+            al = math.sin(math.pi * cyc) * 0.92
+            cv2.line(glow, (sx, sy), (ox, oy), (80 * al, 255 * al, 102 * al), 10, cv2.LINE_AA)
+            cv2.line(core, (sx, sy), (ox, oy), (226 * al, 255 * al, 232 * al), 2, cv2.LINE_AA)
+        # Intense white-hot condensing core pulse between Natalya's palms
+        cp = 0.65 + 0.35 * math.sin(t * 8.4)
+        cv2.circle(glow, (ox, oy), int(self.w * (0.055 + 0.025 * cp)), (92 * cp, 255 * cp, 118 * cp), -1, cv2.LINE_AA)
+        cv2.circle(core, (ox, oy), int(self.w * (0.020 + 0.010 * cp)), (242 * cp, 255 * cp, 244 * cp), -1, cv2.LINE_AA)
+        # Rising neon-emerald nether embers
+        for i in range(self.count):
+            cyc = (t * 1.40 + self.ph[i]) % 1.0
+            px = int(self.xs[i] + math.sin(t * 2.8 + i) * 26.0)
+            py = int((self.ys[i] - cyc * self.h * 0.46) % self.h)
+            al = math.sin(math.pi * cyc) * 0.90
+            cv2.circle(glow, (px, py), 8, (78 * al, 255 * al, 104 * al), -1, cv2.LINE_AA)
+            cv2.circle(core, (px, py), 2, (225 * al, 255 * al, 232 * al), -1, cv2.LINE_AA)
+        return np.clip(bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 10.0) * 0.72 + cv2.GaussianBlur(core, (0, 0), 1.5) * 0.90, 0, 255).astype(np.uint8)
+
+
+class NetherCombatField:
+    """Real-time 1080p Neon-Emerald Nether Flame & Death Laser VFX (`spirits`, `nova`, `beam`, `aftermath`) for Natalya (`EP31`)."""
+    def __init__(self, w: int, h: int, mode: str = "beam", seed: int = 3150):
+        self.w, self.h, self.mode = w, h, mode
+        rng = np.random.default_rng(seed)
+        self.ph = rng.uniform(0.0, 1.0, 44).astype(np.float32)
+
+    def draw(self, bgr: np.ndarray, t: float) -> np.ndarray:
+        glow = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        core = np.zeros((self.h, self.w, 3), dtype=np.float32)
+        if self.mode == "spirits":
+            # Ác Quỷ Tụ Hội: 5 emerald demonic spirit bolts streaking from Natalya's palms (0.31, 0.29) -> Veda shields
+            targets = ((0.52, 0.71), (0.66, 0.64), (0.86, 0.58), (0.59, 0.68), (0.76, 0.61))
+            for k, (tx_f, ty_f) in enumerate(targets):
+                cyc = (t * 2.0 + k * 0.20) % 1.0
+                al = math.sin(math.pi * cyc) * 0.94
+                x0, y0 = int(self.w * (0.30 + (k % 2) * 0.08)), int(self.h * 0.29)
+                bx = int(x0 + (self.w * tx_f - x0) * cyc)
+                by = int(y0 + (self.h * ty_f - y0) * cyc)
+                cv2.line(glow, (x0, y0), (bx, by), (78 * al, 255 * al, 102 * al), 14, cv2.LINE_AA)
+                cv2.line(core, (x0, y0), (bx, by), (226 * al, 255 * al, 232 * al), 4, cv2.LINE_AA)
+                cv2.circle(glow, (bx, by), 18, (86 * al, 255 * al, 112 * al), -1, cv2.LINE_AA)
+                rx, ry = int(self.w * (0.08 + 0.16 * cyc)), int(self.h * (0.04 + 0.08 * cyc))
+                cv2.ellipse(glow, (int(self.w * tx_f), int(self.h * ty_f)), (rx, ry), 0, 0, 360, (74 * al, 252 * al, 98 * al), 10, cv2.LINE_AA)
+        elif self.mode == "nova":
+            # Quả Cầu Hắc Ám vertical tether from hand (0.51, 0.25) -> giant swirling stun vortex at (0.50, 0.78)
+            cx, cy = int(self.w * 0.50), int(self.h * 0.78)
+            pu = 0.62 + 0.34 * math.sin(t * 7.5)
+            cv2.line(glow, (int(self.w * 0.51), int(self.h * 0.25)), (cx, cy), (76 * pu, 255 * pu, 104 * pu), 14, cv2.LINE_AA)
+            cv2.line(core, (int(self.w * 0.51), int(self.h * 0.25)), (cx, cy), (225 * pu, 255 * pu, 232 * pu), 4, cv2.LINE_AA)
+            for k in range(3):
+                cyc = (t * 1.9 + k * 0.333) % 1.0
+                al = math.sin(math.pi * cyc) * 0.96
+                rx, ry = int(self.w * (0.11 + 0.36 * cyc)), int(self.h * (0.06 + 0.17 * cyc))
+                ang0 = int((t * 240.0 + k * 120.0) % 360)
+                cv2.ellipse(glow, (cx, cy), (rx, ry), 0, ang0, ang0 + 250, (82 * al, 255 * al, 106 * al), 15, cv2.LINE_AA)
+                cv2.ellipse(core, (cx, cy), (rx, ry), 0, ang0, ang0 + 250, (232 * al, 255 * al, 236 * al), 4, cv2.LINE_AA)
+        elif self.mode == "beam":
+            # Tia Sáng Tử Vong colossal continuous laser from jaws (0.72, 0.25) -> crater (0.43, 0.72) + shield dome (0.57, 0.27)
+            sh_al = 0.55 + 0.24 * math.sin(t * 6.5)
+            cv2.ellipse(glow, (int(self.w * 0.57), int(self.h * 0.27)), (int(self.w * 0.34), int(self.h * 0.20)), 0, 0, 360, (82 * sh_al, 255 * sh_al, 108 * sh_al), 11, cv2.LINE_AA)
+            x0, y0 = int(self.w * 0.72), int(self.h * 0.25)
+            x1, y1 = int(self.w * 0.43), int(self.h * 0.72)
+            bp = 0.78 + 0.22 * math.sin(t * 14.0)
+            cv2.line(glow, (x0, y0), (x1, y1), (86 * bp, 255 * bp, 114 * bp), 36, cv2.LINE_AA)
+            cv2.line(core, (x0, y0), (x1, y1), (242 * bp, 255 * bp, 245 * bp), 10, cv2.LINE_AA)
+            # Spiraling plasma lightning rings racing down the laser beam
+            for k in range(5):
+                cyc = (t * 2.8 + k * 0.20) % 1.0
+                al = math.sin(math.pi * cyc) * 0.96
+                bx = int(x0 + (x1 - x0) * cyc)
+                by = int(y0 + (y1 - y0) * cyc)
+                cv2.ellipse(glow, (bx, by), (int(self.w * (0.04 + 0.05 * cyc)), int(self.h * (0.018 + 0.02 * cyc))), -32, 0, 360, (84 * al, 255 * al, 112 * al), 9, cv2.LINE_AA)
+                cv2.ellipse(core, (bx, by), (int(self.w * (0.04 + 0.05 * cyc)), int(self.h * (0.018 + 0.02 * cyc))), -32, 0, 360, (236 * al, 255 * al, 240 * al), 3, cv2.LINE_AA)
+            # Explosive shockwave rings erupting at the crater (0.43, 0.72)
+            for k in range(3):
+                cyc = (t * 2.3 + k * 0.333) % 1.0
+                al = math.sin(math.pi * cyc) * 0.96
+                rx, ry = int(self.w * (0.10 + 0.36 * cyc)), int(self.h * (0.05 + 0.17 * cyc))
+                cv2.ellipse(glow, (x1, y1), (rx, ry), 0, 0, 360, (84 * al, 255 * al, 110 * al), 15, cv2.LINE_AA)
+                cv2.ellipse(core, (x1, y1), (rx, ry), 0, 0, 360, (238 * al, 255 * al, 242 * al), 4, cv2.LINE_AA)
+        for i in range(30):
+            cyc = (t * 1.40 + self.ph[i]) % 1.0
+            px = int((self.w * ((i * 0.173) % 1.0) + math.sin(t * 2.8 + i) * 28.0) % self.w)
+            py = int(self.h * (0.95 - 0.85 * cyc))
+            al = math.sin(math.pi * cyc) * 0.88
+            cv2.circle(glow, (px, py), 8, (80 * al, 255 * al, 104 * al), -1, cv2.LINE_AA)
+            cv2.circle(core, (px, py), 2, (226 * al, 255 * al, 234 * al), -1, cv2.LINE_AA)
+        return np.clip(bgr.astype(np.float32) + cv2.GaussianBlur(glow, (0, 0), 10.0) * 0.72 + cv2.GaussianBlur(core, (0, 0), 1.5) * 0.90, 0, 255).astype(np.uint8)
+
+
 class ThunderSolarChronoField:
     """16:9 Left-Flank Triad Synergy VFX for S2B_MOVIE (s21): Alice Chrono Dome + Tulen Lightning Lances + Yorn Solar Arrows."""
     def __init__(self, w: int, h: int, count: int = 38, seed: int = 3321):
@@ -2314,7 +2743,7 @@ class _SceneLoader:
                 self.frames = raw
                 return
         bgr = cv2.imread(str(self.ep.resolve_path(self.sc["image"])))
-        extra = 1.44 if self.preset in ("battlefield_epic_zoomout", "battlefield_breakout_zoomout") else 1.12
+        extra = 1.44 if "zoomout" in self.preset else 1.12
         self.img_big = _fit_height_or_cover(bgr, self.w, self.h, extra)
         if self.preset == "rack_focus_drift":
             self.img_blur = cv2.GaussianBlur(self.img_big, (0, 0), 9.0)
@@ -2513,6 +2942,54 @@ class _SceneLoader:
             self.meteors = GoldenCombatField(self.w, self.h, "punch", 2761)
         elif self.preset == "ai_i2v_gildur_kingdom":
             self.meteors = GoldenCombatField(self.w, self.h, "kingdom", 2771)
+        elif self.preset == "taara_steelbody_1080p":
+            self.particles = ParticleField(self.w, self.h, 48, 2807, "ember")
+            self.meteors = SteelBodyMoltenField(self.w, self.h, 52, 2808)
+        elif self.preset == "taara_aftermath_zoomout":
+            self.particles = ParticleField(self.w, self.h, 44, 2811, "ember")
+            self.meteors = SteelBodyCombatField(self.w, self.h, "aftermath", 2812)
+        elif self.preset == "ai_i2v_taara_leap":
+            self.meteors = SteelBodyCombatField(self.w, self.h, "leap", 2851)
+        elif self.preset == "ai_i2v_taara_whirlwind":
+            self.meteors = SteelBodyCombatField(self.w, self.h, "whirlwind", 2861)
+        elif self.preset == "ai_i2v_taara_rampage":
+            self.meteors = SteelBodyCombatField(self.w, self.h, "rampage", 2871)
+        elif self.preset == "ormarr_frenzy_1080p":
+            self.particles = ParticleField(self.w, self.h, 46, 2907, "firefly")
+            self.meteors = FrenzyWhirlwindField(self.w, self.h, 48, 2908)
+        elif self.preset == "ormarr_aftermath_zoomout":
+            self.particles = ParticleField(self.w, self.h, 42, 2911, "firefly")
+            self.meteors = FrenzyCombatField(self.w, self.h, "aftermath", 2912)
+        elif self.preset == "ai_i2v_ormarr_charge":
+            self.meteors = FrenzyCombatField(self.w, self.h, "charge", 2951)
+        elif self.preset == "ai_i2v_ormarr_slam":
+            self.meteors = FrenzyCombatField(self.w, self.h, "slam", 2961)
+        elif self.preset == "ai_i2v_ormarr_frenzy":
+            self.meteors = FrenzyCombatField(self.w, self.h, "frenzy", 2971)
+        elif self.preset == "preyta_plague_1080p":
+            self.particles = ParticleField(self.w, self.h, 46, 3007, "firefly")
+            self.meteors = PlagueSuperbugField(self.w, self.h, 52, 3008)
+        elif self.preset == "preyta_aftermath_zoomout":
+            self.particles = ParticleField(self.w, self.h, 42, 3011, "firefly")
+            self.meteors = PlagueCombatField(self.w, self.h, "aftermath", 3012)
+        elif self.preset == "ai_i2v_preyta_breath":
+            self.meteors = PlagueCombatField(self.w, self.h, "breath", 3051)
+        elif self.preset == "ai_i2v_preyta_bomb":
+            self.meteors = PlagueCombatField(self.w, self.h, "bomb", 3061)
+        elif self.preset == "ai_i2v_preyta_plague":
+            self.meteors = PlagueCombatField(self.w, self.h, "plague", 3071)
+        elif self.preset == "natalya_beam_1080p":
+            self.particles = ParticleField(self.w, self.h, 48, 3107, "firefly")
+            self.meteors = NetherLaserChargeField(self.w, self.h, 54, 3108)
+        elif self.preset == "natalya_aftermath_zoomout":
+            self.particles = ParticleField(self.w, self.h, 44, 3111, "firefly")
+            self.meteors = NetherCombatField(self.w, self.h, "aftermath", 3112)
+        elif self.preset == "ai_i2v_natalya_spirits":
+            self.meteors = NetherCombatField(self.w, self.h, "spirits", 3151)
+        elif self.preset == "ai_i2v_natalya_nova":
+            self.meteors = NetherCombatField(self.w, self.h, "nova", 3161)
+        elif self.preset == "ai_i2v_natalya_beam":
+            self.meteors = NetherCombatField(self.w, self.h, "beam", 3171)
         elif self.preset == "lokheim_veera_reveal_1080p":
             self.particles = ParticleField(self.w, self.h, 36, 209, "ember")
             self.meteors = ParticleField(self.w, self.h, 18, 210, "violet_smoke")
@@ -2557,22 +3034,22 @@ class _SceneLoader:
                 if 0.28 <= t_rel <= 0.56:
                     fl = math.sin(math.pi * (t_rel - 0.28) / 0.28) * 0.30
                     fr = cv2.addWeighted(fr, 1.0 - fl, np.full_like(fr, (255, 232, 145)), fl, 0)
-            elif self.preset in ("ai_i2v_solar_burst", "ai_i2v_solar_rain", "ai_i2v_chrono_burst", "ai_i2v_chrono_glide", "ai_i2v_chrono_shield", "ai_i2v_archangel_path", "ai_i2v_archangel_wings", "ai_i2v_xeniel_shield", "ai_i2v_xeniel_hammer", "ai_i2v_jinna_beads", "ai_i2v_jinna_banish", "ai_i2v_ignis_fireball", "ai_i2v_ignis_rain", "ai_i2v_gildur_blast", "ai_i2v_gildur_punch"):
+            elif self.preset in ("ai_i2v_solar_burst", "ai_i2v_solar_rain", "ai_i2v_chrono_burst", "ai_i2v_chrono_glide", "ai_i2v_chrono_shield", "ai_i2v_archangel_path", "ai_i2v_archangel_wings", "ai_i2v_xeniel_shield", "ai_i2v_xeniel_hammer", "ai_i2v_jinna_beads", "ai_i2v_jinna_banish", "ai_i2v_ignis_fireball", "ai_i2v_ignis_rain", "ai_i2v_gildur_blast", "ai_i2v_gildur_punch", "ai_i2v_taara_leap", "ai_i2v_taara_whirlwind", "ai_i2v_ormarr_charge", "ai_i2v_ormarr_slam", "ai_i2v_preyta_breath", "ai_i2v_preyta_bomb", "ai_i2v_natalya_spirits", "ai_i2v_natalya_nova"):
                 if self.meteors is not None:
                     fr = self.meteors.draw(fr, t_rel)
                 if 0.30 <= t_rel <= 1.00:
-                    fr = _chromatic_shake(fr, self.w, self.h, math.sin(math.pi * (t_rel - 0.30) / 0.70) * 1.20, t_rel)
+                    fr = _chromatic_shake(fr, self.w, self.h, math.sin(math.pi * (t_rel - 0.30) / 0.70) * 1.25, t_rel)
                 if 0.32 <= t_rel <= 0.58:
                     fl = math.sin(math.pi * (t_rel - 0.32) / 0.26) * 0.26
-                    fb = (95, 218, 255) if "gildur" in self.preset else ((242, 248, 255) if "ignis" in self.preset else ((235, 240, 155) if "chrono" in self.preset else ((220, 245, 255) if "archangel" in self.preset else ((170, 232, 255) if "xeniel" in self.preset else ((145, 224, 255) if "jinna" in self.preset else (135, 224, 255))))))
+                    fb = (95, 255, 122) if ("preyta" in self.preset or "natalya" in self.preset) else ((78, 198, 255) if "ormarr" in self.preset else ((52, 132, 255) if "taara" in self.preset else ((95, 218, 255) if "gildur" in self.preset else ((242, 248, 255) if "ignis" in self.preset else ((235, 240, 155) if "chrono" in self.preset else ((220, 245, 255) if "archangel" in self.preset else ((170, 232, 255) if "xeniel" in self.preset else ((145, 224, 255) if "jinna" in self.preset else (135, 224, 255)))))))))
                     fr = cv2.addWeighted(fr, 1.0 - fl, np.full_like(fr, fb), fl, 0)
-            elif self.preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_rose_impact", "ai_i2v_schism_impact", "ai_i2v_holywar_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact", "ai_i2v_cataclysm_impact", "ai_i2v_inferno_impact", "ai_i2v_purgatory_impact", "ai_i2v_prison_impact", "ai_i2v_thunderbird_impact", "ai_i2v_solar_impact", "ai_i2v_chrono_impact", "ai_i2v_archangel_impact", "ai_i2v_xeniel_descent", "ai_i2v_jinna_vortex", "ai_i2v_ignis_purify", "ai_i2v_gildur_kingdom"):
-                if self.preset in ("ai_i2v_thunderbird_impact", "ai_i2v_solar_impact", "ai_i2v_chrono_impact", "ai_i2v_archangel_impact", "ai_i2v_xeniel_descent", "ai_i2v_jinna_vortex", "ai_i2v_ignis_purify", "ai_i2v_gildur_kingdom", "ai_i2v_holywar_impact") and self.meteors is not None:
+            elif self.preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_rose_impact", "ai_i2v_schism_impact", "ai_i2v_holywar_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact", "ai_i2v_cataclysm_impact", "ai_i2v_inferno_impact", "ai_i2v_purgatory_impact", "ai_i2v_prison_impact", "ai_i2v_thunderbird_impact", "ai_i2v_solar_impact", "ai_i2v_chrono_impact", "ai_i2v_archangel_impact", "ai_i2v_xeniel_descent", "ai_i2v_jinna_vortex", "ai_i2v_ignis_purify", "ai_i2v_gildur_kingdom", "ai_i2v_taara_rampage", "ai_i2v_ormarr_frenzy", "ai_i2v_preyta_plague", "ai_i2v_natalya_beam"):
+                if self.preset in ("ai_i2v_thunderbird_impact", "ai_i2v_solar_impact", "ai_i2v_chrono_impact", "ai_i2v_archangel_impact", "ai_i2v_xeniel_descent", "ai_i2v_jinna_vortex", "ai_i2v_ignis_purify", "ai_i2v_gildur_kingdom", "ai_i2v_taara_rampage", "ai_i2v_ormarr_frenzy", "ai_i2v_preyta_plague", "ai_i2v_natalya_beam", "ai_i2v_holywar_impact") and self.meteors is not None:
                     fr = self.meteors.draw(fr, t_rel)
                 if 0.20 <= t_rel <= 1.15:
-                    sh_mul = 1.45 if self.preset in ("ai_i2v_thunderbird_impact", "ai_i2v_solar_impact", "ai_i2v_chrono_impact", "ai_i2v_archangel_impact", "ai_i2v_xeniel_descent", "ai_i2v_jinna_vortex", "ai_i2v_ignis_purify", "ai_i2v_gildur_kingdom", "ai_i2v_holywar_impact") else 1.25
+                    sh_mul = 1.48 if self.preset in ("ai_i2v_thunderbird_impact", "ai_i2v_solar_impact", "ai_i2v_chrono_impact", "ai_i2v_archangel_impact", "ai_i2v_xeniel_descent", "ai_i2v_jinna_vortex", "ai_i2v_ignis_purify", "ai_i2v_gildur_kingdom", "ai_i2v_taara_rampage", "ai_i2v_ormarr_frenzy", "ai_i2v_preyta_plague", "ai_i2v_natalya_beam", "ai_i2v_holywar_impact") else 1.25
                     fr = _chromatic_shake(fr, self.w, self.h, math.sin(math.pi * (t_rel - 0.20) / 0.95) * sh_mul, t_rel)
-                if self.preset in ("ai_i2v_thunderbird_impact", "ai_i2v_solar_impact", "ai_i2v_chrono_impact", "ai_i2v_archangel_impact", "ai_i2v_xeniel_descent", "ai_i2v_jinna_vortex", "ai_i2v_ignis_purify", "ai_i2v_gildur_kingdom", "ai_i2v_holywar_impact") and 1.75 <= t_rel <= 2.35:
+                if self.preset in ("ai_i2v_thunderbird_impact", "ai_i2v_solar_impact", "ai_i2v_chrono_impact", "ai_i2v_archangel_impact", "ai_i2v_xeniel_descent", "ai_i2v_jinna_vortex", "ai_i2v_ignis_purify", "ai_i2v_gildur_kingdom", "ai_i2v_taara_rampage", "ai_i2v_ormarr_frenzy", "ai_i2v_preyta_plague", "ai_i2v_natalya_beam", "ai_i2v_holywar_impact") and 1.75 <= t_rel <= 2.35:
                     fr = _chromatic_shake(fr, self.w, self.h, math.sin(math.pi * (t_rel - 1.75) / 0.60) * 0.95, t_rel)
                 if 0.28 <= t_rel <= 0.58:
                     fl = math.sin(math.pi * (t_rel - 0.28) / 0.30) * 0.44
@@ -2634,6 +3111,14 @@ class _SceneLoader:
                         flash_bgr = (242, 248, 255)
                     elif self.preset == "ai_i2v_gildur_kingdom":
                         flash_bgr = (92, 218, 255)
+                    elif self.preset == "ai_i2v_taara_rampage":
+                        flash_bgr = (54, 132, 255)
+                    elif self.preset == "ai_i2v_ormarr_frenzy":
+                        flash_bgr = (80, 198, 255)
+                    elif self.preset == "ai_i2v_preyta_plague":
+                        flash_bgr = (92, 255, 116)
+                    elif self.preset == "ai_i2v_natalya_beam":
+                        flash_bgr = (104, 255, 134)
                     else:
                         flash_bgr = (215, 255, 232)
                     fr = cv2.addWeighted(fr, 1.0 - fl, np.full_like(fr, flash_bgr), fl, 0)
@@ -2891,6 +3376,30 @@ class _SceneLoader:
             ys = np.linspace(0.0, 1.0, self.h, dtype=np.float32)[:, None, None] ** 1.35
             fr = np.clip(fr.astype(np.float32) + ys * (24.0 * pu) * np.array([0.36, 0.84, 1.0], dtype=np.float32), 0, 255).astype(np.uint8)
             return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.18)
+        if self.preset == "taara_steelbody_1080p":
+            fr = _crop_cam(self.img_big, self.w, self.h, 1.02 + 0.085 * sp, px, 0.50 - 0.026 * sp)
+            pu = 0.5 + 0.5 * math.sin(t_rel * 5.2)
+            ys = np.linspace(0.0, 1.0, self.h, dtype=np.float32)[:, None, None] ** 1.35
+            fr = np.clip(fr.astype(np.float32) + ys * (26.0 * pu) * np.array([0.16, 0.44, 1.0], dtype=np.float32), 0, 255).astype(np.uint8)
+            return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.18)
+        if self.preset == "ormarr_frenzy_1080p":
+            fr = _crop_cam(self.img_big, self.w, self.h, 1.02 + 0.085 * sp, px, 0.50 - 0.026 * sp)
+            pu = 0.5 + 0.5 * math.sin(t_rel * 5.0)
+            ys = np.linspace(0.0, 1.0, self.h, dtype=np.float32)[:, None, None] ** 1.35
+            fr = np.clip(fr.astype(np.float32) + ys * (24.0 * pu) * np.array([0.28, 0.72, 1.0], dtype=np.float32), 0, 255).astype(np.uint8)
+            return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.18)
+        if self.preset == "preyta_plague_1080p":
+            fr = _crop_cam(self.img_big, self.w, self.h, 1.02 + 0.085 * sp, px, 0.50 - 0.024 * sp)
+            pu = 0.5 + 0.5 * math.sin(t_rel * 4.6)
+            ys = np.linspace(0.0, 1.0, self.h, dtype=np.float32)[:, None, None] ** 1.35
+            fr = np.clip(fr.astype(np.float32) + ys * (22.0 * pu) * np.array([0.30, 1.0, 0.38], dtype=np.float32), 0, 255).astype(np.uint8)
+            return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.18)
+        if self.preset == "natalya_beam_1080p":
+            fr = _crop_cam(self.img_big, self.w, self.h, 1.02 + 0.085 * sp, px, 0.50 - 0.022 * sp)
+            pu = 0.5 + 0.5 * math.sin(t_rel * 5.2)
+            ys = np.linspace(0.0, 1.0, self.h, dtype=np.float32)[:, None, None] ** 1.35
+            fr = np.clip(fr.astype(np.float32) + ys * (24.0 * pu) * np.array([0.34, 1.0, 0.44], dtype=np.float32), 0, 255).astype(np.uint8)
+            return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.18)
         if self.preset == "lokheim_veera_reveal_1080p":
             fr = _crop_cam(self.img_big, self.w, self.h, 1.00 + 0.10 * sp, 0.50 + 0.07 * sp, 0.50 - 0.07 * sp)
             pu = 0.55 + 0.45 * math.sin(t_rel * 3.2)
@@ -2899,12 +3408,12 @@ class _SceneLoader:
             orb = np.exp(-((xx - gx) ** 2 + (yy - gy) ** 2) / (2.0 * (self.w * 0.16) ** 2)).astype(np.float32)[:, :, None]
             fr = np.clip(fr.astype(np.float32) + orb * (32.0 * pu) * np.array([1.0, 0.25, 0.85], dtype=np.float32), 0, 255).astype(np.uint8)
             return _vignette(self.particles.draw(self.meteors.draw(fr, t_rel), t_rel), self.w, self.h, 0.30)
-        elif self.preset in ("battlefield_epic_zoomout", "battlefield_breakout_zoomout", "thunder_aftermath_zoomout", "solar_aftermath_zoomout", "chrono_aftermath_zoomout", "archangel_aftermath_zoomout", "xeniel_aftermath_zoomout", "jinna_aftermath_zoomout", "ignis_aftermath_zoomout", "gildur_aftermath_zoomout"):
+        elif self.preset in ("battlefield_epic_zoomout", "battlefield_breakout_zoomout", "thunder_aftermath_zoomout", "solar_aftermath_zoomout", "chrono_aftermath_zoomout", "archangel_aftermath_zoomout", "xeniel_aftermath_zoomout", "jinna_aftermath_zoomout", "ignis_aftermath_zoomout", "gildur_aftermath_zoomout", "taara_aftermath_zoomout", "ormarr_aftermath_zoomout", "preyta_aftermath_zoomout", "natalya_aftermath_zoomout"):
             eo = 1.0 - (1.0 - p) ** 2.1
             fr = self.particles.draw(self.meteors.draw(_crop_cam(self.img_big, self.w, self.h, 1.40 - 0.40 * eo, px, 0.60 - 0.10 * eo), t_rel), t_rel)
             if t_rel >= self.dur - 0.75:
                 bl = _smoothstep((t_rel - (self.dur - 0.75)) / 0.75) * 0.42
-                fade_col = (145, 224, 255) if self.preset == "gildur_aftermath_zoomout" else ((238, 248, 255) if self.preset == "ignis_aftermath_zoomout" else ((182, 232, 255) if self.preset == "jinna_aftermath_zoomout" else ((195, 238, 255) if self.preset == "xeniel_aftermath_zoomout" else ((232, 246, 252) if self.preset == "archangel_aftermath_zoomout" else ((232, 246, 215) if self.preset == "chrono_aftermath_zoomout" else ((195, 232, 252) if self.preset == "solar_aftermath_zoomout" else ((240, 232, 205) if self.preset == "thunder_aftermath_zoomout" else ((210, 218, 228) if self.preset == "battlefield_breakout_zoomout" else (220, 255, 236)))))))))
+                fade_col = (132, 236, 162) if self.preset == "natalya_aftermath_zoomout" else ((145, 228, 165) if self.preset == "preyta_aftermath_zoomout" else ((165, 212, 248) if self.preset == "ormarr_aftermath_zoomout" else ((115, 148, 228) if self.preset == "taara_aftermath_zoomout" else ((145, 224, 255) if self.preset == "gildur_aftermath_zoomout" else ((238, 248, 255) if self.preset == "ignis_aftermath_zoomout" else ((182, 232, 255) if self.preset == "jinna_aftermath_zoomout" else ((195, 238, 255) if self.preset == "xeniel_aftermath_zoomout" else ((232, 246, 252) if self.preset == "archangel_aftermath_zoomout" else ((232, 246, 215) if self.preset == "chrono_aftermath_zoomout" else ((195, 232, 252) if self.preset == "solar_aftermath_zoomout" else ((240, 232, 205) if self.preset == "thunder_aftermath_zoomout" else ((210, 218, 228) if self.preset == "battlefield_breakout_zoomout" else (220, 255, 236)))))))))))))
                 fr = cv2.addWeighted(fr, 1.0 - bl, np.full_like(fr, fade_col), bl, 0)
             return _vignette(fr, self.w, self.h, 0.26)
         if self.preset == "slow_pull_out_ash":

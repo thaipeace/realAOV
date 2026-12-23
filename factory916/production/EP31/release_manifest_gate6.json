@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP31",
+  "packaged_at": "2026-12-23T17:11:00+0700",
+  "title": "[Fan-Made] NATALYA — Hiểm Họa Địa Ngục: Tia Sáng Tử Vong Xé Nát Ngục Tối & Khúc Ru Bộ Tộc Xưa! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP31/EP31_Natalya_HiemHoaDiaNguc_916_FanMade.mp4",
+      "sha256": "8588d11673099956a62a080887238579adf40c6f0d3a17c77ec8e8523d8a1030"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP31_Natalya_HiemHoaDiaNguc_916_FanMade.mp4",
+      "sha256": "8588d11673099956a62a080887238579adf40c6f0d3a17c77ec8e8523d8a1030"
+    },
+    "srt": {
+      "path": "factory916/production/EP31/EP31_Natalya_HiemHoaDiaNguc_916.srt",
+      "sha256": "1b3f3d8e2cd83e1cb0d058fb9df46b49b57aa90ef01183ade5337e89789cdc0f"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP31/EP31_cover_1080x1920.jpg",
+      "sha256": "a3218719ade5e74312591c8451c197f1d9ce40c905a4c7d85a6384333775396d"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP31/PUBLISH_PACKAGE_EP31.md",
+      "sha256": "9881b35180394dcf2112862f62cfc60347e718d3df8492beca2057c1c45b6fc8"
+    }
+  }
+}

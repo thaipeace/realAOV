@@ -2817,8 +2817,8 @@
     },
     "taara": {
       "name": "Taara",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP28",
+      "status": "gate6_done",
       "lore_status": "profile_and_cross_lore",
       "canon_anchor": "Nữ chiến tướng gốc Vương quốc Okka từng liên quan Tháp Quang Minh rồi cùng tộc nhân rơi vào sa đọa; cầm đại chùy luyện từ thép đen dãy núi Thép, căm ghét Gildur nhất đời, kết thân với Natalya và luôn xung phong dẫn quân đánh chiếm phương Bắc (từng đóng băng Kil'Groth và tiến đánh nhà Hoa Hồng Astrid).",
       "incoming_clues": [
@@ -2851,8 +2851,8 @@
     },
     "ormarr": {
       "name": "Ormarr",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP29",
+      "status": "gate6_done",
       "lore_status": "full_lore",
       "canon_anchor": "Chiến binh cuồng chiến mang biệt danh 'The Frenzy' của bộ tộc Rìu Máu (Bloody Axe) phương Bắc — kẻ luôn xung phong đầu tiên và rút lui sau cùng với song khí búa–kiếm bất khuất dù gục ngã bao nhiêu lần vẫn đứng dậy.",
       "incoming_clues": [
@@ -2875,8 +2875,8 @@
     },
     "preyta": {
       "name": "Preyta",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP30",
+      "status": "gate6_done",
       "lore_status": "profile_and_cross_lore",
       "canon_anchor": "Kỵ Sĩ Tai Ương từng thuộc Tháp Quang Minh nhưng cam tâm sa đọa vì phẫn nộ trước thái độ xem nhẹ sinh mạng nhân loại của Thần tộc; để dịch bệnh hoại tử ăn mòn đổi lấy sức mạnh ngang hàng ma tộc và âm thầm hợp tác với cội nguồn hắc ám khiến cả Veera phải dè chừng thăm dò.",
       "incoming_clues": [
@@ -2899,8 +2899,8 @@
     },
     "natalya": {
       "name": "Natalya",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP31",
+      "status": "gate6_done",
       "lore_status": "profile_and_cross_lore",
       "canon_anchor": "Nữ pháp sư Độc Nha Thú từng bị Tháp Quang Minh giam cầm và được Veera giải thoát; hòa hợp với môi trường Vực Hỗn Mang, thân với Taara và thường uống trà cùng Veera nhưng vẫn lặng lẽ ngân nga bài đồng dao ru con chờ tin bộ tộc cũ.",
       "incoming_clues": [

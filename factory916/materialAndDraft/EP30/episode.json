@@ -1,0 +1,406 @@
+{
+  "episode_id": "EP30",
+  "slug": "Preyta_KySiTaiUong_916",
+  "title": "[Fan-Made] PREYTA — Kỵ Sĩ Tai Ương: Ánh Sáng Bỏ Rơi Nhân Loại, Dịch Bệnh Đòi Nợ Thay! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Preyta (Kỵ Sĩ Tai Ương)",
+  "theme_accent_rgb": [
+    108,
+    244,
+    142
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 97.61,
+  "bgm": "assets/audio/bgm_preyta_plague_rider.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Cánh Đồng Biên Ải Phương Bắc (S2C ← Ormarr): Toán Thanh Tẩy Vô Cảm Của Tháp Quang Minh",
+      "start": 0.0,
+      "end": 6.91,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "BIÊN ẢI PHƯƠNG BẮC · TOÁN THANH TẨY QUANG MINH",
+      "lines": [
+        {
+          "id": "l01_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Thanh Tẩy",
+          "start": 0.36,
+          "duration": 6.19,
+          "mood": "Quát trầm lạnh ngạo mạn vô cảm tuyên bố lệnh Tháp Quang Minh thanh tẩy vùng biên ải nhiễm dịch sau chiến tranh",
+          "text": "Vùng đất này đã ô uế! Lệnh Tháp Quang Minh — thanh tẩy sạch lũ phàm nhân dị giáo!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Cơn Bi Phẫn Của Cựu Tư Tế Trước Ánh Sáng Vô Cảm",
+      "start": 6.91,
+      "end": 14.85,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3001,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dramatic dark-fantasy AAA CGI vertical close-up portrait in a bleak winter storm with drifting emerald plague mist and snowflakes (solo character, strictly NO distant small people): gaunt scarred fallen war-priest Preyta in his weathered dark pointed hood and cracked bronze priestly armor gazes straight into the camera with cold bitter sorrow and glowing emerald-green eyes as ghostly green miasma curls smoothly out of his gothic iron lantern censer-staff.",
+      "lines": [
+        {
+          "id": "l02_pr",
+          "cast_key": "preyta",
+          "speaker": "Preyta",
+          "start": 7.27,
+          "duration": 7.22,
+          "mood": "Trầm lạnh u uất bi phẫn chất vấn sâu cay khi hàng ngàn sinh mạng nhân loại chết lạnh mà ánh sáng Tháp Quang Minh bỏ mặc",
+          "text": "Thanh tẩy? Khi hàng ngàn sinh mạng nhân loại chết lạnh ở đây, ánh sáng Tháp Quang Minh đã ở đâu?!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức Tan Vỡ Đức Tin: Thần Tộc Xem Mạng Người Như Cỏ Rác",
+      "start": 14.85,
+      "end": 22.01,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 15.21,
+          "duration": 6.44,
+          "mood": "Trầm ấm xót xa khi kể lại quá khứ cựu tư tế Quang Minh tan vỡ đức tin trước thái độ xem nhẹ sinh mạng nhân loại của thần tộc",
+          "text": "Từng phụng sự Quang Minh, Preyta sa đọa khi thấy thần tộc xem mạng người như cỏ rác!"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Cuộc Hợp Tác Bí Mật (S2A ← Veera): Veera Dè Chừng Thăm Dò Sức Mạnh Dịch Bệnh",
+      "start": 22.01,
+      "end": 34.13,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_ve",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 22.37,
+          "duration": 11.4,
+          "mood": "Trầm mượt ma mị sắc sảo mang nét dè chừng thăm dò đầy ẩn ý khi hỏi về bí mật sức mạnh ngang ma tộc ẩn sau Preyta",
+          "text": "Dịch bệnh ăn mòn xác thịt mà ngang sức ma tộc… phía sau ngươi rốt cuộc giấu bí mật gì?"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Rồng Xương Dịch Bệnh Lướt Bầu Trời Biên Ải",
+      "start": 34.13,
+      "end": 41.68,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "lines": [
+        {
+          "id": "l05_pr",
+          "cast_key": "preyta",
+          "speaker": "Preyta",
+          "start": 34.49,
+          "duration": 6.83,
+          "mood": "Trầm lạnh kiên quyết mang sự chấp nhận bi tráng khi để hoại tử ăn mòn thân xác đổi lấy sức mạnh kéo thần linh vô cảm xuống bùn lầy",
+          "text": "Ta để hoại tử ăn mòn thân xác… chỉ để kéo lũ thần linh vô cảm xuống bùn lầy!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Thực Chiến Tầm Xa 12m Hơi Độc Hại: Luồng Khí Độc Quét Xuyên Tuyến Khiên Vàng",
+      "start": 41.68,
+      "end": 50.33,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_preyta_breath",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 20,
+      "face_lock": {
+        "max_frame": 20,
+        "ellipse": [
+          0.422,
+          0.184,
+          0.036,
+          0.028
+        ],
+        "track_box": [
+          0.34,
+          0.13,
+          0.51,
+          0.25
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3005,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash hiding Preyta's face. Kinetic dark-fantasy AAA CGI aerial ranged combat continuation of the exact starting frame over snowy mountains: hooded fallen priest Preyta holds steady atop his hovering skeletal black-bone Plague Wyvern with his face razor-sharp and dark wings beating slowly as the wyvern blasts an intensifying diagonal torrent of luminous emerald-green toxic breath straight down into the braced golden-armored Temple paladins below, corroding their shields amid billowing green vapor and swirling snow.",
+      "lines": [
+        {
+          "id": "l06_pr",
+          "cast_key": "preyta",
+          "speaker": "Preyta",
+          "start": 42.04,
+          "duration": 7.93,
+          "mood": "Lạnh giá phán xét từ trên cao khi điều khiển Rồng Xương thổi luồng Hơi Độc Hại quét thẳng xuống đội hình Veda",
+          "text": "Từ trên bầu trời này, hãy hít trọn hơi thở dịch bệnh mà ánh sáng các ngươi từng bỏ mặc!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Thực Chiến Tầm Xa Bom Hoại Tử: Nổ Cầu Độc Hất Văng & Ăn Mòn Giáp Thánh",
+      "start": 50.33,
+      "end": 56.34,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_preyta_bomb",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 20,
+      "face_lock": {
+        "max_frame": 20,
+        "ellipse": [
+          0.482,
+          0.153,
+          0.024,
+          0.019
+        ],
+        "track_box": [
+          0.4,
+          0.1,
+          0.56,
+          0.21
+        ]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3006,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring Preyta's face. Kinetic dark-fantasy AAA CGI aerial combat continuation of the exact starting frame above the snowy northern village: hooded priest Preyta hovers steadily high atop his skeletal black-bone Plague Wyvern with his face razor-sharp as golden crossbow bolts fly past below while the blazing incandescent emerald necrotic orb in the village square expands violently outward, knocking the red-cloaked Veda Captain and golden shield paladins further airborne amid flying ice shards and corrosive green smoke.",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Thanh Tẩy",
+          "start": 50.69,
+          "duration": 5.29,
+          "mood": "Hoảng loạn kinh hãi gào lên khi quả cầu Bom Hoại Tử nổ hất văng cả đội hình và khí độc ăn mòn cả giáp thánh",
+          "text": "Quả cầu hoại tử nổ hất văng cả đội hình — giáp thánh cũng đang bị khí độc ăn mòn rồi!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào 1 — Khai Mở Siêu Khuẩn: Hợp Nhất Rồng Xương & Bật Lá Chắn Dịch Bệnh",
+      "start": 56.34,
+      "end": 65.03,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "preyta_plague_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "lines": [
+        {
+          "id": "l08_pr",
+          "cast_key": "preyta",
+          "speaker": "Preyta",
+          "start": 56.7,
+          "duration": 7.97,
+          "mood": "Trầm vang uy áp lạnh gáy khi hợp nhất Rồng Dịch Bệnh khai mở lá chắn và cơn bão Siêu Khuẩn từ bầu trời",
+          "text": "Rồng Dịch Bệnh thức tỉnh! Trước làn sóng siêu khuẩn này, khiên ánh sáng chỉ là lớp giấy mỏng!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào 2 — Mưa Cầu Plasma Siêu Khuẩn Nghiền Nát Đội Thanh Tẩy (Im Lặng 4.0s)",
+      "start": 65.03,
+      "end": 69.03,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_preyta_plague",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v_facelock/s07b.mp4",
+      "max_frame": 18,
+      "face_lock": {
+        "max_frame": 18,
+        "ellipse": [
+          0.514,
+          0.214,
+          0.023,
+          0.018
+        ],
+        "track_box": [
+          0.43,
+          0.16,
+          0.6,
+          0.27
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "sfx_gain": 0.44,
+      "sfx_offset": 0.14,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3079,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO blinding flash covering Preyta's face. Epic slow-motion dark-fantasy AAA CGI climax continuation of the exact starting frame over the snowy battlefield: hooded fallen priest Preyta holds steady upper-center inside the shimmering emerald protective plague sphere atop his roaring black-bone Plague Wyvern with his face razor-sharp as incoming golden arrows shatter in sparks against the green barrier while cascading emerald plasma orbs rain downward, exploding across the snow and hurling five golden-armored Temple soldiers violently outward amid flying snow and green fire.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào 3 — Thung Lũng Phủ Sương Xanh & Sức Mạnh Bí Ẩn Khiến Vực Thẳm Dè Chừng",
+      "start": 69.03,
+      "end": 77.6,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "preyta_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 69.39,
+          "duration": 7.85,
+          "mood": "Trầm lạnh sâu lắng đầy bí ẩn khi làn sóng dịch bệnh nhấn chìm toán thanh tẩy và sức mạnh ẩn giấu của Preyta khiến cả Vực Thẳm phải dè chừng",
+          "text": "Làn sóng dịch bệnh nhấn chìm toán thanh tẩy — sức mạnh bí ẩn khiến cả Vực Thẳm phải dè chừng!"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Mở Đường S2C → Natalya [5/9]: Cửa Ngục Tháp Quang Minh Mở Toang & Khúc Ru Bộ Tộc",
+      "start": 77.6,
+      "end": 86.91,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_na",
+          "cast_key": "natalya",
+          "speaker": "Natalya",
+          "start": 77.96,
+          "duration": 8.65,
+          "mood": "Sắc sảo trầm lắng bí ẩn nhưng thoáng nét sâu lắng dịu buồn khi bước ra khỏi cửa ngục được Veera mở cùng Độc Nha Thú và nhớ khúc ru con bộ tộc cũ",
+          "text": "Veera đã mở cửa ngục rồi… Độc Nha Thú, đi thôi — ta vẫn nhớ mãi khúc ru bộ tộc xưa!"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở Đơn Tuyến S2C → Natalya [5/9] — Lời Phán Xét Của Kỵ Sĩ Tai Ương",
+      "start": 86.91,
+      "end": 92.81,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3009,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic chilling storm-lit photorealistic dark-fantasy AAA CGI vertical close-up portrait (solo character, strictly NO distant small people): gaunt scarred fallen war-priest Preyta under his tattered dark hood gazes coldly straight into the camera with luminous emerald-green eyes of tragic unforgiving judgment as eerie emerald plague wisps curl upward from his gothic iron lantern censer-staff amid falling winter snow and dark storm clouds.",
+      "lines": [
+        {
+          "id": "l11_pr",
+          "cast_key": "preyta",
+          "speaker": "Preyta",
+          "start": 87.27,
+          "duration": 5.04,
+          "mood": "Trầm lạnh buốt giá dứt khoát đầy bi phẫn như bản án phán xét trước khi cắt đen đột ngột",
+          "text": "Ánh sáng bỏ rơi nhân loại — dịch bệnh sẽ đòi nợ thay!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 92.81,
+      "end": 97.61,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "PREYTA — KỴ SĨ TAI ƯƠNG",
+    "question": "Season 2C (4/9): Kỵ Sĩ Tai Ương Preyta khiến cả Vực Thẳm dè chừng — còn Natalya bước ra khỏi ngục tối sẽ mang bí mật gì?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — Season 2C (4/9), Tập 5/9 Natalya sắp lên sóng!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "SIÊU KHUẨN DỊCH BỆNH",
+      "KỴ SĨ TAI ƯƠNG PREYTA"
+    ],
+    "thumbnail_kicker": "SEASON 2C · TẬP 4/9",
+    "summary": "Tập 4/9 của Season 2C: Quân Đoàn Vực Thẳm — Phẫn Nộ Phương Bắc & Điệp Viên Norman! Nối thẳng từ cánh đồng xác lạnh ngoài pháo đài Ormarr ở EP29: từng là vị tư tế tận tụy của Tháp Quang Minh, Preyta tan vỡ đức tin khi chứng kiến thần tộc coi mạng sống nhân loại như cỏ rác. Cam tâm để dịch bệnh hoại tử ăn mòn thân xác đổi lấy sức mạnh ngang hàng ma tộc và âm thầm hợp tác với cội nguồn hắc ám khiến ngay cả Veera cũng phải dè chừng thăm dò, Kỵ Sĩ Tai Ương cưỡi Rồng Xương Dịch Bệnh tung trọn Hơi Độc Hại, Bom Hoại Tử và cơn bão Siêu Khuẩn nghiền nát toán thanh tẩy Veda — ngay lúc Veera mở cửa ngục tối giải thoát nữ pháp sư Natalya cùng Độc Nha Thú!",
+    "alt_titles": [
+      "[Fan-Made] PREYTA — Kỵ Sĩ Tai Ương: Vì Sao Cựu Tư Tế Quang Minh Hóa Thân Thành Dịch Bệnh? #LienQuanMobile #Shorts",
+      "[Fan-Made] Bí Mật Khiến Veera Phải Dè Chừng: Siêu Khuẩn Của Kỵ Sĩ Rồng Xương Preyta! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Season 2C Tập 4/9: Preyta Nghiền Nát Toán Thanh Tẩy & Mở Đường Giải Thoát Natalya! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Không phải quái vật vô trí mà là cựu tư tế đau đớn trước sự vô cảm của Tháp Quang Minh — bạn nghĩ sức mạnh bí ẩn sau lưng Preyta khiến cả Veera dè chừng là gì? Tập 5/9 tiếp theo sẽ đón nữ pháp sư Natalya cùng Độc Nha Thú!"
+  }
+}

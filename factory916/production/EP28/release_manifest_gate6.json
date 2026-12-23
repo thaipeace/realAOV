@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP28",
+  "packaged_at": "2026-12-22T11:43:55+0700",
+  "title": "[Fan-Made] TAARA — Búa Cuồng Bạo: Phẫn Nộ Dãy Núi Thép & Thân Thể Thép Bất Bại | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP28/EP28_Taara_BuaCuongBao_916_FanMade.mp4",
+      "sha256": "936884dd86c783ac3343424038ae852c8100f2e964415219d600ae21533e6c5a"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP28_Taara_BuaCuongBao_916_FanMade.mp4",
+      "sha256": "936884dd86c783ac3343424038ae852c8100f2e964415219d600ae21533e6c5a"
+    },
+    "srt": {
+      "path": "factory916/production/EP28/EP28_Taara_BuaCuongBao_916.srt",
+      "sha256": "0befc9684b3ce63d421c2dcba85f3edb9a15d6b82fbb9980d568de24c6844963"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP28/EP28_cover_1080x1920.jpg",
+      "sha256": "25135c1487860c3cc3ddc523a4a2b0240e837ef229fc7119ab47a3f1eff0edf6"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP28/PUBLISH_PACKAGE_EP28.md",
+      "sha256": "9f71063868d1c4bf10bbbe387870f10eb9da059969dd9bcb1518cb58282307a9"
+    }
+  }
+}
