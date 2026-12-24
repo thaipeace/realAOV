@@ -1,24 +1,406 @@
 {
   "episode_id": "EP32",
   "slug": "Omen_QuyKiemDaXoa_916",
-  "title": "[Fan-Made] OMEN — Tiêu Đề Tập Phim | AOV Lore AI Cinema",
-  "hero": "Omen",
-  "duration_sec": 75.0,
-  "bgm": "assets/audio/bgm_ep32.wav",
-  "scenes": [],
+  "title": "[Fan-Made] OMEN — Quỷ Kiếm Dạ Xoa: Đánh Ngang Cơ Maloch & Sát Vực Lạnh Băng Hang Shadow! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Omen (Quỷ Kiếm Dạ Xoa)",
+  "theme_accent_rgb": [
+    255,
+    72,
+    82
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 92.38,
+  "bgm": "assets/audio/bgm_omen_shadow_cave.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Cấm Địa Hang Shadow (S2C ← Natalya EP31 s08): Toán Chiến Tướng Ma Tộc Xâm Nhập",
+      "start": 0.0,
+      "end": 8.4,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "CẤM ĐỊA HANG SHADOW · LÕI VỰC HỖN MANG",
+      "lines": [
+        {
+          "id": "l01_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Khiêu Chiến",
+          "start": 0.36,
+          "duration": 7.68,
+          "mood": "Cười nhạo ngạo mạn hung hăng khi dẫn toán ma tộc khiêu chiến xông vào cấm địa Hang Shadow đòi lấy đầu Omen",
+          "text": "Cấm địa Hang Shadow? Chỉ là hang đá của tên ẩn sĩ — hôm nay ta lấy đầu hắn!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Ánh Mắt Đỏ Lạnh Băng Của Thống Lĩnh Hang Shadow",
+      "start": 8.4,
+      "end": 16.18,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3201,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dramatic dark-fantasy AAA CGI vertical close-up portrait (solo character, strictly NO background soldiers): battle-scarred pale ashen-blue abyssal swordsman Omen with swept silver-white hair, glowing crimson chest runes, and spiked right obsidian pauldron gazes straight into the camera with chillingly calm, unblinking glowing blood-red eyes as dark cavern smoke and slow blood-red embers drift behind him inside Shadow Cave.",
+      "lines": [
+        {
+          "id": "l02_om",
+          "cast_key": "omen",
+          "speaker": "Omen",
+          "start": 8.76,
+          "duration": 7.06,
+          "mood": "Trầm lạnh điềm tĩnh đến rợn người pha chút thích thú lạnh lẽo khi nhận xét những kẻ xông vào Hang Shadow luôn gào rất to trước lúc lìa đời",
+          "text": "Kẻ nào bước vào Hang Shadow cũng gào rất to… nhất là ngay trước lúc lìa đời."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Tương Phản Rợn Người: Cuồng Bạo Ngoài Lưỡi Kiếm, Lạnh Băng Trong Nội Tâm",
+      "start": 16.18,
+      "end": 23.86,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 16.54,
+          "duration": 6.96,
+          "mood": "Trầm ấm đầy kịch tính lật mở bí mật tâm lý đáng sợ nhất của Omen: ra đòn cuồng bạo nhưng nội tâm lạnh băng và trí tuệ cực kỳ sắc bén",
+          "text": "Cuồng bạo điên cuồng khi chém giết, nhưng nội tâm Omen lại lạnh băng và sắc bén đến rợn người."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Trận Tỷ Thí Bất Phân Thắng Bại Với Ma Vương Maloch (S2A ← Maloch)",
+      "start": 23.86,
+      "end": 32.5,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_ma",
+          "cast_key": "maloch",
+          "speaker": "Maloch",
+          "start": 24.22,
+          "duration": 7.92,
+          "mood": "Cực trầm dày vang rền đầy uy áp kiêu ngạo nhưng công nhận thật lòng trước kẻ hiếm hoi đủ trí tuệ lẫn lưỡi kiếm đánh ngang tay với Ma Vương",
+          "text": "Khắp Vực Hỗn Mang, ngươi là kẻ hiếm hoi đủ trí tuệ lẫn lưỡi kiếm đánh ngang tay với ta!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Bùng Nổ Ấn Chú Sát Khí Trong Lòng Hang Shadow",
+      "start": 32.5,
+      "end": 39.72,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "lines": [
+        {
+          "id": "l05_om",
+          "cast_key": "omen",
+          "speaker": "Omen",
+          "start": 32.86,
+          "duration": 6.5,
+          "mood": "Lạnh giá sắc bén đầy coi thường bình thản khi kích hoạt Sát Khí đỏ rực thách thức đám khiêu chiến mặc giáp sắt",
+          "text": "Tự tin vào giáp sắt và số đông sao? Để xem các ngươi chịu nổi mấy đường kiếm!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Thực Chiến Sát Kiếm: Quất Xích Quỷ Kéo Giật Con Mồi Vào Tầm Chém",
+      "start": 39.72,
+      "end": 47.56,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_omen_beckon",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 20,
+      "face_lock": {
+        "max_frame": 20,
+        "ellipse": [
+          0.412,
+          0.171,
+          0.036,
+          0.025
+        ],
+        "track_box": [
+          0.33,
+          0.12,
+          0.49,
+          0.23
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3205,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash hiding Omen's face. Kinetic dark-fantasy AAA CGI melee combat continuation of the exact starting frame inside Shadow Cave: pale scarred swordsman Omen stands steady atop the dark basalt rock ledge with his silver hair and calm blood-red eyes razor-sharp while his glowing crimson demonic chain-whip pulls violently taut, dragging the two horned dark-iron shield raiders and hooded crossbowman further forward off balance amid flying gravel, flickering torches, and crackling crimson lightning sparks.",
+      "lines": [
+        {
+          "id": "l06_om",
+          "cast_key": "omen",
+          "speaker": "Omen",
+          "start": 40.08,
+          "duration": 7.12,
+          "mood": "Lạnh lẽo dứt khoát đầy kiểm soát khi quất dài xích kiếm Sát Kiếm móc kéo giật ngược con mồi vào tầm chém",
+          "text": "Chạy đi đâu? Khi lưỡi xích quỷ này móc tới, con mồi chỉ có thể bước vào tầm chém!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Thực Chiến Sát Niệm: Ánh Mắt Lạnh Băng Phản Ngược Đòn Rìu Bổ Cận Mặt",
+      "start": 47.56,
+      "end": 54.05,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_omen_parry",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 20,
+      "face_lock": {
+        "max_frame": 20,
+        "ellipse": [
+          0.502,
+          0.193,
+          0.036,
+          0.026
+        ],
+        "track_box": [
+          0.42,
+          0.14,
+          0.59,
+          0.25
+        ]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3206,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring Omen's face. Kinetic dark-fantasy AAA CGI melee parry continuation of the exact starting frame inside Shadow Cave: pale scarred swordsman Omen stands utterly motionless and calm inside his pulsing glowing dark-crimson runic barrier sphere with his silver hair and glowing blood-red eyes razor-sharp as flaming arrows shatter in sparks against the red sphere while the horned dark-iron Commander's cracking battle-axe rebounds violently backward in a shower of molten orange and crimson sparks.",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Khiêu Chiến",
+          "start": 47.92,
+          "duration": 5.77,
+          "mood": "Kinh hoàng thất sắc khi chiến phủ chém thẳng vào vòng khí Sát Niệm bị bật ngược vỡ nát mà ánh mắt Omen thậm chí không hề chớp",
+          "text": "Gì vậy?! Rìu chém thẳng vào hắn đều bật ngược lại — ánh mắt hắn thậm chí không hề chớp!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào 1 — Khai Mở Sát Vực: Trụ Kiếm Huyết Ấn & Xích Đỏ Khóa Chặt Đấu Trường Tử Thần",
+      "start": 54.05,
+      "end": 62.85,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "omen_arena_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "lines": [
+        {
+          "id": "l08_om",
+          "cast_key": "omen",
+          "speaker": "Omen",
+          "start": 54.41,
+          "duration": 8.08,
+          "mood": "Trầm lạnh sắc lẹm đầy thích thú rợn người khi cắm trụ kiếm Sát Vực khóa xích toàn bộ con mồi không còn lối thoát",
+          "text": "Vòng xích sát vực đã khóa chặt rồi — gào lên đi, tiếng thét của ngươi nghe thú vị lắm!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào 2 — Cơn Bão Liên Hoàn Trảm Sát Khí Trong Sát Vực (Im Lặng 4.0s)",
+      "start": 62.85,
+      "end": 66.85,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_omen_execute",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v_facelock/s07b.mp4",
+      "max_frame": 12,
+      "face_lock": {
+        "max_frame": 12,
+        "ellipse": [
+          0.5,
+          0.295,
+          0.036,
+          0.026
+        ],
+        "track_box": [
+          0.42,
+          0.24,
+          0.58,
+          0.35
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "sfx_gain": 0.44,
+      "sfx_offset": 0.14,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3279,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO blinding flash covering Omen's face. Epic slow-motion dark-fantasy AAA CGI melee climax continuation of the exact starting frame inside Shadow Cave: pale scarred swordsman Omen lunges forward cleanly in front of the glowing crimson chained Sword-Pillar with his calm blood-red eyes razor-sharp while his twin blazing crimson forearm scythe-blades expand blinding symmetrical blood-red crescent shockwaves and crimson lightning outward, hurling the horned Commander with his snapped axe and four dark-iron raiders violently backward across the burning runic floor amid flying rocks and red sparks.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào 3 — Hang Shadow Trở Lại Tĩnh Lặng Sau Cơn Bão Quỷ Kiếm",
+      "start": 66.85,
+      "end": 75.16,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "omen_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 67.21,
+          "duration": 7.59,
+          "mood": "Trầm sâu lạnh gáy khi khép lại màn hành quyết không một vết xước trong Hang Shadow và nhắc rằng Omen vẫn chưa hề chạm giới hạn",
+          "text": "Hang Shadow trở lại tĩnh lặng — kẻ cuồng sát bình tĩnh nhất Vực Thẳm vẫn chưa hề chạm giới hạn."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Mở Đường S2C → Zephys [7/9]: Kỷ Luật Quân Đội Lạnh Lẽo Của Lãnh Chúa Bất Tử",
+      "start": 75.16,
+      "end": 82.18,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_ze",
+          "cast_key": "zephys",
+          "speaker": "Zephys",
+          "start": 75.52,
+          "duration": 6.36,
+          "mood": "Trầm lạnh điềm đạm thờ ơ cô độc và sắc gọn kỷ luật quân đội khi tập luyện ngọn thương bất tử lúc rạng đông bên ngoài Hang Shadow",
+          "text": "Cả Vực Hỗn Mang chìm trong cuồng bạo… còn ta chỉ tin kỷ luật và mũi thương lạnh này!"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở Đơn Tuyến S2C → Zephys [7/9] — Lời Khẳng Định Lạnh Băng Của Quỷ Kiếm Dạ Xoa",
+      "start": 82.18,
+      "end": 87.58,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3209,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic chilling dark-fantasy AAA CGI vertical close-up portrait (solo character, strictly NO background soldiers): battle-scarred pale ashen-blue swordsman Omen with windswept silver-white hair and glowing crimson chest rune gazes straight into the camera with intensely glowing unblinking blood-red eyes of icy calm intelligence as glowing blood-red embers drift upward past his two symmetrical molten-cracked scythe-blade tips in the obsidian shadows of Shadow Cave.",
+      "lines": [
+        {
+          "id": "l11_om",
+          "cast_key": "omen",
+          "speaker": "Omen",
+          "start": 82.54,
+          "duration": 4.54,
+          "mood": "Trầm lạnh buốt giá dứt khoát tỉnh táo như bản án trước khi cắt đen đột ngột",
+          "text": "Cuồng sát chỉ là vỏ bọc — tỉnh táo mới gieo ác mộng!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 87.58,
+      "end": 92.38,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
   "outro_card": {
-    "title": "OMEN — LORE AI CINEMA",
-    "question": "Bình luận vị tướng bạn muốn xem ở tập tiếp theo!",
-    "cta": "Theo dõi để đón xem tập mới của vũ trụ Athanor!"
+    "title": "OMEN — QUỶ KIẾM DẠ XOA",
+    "question": "Season 2C (6/9): Omen cuồng bạo ngoài lưỡi kiếm nhưng tỉnh táo đến ngang cơ Maloch — còn Lãnh Chúa Bất Tử Zephys ẩn giấu nỗi đau nào sau kỷ luật sắt?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — Season 2C (6/9), Tập 7/9 Zephys sắp lên sóng!"
   },
   "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
     "thumbnail_lines": [
-      "OMEN",
-      "TRỖI DẬY"
+      "SÁT VỰC HANG SHADOW",
+      "QUỶ KIẾM DẠ XOA OMEN"
     ],
-    "thumbnail_kicker": "LORE OMEN · AI CINEMA",
+    "thumbnail_kicker": "SEASON 2C · TẬP 6/9",
+    "summary": "Tập 6/9 của Season 2C: Quân Đoàn Vực Thẳm — Phẫn Nộ Phương Bắc & Điệp Viên Norman! Hồi đáp thẳng lời cảnh báo của Taara về cấm địa Hang Shadow ở cuối EP31: một toán chiến tướng ma tộc ngạo mạn dám xông vào lãnh địa của kẻ thống lĩnh độc cư, để rồi đối mặt sự tương phản đáng sợ nhất Vực Hỗn Mang — bên ngoài vung cặp quỷ kiếm cẳng tay điên cuồng nhưng nội tâm Omen lại lạnh băng, sắc bén đến mức từng tỷ thí bất phân thắng bại với cả Ma Vương Maloch! Sau màn thanh trừng bằng Sát Khí, Sát Kiếm, Sát Niệm và đấu trường xích đỏ Sát Vực, ánh bình minh xám tro mở sang vị thống lĩnh kỷ luật nhất Vực Thẳm: Zephys!",
     "alt_titles": [
-      "[Fan-Made] OMEN — Tiêu Đề | AOV Lore AI Cinema"
-    ]
+      "[Fan-Made] OMEN — Quỷ Kiếm Dạ Xoa: Đánh Ngang Cơ Maloch & Bí Mật Nội Tâm Lạnh Băng! #LienQuanMobile #Shorts",
+      "[Fan-Made] Cấm Địa Hang Shadow: Kẻ Khiến Cả Ma Tộc Khiếp Sợ Tung Sát Vực Không Chớp Mắt! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Season 2C Tập 6/9: Omen Xé Nát Kẻ Xâm Nhập Hang Shadow & Mở Đường Đón Zephys! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Điều rợn người nhất ở Omen không phải sự cuồng bạo mà là nội tâm cực kỳ bình tĩnh và từng đánh ngang tay với cả Ma Vương Maloch! Bạn chờ màn ra mắt kỷ luật lạnh băng của Lãnh Chúa Bất Tử Zephys ở Tập 7/9 chứ?"
   }
 }

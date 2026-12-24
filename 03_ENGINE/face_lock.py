@@ -71,12 +71,16 @@ def run_facelock(ep: Episode, only_scene: str | None = None) -> Path | None:
         kf = _fit_cover(cv2.imread(str(kf_path)), W, H)
         cap = cv2.VideoCapture(str(raw_vid))
         max_f = int(fl.get("max_frame", 999))
+        skip_set = set(int(x) for x in fl.get("skip_frames", []))
         frames = []
-        while len(frames) < max_f:
+        raw_idx = 0
+        while raw_idx < max_f:
             ok, fr = cap.read()
             if not ok:
                 break
-            frames.append(_fit_cover(fr, W, H))
+            if raw_idx not in skip_set:
+                frames.append(_fit_cover(fr, W, H))
+            raw_idx += 1
         cap.release()
 
         face_specs = [{"label": sid, "ellipse": fl["ellipse"], "track_box": fl["track_box"]}]
@@ -99,6 +103,7 @@ def run_facelock(ep: Episode, only_scene: str | None = None) -> Path | None:
             pad = 95
             c0x, c0y = tx1 + tw * 0.5, ty1 + th * 0.5
 
+            min_corr = float(fl.get("min_corr", 0.55))
             for i in range(1, len(frames)):
                 g = cv2.cvtColor(frames[i], cv2.COLOR_BGR2GRAY)
                 sx1, sy1 = max(0, int(cur_x - pad)), max(0, int(cur_y - pad))
@@ -114,7 +119,8 @@ def run_facelock(ep: Episode, only_scene: str | None = None) -> Path | None:
                     _, mval, _, mloc = cv2.minMaxLoc(res)
                     if mval > best_val:
                         best_val, best_x, best_y, best_s = mval, sx1 + mloc[0], sy1 + mloc[1], cand_s
-                cur_x, cur_y, cur_s = best_x, best_y, best_s
+                if best_val >= min_corr:
+                    cur_x, cur_y, cur_s = best_x, best_y, best_s
                 dxs[i] = (cur_x + tw * cur_s * 0.5) - c0x
                 dys[i] = (cur_y + th * cur_s * 0.5) - c0y
                 scs[i] = cur_s

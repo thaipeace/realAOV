@@ -1,0 +1,74 @@
+# KỊCH BẢN ĐIỆN ẢNH AI CINEMA — EP33: ZEPHYS (LÃNH CHÚA BẤT TỬ · SEASON 2C [7/9])
+**Hệ sinh thái:** `VẠN CHUYỆN (VCH)` · **Series:** `AOV - BÌNH NGUYÊN KÝ` (`[Fan-Made · Dựa trên & Phóng tác]`) · **Định dạng:** `9:16 Vertical Shorts`
+
+---
+
+## Bản Đồ Liên Hoàn Season Playlist (`aov-lore-continuity` — Tập Đơn Tuyến `S2C [7/9]`)
+- **Season Playlist & Vị trí:**
+  - `S2C` `[7/9]` — *Season 2C: Quân Đoàn Vực Thẳm — Phẫn Nộ Phương Bắc & Điệp Viên Norman* (Nối thẳng sau `EP32 Omen` `[6/9]` và mở đường trực tiếp sang `EP34 Enzo` `[8/9]`)
+- **Loại Kết Mở:** **Đơn tuyến `S2C` (nối thẳng → `Enzo` `[8/9]`)** — sau khi **Zephys** giữ trọn kỷ luật thép dùng **`Đâm Lao`**, **`Liên Kích`** và cú giáng **`Không Kích`** quét tan đội tuần tra thanh trừng Veda làm phiền buổi tập thương sáng sớm của mình, mùi máu của các đọa lạc giả và tầng mây mưa che khuất bình minh lập tức đánh động một kẻ hành quyết cuồng tín dậy sớm nhất trên **Tháp Quang Minh**: **Enzo — Kẻ Hành Quyết** cùng sợi xích lưỡi hái bạc trắng lạnh lẽo.
+- **Dấu vết hồi đáp (`Incoming`):**
+  - `S2C ← Omen (EP32 s08)` (`s00`, `s01`): Nối thẳng cảnh bình minh xám tro trên pháo đài đá đen rìa biên ải thành bang tiền triều ở cuối `EP32` — giữa lúc **Zephys** đang duy trì thói quen tập luyện buổi sáng nghiêm ngặt nhất Vực Hỗn Mang, một toán tuần tra tinh nhuệ Tháp Quang Minh bất ngờ ập tới phá vỡ sự yên tĩnh.
+  - `S1 ← Nakroth (EP02)` (`s03`): Hồi đáp trọn vẹn liên kết chéo kinh điển giữa tiểu sử `Zephys` và `Nakroth` — trên cây cầu đá đen mưa lạnh, **Phán Quan Nakroth** (`nakroth_master_9x16.jpg`, giọng `Orus` đã khóa từ EP02) trực tiếp vạch trần việc Zephys hay tìm đến mình vì hứng thú với huyết mạch đặc biệt, đồng thời nhìn thấu vẻ bất cần bên ngoài chỉ đang che giấu nỗi đau mất người xưa.
+- **Dấu vết mở đường (`Outgoing`):**
+  - `S2C → Enzo [8/9]` (`s08`, `s09`): Trên hành lang đá cẩm thạch cao nhất **Tháp Quang Minh** lúc rạng đông vừa hửng nắng, **Enzo** (`enzo_master_9x16.jpg` khóa mới, giọng `Sadachbia` khóa mới) lạnh lùng nhìn về phía mây mưa đen phủ biên ải, cuộn sợi **xích lưỡi hái thanh trừng (`Câu Hồn`)** trên tay và coi những kẻ sa đọa là *"tác phẩm nghệ thuật"* tiếp theo — mở thẳng sang `EP34 Enzo [8/9]`.
+- **Kiểm tra Khóa Thời Gian & Cam Kết Dựa Trên – Phóng Tác:**
+  - ✅ Tướng gốc AOV hợp lệ (`zephys`, thuộc `124/124` tướng gốc Athanor, không thuộc 5 Collab ngoài).
+  - ✅ Tuân thủ tuyệt đối khóa nhân–quả & rào chắn canon (`continuity_check.py zephys` & `enzo`):
+    - **Giữ trọn khí chất cô độc, tự kỷ luật cao và nỗi đau mất người tình nhân chôn chặt sau lớp giáp:** Tuyệt đối không bốc đồng hay cuồng bạo kiểu Omen — mỗi câu thoại và thế thương đều gọn, lạnh, thờ ơ theo đúng nguyên tắc *"Thế giới chỉ có ta và phần còn lại"*.
+    - **Hồi đáp chuẩn chéo `S1 ↔ S2C` với Nakroth (`s03`)** mà không phá mốc thời gian `EP02`.
+    - **Không spoil sớm `EP34 Enzo`:** `s08` chỉ cài đặc điểm dậy sớm, ghét mây mưa che ánh sáng và thần thái cuồng tín nghệ thuật hành quyết của **Enzo**, giữ nguyên chi tiết bí mật bức tranh máu Florentino cất giấu cho `EP34`.
+  - ✅ **Nguồn nền tảng canon (`profile` của `zephys`, `nakroth`, `enzo` trong `aov_heroes_master.json` + đối chiếu canon gốc AOV vì trường `lore` trống):** Bám sát nguyên tác Lãnh Chúa Bất Tử xuất thân thành bang tiền triều, sau khi mất người tình nhân trở nên thờ ơ với cả thế giới, ghét bị quấy rầy ngoài giờ nhiệm vụ, giữ thói quen tập luyện buổi sáng kỷ luật nhất Vực Hỗn Mang và bị thu hút bởi huyết mạch của Nakroth — kết hợp **phóng tác điện ảnh** màn phá vây **Đội Tuần Tra Thanh Trừng Veda Trên Pháo Đài Biên Ải Tiền Triều Lúc Rạng Đông** tôn vinh trọn bộ 4 kỹ năng (*Bền Bỉ* chịu đòn càng cứng cáp bất hoại, *Đâm Lao* lướt tia chớp lam–tím xuyên thủng tuyến khiên, *Liên Kích* năm mũi thương liên hoàn chém vỡ giáp và hồi phục, *Không Kích* bật cao giáng thương sấm sét hất tung toàn bộ đội hình) — **0% liệt kê chiêu**.
+  - ✅ Không chứa bất kỳ từ khóa mạo danh hay nhãn cấm nào trong tiêu đề, lời thoại hay metadata.
+
+---
+
+## Bản Đồ Cài – Trả (Setup & Payoff) — Kỷ Luật Băng Giá Che Giấu Nỗi Đau Xưa, 0% Liệt Kê Chiêu
+1. **Setup (`s00`–`s03`):** Mở màn `00:00` In-Media-Res nối thẳng `EP32 s08`: trên nền pháo đài cổ bỏ hoang của thành bang tiền triều chìm trong sương sớm và mưa bụi xám xanh, toán tuần tra tinh nhuệ giáp vàng trắng của **Tháp Quang Minh** (chỉ huy kích vàng, 2 khiên binh và 2 nỏ thủ) tràn vào vây ráp đòi bắt sống *"tên đọa lạc giả biên ải"* (`s00`). Cận mặt **Zephys** (`s01`, `zephys_master_9x16.jpg`) xoay nhẹ mũi **Ngọn Thương Bất Tử** ánh lam tím, đôi mắt xanh băng thờ ơ lạnh lẽo buông lời khó chịu vì bị phá buổi tập luyện buổi sáng. Hồi ức hai nhịp (`s02`–`s03`) lật mở nguồn cơn sự thờ ơ: khoảnh khắc chàng chiến tướng thành bang xưa quỳ một gối dưới mưa cạnh khăn choàng/hoa tàn của người tình nhân đã khuất trước khi khép chặt trái tim sau lớp chiến giáp (`s02`), rồi cắt sang cuộc chạm mặt dưới mưa đêm cùng **Nakroth** (`nakroth_master_9x16.jpg`) — kẻ duy nhất nhìn thấu đằng sau vẻ bất cần và sự tò mò huyết mạch ấy là vết thương không bao giờ lành (`s03`)!
+2. **Payoff 1 — Đột Kích Cận Chiến Kỷ Luật: `Bền Bỉ`, `Đâm Lao` & `Liên Kích` (`s04`–`s06`):**
+   - `s04` (`slow_pull_out_firelight` — **Nội tại `Bền Bỉ`**): Trở lại pháo đài mưa rạng đông — mũi tên vàng găm rạn mặt đá và sượt qua giáp vai nhưng đường gân linh lực lam–tím trên ngực giáp **Zephys** càng bùng sáng rắn chắc như thép bất hoại!
+   - `s05` (`ai_i2v_zephys_dash` + `DoomspearCombatField("dash")` + Face-Lock — **Chiêu 1 `Đâm Lao`**): Xé gió như tia chớp xanh tím giữa làn mưa, **Zephys** lao thẳng mũi **Ngọn Thương Bất Tử** đâm xuyên chính diện bức tường khiên vàng Veda, hất tung hàng khiên binh trong chớp điện lam–tím!
+   - `s06` (`ai_i2v_zephys_flurry` + `DoomspearCombatField("flurry")` + Face-Lock — **Chiêu 2 `Liên Kích`**): Khi toán lính kích & nỏ thủ Veda áp sát vây quanh, **Zephys** xoay trục tung **5 mũi thương liên hoàn tàn ảnh lam–tím** tốc độ chóng mặt, đánh vỡ kích thánh và hút luồng linh khí phục hồi về giáp ngực trong ánh mắt vẫn lạnh băng!
+3. **Payoff 2 — Cao Trào 3 Nhịp Thương Hiệu `Không Kích` (`s07a`–`s07c`):**
+   - `s07a` (`zephys_skystrike_1080p` + `DoomspearSkyField` 1080p): Toàn thân **Zephys** ở khung dọc `1080p` bật tung cao giữa bầu trời mây mưa xám xanh, áo choàng chàm tung bay, hai tay giương cao **Ngọn Thương Bất Tử** rực sét lam–tím trong khi **vòng ấn trận `Không Kích`** khổng lồ sáng rực khóa chặt cả đội tuần tra phía dưới!
+   - `s07b` (`ai_i2v_zephys_skystrike` + `DoomspearCombatField("skystrike")` + Face-Lock, **Im Lặng `4.0s`**): Cú giáng **`Không Kích`** toàn lực — Zephys lao thẳng từ không trung cắm mạnh ngọn thương xuống trung tâm sân đá, kích nổ **sóng xung kích sấm sét lam–tím** xé vỡ nền pháo đài và hất văng cả tên chỉ huy lẫn 5 kỵ sĩ Veda lên không trung giữa mưa bão!
+   - `s07c` (`zephys_aftermath_zoomout`): Toàn cảnh aerial pháo đài đá cổ biên ải in sâu hố sấm sét lam–tím bốc khói xanh; khiên vàng gãy nát nằm rải rác trong mưa bụi khi bóng **Zephys** lặng lẽ quay lưng bước tiếp con đường cô độc.
+4. **Payoff 3 — Mở Đường Thẳng Sang `S2C → Enzo [8/9]` (`s08`–`s09`):** Hồi 4 gọn `≤ 8.5s` — chuyển cảnh rực sáng lên hành lang đá trắng cẩm thạch trên đỉnh **Tháp Quang Minh** lúc bình minh sớm nhất, **Enzo — Kẻ Hành Quyết** (`enzo_master_9x16.jpg`) trong áo choàng trắng–đỏ viền vàng đứng lạnh lùng nhìn về phía mây mưa đen đường biên ải, cuộn sợi **xích lưỡi hái bạc vàng (`Câu Hồn`)** trên tay và coi đám đọa lạc giả là *"tác phẩm"* tiếp theo (`s08`) → Cận mặt biểu tượng **Zephys** dưới mưa xám lạnh với đôi mắt xanh băng cô độc (`12 từ` — đúng triết lý tiểu sử gốc) → **Cắt đen đột ngột!**
+
+---
+
+## Phân Cảnh & Lời Thoại (`13 cảnh · 11 thoại Gemini TTS · ~90s` — 0% Liệt Kê Chiêu)
+
+| Cảnh | Hồi / Nhịp | Motion | Nhân vật & Thoại (Phương ngữ miền Nam, ≤ 20 từ/câu) |
+| :-: | :--- | :-: | :--- |
+| **s00** | Hook 00:00 — Pháo đài đá cổ biên ải thành bang tiền triều lúc rạng đông mưa bụi (`S2C ← Omen EP32 s08`): đội tuần tra tinh nhuệ giáp vàng trắng Veda tràn vào vây ráp | `B` (`rack_focus_drift`) | **Chỉ huy Tuần Tra (`chi_huy`):** *"Tên đọa lạc giả ở biên ải tiền triều kia! Bắt sống hắn về chịu tội trước Tháp Quang Minh!"* |
+| **s01** | Hook — Cận mặt **Zephys** xoay nhẹ mũi **Ngọn Thương Bất Tử** ánh lam tím dưới mưa lạnh, ánh mắt xanh băng thờ ơ khó chịu vì bị phá buổi tập sáng | `D` (`ai_i2v`) | **Zephys (`zephys`):** *"Ta đang tập luyện buổi sáng… đã bảo đừng quấy rầy khi ta không bận làm nhiệm vụ."* |
+| **s02** | Hồi 1 — Hồi ức bi kịch (`Canon`): dưới cơn mưa xám thành bang tiền triều xưa, chiến tướng **Zephys** quỳ lặng bên kỷ vật người tình nhân đã khuất trước khi đóng chặt trái tim | `B` (`pan_right_flashback`) | **Dẫn truyện (`nguoi_dan`):** *"Từ ngày mất người tình nhân nơi thành bang cũ, Zephys đóng chặt trái tim trong lớp giáp kỷ luật."* |
+| **s03** | Hồi 1 — Cuộc chạm mặt dưới mưa đêm (`Canon` & **`S1 ← Nakroth EP02`**): ánh chớp lam–đỏ quét qua cây cầu đá đen nơi **Nakroth** nhìn thấu lớp vỏ bất cần của **Zephys** | `C` (`static_hold_light_sweep`) | **Nakroth (`nakroth`):** *"Ngươi cứ bám theo huyết mạch của ta mãi… tưởng vẻ bất cần đó giấu nổi nỗi đau xưa sao?"* |
+| **s04** | Hồi 2 — Trở lại pháo đài mưa rạng đông: loạt tên thánh trượt lửa trên giáp vai nhưng đường gân linh lực **`Bền Bỉ`** trên ngực **Zephys** càng sáng rực bất hoại | `B` (`slow_pull_out_firelight`) | **Zephys (`zephys`):** *"Cứ bắn đi — thương tích càng nhiều, lớp giáp và ý chí này càng trở nên bất hoại!"* |
+| **s05** | Hồi 2 — Thực chiến **`Đâm Lao`**: lướt như tia chớp xanh tím giữa màn mưa, **Zephys** đâm thẳng mũi thương xuyên toạc bức tường khiên vàng Veda *(+ `DoomspearCombatField` + Face-Lock)* | `D` (`ai_i2v_zephys_dash` + Face-Lock) | **Zephys (`zephys`):** *"Đội hình khiên vàng quá chậm chạp — chỉ một cú đâm lao là đủ xé toạc chính diện!"* |
+| **s06** | Hồi 2 — Thực chiến **`Liên Kích`**: bị bao vây cận chiến, **Zephys** tung **5 mũi thương tàn ảnh lam–tím** tốc độ chớp giật đánh vỡ kích và giáp đối thủ *(+ `DoomspearCombatField` + Face-Lock)* | `D` (`ai_i2v_zephys_flurry` + Face-Lock) | **Chỉ huy Tuần Tra (`chi_huy`):** *"Hắn vung thương quá nhanh — năm mũi đâm liên hoàn chém vỡ sạch cả giáo lẫn giáp của chúng ta!"* |
+| **s07a** | Cao trào 1 — Khai mở **`Không Kích`**: toàn thân **Zephys** bật tung lên bầu trời mưa giông, giương cao **Ngọn Thương Bất Tử** tụ sét lam–tím khóa vòng ấn trận dưới đất *(+ `DoomspearSkyField` 1080p)* | `B` (`zephys_skystrike_1080p`) | **Zephys (`zephys`):** *"Tránh ra khỏi bầu trời của ta đi — cơn bão thương từ trên cao sẽ kết thúc trận này!"* |
+| **s07b** | Cao trào 2 — **Cú Giáng Thiên Lôi `Không Kích` Hất Tung Đội Hình Veda** *(Im lặng `4.0s`)*: **Zephys** lao thẳng từ không trung cắm thương kích nổ hố sấm sét lam–tím hất tung cả 5 kỵ sĩ Veda *(+ `DoomspearCombatField` + Face-Lock)* | `D` (`ai_i2v_zephys_skystrike` + Face-Lock) | *(Không thoại — tiếng gió rít lao xuống từ bầu trời, tiếng mũi thương cắm nát nền đá và vụ nổ sấm sét lam–tím vang rền!)* |
+| **s07c** | Cao trào 3 — Toàn cảnh aerial pháo đài biên ải tiền triều in hố sét lam–tím bốc khói giữa mưa bụi, bóng **Zephys** bước đi cô độc không quay đầu *(+ `zephys_aftermath_zoomout`)* | `B` (`zephys_aftermath_zoomout`) | **Dẫn truyện (`nguoi_dan`):** *"Giữa Vực Hỗn Mang hỗn loạn, Zephys bước đi cô độc — kẻ giữ kỷ luật khắc nghiệt nhất Vực Thẳm."* |
+| **s08** | Hồi 4 (`≤ 8.5s`) — Mở đường thẳng **`S2C → Enzo [8/9]`**: hành lang đá cẩm thạch trắng rực nắng sớm trên đỉnh **Tháp Quang Minh** — **Enzo** lạnh lùng cuộn sợi **xích lưỡi hái `Câu Hồn`** nhìn về phía mây mưa đen biên ải | `B` (`slow_pull_out_ash`) | **Enzo (`enzo`):** *"Mây mưa lại che khuất quang minh rồi… đám đọa lạc giả kia sẽ là tác phẩm tiếp theo của ta."* |
+| **s09** | Kết mở đơn tuyến **`S2C → Enzo [8/9]`** — Cận mặt **Zephys** dưới mưa xám lạnh bên mũi thương rực sáng lam–tím, ánh mắt xanh băng cô độc (`12 từ`) → **Cắt đen đột ngột** | `D` (`ai_i2v`) | **Zephys (`zephys`):** *"Thế giới chỉ có ta và phần còn lại — đừng lại gần."* |
+| **s10** | Outro Card Season 2C `VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ` + `[AOV Fan-Made · Dựa trên & Phóng tác]` + CTA `Season 2C (7/9) — Tập 8/9: Enzo · Kẻ Hành Quyết sắp lên sóng!` | `A` (`static_hold`) | *(CTA chuẩn Season 2C [7/9] nối thẳng Enzo)* |
+
+---
+
+## Kế Hoạch Tài Nguyên Sản Xuất (Triển Khai Sau Khi Duyệt Kịch Bản)
+- **Master Character Sheets (`02_CAST/character_sheets/`):**
+  - *Đã khóa sẵn (tận dụng 100%):*
+    - `zephys_master_9x16.jpg` ✅ *(khóa chuẩn từ EP32 Omen — chiến tướng bất tử cao `181cm` mặt trắng lạnh không che mũ, vòng sắt trán, giáp hắc diện thạch xanh lam–đen có gân linh lực lam–tím, áo choàng chàm rách & Ngọn Thương Bất Tử răng cưa rực ánh lam–tím)*
+    - `nakroth_master_9x16.jpg` ✅ *(khóa chuẩn từ EP02 Nakroth — xuất hiện trong hồi ức chạm mặt dưới mưa đêm ở `s03` nối mạch S1 ↔ S2C)*
+  - *Tạo mới & khóa chuẩn lâu dài cho Season 2C (`s08` & `EP34 Enzo [8/9]`):*
+    1. **`enzo_master_9x16.jpg`** — **Enzo · Kẻ Hành Quyết (`The Executioner`)** *(Thánh đồ Tháp Quang Minh cao `180cm` dáng thanh mảnh lạnh lùng quý tộc, gương mặt sắc sảo tái lạnh hầu như không bao giờ cười, mái tóc bạch kim–vàng nhạt rẽ gọn, đôi mắt vàng hổ phách cuồng tín băng giá, khoác áo choàng dài chiến sĩ giáo hội màu trắng tinh–đỏ thẫm thêu viền vàng kim sang trọng và găng tay da đen, hai tay quấn và nắm vũ khí biểu tượng **cặp lưỡi hái xích bạc–vàng (`Câu Hồn`)** tỏa ánh thánh quang sắc lạnh — phong cách AAA dark-fantasy CGI điện ảnh trưởng thành)*.
+- **Bảng giọng Gemini TTS (`02_CAST/cast.json` — `gemini-3.8-flash-tts`, 5 GIỌNG NAM TÁCH BIỆT HOÀN TOÀN):**
+  - *Đã khóa sẵn:* `zephys` (`Iapetus`) ✅ · `nakroth` (`Orus`) ✅ · `chi_huy` (`Fenrir`) ✅ · `nguoi_dan` (`Charon`) ✅.
+  - *Khóa mới lâu dài cho Season 2C (`EP33` & `EP34`):*
+    - **`enzo` (`Sadachbia`)** — giọng nam trẻ quý tộc miền Nam ~25 tuổi, sáng sắc lạnh, lịch lãm nhưng thấm đẫm vẻ cuồng tín nghệ thuật băng giá, ít cười *(khác hẳn giọng trầm của Zephys, Nakroth, Fenrir & Charon, không dùng `asetrate`/`atempo`)*.
+- **Hiệu ứng Sấm Sét Lam–Tím & Không Kích 1080p độc quyền (`03_ENGINE/gate4_compositor.py` & `gate3_audio.py`):**
+  - `DoomspearSkyField` (`zephys_skystrike_1080p`) — vòng ấn trận **`Không Kích`** xanh lam–tím xoay sáng dưới sân đá và tia sét linh lực hội tụ vào mũi thương trên bầu trời mưa ở `s07a`.
+  - `DoomspearCombatField` (`ai_i2v_zephys_dash`, `ai_i2v_zephys_flurry`, `ai_i2v_zephys_skystrike`, `zephys_aftermath_zoomout`) — vệt chớp xuyên phá **`Đâm Lao`** (`s05`), 5 vệt thương tàn ảnh tốc độ cao **`Liên Kích`** (`s06`), sóng xung kích hố sấm sét **`Không Kích`** (`s07b`), và tàn lửa lam–tím bay giữa mưa bụi (`s07c`).
+  - Âm thanh thương điện & mưa lạnh chuyên biệt (tiếng xé gió thương đâm lao, chuỗi 5 cú đâm thép liên kích tốc độ cao, tiếng lao không kích & sét đánh nổ đá trong `gate3_audio.py`) + BGM procedural sạch bản quyền `assets/audio/bgm_zephys_doomspear.wav`.

@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP32",
+  "packaged_at": "2026-12-24T11:00:07+0700",
+  "title": "[Fan-Made] OMEN — Quỷ Kiếm Dạ Xoa: Đánh Ngang Cơ Maloch & Sát Vực Lạnh Băng Hang Shadow! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP32/EP32_Omen_QuyKiemDaXoa_916_FanMade.mp4",
+      "sha256": "f93db5a28493da9e6e2ad754c6276ef08aef265538b12ef16082cfa3e461d32a"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP32_Omen_QuyKiemDaXoa_916_FanMade.mp4",
+      "sha256": "f93db5a28493da9e6e2ad754c6276ef08aef265538b12ef16082cfa3e461d32a"
+    },
+    "srt": {
+      "path": "factory916/production/EP32/EP32_Omen_QuyKiemDaXoa_916.srt",
+      "sha256": "3910b30580789775dc63104fca8ba9745f6db09e743da2a63ed1dea74a7cfffa"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP32/EP32_cover_1080x1920.jpg",
+      "sha256": "2378578e8c5e87f52636430a331dc16ac8a56f2a5d2a203a4fea6b1763cbcd3e"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP32/PUBLISH_PACKAGE_EP32.md",
+      "sha256": "0d4397f63938b274c8a6122a4bee3085ea1ed8285e973eff8a8b04fec8bc9bfb"
+    }
+  }
+}

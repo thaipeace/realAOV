@@ -1,0 +1,411 @@
+{
+  "episode_id": "EP33",
+  "slug": "Zephys_LanhChuaBatTu_916",
+  "title": "[Fan-Made] ZEPHYS — Lãnh Chúa Bất Tử: Kỷ Luật Lạnh Băng, Huyết Mạch Nakroth & Cú Giáng Không Kích! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Zephys (Lãnh Chúa Bất Tử)",
+  "theme_accent_rgb": [
+    112,
+    168,
+    255
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 82.31,
+  "bgm": "assets/audio/bgm_zephys_doomspear.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Pháo Đài Biên Ải Tiền Triều Lúc Rạng Đông (S2C ← Omen EP32 s08): Đội Tuần Tra Veda Ập Tới",
+      "start": 0.0,
+      "end": 6.1,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "BIÊN ẢI TIỀN TRIỀU · BUỔI TẬP RẠNG ĐÔNG",
+      "lines": [
+        {
+          "id": "l01_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Tuần Tra",
+          "start": 0.36,
+          "duration": 5.38,
+          "mood": "Quát gắt nghiêm nghị ra lệnh vây bắt khi đội tuần tra Tháp Quang Minh phát hiện Zephys trên pháo đài cổ biên ải",
+          "text": "Tên đọa lạc giả ở biên ải tiền triều kia! Bắt sống hắn về chịu tội trước Tháp Quang Minh!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Sự Thờ Ơ Lạnh Lẽo Của Kẻ Không Thích Bị Quấy Rầy",
+      "start": 6.1,
+      "end": 11.54,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3301,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dramatic dark-fantasy AAA CGI vertical close-up portrait in bleak ash-grey rain (solo character, strictly NO background soldiers): pale stoic death-knight Zephys wearing his open-faced dark-iron brow circlet and obsidian-cobalt plate armor gazes straight into the camera with cold indifferent glowing ice-blue eyes as raindrops fall steadily and glowing cyan-violet soul mist drifts off the serrated tip of his Abyssal Doomspear near the right edge.",
+      "lines": [
+        {
+          "id": "l02_ze",
+          "cast_key": "zephys",
+          "speaker": "Zephys",
+          "start": 6.46,
+          "duration": 4.72,
+          "mood": "Trầm lạnh thờ ơ điềm đạm pha chút khó chịu kín đáo vì bị phá vỡ thói quen tập luyện buổi sáng ngoài giờ làm nhiệm vụ",
+          "text": "Ta đang tập luyện buổi sáng… đã bảo đừng quấy rầy khi ta không bận làm nhiệm vụ."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức Thành Bang Tiền Triều & Nỗi Đau Mất Người Tình Nhân",
+      "start": 11.54,
+      "end": 18.67,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 11.9,
+          "duration": 6.41,
+          "mood": "Trầm ấm xót xa khi lật mở bi kịch mất người tình nhân nơi thành bang cũ khiến Zephys khép chặt trái tim trong lớp giáp kỷ luật",
+          "text": "Từ ngày mất người tình nhân nơi thành bang cũ, Zephys đóng chặt trái tim trong lớp giáp kỷ luật."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Cuộc Chạm Mặt Dưới Mưa Đêm (S1 ← Nakroth EP02): Huyết Mạch & Lớp Vỏ Bất Cần",
+      "start": 18.67,
+      "end": 26.0,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_nk",
+          "cast_key": "nakroth",
+          "speaker": "Nakroth",
+          "start": 19.03,
+          "duration": 6.61,
+          "mood": "Trầm lạnh sắc bén điềm tĩnh nhìn thấu tâm can khi vạch trần Zephys bám theo huyết mạch mình và che giấu nỗi đau mất người xưa sau vẻ bất cần",
+          "text": "Ngươi cứ bám theo huyết mạch của ta mãi… tưởng vẻ bất cần đó giấu nổi nỗi đau xưa sao?"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Bùng Sáng Gân Linh Lực Bền Bỉ Dưới Loạt Tên Thánh",
+      "start": 26.0,
+      "end": 32.52,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "lines": [
+        {
+          "id": "l05_ze",
+          "cast_key": "zephys",
+          "speaker": "Zephys",
+          "start": 26.36,
+          "duration": 5.8,
+          "mood": "Trầm lạnh kiên định không hề lay chuyển khi loạt tên sượt qua giáp nhưng lớp linh lực Bền Bỉ càng cháy sáng bất hoại",
+          "text": "Cứ bắn đi — thương tích càng nhiều, lớp giáp và ý chí này càng trở nên bất hoại!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Thực Chiến Đâm Lao: Tia Chớp Lam–Tím Xé Toạc Bức Tường Khiên Vàng",
+      "start": 32.52,
+      "end": 39.29,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_zephys_dash",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 16,
+      "face_lock": {
+        "max_frame": 16,
+        "ellipse": [
+          0.472,
+          0.286,
+          0.036,
+          0.031
+        ],
+        "track_box": [
+          0.39,
+          0.22,
+          0.56,
+          0.35
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3305,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash hiding Zephys's face. Kinetic dark-fantasy AAA CGI combat continuation of the exact starting frame on the rainy stone fortress battlement: armored death-knight Zephys holds steady mid-lunge with his unmasked pale stoic face and glowing ice-blue eyes razor-sharp while his blazing cyan-violet Abyssal Doomspear drives forward in a surge of sapphire-violet lightning, shattering the golden kite shields of the Veda pikemen below amid rain spray and electric blue sparks.",
+      "lines": [
+        {
+          "id": "l06_ze",
+          "cast_key": "zephys",
+          "speaker": "Zephys",
+          "start": 32.88,
+          "duration": 6.05,
+          "mood": "Lạnh gọn dứt khoát đánh giá đội hình khiên vàng chậm chạp rồi tung cú Đâm Lao xé toạc chính diện",
+          "text": "Đội hình khiên vàng quá chậm chạp — chỉ một cú đâm lao là đủ xé toạc chính diện!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Thực Chiến Liên Kích: 5 Mũi Thương Tàn Ảnh Chém Vỡ Sạch Giáo & Giáp",
+      "start": 39.29,
+      "end": 44.88,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_zephys_flurry",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 13,
+      "face_lock": {
+        "max_frame": 13,
+        "skip_frames": [
+          5,
+          6,
+          7
+        ],
+        "ellipse": [
+          0.524,
+          0.295,
+          0.032,
+          0.029
+        ],
+        "track_box": [
+          0.45,
+          0.24,
+          0.6,
+          0.36
+        ]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3306,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring Zephys's face. Kinetic dark-fantasy AAA CGI combat continuation of the exact starting frame on the rainy stone battlement: armored death-knight Zephys stands poised with his unmasked stoic face and glowing ice-blue eyes razor-sharp while five overlapping glowing cyan-violet Doomspear afterimage thrusts streak rapidly outward, snapping golden halberds and blasting sparks off the staggered Veda Captain and armored guards in driving rain.",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Tuần Tra",
+          "start": 39.65,
+          "duration": 4.87,
+          "mood": "Hoảng loạn thảng thốt khi năm mũi đâm Liên Kích của Zephys quá nhanh chém vỡ sạch cả giáo lẫn giáp của đội tuần tra",
+          "text": "Hắn vung thương quá nhanh — năm mũi đâm liên hoàn chém vỡ sạch cả giáo lẫn giáp của chúng ta!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào 1 — Khai Mở Không Kích: Bật Cao Giữa Bão Mưa & Khóa Vòng Ấn Trận Sấm Sét",
+      "start": 44.88,
+      "end": 50.77,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "zephys_skystrike_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "lines": [
+        {
+          "id": "l08_ze",
+          "cast_key": "zephys",
+          "speaker": "Zephys",
+          "start": 45.24,
+          "duration": 5.17,
+          "mood": "Trầm lạnh uy nghiêm dứt khoát từ trên bầu trời mưa giông tuyên bố cơn bão thương Không Kích sẽ chấm dứt trận đánh",
+          "text": "Tránh ra khỏi bầu trời của ta đi — cơn bão thương từ trên cao sẽ kết thúc trận này!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào 2 — Cú Giáng Thiên Lôi Không Kích Hất Tung Toàn Bộ Đội Tuần Tra (Im Lặng 4.0s)",
+      "start": 50.77,
+      "end": 54.77,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_zephys_skystrike",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v_facelock/s07b.mp4",
+      "max_frame": 15,
+      "face_lock": {
+        "max_frame": 15,
+        "ellipse": [
+          0.498,
+          0.428,
+          0.035,
+          0.03
+        ],
+        "track_box": [
+          0.42,
+          0.36,
+          0.58,
+          0.49
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "sfx_gain": 0.26,
+      "sfx_offset": 0.14,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3379,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO blinding flash covering Zephys's face. Epic slow-motion dark-fantasy AAA CGI climax continuation of the exact starting frame on the rainy stone fortress battlement: armored death-knight Zephys holds steady at impact center driving his blazing cyan-violet Abyssal Doomspear deep into the cracked stone floor with his unmasked stoic face razor-sharp as a colossal radial shockwave of sapphire-violet thunder and shattered stone erupts outward, launching the crimson-cloaked Veda Captain and five golden-armored soldiers airborne amid flying rain and electric sparks.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào 3 — Pháo Đài Mưa Bụi Im Ắng & Bước Chân Cô Độc Của Kẻ Kỷ Luật Nhất Vực Thẳm",
+      "start": 54.77,
+      "end": 63.72,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "zephys_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 55.13,
+          "duration": 8.23,
+          "mood": "Trầm sâu trang trọng khi khép lại cú Không Kích lạnh lùng và khắc họa sự cô độc tự kỷ luật khắc nghiệt nhất Vực Thẳm của Zephys",
+          "text": "Giữa Vực Hỗn Mang hỗn loạn, Zephys bước đi cô độc — kẻ giữ kỷ luật khắc nghiệt nhất Vực Thẳm."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Mở Đường S2C → Enzo [8/9]: Kẻ Hành Quyết Dậy Sớm Nhất Trên Tháp Quang Minh",
+      "start": 63.72,
+      "end": 71.79,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_en",
+          "cast_key": "enzo",
+          "speaker": "Enzo",
+          "start": 64.08,
+          "duration": 7.41,
+          "mood": "Sáng sắc lạnh quý tộc đầy vẻ cuồng tín nghệ thuật băng giá không hề cười khi nhìn mây mưa che ánh sáng và chọn đám đọa lạc giả làm tác phẩm hành quyết tiếp theo",
+          "text": "Mây mưa lại che khuất quang minh rồi… đám đọa lạc giả kia sẽ là tác phẩm tiếp theo của ta."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở Đơn Tuyến S2C → Enzo [8/9] — Triết Lý Cô Độc Của Lãnh Chúa Bất Tử",
+      "start": 71.79,
+      "end": 77.51,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3309,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic melancholic storm-lit photorealistic dark-fantasy AAA CGI vertical close-up portrait in cold ash-grey rain (solo character, strictly NO background soldiers): pale stoic death-knight Zephys wearing his open-faced dark-iron brow circlet and obsidian-cobalt armor gazes straight into the camera with cold indifferent glowing ice-blue eyes hiding quiet buried sorrow as fine raindrops fall past the glowing cyan-violet serrated spearhead of his Abyssal Doomspear.",
+      "lines": [
+        {
+          "id": "l11_ze",
+          "cast_key": "zephys",
+          "speaker": "Zephys",
+          "start": 72.15,
+          "duration": 4.86,
+          "mood": "Trầm lạnh thờ ơ cô độc tuyệt đối và dứt khoát trước khi cắt đen đột ngột",
+          "text": "Thế giới chỉ có ta và phần còn lại — đừng lại gần."
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 77.51,
+      "end": 82.31,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "ZEPHYS — LÃNH CHÚA BẤT TỬ",
+    "question": "Season 2C (7/9): Sau lớp giáp kỷ luật của Zephys là nỗi đau mất người xưa và bí mật huyết mạch Nakroth — còn Kẻ Hành Quyết Enzo sẽ mang cơn ác mộng nào?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — Season 2C (7/9), Tập 8/9 Enzo sắp lên sóng!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "KHÔNG KÍCH BẤT TỬ",
+      "LÃNH CHÚA ZEPHYS"
+    ],
+    "thumbnail_kicker": "SEASON 2C · TẬP 7/9",
+    "summary": "Tập 7/9 của Season 2C: Quân Đoàn Vực Thẳm — Phẫn Nộ Phương Bắc & Điệp Viên Norman! Nối thẳng từ cảnh rạng đông mưa bụi ngoài Hang Shadow ở cuối EP32: xuất thân từ thành bang tiền triều và từng chịu bi kịch mất người tình nhân, Lãnh Chúa Bất Tử Zephys khép chặt trái tim sau lớp giáp kỷ luật nghiêm ngặt nhất Vực Hỗn Mang — kẻ hay đến gần Nakroth vì tò mò huyết mạch nhưng bị chính vị Phán Quan nhìn thấu nỗi đau xưa! Đáp trả toán tuần tra Tháp Quang Minh dám phá buổi tập luyện sáng bằng trọn bộ Bền Bỉ, Đâm Lao, Liên Kích và cú giáng Không Kích sấm sét, dấu vết đọa lạc của Zephys lập tức lọt vào tầm ngắm của Kẻ Hành Quyết Enzo trên Tháp Quang Minh!",
+    "alt_titles": [
+      "[Fan-Made] ZEPHYS — Lãnh Chúa Bất Tử: Vì Sao Hay Bám Theo Nakroth & Nỗi Đau Mất Người Xưa? #LienQuanMobile #Shorts",
+      "[Fan-Made] Đừng Phá Buổi Tập Sáng Của Zephys: Cú Giáng Không Kích Sấm Sét Nghiền Nát Đội Tuần Tra! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Season 2C Tập 7/9: Zephys Quét Sạch Biên Ải & Đánh Động Kẻ Hành Quyết Enzo! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Bạn có bất ngờ khi Zephys mới là người tự kỷ luật nhất Vực Hỗn Mang và Nakroth chính là kẻ nhìn thấu vẻ bất cần bên ngoài của anh ta không? Tập 8/9 tiếp theo sẽ đón Kẻ Hành Quyết Enzo từ Tháp Quang Minh!"
+  }
+}

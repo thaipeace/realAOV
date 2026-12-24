@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP33",
+  "packaged_at": "2026-12-24T16:58:45+0700",
+  "title": "[Fan-Made] ZEPHYS — Lãnh Chúa Bất Tử: Kỷ Luật Lạnh Băng, Huyết Mạch Nakroth & Cú Giáng Không Kích! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP33/EP33_Zephys_LanhChuaBatTu_916_FanMade.mp4",
+      "sha256": "e72dd255b35e0e6a1cd4a494d79825ea85c03e5a8d40606566e0bade3ef22887"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP33_Zephys_LanhChuaBatTu_916_FanMade.mp4",
+      "sha256": "e72dd255b35e0e6a1cd4a494d79825ea85c03e5a8d40606566e0bade3ef22887"
+    },
+    "srt": {
+      "path": "factory916/production/EP33/EP33_Zephys_LanhChuaBatTu_916.srt",
+      "sha256": "dfdd788eb6d15d82ed89eacc6a95ad76378e1031cc2de0420013e39444435eef"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP33/EP33_cover_1080x1920.jpg",
+      "sha256": "ef179396b1104aaecebfa4fc37c95f6f0ca07887a51579f24b59f0e990886240"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP33/PUBLISH_PACKAGE_EP33.md",
+      "sha256": "0e26b65f2db4c825f956edc1f7337776daedfc1e443969c97e3118c2fff1453a"
+    }
+  }
+}

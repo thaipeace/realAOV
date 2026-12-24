@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP33",
+  "approved_by": "Chủ kênh",
+  "note": "Approved by user: lên prod",
+  "timestamp": "2026-12-24T16:58:43+0700",
+  "episode_json_sha256": "a468f535248e7f5df402fe45d1e8d16f55945f550b487cf41e7ffd4173832f6b",
+  "staging_mp4_sha256": "e72dd255b35e0e6a1cd4a494d79825ea85c03e5a8d40606566e0bade3ef22887",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

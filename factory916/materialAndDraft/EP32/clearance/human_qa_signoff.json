@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP32",
+  "approved_by": "Chủ kênh",
+  "note": "Approved by user: lên prod",
+  "timestamp": "2026-12-24T11:00:04+0700",
+  "episode_json_sha256": "d78b0af13c166a1425420c255bfdcf5f77fae0b3d11da6f00808f6ee1131ebdc",
+  "staging_mp4_sha256": "f93db5a28493da9e6e2ad754c6276ef08aef265538b12ef16082cfa3e461d32a",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

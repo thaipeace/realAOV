@@ -2923,8 +2923,8 @@
     },
     "omen": {
       "name": "Omen",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP32",
+      "status": "gate6_done",
       "lore_status": "profile_and_cross_lore",
       "canon_anchor": "Thống lĩnh độc cư trong Hang Shadow tăm tối; bên ngoài là kẻ cuồng sát khao khát tiếng gào của con mồi nhưng nội tâm khi chém giết lại lạnh băng tỉnh táo, sở hữu trí tuệ sắc bén và từng tỷ thí bất phân thắng bại với Ma Vương Maloch.",
       "incoming_clues": [
@@ -2947,8 +2947,8 @@
     },
     "zephys": {
       "name": "Zephys",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP33",
+      "status": "gate6_done",
       "lore_status": "profile_and_cross_lore",
       "canon_anchor": "Lãnh Chúa Bất Tử xuất thân từ thành bang tiền triều; sau khi mất người tình nhân thì trở nên thờ ơ lạnh lẽo với cả thế giới, giữ kỷ luật tập luyện nghiêm ngặt nhất Vực Hỗn Mang và đặc biệt bị thu hút bởi huyết mạch của Nakroth.",
       "incoming_clues": [
