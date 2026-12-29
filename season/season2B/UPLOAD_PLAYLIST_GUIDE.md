@@ -139,12 +139,12 @@ Cam kết nội dung & Miễn trừ trách nhiệm (Disclaimer): Video này là 
 
 ---
 
-### 🎬 PHIM ĐIỆN ẢNH TRỌN MÙA 16:9 — `SEASON 2B MOVIE` (`S2B_MOVIE` · YouTube Long-Form & Facebook Watch)
-- **Video Master 16:9:** `06_RENDERED_VIDEOS/S2B_MOVIE_Season2B_ThanhChienThapQuangMinh_LoiThanThienSuThanhHoa_169_FanMade.mp4` (`335.88s` · `5p36s` · `313.77 MB`)
+### 🎬 PHIM ĐIỆN ẢNH TRỌN MÙA 16:9 — `SEASON 2B MOVIE` (`S2B_MOVIE` · Bản V2 Liên Hoàn Chặt Chẽ · YouTube Long-Form & Facebook Watch)
+- **Video Master 16:9:** `06_RENDERED_VIDEOS/S2B_MOVIE_Season2B_ThanhChienThapQuangMinh_LoiThanThienSuThanhHoa_169_FanMade.mp4` (`417.32s` · `6p57s` · `357.61 MB`)
 - **Thumbnail 1280×720:** `factory169/production/S2B_MOVIE/S2B_MOVIE_thumbnail_1280x720.jpg`
 - **Phụ đề SRT:** `factory169/production/S2B_MOVIE/S2B_MOVIE_Season2B_ThanhChienThapQuangMinh_LoiThanThienSuThanhHoa_169.srt`
-- **Gói đăng tải chi tiết (đủ 29 mốc Chapters):** `factory169/production/S2B_MOVIE/PUBLISH_PACKAGE_S2B_MOVIE.md`
-- **Ghi chú phát hành:** Bản điện ảnh 16:9 dựng mới hoàn toàn theo cấu trúc 3 Chương đa tuyến (KHÔNG phải cắt ghép lại 9 tập Short 9:16), có thẻ chuyển Chương, thẻ địa danh, 14 chủ đề nhạc giao hưởng riêng, 2 lớp VFX đại cao trào **`ThunderSolarChronoField`** & **`HolyWarSanctuaryClimaxField`** hội tụ cả 7 vị thủ hộ Tháp Quang Minh, và Post-Credit mở đường đa tuyến **`S2C`**, **`S3A`** & **`S7B`**.
+- **Gói đăng tải chi tiết (đủ 35 mốc Chapters):** `factory169/production/S2B_MOVIE/PUBLISH_PACKAGE_S2B_MOVIE.md`
+- **Ghi chú phát hành:** Bản điện ảnh 16:9 V2 dựng theo 1 trục mưu kế xuyên suốt 3 Chương xoay quanh ván cờ nội gián của **Aleister** (KHÔNG phải cắt ghép lại 9 tập Short 9:16), cài sớm Tháp Trầm Tư & Ignis, nối liền cú phá kết giới → bản đồ 3 mặt trận đồng thời → Xeniel bàn giao cổng cho Jinna → Aleister phóng lửa đỏ đốt thư viện → cột Thánh Hỏa Trắng khiến Aleister sững sờ hội tụ 7 vị thủ hộ với **`ThunderSolarChronoField`** & **`HolyWarSanctuaryClimaxField`**, và Post-Credit mở đường đa tuyến **`S2C` (Phương Bắc)**, **`S3A` (Afata)** & **`S7B` (Helios)**.
 - **Tiêu đề chính (PA 1 — Khuyến nghị YouTube):**
   `[Fan-Made] SEASON 2B MOVIE — Thánh Chiến Tháp Quang Minh: Lôi Thần, Thiên Sứ & Thánh Hỏa | AOV Bình Nguyên Ký (16:9)`
 - **Tiêu đề A/B Test (PA 2 / PA 3):**

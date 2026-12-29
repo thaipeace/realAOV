@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP39",
+  "approved_by": "User",
+  "note": "User approved EP39 Zip Staging ('lên prod') - ready for Gate 6 Production",
+  "timestamp": "2026-12-28T17:56:24+0700",
+  "episode_json_sha256": "90a6ac3b06d3414e6171d4ef4bb56077ff64754434e34f11b01bfe03d7b1d5b2",
+  "staging_mp4_sha256": "70a90ecdef492be7edfb2bd2ed7d2c618ab84b51bcb9b82dca9c31faa8aeb5cc",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

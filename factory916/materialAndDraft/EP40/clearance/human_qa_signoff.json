@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP40",
+  "approved_by": "User",
+  "note": "User approved EP40 Grakk Season 2D Finale Staging ('lên prod') - ready for Gate 6 Production",
+  "timestamp": "2026-12-29T11:41:46+0700",
+  "episode_json_sha256": "63ac49bf4dfd658d7e1c9235ed32a25c88286aa429e01e52fdcbeb4333eb7f85",
+  "staging_mp4_sha256": "ebb6d2c50aad715f07fb8d65f93b20d687bb93f6995ddf23710bdc0b016903a9",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

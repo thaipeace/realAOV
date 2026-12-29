@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP36",
+  "approved_by": "Owner",
+  "note": "Approved Gate 5 Staging for EP36 Kriknak (S2D 2/6)",
+  "timestamp": "2026-12-28T10:38:18+0700",
+  "episode_json_sha256": "a2df93bef1cdce250867874ad490b608d26303b0d710e5c6aa84f226b454ceec",
+  "staging_mp4_sha256": "3e7a36b60b96c6a86c9ad333a75c222da545bb69d923a513057ece669d953bea",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

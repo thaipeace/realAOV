@@ -1,19 +1,19 @@
 {
   "episode_id": "S2A_MOVIE",
-  "packaged_at": "2026-12-21T09:20:00+0700",
+  "packaged_at": "2026-12-27T18:24:56+0700",
   "title": "[Fan-Made] SEASON 2A MOVIE — Khởi Nguyên Thần Ma: Edras, Volkath & Bốn Bóng Hồng Đọa Lạc | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
   "files": {
     "production_mp4": {
       "path": "factory169/production/S2A_MOVIE/S2A_MOVIE_Season2A_KhoiNguyenThanMa_ThanMaPhanLy_169_FanMade.mp4",
-      "sha256": "662a1d0413441863249395b442855d2ff07252b7ca9239558b7088cfe27617f3"
+      "sha256": "2edbdf2ee72a317a09a30b0bf84fa8844a8e1f99aaa512999df0cff3dfa7a161"
     },
     "rendered_mp4": {
       "path": "06_RENDERED_VIDEOS/S2A_MOVIE_Season2A_KhoiNguyenThanMa_ThanMaPhanLy_169_FanMade.mp4",
-      "sha256": "662a1d0413441863249395b442855d2ff07252b7ca9239558b7088cfe27617f3"
+      "sha256": "2edbdf2ee72a317a09a30b0bf84fa8844a8e1f99aaa512999df0cff3dfa7a161"
     },
     "srt": {
       "path": "factory169/production/S2A_MOVIE/S2A_MOVIE_Season2A_KhoiNguyenThanMa_ThanMaPhanLy_169.srt",
-      "sha256": "a09d3ce0dab5fbb76f710c827bdf5acb0845d9c13e6b6dca82e783306b4b8d75"
+      "sha256": "cd414d450945d88d7f41390928948e6939fc15355bc827221f511c9736c7ac89"
     },
     "thumbnail": {
       "path": "factory169/production/S2A_MOVIE/S2A_MOVIE_thumbnail_1280x720.jpg",
@@ -21,7 +21,7 @@
     },
     "publish_package": {
       "path": "factory169/production/S2A_MOVIE/PUBLISH_PACKAGE_S2A_MOVIE.md",
-      "sha256": "6041cd4f6834acce50f726d2eb7eac31301d5d80948ef24a8639cc0a5835894c"
+      "sha256": "7aec824e698d07ee8cf50cc2d9d81794ec02a41af3d686f54133c68d74d061e7"
     }
   }
 }

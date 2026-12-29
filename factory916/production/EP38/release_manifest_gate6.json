@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP38",
+  "packaged_at": "2026-12-28T16:01:25+0700",
+  "title": "[Fan-Made] MINA — Nữ Hoàng Lưỡi Hái: Ấn Chú Bị Ruồng Bỏ, Lời Thề Với Veera & Ma Lực Bóng Tối! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP38/EP38_Mina_NuHoangLuoiHai_916_FanMade.mp4",
+      "sha256": "4aa08151e179c8576ecb3783218a2c34bc6dcee7aa02a218d2df2c030975ccd7"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP38_Mina_NuHoangLuoiHai_916_FanMade.mp4",
+      "sha256": "4aa08151e179c8576ecb3783218a2c34bc6dcee7aa02a218d2df2c030975ccd7"
+    },
+    "srt": {
+      "path": "factory916/production/EP38/EP38_Mina_NuHoangLuoiHai_916.srt",
+      "sha256": "1dc56df795fd78991f438ca266f9bf65ed53457b10e60ff25c66473d262d0e98"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP38/EP38_cover_1080x1920.jpg",
+      "sha256": "4f66196c1f13faa4301c927e5f6de16ed4445ff36ae2f4103d70723491d2df45"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP38/PUBLISH_PACKAGE_EP38.md",
+      "sha256": "e08fcd53f08bda89519ad17c4bdea4dd6d4d2cea051a295c46f8d23920b44379"
+    }
+  }
+}

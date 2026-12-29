@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP34",
+  "approved_by": "Chủ kênh",
+  "note": "Approved Staging — lên prod",
+  "timestamp": "2026-12-25T13:43:19+0700",
+  "episode_json_sha256": "2bcc8d11ae8ed0264f2417f18556fbff4d71583c7c1628d338fa5ed33660f770",
+  "staging_mp4_sha256": "22c5dad10df04444ccbdd6242c60e1e95e0bd0b23de3cf3c8775e2d178610aa4",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

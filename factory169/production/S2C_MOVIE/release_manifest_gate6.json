@@ -1,0 +1,27 @@
+{
+  "episode_id": "S2C_MOVIE",
+  "packaged_at": "2026-12-26T14:20:47+0700",
+  "title": "[Fan-Made] SEASON 2C MOVIE — Quân Đoàn Vực Thẳm: Đêm Phá Vây Đèo Rìu Máu | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory169/production/S2C_MOVIE/S2C_MOVIE_Season2C_QuanDoanVucTham_DemPhaVayDeoRiuMau_169_FanMade.mp4",
+      "sha256": "0f957ab6a78189f9a9fb48d1c70075393f8407e82fc1b3de158945c0e76f1349"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_VIDEOS/S2C_MOVIE_Season2C_QuanDoanVucTham_DemPhaVayDeoRiuMau_169_FanMade.mp4",
+      "sha256": "0f957ab6a78189f9a9fb48d1c70075393f8407e82fc1b3de158945c0e76f1349"
+    },
+    "srt": {
+      "path": "factory169/production/S2C_MOVIE/S2C_MOVIE_Season2C_QuanDoanVucTham_DemPhaVayDeoRiuMau_169.srt",
+      "sha256": "a24f678601f886f77bd5fafe6d94e3765a4bf67ee95649baa5dbf199c0a1c213"
+    },
+    "thumbnail": {
+      "path": "factory169/production/S2C_MOVIE/S2C_MOVIE_thumbnail_1280x720.jpg",
+      "sha256": "a3bfa73deaed6e485ad0f41e2910aafb2afcfab0b21ec4b4a52008243daa6503"
+    },
+    "publish_package": {
+      "path": "factory169/production/S2C_MOVIE/PUBLISH_PACKAGE_S2C_MOVIE.md",
+      "sha256": "08428742c77c997cf5a28c15ea6784621d21766be611487851bd9f9dfd84f47b"
+    }
+  }
+}

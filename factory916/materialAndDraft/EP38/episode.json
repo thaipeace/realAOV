@@ -1,0 +1,384 @@
+{
+  "episode_id": "EP38",
+  "slug": "Mina_NuHoangLuoiHai_916",
+  "title": "[Fan-Made] MINA — Nữ Hoàng Lưỡi Hái: Ấn Chú Bị Ruồng Bỏ, Lời Thề Với Veera & Ma Lực Bóng Tối! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Mina (Nữ Hoàng Lưỡi Hái)",
+  "theme_accent_rgb": [
+    236,
+    98,
+    138
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 95.48,
+  "bgm": "assets/audio/bgm_mina_reaper_queen.wav",
+  "scenes": [
+    {
+      "id": "s00",
+      "act": "Mở màn — Hành Lang Đá Vực Hỗn Mang (S2D ← EP37 Mganga): Tên Hề Tự Nhận 'Cha Con' Chọc Trúng Nỗi Đau Mina",
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "hook_banner": "VỰC HỖN MANG · NỮ HOÀNG LƯỠI HÁI",
+      "lines": [
+        {
+          "id": "l01_mg",
+          "cast_key": "mganga",
+          "speaker": "Mganga",
+          "start": 0.36,
+          "duration": 8.14,
+          "mood": "Ranh mãnh ngọt xớt bệnh hoạn kiểu 'cha hiền' khi giơ ống huyết thanh mới trước lưỡi hái Mina",
+          "text": "Con gái ngoan của ta ơi… đừng vung lưỡi hái vội chứ, ta vừa pha xong huyết thanh mới cho con đấy!"
+        }
+      ],
+      "index": 0,
+      "start": 0.0,
+      "end": 8.86
+    },
+    {
+      "id": "s01",
+      "act": "Mở màn — Sát Khí Băng Giá Của Nữ Hoàng Lưỡi Hái",
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3801,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Chilling dark-fantasy AAA CGI vertical close-up portrait inside a shadowy obsidian Abyssal hall (solo character in razor-sharp focus, strictly NO background people): pale gothic Reaper Queen Mina with long flowing silver-white hair, piercing crimson-violet eyes, dark obsidian-crimson armored corset and a wicked crimson-edged demonic war-scythe blade gleaming beside her shoulder slowly narrows her icy eyes with lethal disdain as faint dark crimson embers and silver hair strands drift subtly in the cold dungeon air.",
+      "lines": [
+        {
+          "id": "l02_mn",
+          "cast_key": "mina",
+          "speaker": "Mina",
+          "start": 9.22,
+          "duration": 8.01,
+          "mood": "Trầm lạnh sắc bén đầy chán ghét và sát khí khi gầm cảnh cáo Mganga không được nhắc tới hai chữ cha con",
+          "text": "Câm miệng lại, Mganga! Ta chẳng phải con gái ai hết — thêm một chữ nữa, lưỡi hái này chém đôi ngươi!"
+        }
+      ],
+      "index": 1,
+      "start": 8.86,
+      "end": 17.59
+    },
+    {
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức Tân Liên Hiệp: Ấn Chú Lưỡi Hái Bị Cha Mẹ Ruồng Bỏ & Bóng Săn Của Lorion",
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "lines": [
+        {
+          "id": "l03_mn",
+          "cast_key": "mina",
+          "speaker": "Mina",
+          "start": 17.95,
+          "duration": 6.65,
+          "mood": "Trầm lắng băng giá pha uất ức sâu thẳm khi hồi tưởng nỗi đau bị gia đình bỏ mặc và bị Lorion săn đuổi",
+          "text": "Vì ấn chú lưỡi hái, cha mẹ bỏ mặc ta ngoài phố… rồi Lorion còn săn ta như một con mồi!"
+        }
+      ],
+      "index": 2,
+      "start": 17.59,
+      "end": 24.96
+    },
+    {
+      "id": "s03",
+      "act": "Hồi 1 — Hồi Ức Phòng Thí Nghiệm Đổ Nát: Veera Một Tay Chặn Lưỡi Hái Thu Phục Mina",
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 25.32,
+          "duration": 10.36,
+          "mood": "Trầm mượt ma mị đầy uy quyền quyến rũ khi chặn đứng lưỡi hái và thu nạp Mina vào Vực Hỗn Mang",
+          "text": "Quên gia đình giả tạo đó đi, Mina… hãy theo ta, trở thành Nữ Hoàng Lưỡi Hái của Vực Hỗn Mang!"
+        }
+      ],
+      "index": 3,
+      "start": 24.96,
+      "end": 36.04
+    },
+    {
+      "id": "s04",
+      "act": "Hồi 2 — Sân Pháo Đài Mưa Đêm: Che Chở Chú Mèo Hoang Nhỏ Trước Đội Thợ Săn Ập Tới",
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "lines": [
+        {
+          "id": "l05_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy",
+          "start": 36.4,
+          "duration": 6.51,
+          "mood": "Ngạo mạn khinh miệt đanh thép khi dẫn hai kỵ sĩ và một xạ thủ nỏ vây chặt Mina giữa sân mưa",
+          "text": "Hừ, con quái vật mang ấn chú Vực Thẳm! Vây chặt nó lại — cung thủ tuyến sau khóa góc bắn!"
+        }
+      ],
+      "index": 4,
+      "start": 36.04,
+      "end": 43.27
+    },
+    {
+      "id": "s05",
+      "act": "Hồi 2 — Thực Chiến Chiêu 1 Vũ Điệu Lưỡi Hái & Nội Tại Lưỡi Hái Phục Hận",
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_mina_whirl",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "face_lock": {
+        "ellipse": [
+          0.505,
+          0.365,
+          0.064,
+          0.04
+        ],
+        "track_box": [
+          0.38,
+          0.29,
+          0.62,
+          0.44
+        ],
+        "max_frame": 49
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3805,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring Mina's face. Kinetic dark-fantasy AAA CGI melee combat continuation of the exact starting frame inside a rain-drenched ruined stone fortress courtyard: silver-haired Reaper Queen Mina holds a steady commanding frontliner stance at center-left with her pale face and crimson-violet eyes locked razor-sharp facing forward while her colossal blazing crimson-and-gold war-scythe unleashes a sweeping circular crimson slash wave across the right, sending sparks exploding off the shields of two staggered armored knights in the rain.",
+      "lines": [
+        {
+          "id": "l06_mn",
+          "cast_key": "mina",
+          "speaker": "Mina",
+          "start": 43.63,
+          "duration": 7.78,
+          "mood": "Lạnh lẽo cuồng uy dứt khoát khi tích nội tại Phục Hận và vung Vũ Điệu Lưỡi Hái chém tan khiên địch",
+          "text": "Đánh càng mạnh, lưỡi hái ta càng rực đỏ! Đón lấy Vũ Điệu Lưỡi Hái và cơn thịnh nộ Phục Hận!"
+        }
+      ],
+      "index": 5,
+      "start": 43.27,
+      "end": 51.77
+    },
+    {
+      "id": "s06",
+      "act": "Hồi 2 — Thực Chiến Chiêu 2 Lưỡi Hái Tử Thần: Móc Ngược Cả Xạ Thủ Tuyến Sau",
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_mina_hook",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "face_lock": {
+        "ellipse": [0.375, 0.365, 0.056, 0.036],
+        "track_box": [0.27, 0.29, 0.48, 0.43],
+        "max_frame": 27
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3806,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring Mina's face. Kinetic dark-fantasy AAA CGI combat continuation of the exact starting frame in the rain-soaked fortress courtyard: silver-haired Reaper Queen Mina holds a steady commanding stance on the left with her icy face and crimson-violet eyes locked razor-sharp as glowing phantom crimson-violet spectral scythe hooks sweep across the courtyard yanking the panicked crossbowman and two armored knights violently inward toward her amid splashing rain and glowing scarlet sparks.",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy",
+          "start": 52.13,
+          "duration": 6.49,
+          "mood": "Hoảng hốt thất thanh gấp gáp khi cả xạ thủ tuyến sau bị Lưỡi Hái Tử Thần móc ngược về sát mặt Mina",
+          "text": "Lùi lại giữ tầm bắn! Chết tiệt — Lưỡi Hái Tử Thần của ả vừa móc ngược cả đội vào sát mặt rồi!"
+        }
+      ],
+      "index": 6,
+      "start": 51.77,
+      "end": 58.98
+    },
+    {
+      "id": "s07a",
+      "act": "Cao trào 1 — Khai Mở Ma Lực Bóng Tối: Xoáy Trận Khiêu Khích Toàn Đội Hình",
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "mina_dominion_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "lines": [
+        {
+          "id": "l08_mn",
+          "cast_key": "mina",
+          "speaker": "Mina",
+          "start": 59.34,
+          "duration": 7.09,
+          "mood": "Uy áp tàn khốc đầy quyền lực của Nữ Hoàng Lưỡi Hái khi khai mở xoáy trận Ma Lực Bóng Tối khiêu khích toàn đội",
+          "text": "Chạy đi đâu hả lũ con mồi? Quỳ xuống trước Ma Lực Bóng Tối — nhìn thẳng vào ta mà đánh!"
+        }
+      ],
+      "index": 7,
+      "start": 58.98,
+      "end": 66.79
+    },
+    {
+      "id": "s07b",
+      "act": "Cao trào 2 — Cú Trảm 10 Tầng Lưỡi Hái Phục Hận & Ma Lực Bóng Tối Quét Sạch Địch (Im Lặng 4.0s)",
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_mina_reap",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v_facelock/s07b.mp4",
+      "face_lock": {
+        "ellipse": [0.505, 0.235, 0.068, 0.044],
+        "track_box": [0.38, 0.16, 0.63, 0.32],
+        "max_frame": 49
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "sfx_gain": 0.28,
+      "sfx_offset": 0.14,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3879,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO blinding flash covering Mina's face. Epic slow-motion dark-fantasy AAA CGI climax continuation of the exact starting frame in the rain-lashed stone courtyard: silver-haired Reaper Queen Mina stands unshakable at upper-center with her pale face and glowing crimson-violet eyes locked razor-sharp and silver hair streaming behind her as a colossal concentric golden-crimson and black shadow scythe vortex erupts outward across the wet stone floor, blasting all three armored hunters violently airborne amid shattered steel shields, rain spray, and blazing scarlet-gold sparks.",
+      "lines": [],
+      "index": 8,
+      "start": 66.79,
+      "end": 70.79
+    },
+    {
+      "id": "s07c",
+      "act": "Cao trào 3 — Toàn Cảnh Hậu Chiến Mưa Đêm: Chút Dịu Dàng Dành Cho Chú Mèo Nhỏ",
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "mina_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 71.15,
+          "duration": 8.15,
+          "mood": "Trầm ấm sâu lắng đầy đồng cảm trước khoảnh khắc dịu dàng hiếm hoi của Nữ Hoàng Lưỡi Hái bên sinh vật bé nhỏ",
+          "text": "Dưới lưỡi hái băng giá, chỉ những sinh linh bé nhỏ mới chạm được chút dịu dàng còn sót lại trong Mina."
+        }
+      ],
+      "index": 9,
+      "start": 70.79,
+      "end": 79.66
+    },
+    {
+      "id": "s08",
+      "act": "Hồi 4 — Mở Đường Season 2D [5/6] → Zip: Tiểu Quỷ Vàng Tròn Mang Đồ Ăn Nịnh Nọt Sợ Giày Cao Gót",
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_zp",
+          "cast_key": "zip",
+          "speaker": "Zip",
+          "start": 80.02,
+          "duration": 5.42,
+          "mood": "Lanh lẹ nịnh nọt pha run rẩy nhát gan dễ thương khi ôm giỏ đồ ăn ngon ngước nhìn đôi giày cao gót của Mina",
+          "text": "Chị Mina ơi, em mang đồ ăn ngon tới nè… chị đừng lấy giày cao gót đá em nha!"
+        }
+      ],
+      "index": 10,
+      "start": 79.66,
+      "end": 85.8
+    },
+    {
+      "id": "s09",
+      "act": "Kết mở Đơn Tuyến (`S2D [4/6] → [5/6] Zip`) — Lời Cảnh Cáo Lạnh Băng Của Nữ Hoàng Lưỡi Hái",
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3809,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic dark-fantasy AAA CGI vertical close-up portrait inside the shadowy gothic Abyssal hall bathed in crimson-violet rim light (solo character, strictly NO background figures): silver-haired Reaper Queen Mina looks coldly down straight into the camera with piercing crimson-violet eyes, slight icy frown, long silver-white strands drifting gently in the dark air beside the wicked gleaming crimson-etched blade of her demonic war-scythe held upright in the foreground.",
+      "lines": [
+        {
+          "id": "l11_mn",
+          "cast_key": "mina",
+          "speaker": "Mina",
+          "start": 86.16,
+          "duration": 4.07,
+          "mood": "Lạnh băng dứt khoát đầy uy hiếp ngay trước khi cắt đen đột ngột",
+          "text": "Đừng ôm chân ta nữa, nhóc Zip… tránh xa đôi giày cao gót này ra!"
+        }
+      ],
+      "index": 11,
+      "start": 85.8,
+      "end": 90.68
+    },
+    {
+      "id": "s10",
+      "act": "Outro",
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": [],
+      "index": 12,
+      "start": 90.68,
+      "end": 95.48
+    }
+  ],
+  "outro_card": {
+    "title": "MINA — NỮ HOÀNG LƯỠI HÁI",
+    "question": "Bề ngoài băng giá căm ghét mọi lời nhắc về gia đình nhưng lại dịu dàng với sinh vật nhỏ — bạn thích màn Ma Lực Bóng Tối hay nỗi sợ giày cao gót của nhóc Zip hơn?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — Season 2D (4/6): Tập tiếp theo EP39 Zip — Tiểu Quỷ Tốc Độ!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "MA LỰC BÓNG TỐI",
+      "NỮ HOÀNG LƯỠI HÁI"
+    ],
+    "thumbnail_kicker": "SEASON 2D · TẬP 4/6",
+    "summary": "Tập 4/6 của Season 2D: Hậu Trường Vực Hỗn Mang — Trùng Độc, Vu Thuật & Ác Quỷ! Nối thẳng từ EP37 Mganga: vì ấn chú lưỡi hái hắc ám sau gáy, Mina bị cha mẹ ruồng bỏ ngoài phố, bị Lorion săn như con mồi rồi đẩy vào phòng thí nghiệm tra tấn của Mganga — trước khi được Nữ Hoàng Bóng Đêm Veera chặn lưỡi hái thu phục thành Nữ Hoàng Lưỡi Hái! Xem trọn bộ kỹ năng Đỡ đòn Lưỡi Hái Phục Hận, Vũ Điệu Lưỡi Hái, Lưỡi Hái Tử Thần và Ma Lực Bóng Tối của Mina, khoảnh khắc dịu dàng hiếm hoi bên chú mèo nhỏ, và màn chạm mặt nhóc tiểu quỷ Zip sợ giày cao gót mở đường sang tập 5/6!",
+    "alt_titles": [
+      "[Fan-Made] MINA — Nữ Hoàng Lưỡi Hái: Ấn Chú Bị Ruồng Bỏ, Lời Thề Với Veera & Nỗi Sợ Giày Cao Gót Của Zip! #LienQuanMobile #Shorts",
+      "[Fan-Made] Quá Khứ Đau Lòng Của Mina: Vì Sao Căm Ghét Lorion–Mganga Nhưng Lại Dịu Dàng Với Sinh Vật Nhỏ? | AOV Bình Nguyên Ký",
+      "[Fan-Made] Season 2D Tập 4/6: Nữ Hoàng Lưỡi Hái Mina Tung Ma Lực Bóng Tối & Mở Đường Sang Tiểu Quỷ Zip! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Nữ Hoàng Lưỡi Hái băng giá sẵn sàng chém đôi kẻ thù bằng 10 tầng Lưỡi Hái Phục Hận — nhưng lại dịu dàng với chú mèo nhỏ và là nỗi ám ảnh giày cao gót của nhóc Zip! Đón xem tập 5/6 EP39 Zip nhé!"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP36",
+  "packaged_at": "2026-12-28T10:38:21+0700",
+  "title": "[Fan-Made] KRIKNAK — Bọ Báo Tử: Chiếc Sừng Gãy Trước Excalibur, Hợp Hồn Cùng Marja & Hiểm Họa Không Trung! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP36/EP36_Kriknak_BoBaoTu_916_FanMade.mp4",
+      "sha256": "3e7a36b60b96c6a86c9ad333a75c222da545bb69d923a513057ece669d953bea"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP36_Kriknak_BoBaoTu_916_FanMade.mp4",
+      "sha256": "3e7a36b60b96c6a86c9ad333a75c222da545bb69d923a513057ece669d953bea"
+    },
+    "srt": {
+      "path": "factory916/production/EP36/EP36_Kriknak_BoBaoTu_916.srt",
+      "sha256": "1e5f11c33cddcaa65ae6c663df6e4dc2b5e9166daf0b3651d9957eee9d904bb3"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP36/EP36_cover_1080x1920.jpg",
+      "sha256": "82740ea9ef5072eb982c7224129e8f73114c0f496b523b0f16a8105cc94583dd"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP36/PUBLISH_PACKAGE_EP36.md",
+      "sha256": "8e2293a47a080fad3ee5abc477febb25d54df478d76edb3c6b63a2522ee5554c"
+    }
+  }
+}

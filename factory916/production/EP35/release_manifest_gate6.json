@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP35",
+  "packaged_at": "2026-12-25T16:33:38+0700",
+  "title": "[Fan-Made] RAZ — Quyền Vương: Nỗi Đau Đôi Tay Ăn Mòn, Mật Vụ Vua Thane & Cú Tả Xung Hữu Đột! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP35/EP35_Raz_QuyenVuong_916_FanMade.mp4",
+      "sha256": "b341e501767519b1e40939ec1df5ce9c6a4a910abc08e3b5514c8e4b4ece8073"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP35_Raz_QuyenVuong_916_FanMade.mp4",
+      "sha256": "b341e501767519b1e40939ec1df5ce9c6a4a910abc08e3b5514c8e4b4ece8073"
+    },
+    "srt": {
+      "path": "factory916/production/EP35/EP35_Raz_QuyenVuong_916.srt",
+      "sha256": "5d6c3f0a3a876210fd9a18847492417f732bb7d652c3ed3b7d85320a0dae04b7"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP35/EP35_cover_1080x1920.jpg",
+      "sha256": "1b53416f73a94b25b2c6c66281deef9d303d53af66896f84113c134c2b2fded3"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP35/PUBLISH_PACKAGE_EP35.md",
+      "sha256": "a1987f60dd26f4c7f9602bb0c7fb7038a27e92968333dc47851ba99534ec4836"
+    }
+  }
+}

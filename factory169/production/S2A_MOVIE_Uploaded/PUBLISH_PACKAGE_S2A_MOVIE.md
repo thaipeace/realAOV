@@ -10,38 +10,43 @@
 
 ## 2. Mô tả / Caption (Copy trực tiếp)
 ```text
-Bộ phim điện ảnh AI 16:9 trọn vẹn của Season 2A — Khởi Nguyên Thần Ma: Edras, Volkath & Bốn Bóng Hồng Đọa Lạc! Dựng mới hoàn toàn cho khung ngang 1920×1080 theo cấu trúc sử thi 3 Hồi đa tuyến: từ lời thề cổ đại của Edras & Tamyn trên Thánh Sơn Orphean, cú phản loạn long trời của Volkath, bi kịch Ngục U Ảnh của Marja, bước ngoặt dựng Tháp Linh Hồn của Kahlii, chiếc mặt nạ hào quang lạnh lẽo của Ilumia, thế cờ ma mị của Veera cùng thanh Quỷ Kiếm bất bại của Maloch — hội tụ trong Đại Chiến Thần Ma Phân Ly khi Edras Song Diện giáng thế chia đôi đại lục Athanor, và Post-Credit Veera – Aleister khai màn Season 2B!
+Bộ phim điện ảnh AI 16:9 trọn vẹn của Season 2A — Khởi Nguyên Thần Ma: Edras, Volkath & Bốn Bóng Hồng Đọa Lạc (Phiên bản V2 Liên Hoàn Chặt Chẽ)! Dựng mới theo 1 trục domino xuyên suốt 3 Chương: từ lời thề cổ đại của Edras & Tamyn, cú phản loạn của Volkath làm rò rỉ Cấm Địa bỏ trống Đại Điện, bản án của Ilumia kéo sụp đồng loạt Marja – Kahlii – Veera, thế cờ Lokheim giữa Maloch & Veera kích hoạt màn phá Ngục U Ảnh xé toang kết giới Thánh Sơn — hội tụ đủ 8/8 tướng vào Đại Chiến Thần Ma Phân Ly (Tamyn đối đầu Marja & Veera, Ilumia giáng Thần Trận đụng độ Volkath – Maloch, Kahlii nâng Binh Đoàn Linh Hồn cứu phàm nhân, Edras chứng kiến học trò tự hủy giác ngộ Song Diện giáng thế chia đôi đại lục Athanor) và Post-Credit Veera – Aleister khai màn Season 2B!
 
 ⏱️ Mốc thời gian (Chapters):
 00:00 Mở màn — Thánh Sơn Orphean Nứt Đôi Trong Bão Sét
-00:10 Mở màn — Volkath Bẻ Gãy Xiềng Xích Tháp Quang Minh
-00:17 Chương I — Lời Thề Cổ Đại Giữa Edras Và Tamyn
-00:33 Chương I — Quang Minh Tứ Đại Mỹ Nhân & Vết Nứt Veda
-00:44 Chương I — Đêm Khe Nứt Vực Thẳm: Niềm Tin Của Marja
-01:01 Chương I — Volkath Đánh Tan Thân Xác Sư Phụ Edras
-01:14 Chương I — Chiến Thần Tamyn Nén Hắc Ám Giữ Cấm Địa
-01:30 Chương I — Mùa Đông Truyền Quang Minh Thần Lực
-01:43 Chương II — Đại Điện Phán Quyết: Ilumia Đày Marja
-02:00 Chương II — Đáy Ngục U Ảnh: Marja Nuôi Bầy Ảnh Trùng
-02:09 Chương II — Oán Hồn Vực Thẳm Phá Tan Phong Ấn
-02:18 Chương II — Kahlii Rũ Bỏ Túi Da Rời Tháp Quang Minh
+00:08 Mở màn — Volkath Bẻ Gãy Xiềng Xích Tháp Quang Minh
+00:15 Chương I — Lời Thề Cổ Đại Giữa Edras Và Tamyn
+00:31 Chương I — Quang Minh Tứ Đại Mỹ Nhân & Mầm Chia Rẽ
+00:52 Chương I — Đêm Khe Nứt Vực Thẳm: Niềm Tin Của Marja
+01:09 Chương I — Volkath Đánh Tan Thân Xác Sư Phụ Edras
+01:22 Chương I — Hệ Quả Trực Tiếp: Tamyn Kẹt Giữ Cấm Địa
+01:36 Chương I — Mùa Đông Truyền Quang Minh Thần Lực
+01:47 Chương II — Đại Điện Phán Quyết: Ilumia Đày Marja
+02:04 Chương II — Cú Domino Điện Phán Quyết: Kahlii & Veera Chứng Kiến
+02:22 Chương II — Kahlii Rũ Bỏ Túi Da Rời Tháp Quang Minh
 02:35 Chương II — Nữ Thần Nghiệp Chướng Dựng Tháp Linh Hồn
 02:43 Chương II — Mặt Nạ Nữ Thần Ilumia & Cuộc Ly Tán Của Veera
-03:02 Chương II — Volkath Dựng Lokheim & Trao Quỷ Kiếm Cho Maloch
-03:20 Chương II — Nghịch Lý Ma Vương Bên Lòng Veera
-03:31 Chương II — Đôi Cánh Bất Bại Của Maloch Trỗi Dậy
-03:42 Chương II — Giác Ngộ Song Diện Của Edras
-03:50 Chương III — Đại Chiến Thần Ma Phân Ly Bùng Nổ
-03:59 Chương III — Tamyn Tung Thánh Thương Quy Tụ
-04:04 Chương III — Veera Phóng Mưa Lửa Tiểu Quỷ
-04:16 Chương III — Ilumia Kích Hoạt Thần Trận Giáng Trời
-04:24 Chương III — Volkath Bất Tử Ma Thân & Maloch Luyện Ngục
-04:36 Đại Cao Trào — Nhịp 1: Edras Song Diện Giáng Thế
-04:45 Đại Cao Trào — Nhịp 2: Kiếm Khí Song Diện Chia Đôi Bầu Trời
-04:48 Đại Cao Trào — Nhịp 3: Đại Lục Athanor Vĩnh Viễn Phân Ly
-04:59 Hồi Kết — Điện Cloud: Cuộc Đối Thoại Ilumia & Edras
-05:14 Hồi Kết — Tháp Linh Hồn, Oán Hồn Marja & Tầm Nhìn Maloch
-05:30 Post-Credit — Veera & Aleister Khai Màn Season 2B
+03:06 Chương II — Veera Sang Lokheim & Volkath Trao Quỷ Kiếm Cho Maloch
+03:23 Chương II — Nghịch Lý Ma Vương & Nước Cờ Phá Cổng Veda
+03:44 Chương II — Đáy Ngục U Ảnh: Marja Nuôi Bầy Ảnh Trùng
+03:53 Chương II — Oán Hồn Vực Thẳm Phá Tan Phong Ấn
+04:00 Chương III — Marja Xé Kết Giới Mở Đường Cho Quân Đoàn Lokheim
+04:09 Chương III — Đôi Cánh Bất Bại Của Maloch Tổng Tiến Công
+04:18 Chương III — Toàn Cảnh Ba Cực Chiến Trường Thánh Sơn
+04:29 Chương III — Tamyn Tung Thánh Thương Quy Tụ
+04:35 Chương III — Gọng Kìm Marja Đánh Thọc Sườn Tamyn
+04:47 Chương III — Veera Chớp Sơ Hở Phóng Mưa Lửa Tiểu Quỷ
+04:57 Chương III — Ilumia Kích Hoạt Thần Trận Giáng Trời
+05:05 Chương III — Volkath Bất Tử Ma Thân & Maloch Luyện Ngục
+05:17 Chương III — Kahlii Nâng Vòm Binh Đoàn Linh Hồn Cứu Phàm Nhân
+05:26 Chương III — Tàn Hồn Edras Chứng Kiến Học Trò Tự Hủy Diệt
+05:35 Chương III — Giác Ngộ Song Diện Của Edras
+05:43 Đại Cao Trào — Nhịp 1: Edras Song Diện Giáng Thế
+05:52 Đại Cao Trào — Nhịp 2: Kiếm Khí Song Diện Chia Đôi Bầu Trời
+05:56 Đại Cao Trào — Nhịp 3: Đại Lục Athanor Vĩnh Viễn Phân Ly
+06:07 Hồi Kết — Điện Cloud: Cuộc Đối Thoại Ilumia & Edras
+06:21 Hồi Kết — Bàn Cờ Hậu Chiến Athanor Đa Tuyến
+06:39 Post-Credit — Veera & Aleister Khai Màn Season 2B
 
 🤖 Hình ảnh, chuyển động và giọng nói trong video được tạo bằng công nghệ AI.
 

@@ -450,6 +450,237 @@ def _skystrike_thunder_slam(dur_s: float = 2.6, seed: int = 3330) -> np.ndarray:
     return (np.tanh((crack * 0.58 * np.exp(-t * 1.2) + sub + ring * 0.34) * 1.35) * 0.82 * _env(n, 0.005, 0.42)).astype(np.float32)
 
 
+def _chain_sickle_whip(dur_s: float = 1.6, seed: int = 3420) -> np.ndarray:
+    """High-tension steel chain rattle + razor-sharp curved sickle whip crack for Enzo (`Câu Hồn` / `Truy Bức`)."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 4600.0) / 1600.0) ** 2) + 0.55 * np.exp(-0.5 * ((f - 1650.0) / 520.0) ** 2)
+    rattle = np.fft.irfft(spec * bp, n).astype(np.float32)
+    rattle /= max(np.max(np.abs(rattle)), 1e-6)
+    links = (0.45 + 0.55 * (np.abs(np.sin(2 * np.pi * 19.0 * t)) ** 1.6)) * np.exp(-t * 1.45)
+    ring = (0.42 * np.sin(2 * np.pi * 1174.66 * t) + 0.28 * np.sin(2 * np.pi * 1760.0 * t)) * np.exp(-t * 3.0)
+    snap = np.sin(2 * np.pi * (185.0 * np.exp(-t * 6.5) + 42.0) * t) * np.exp(-t * 3.2) * 0.52
+    return (np.tanh((rattle * 0.56 * links + ring * 0.34 + snap) * 1.28) * 0.78 * _env(n, 0.005, 0.26)).astype(np.float32)
+
+
+def _execution_slash_burst(dur_s: float = 2.6, seed: int = 3430) -> np.ndarray:
+    """Phantom-speed Hành Quyết twin silver-sickle crescent cleave + golden-crimson cathedral shockwave for Enzo."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 3600.0) / 1500.0) ** 2) + 0.60 * np.exp(-0.5 * ((f - 780.0) / 340.0) ** 2)
+    slice_n = np.fft.irfft(spec * bp, n).astype(np.float32)
+    slice_n /= max(np.max(np.abs(slice_n)), 1e-6)
+    blade_ring = (0.44 * np.sin(2 * np.pi * 880.0 * t) + 0.34 * np.sin(2 * np.pi * 1318.51 * t) + 0.22 * np.sin(2 * np.pi * 2093.0 * t)) * np.exp(-t * 2.1)
+    sub = np.sin(2 * np.pi * (170.0 * np.exp(-t * 3.6) + 26.0) * t) * np.exp(-t * 1.45) * 0.70
+    return (np.tanh((slice_n * 0.56 * np.exp(-t * 1.3) + blade_ring * 0.42 + sub) * 1.32) * 0.80 * _env(n, 0.005, 0.40)).astype(np.float32)
+
+
+def _flame_fist_whoosh(dur_s: float = 1.6, seed: int = 3520) -> np.ndarray:
+    """Explosive fiery boxing chi punch + roaring ember vacuum blast for Raz (`Cú Đấm Chân Không` / `Cú Đấm Thăng Hoa`)."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 1400.0) / 850.0) ** 2) + 0.65 * np.exp(-0.5 * ((f - 380.0) / 210.0) ** 2)
+    roar = np.fft.irfft(spec * bp, n).astype(np.float32)
+    roar /= max(np.max(np.abs(roar)), 1e-6)
+    punch = np.sin(2 * np.pi * (210.0 * np.exp(-t * 5.8) + 42.0) * t) * np.exp(-t * 2.4) * 0.72
+    crackle = np.sin(2 * np.pi * (640.0 * np.exp(-t * 3.8) + 180.0) * t) * np.exp(-t * 2.8) * 0.36
+    return (np.tanh((roar * 0.56 * np.exp(-t * 1.4) + punch + crackle) * 1.30) * 0.80 * _env(n, 0.005, 0.28)).astype(np.float32)
+
+
+def _inferno_flurry_impact(dur_s: float = 2.6, seed: int = 3530) -> np.ndarray:
+    """Colossal twin-fist Tả Xung Hữu Đột blazing shockwave + shattering dark armor + heroic Norman brass surge for Raz."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 950.0) / 680.0) ** 2) + 0.75 * np.exp(-0.5 * ((f - 240.0) / 140.0) ** 2)
+    blast = np.fft.irfft(spec * bp, n).astype(np.float32)
+    blast /= max(np.max(np.abs(blast)), 1e-6)
+    sub = np.sin(2 * np.pi * (185.0 * np.exp(-t * 3.2) + 28.0) * t) * np.exp(-t * 1.35) * 0.76
+    flare = (0.38 * np.sin(2 * np.pi * 440.0 * t) + 0.28 * np.sin(2 * np.pi * 659.25 * t)) * np.exp(-t * 2.0)
+    return (np.tanh((blast * 0.60 * np.exp(-t * 1.1) + sub + flare * 0.32) * 1.35) * 0.82 * _env(n, 0.005, 0.42)).astype(np.float32)
+
+
+def _insect_wing_swarm(dur_s: float = 1.9, seed: int = 3620) -> np.ndarray:
+    """Chilling high-speed obsidian beetle wing buzz + venomous chitin click + eerie larval screech for Kriknak."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 1850.0) / 720.0) ** 2) + 0.65 * np.exp(-0.5 * ((f - 480.0) / 180.0) ** 2)
+    buzz_n = np.fft.irfft(spec * bp, n).astype(np.float32)
+    buzz_n /= max(np.max(np.abs(buzz_n)), 1e-6)
+    wing_mod = 0.55 + 0.45 * np.sin(2 * np.pi * 38.0 * t)
+    screech = np.sin(2 * np.pi * (920.0 * np.exp(-t * 2.4) + 240.0) * t) * np.exp(-t * 1.6) * 0.38
+    chitin = np.sin(2 * np.pi * (165.0 + 35.0 * np.sin(2 * np.pi * 19.0 * t)) * t) * np.exp(-t * 1.1) * 0.46
+    return (np.tanh((buzz_n * wing_mod * 0.54 + screech + chitin) * 1.25) * 0.78 * _env(n, 0.015, 0.26)).astype(np.float32)
+
+
+def _drone_dive_impact(dur_s: float = 2.6, seed: int = 3630) -> np.ndarray:
+    """Hiểm Họa Không Trung supersonic beetle dive shriek -> tectonic crypt floor slam + emerald-violet venom burst for Kriknak."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 1100.0) / 740.0) ** 2) + 0.80 * np.exp(-0.5 * ((f - 210.0) / 120.0) ** 2)
+    crater = np.fft.irfft(spec * bp, n).astype(np.float32)
+    crater /= max(np.max(np.abs(crater)), 1e-6)
+    sub = np.sin(2 * np.pi * (200.0 * np.exp(-t * 3.5) + 26.0) * t) * np.exp(-t * 1.3) * 0.80
+    venom = np.sin(2 * np.pi * (780.0 * np.exp(-t * 2.8) + 190.0) * t) * np.exp(-t * 2.1) * 0.32
+    return (np.tanh((crater * 0.62 * np.exp(-t * 1.1) + sub + venom) * 1.35) * 0.84 * _env(n, 0.005, 0.40)).astype(np.float32)
+
+
+def _voodoo_flask_shatter(dur_s: float = 1.6, seed: int = 3720) -> np.ndarray:
+    """Shattering alchemy glass vial -> toxic emerald acid hiss + eerie detuned jester music-box chime for Mganga."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    glass = (w * np.exp(-t * 18.0)) * 0.52
+    bubble = 0.55 + 0.45 * np.sin(2 * np.pi * 16.0 * t + 1.4 * np.sin(2 * np.pi * 5.0 * t))
+    hiss = w * np.exp(-t * 1.9) * bubble * 0.34
+    chime = (np.sin(2 * np.pi * 932.33 * t) * 0.24 + np.sin(2 * np.pi * 1318.51 * t) * 0.16 + np.sin(2 * np.pi * 622.25 * t) * 0.20) * np.exp(-t * 3.1)
+    return (np.tanh((glass + hiss + chime) * 1.22) * 0.76 * _env(n, 0.003, 0.28)).astype(np.float32)
+
+
+def _voodoo_detonation_blast(dur_s: float = 2.8, seed: int = 3730) -> np.ndarray:
+    """Độc Dược 5-stack voodoo snap -> colossal violet-green toxic detonation pillar + twisted bell resonance for Mganga."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 1050.0) / 720.0) ** 2) + 0.82 * np.exp(-0.5 * ((f - 200.0) / 115.0) ** 2)
+    blast = np.fft.irfft(spec * bp, n).astype(np.float32)
+    blast /= max(np.max(np.abs(blast)), 1e-6)
+    sub = np.sin(2 * np.pi * (195.0 * np.exp(-t * 2.8) + 27.0) * t) * np.exp(-t * 1.2) * 0.80
+    tritone = (0.32 * np.sin(2 * np.pi * 311.13 * t) + 0.28 * np.sin(2 * np.pi * 440.0 * t) + 0.18 * np.sin(2 * np.pi * 622.25 * t)) * np.exp(-t * 1.7)
+    return (np.tanh((blast * 0.64 * np.exp(-t * 1.0) + sub + tritone) * 1.36) * 0.84 * _env(n, 0.004, 0.44)).astype(np.float32)
+
+
+def _scythe_reap_slash(dur_s: float = 1.6, seed: int = 3820) -> np.ndarray:
+    """Heavy colossal obsidian-steel war-scythe whistling whirl + razor metallic crimson ring for Mina."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 1850.0) / 920.0) ** 2) + 0.75 * np.exp(-0.5 * ((f - 480.0) / 260.0) ** 2)
+    whirl = np.fft.irfft(spec * bp, n).astype(np.float32)
+    whirl /= max(np.max(np.abs(whirl)), 1e-6)
+    blade = (np.sin(2 * np.pi * (1480.0 * np.exp(-t * 3.2) + 520.0) * t) * 0.34 + np.sin(2 * np.pi * 2217.46 * t) * 0.16) * np.exp(-t * 2.5)
+    sub = np.sin(2 * np.pi * (150.0 * np.exp(-t * 3.4) + 36.0) * t) * np.exp(-t * 1.8) * 0.48
+    return (np.tanh((whirl * np.exp(-t * 1.6) * 0.56 + blade + sub) * 1.28) * 0.80 * _env(n, 0.005, 0.28)).astype(np.float32)
+
+
+def _dark_dominion_taunt(dur_s: float = 2.8, seed: int = 3830) -> np.ndarray:
+    """Ma Lực Bóng Tối abyssal scythe ground slam -> crimson vortex roar + metallic shockwave burst for Mina."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 980.0) / 680.0) ** 2) + 0.85 * np.exp(-0.5 * ((f - 190.0) / 110.0) ** 2)
+    roar = np.fft.irfft(spec * bp, n).astype(np.float32)
+    roar /= max(np.max(np.abs(roar)), 1e-6)
+    sub = np.sin(2 * np.pi * (210.0 * np.exp(-t * 2.9) + 26.0) * t) * np.exp(-t * 1.15) * 0.82
+    steel = (0.30 * np.sin(2 * np.pi * 587.33 * t) + 0.24 * np.sin(2 * np.pi * 830.61 * t) + 0.16 * np.sin(2 * np.pi * 1174.66 * t)) * np.exp(-t * 1.9)
+    return (np.tanh((roar * 0.62 * np.exp(-t * 1.0) + sub + steel) * 1.38) * 0.84 * _env(n, 0.004, 0.44)).astype(np.float32)
+
+
+def _zip_gobble_vortex(dur_s: float = 2.0, seed: int = 3920) -> np.ndarray:
+    """Khí Thôn dimensional cyan vacuum suction sweep + elastic bloat puff resonance for Zip."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 1250.0) / 720.0) ** 2) + 0.80 * np.exp(-0.5 * ((f - 320.0) / 180.0) ** 2)
+    suck = np.fft.irfft(spec * bp, n).astype(np.float32)
+    suck /= max(np.max(np.abs(suck)), 1e-6)
+    p = t / max(dur_s, 1e-4)
+    # Upward suction sweep into dimensional pop!
+    sweep = np.sin(2 * np.pi * (140.0 + 480.0 * (p ** 1.6)) * t) * (0.32 + 0.40 * np.sin(np.pi * p))
+    sub = np.sin(2 * np.pi * (90.0 + 110.0 * np.exp(-((p - 0.72) / 0.14) ** 2)) * t) * 0.48
+    return (np.tanh((suck * (0.40 + 0.55 * p) + sweep + sub) * 1.24) * 0.80 * _env(n, 0.015, 0.25)).astype(np.float32)
+
+
+def _zip_roll_bounce_boom(dur_s: float = 3.2, seed: int = 3930) -> np.ndarray:
+    """Lăn Long Lóc supersonic golden-cyan orb roll -> double obsidian wall-bounce shockwave for Zip."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 620.0) / 420.0) ** 2) + 0.90 * np.exp(-0.5 * ((f - 150.0) / 90.0) ** 2)
+    rumble = np.fft.irfft(spec * bp, n).astype(np.float32)
+    rumble /= max(np.max(np.abs(rumble)), 1e-6)
+    hit1 = np.exp(-np.maximum(0.0, t - 0.22) * 3.8) * (t >= 0.22)
+    hit2 = np.exp(-np.maximum(0.0, t - 1.55) * 3.2) * (t >= 1.55)
+    sub = (np.sin(2 * np.pi * (220.0 * np.exp(-np.maximum(0.0, t - 0.22) * 4.0) + 28.0) * t) * hit1 * 0.84 +
+           np.sin(2 * np.pi * (245.0 * np.exp(-np.maximum(0.0, t - 1.55) * 3.6) + 26.0) * t) * hit2 * 0.78)
+    orb = np.sin(2 * np.pi * (310.0 + 180.0 * np.sin(t * 7.5)) * t) * np.exp(-t * 0.55) * 0.24
+    return (np.tanh((rumble * 0.58 * np.exp(-t * 0.65) + sub + orb) * 1.34) * 0.84 * _env(n, 0.006, 0.42)).astype(np.float32)
+
+
+def _grakk_chain_hook(dur_s: float = 1.9, seed: int = 4020) -> np.ndarray:
+    """Xích Ma Quái heavy rusted iron chain rattle -> metallic barbed hook snag & violent yank for Grakk."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 2450.0) / 1100.0) ** 2) + 0.70 * np.exp(-0.5 * ((f - 680.0) / 340.0) ** 2)
+    rattle = np.fft.irfft(spec * bp, n).astype(np.float32)
+    rattle /= max(np.max(np.abs(rattle)), 1e-6)
+    clinks = (0.55 + 0.45 * np.sin(2 * np.pi * 22.0 * t)) * np.exp(-t * 1.1)
+    snag = np.exp(-np.maximum(0.0, t - 0.34) * 5.2) * (t >= 0.34)
+    iron = (np.sin(2 * np.pi * 740.0 * t) * 0.38 + np.sin(2 * np.pi * 1108.73 * t) * 0.24 + np.sin(2 * np.pi * 1567.98 * t) * 0.16) * snag
+    sub = np.sin(2 * np.pi * (175.0 * np.exp(-np.maximum(0.0, t - 0.34) * 3.8) + 30.0) * t) * snag * 0.74
+    return (np.tanh((rattle * clinks * 0.56 + iron + sub) * 1.32) * 0.82 * _env(n, 0.005, 0.28)).astype(np.float32)
+
+
+def _grakk_devour_vortex(dur_s: float = 3.2, seed: int = 4030) -> np.ndarray:
+    """Nuốt Chửng cavernous hollow-belly soul furnace vacuum roar + eerie ghostly spirit wail for Grakk."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 540.0) / 360.0) ** 2) + 0.92 * np.exp(-0.5 * ((f - 135.0) / 80.0) ** 2)
+    roar = np.fft.irfft(spec * bp, n).astype(np.float32)
+    roar /= max(np.max(np.abs(roar)), 1e-6)
+    p = t / max(dur_s, 1e-4)
+    sub = np.sin(2 * np.pi * (42.0 + 38.0 * np.sin(np.pi * p) + 12.0 * np.sin(t * 6.5)) * t) * 0.76
+    wail = (np.sin(2 * np.pi * (246.94 + 95.0 * np.sin(t * 2.8)) * t) * 0.22 + np.sin(2 * np.pi * (369.99 - 60.0 * p) * t) * 0.16) * (0.4 + 0.6 * np.sin(np.pi * p))
+    return (np.tanh((roar * (0.55 + 0.35 * np.sin(np.pi * p)) + sub + wail) * 1.34) * 0.84 * _env(n, 0.012, 0.42)).astype(np.float32)
+
+
 def run_gate3(ep: Episode) -> Path:
     total_dur = float(ep.data["duration_sec"])
     n_total = int(total_dur * SR)
@@ -616,7 +847,7 @@ def run_gate3(ep: Episode) -> Path:
             _add(sfx, _chrono_chime(2.0, 587.33), st + 0.45, 0.30)
         elif mtheme == "s2_final_schism":
             # Grand Act III Mythological Climax: Tamyn, Veera, Ilumia, Volkath+Maloch & Dual-Form Edras!
-            is_peak = preset in ("holy_spear_convergence_1080p", "cataclysm_array_1080p", "mythic_schism_climax_1080p", "ai_i2v_schism_impact", "battlefield_breakout_zoomout")
+            is_peak = preset in ("holy_spear_convergence_1080p", "cataclysm_array_1080p", "soul_legion_1080p", "mythic_schism_climax_1080p", "ai_i2v_schism_impact", "battlefield_breakout_zoomout")
             ch = [110.0, 164.81, 220.0, 293.66, 440.0] if is_peak else [82.41, 146.83, 220.0, 293.66, 349.23]
             _add(bgm, _pad(ch, dur + 0.15, 0.15, 0.35, shimmer=0.16 if is_peak else 0.10), st, 0.46 if is_peak else 0.40)
             for ts in np.arange(st + 0.10, en - 0.20, 0.54):
@@ -630,6 +861,10 @@ def run_gate3(ep: Episode) -> Path:
             elif preset == "cataclysm_array_1080p":
                 _add(sfx, _celestial_horn(2.2, 164.81), st + 0.20, 0.34)
                 _add(sfx, _chrono_chime(2.0, 659.25), st + 0.35, 0.34)
+            elif preset == "soul_legion_1080p":
+                _add(sfx, _temple_bell(2.6, 164.81), st + 0.22, 0.34)
+                _add(sfx, _chrono_chime(2.2, 587.33), st + 0.45, 0.30)
+                _add(sfx, _riser(max(1.8, dur - 0.6), 130.0, 740.0), st + 0.30, 0.22)
             elif preset == "mythic_schism_climax_1080p":
                 _add(sfx, _riser(max(2.4, dur - 0.5), 110.0, 920.0), st + 0.35, 0.32)
                 _add(sfx, _celestial_horn(2.6, 146.83), st + 0.25, 0.38)
@@ -815,6 +1050,258 @@ def run_gate3(ep: Episode) -> Path:
         elif mtheme == "s3_outro_echo":
             # Delayed serene platinum-gold coda chord after hard black cut
             _add(bgm, _pad([73.42, 146.83, 220.0, 293.66], max(0.6, dur - 0.45), 0.70, 1.2, shimmer=0.06), st + 0.40, 0.16)
+        elif mtheme == "s2c_prologue_north":
+            # S2C_MOVIE Opening: Lokheim obsidian war table & undercover spy Raz memorizing the Northern invasion plan
+            _add(bgm, _pad([65.41, 98.0, 130.81, 155.56, 196.0], dur + 0.15, 0.40, 0.50, shimmer=0.07), st, 0.31)
+            for ts in np.arange(st + 0.35, en - 0.35, 1.05):
+                _add(bgm, drum, ts, 0.24)
+            _add(sfx, _boom(2.0, 118.0, 30.0), st + 0.25, 0.36)
+            _add(sfx, _whoosh(min(3.0, dur), 3601, 0.34), st + 0.15, 0.44)
+        elif mtheme == "s2c_gilded_greed":
+            # Gildur's gilded White-Red City hubris, Jinna's Linh Chau bell & Iron Mountains betrayal
+            _add(bgm, _pad([73.42, 110.0, 146.83, 220.0], dur + 0.15, 0.38, 0.50, shimmer=0.08), st, 0.29)
+            _add(sfx, _golden_gong(2.4, 164.81, 3602 + int(sc.get("index", 0))), st + 0.28, 0.34)
+            if sc.get("id") == "s02":
+                _add(sfx, _temple_bell(2.6, 130.81), st + max(0.8, dur * 0.48), 0.32, pan=0.18)
+            else:
+                _add(sfx, _whoosh(min(2.6, dur), 3603, 0.35), st + max(0.8, dur * 0.45), 0.36)
+        elif mtheme == "s2c_iron_wrath":
+            # Taara's Iron Mountains steel rage smashing Gildur's Golden Outpost
+            _add(bgm, _pad([61.74, 92.50, 123.47, 185.0, 246.94], dur + 0.15, 0.20, 0.38, shimmer=0.12), st, 0.41)
+            for ts in np.arange(st + 0.14, en - 0.24, 0.54):
+                _add(bgm, drum, ts, 0.31)
+            _add(sfx, _forge_hammer_slam(2.1, 110.0, 3604), st + 0.24, 0.52)
+            _add(sfx, _molten_steel_roar(2.2, 3605), st + 0.36, 0.42, pan=-0.16)
+            _add(sfx, _golden_gong(2.0, 174.61, 3606), st + max(1.2, dur * 0.50), 0.34, pan=0.20)
+        elif mtheme == "s2c_bloody_axe":
+            # Bloody Axe Viking warhorns & Ormarr's unbreakable snow fortress stand
+            is_frenzy = preset == "ai_i2v_ormarr_frenzy"
+            _add(bgm, _pad([65.41, 98.0, 146.83, 196.0, 293.66], dur + 0.15, 0.22, 0.40, shimmer=0.12 if is_frenzy else 0.08), st, 0.41 if is_frenzy else 0.33)
+            for ts in np.arange(st + 0.15, en - 0.25, 0.52 if is_frenzy else 0.78):
+                _add(bgm, drum, ts, 0.32 if is_frenzy else 0.25)
+            _add(sfx, _viking_warhorn(2.6, 98.0, 3605 + int(sc.get("index", 0))), st + 0.22, 0.40 if is_frenzy else 0.34)
+            if is_frenzy:
+                _add(sfx, _nordic_stun_slam(1.9, 130.81, 3606), st + 0.28, 0.54)
+                _add(sfx, _boom(2.1, 210.0, 28.0), st + 0.30, 0.50)
+        elif mtheme == "s2c_plague_dirge":
+            # Preyta's bitter necrotic dirge, Plague Wyvern wings & emerald acid storm
+            is_plague = preset == "ai_i2v_preyta_plague"
+            _add(bgm, _pad([58.27, 87.31, 116.54, 155.56, 207.65], dur + 0.15, 0.32, 0.48, shimmer=0.10 if is_plague else 0.06), st, 0.40 if is_plague else 0.30)
+            _add(sfx, _wyvern_roar(2.4, 3608 + int(sc.get("index", 0))), st + 0.26, 0.42 if is_plague else 0.30)
+            if is_plague:
+                for ts in np.arange(st + 0.16, en - 0.24, 0.58):
+                    _add(bgm, drum, ts, 0.28)
+                _add(sfx, _plague_acid_burst(2.0, 3609), st + 0.28, 0.50)
+                _add(sfx, _boom(2.0, 175.0, 28.0), st + 0.25, 0.46)
+        elif mtheme == "s2c_natalya_lullaby":
+            # Natalya's haunting lost-tribe lullaby motif erupting into emerald Death Ray prison break
+            is_beam = preset == "ai_i2v_natalya_beam"
+            _add(bgm, _pad([61.74, 92.50, 123.47, 185.0, 246.94], dur + 0.15, 0.35, 0.55, shimmer=0.11 if is_beam else 0.06), st, 0.40 if is_beam else 0.27)
+            lull = [493.88, 440.0, 369.99, 329.63, 369.99, 440.0]
+            for k, ts in enumerate(np.arange(st + 0.45, en - 0.45, 0.92 if is_beam else 1.25)):
+                _add(bgm, _note(lull[k % len(lull)], 0.85, 3.0), ts, 0.056, pan=-0.18 if k % 2 else 0.18)
+            _add(sfx, _nether_beast_hiss(2.0, 3610 + int(sc.get("index", 0))), st + 0.30, 0.38 if is_beam else 0.26)
+            if is_beam:
+                _add(sfx, _death_laser_beam(2.8, 3611), st + 0.24, 0.54)
+                _add(sfx, _boom(2.0, 195.0, 28.0), st + 0.26, 0.46)
+        elif mtheme == "s2c_shadow_omen":
+            # Shadow Cave icy-lucid steel tension & Omen's Death's Beckon crimson chain hunt
+            is_hunt = preset == "ai_i2v_omen_execute"
+            _add(bgm, _pad([55.0, 82.41, 110.0, 146.83, 164.81], dur + 0.15, 0.25, 0.42, shimmer=0.11 if is_hunt else 0.05), st, 0.41 if is_hunt else 0.29)
+            if is_hunt:
+                for ts in np.arange(st + 0.14, en - 0.24, 0.52):
+                    _add(bgm, drum, ts, 0.31)
+                _add(sfx, _demon_chain_lash(1.9, 3613), st + 0.22, 0.52, pan=-0.15)
+                _add(sfx, _abyssal_blade_flurry(2.4, 3614), st + 0.38, 0.48, pan=0.16)
+                _add(sfx, _boom(2.0, 200.0, 26.0), st + 0.26, 0.48)
+            else:
+                _add(sfx, _demon_chain_lash(1.6, 3612), st + 0.42, 0.28)
+        elif mtheme == "s2c_zephys_discipline":
+            # Cold dawn rain, disciplined military pulse & Zephys's Death from Above skystrike
+            is_strike = preset == "ai_i2v_zephys_skystrike"
+            _add(bgm, _pad([65.41, 110.0, 146.83, 196.0, 220.0], dur + 0.15, 0.25, 0.42, shimmer=0.12 if is_strike else 0.07), st, 0.41 if is_strike else 0.30)
+            for ts in np.arange(st + 0.20, en - 0.25, 0.56 if is_strike else 0.88):
+                _add(bgm, drum, ts, 0.30 if is_strike else 0.22)
+            _add(sfx, _doomspear_pierce(1.6, 3614 + int(sc.get("index", 0))), st + 0.30, 0.42 if is_strike else 0.28)
+            if is_strike:
+                _add(sfx, _skystrike_thunder_slam(2.6, 3615), st + 0.24, 0.56)
+                _add(sfx, _lightning_crack(1.1, 3616), st + 0.36, 0.44, pan=0.20)
+        elif mtheme == "s2c_raz_memory":
+            # Intimate glowing memory of King Thane & Archangel Lauriel healing Raz's battered soul
+            _add(bgm, _pad([87.31, 130.81, 174.61, 220.0, 261.63], dur + 0.15, 0.60, 0.85, shimmer=0.09), st, 0.25)
+            for off, f, d in [(0.7, 523.25, 2.0), (3.1, 659.25, 2.0), (5.8, 783.99, 2.2), (9.2, 659.25, 2.4)]:
+                if st + off < en - 0.5:
+                    _add(bgm, _note(f, d, 2.6), st + off, 0.058, pan=0.16)
+            _add(sfx, _chrono_chime(2.0, 659.25), st + max(0.9, dur * 0.48), 0.26, pan=-0.14)
+        elif mtheme == "s2c_enzo_dawn":
+            # Enzo's icy aristocratic dawn ritual strings & golden-crimson execution chains
+            is_exec = preset == "ai_i2v_enzo_execute"
+            _add(bgm, _pad([73.42, 110.0, 146.83, 220.0, 293.66], dur + 0.15, 0.24, 0.42, shimmer=0.12 if is_exec else 0.07), st, 0.40 if is_exec else 0.29)
+            _add(sfx, _chain_sickle_whip(1.6, 3617 + int(sc.get("index", 0))), st + 0.24, 0.48 if is_exec else 0.30, pan=-0.18)
+            if is_exec:
+                for ts in np.arange(st + 0.14, en - 0.24, 0.52):
+                    _add(bgm, drum, ts, 0.30)
+                _add(sfx, _execution_slash_burst(2.6, 3618), st + 0.30, 0.54)
+                _add(sfx, _boom(2.0, 200.0, 28.0), st + 0.26, 0.48)
+        elif mtheme == "s2c_grand_breakout_climax":
+            # Act III Battle of Bloody Axe Pass: All 9 S2C Heroes converging -> Raz Blazing Fist Breakout!
+            is_peak = preset in ("northern_frontline_clash_1080p", "abyssal_border_trap_1080p", "border_breakout_climax_1080p", "ai_i2v_raz_flurry", "battlefield_breakout_zoomout")
+            ch = [110.0, 164.81, 220.0, 293.66, 440.0] if is_peak else [82.41, 130.81, 196.0, 261.63, 329.63]
+            _add(bgm, _pad(ch, dur + 0.15, 0.15, 0.35, shimmer=0.17 if is_peak else 0.11), st, 0.46 if is_peak else 0.40)
+            for ts in np.arange(st + 0.10, en - 0.20, 0.50):
+                _add(bgm, drum, ts, 0.33)
+            arp = [523.25, 659.25, 783.99, 1046.50, 987.77, 783.99]
+            for k, ts in enumerate(np.arange(st + 0.14, en - 0.20, 0.25)):
+                _add(bgm, _note(arp[k % len(arp)], 0.25, 0.0), ts, 0.054, pan=0.28 if k % 2 else -0.28)
+            if preset == "northern_frontline_clash_1080p":
+                _add(sfx, _viking_warhorn(2.4, 98.0, 3619), st + 0.22, 0.40, pan=-0.20)
+                _add(sfx, _forge_hammer_slam(1.9, 110.0, 3620), st + 0.48, 0.44, pan=0.18)
+                _add(sfx, _demon_chain_lash(1.6, 3621), st + 1.10, 0.34)
+            elif preset == "abyssal_border_trap_1080p":
+                _add(sfx, _plague_acid_burst(1.9, 3622), st + 0.26, 0.42, pan=-0.22)
+                _add(sfx, _chain_sickle_whip(1.6, 3623), st + 0.52, 0.44, pan=0.22)
+            elif preset == "border_breakout_climax_1080p":
+                _add(sfx, _riser(max(2.4, dur - 0.5), 110.0, 940.0), st + 0.30, 0.34)
+                _add(sfx, _flame_fist_whoosh(1.8, 3624), st + 0.42, 0.48)
+                _add(sfx, _celestial_horn(2.4, 164.81), st + 0.25, 0.36)
+            elif preset == "ai_i2v_raz_flurry":
+                _add(sfx, _whoosh(1.25, 3625, 1.0), max(0.0, st - 0.18), 0.72)
+                _add(sfx, _inferno_flurry_impact(2.8, 3626), st + 0.20, 0.72)
+                _add(sfx, _boom(2.8, 285.0, 24.0), st + 0.22, 0.72)
+                _add(sfx, _chain_sickle_whip(1.4, 3627), st + 0.42, 0.42, pan=0.22)
+                _add(sfx, _celestial_horn(2.6, 196.0), st + 0.45, 0.38)
+                _add(sfx, _pad([261.63, 392.0, 523.25, 783.99, 1046.50], 2.8, 0.08, 1.8, shimmer=0.26), st + 0.28, 0.38)
+            elif preset == "battlefield_breakout_zoomout":
+                for off in [0.25, 0.95, 1.65, 2.35]:
+                    if st + off < en:
+                        _add(sfx, _boom(1.4, 165.0, 32.0), st + off, 0.34)
+                _add(sfx, _viking_warhorn(2.6, 110.0, 3628), st + 0.28, 0.36, pan=-0.16)
+                _add(sfx, _celestial_horn(2.6, 174.61), st + 0.40, 0.34, pan=0.16)
+                _add(sfx, _whoosh(min(3.0, dur), 3629, 0.55), st + 0.10, 0.46)
+        elif mtheme == "s2c_norman_blue_sky":
+            # Radiant sunlit Norman triumph & Bloody Axe honor restored
+            _add(bgm, _pad([73.42, 110.0, 146.83, 185.0, 293.66, 369.99], dur + 0.15, 0.65, 1.0, shimmer=0.10), st, 0.26)
+            _add(sfx, _celestial_horn(2.4, 146.83), st + 0.35, 0.28)
+            for off, f, d in [(0.6, 587.33, 1.8), (2.8, 739.99, 1.8), (5.2, 880.0, 2.1), (7.8, 1174.66, 2.3)]:
+                if st + off < en - 0.6:
+                    _add(bgm, _note(f, d), st + off, 0.062, pan=0.14)
+        elif mtheme == "s2c_postcredit_deep_tomb":
+            # Enzo's sunlit warning + Veera's deep-tomb tease + Kriknak S2D awakening -> hard black cut!
+            is_end_cut = sc.get("id") == "s28"
+            _add(bgm, _pad([55.0, 110.0, 138.59, 174.61], max(0.5, dur - (0.05 if is_end_cut else 0.0)), 0.55, 0.08 if is_end_cut else 0.40, shimmer=0.06), st, 0.21)
+            _add(sfx, _boom(2.0, 92.0, 26.0), st + 0.35, 0.38)
+            if is_end_cut:
+                _add(sfx, _nether_beast_hiss(1.8, 3629), st + max(0.5, dur * 0.38), 0.34, pan=-0.18)
+                bgm[int(en * SR) :] = 0.0
+            else:
+                _add(sfx, _chain_sickle_whip(1.4, 3627), st + 0.45, 0.28, pan=-0.18)
+        elif mtheme == "s2c_outro_echo":
+            # Delayed deep amber-crimson coda chord after hard black cut
+            _add(bgm, _pad([73.42, 146.83, 220.0, 293.66], max(0.6, dur - 0.45), 0.70, 1.2, shimmer=0.06), st + 0.40, 0.16)
+        elif mtheme == "s2d_abyss_overture":
+            # Deep Lokheim Underbelly Overture: subterranean rumble + dark gothic brass & velvet suspense
+            _add(bgm, _pad([65.41, 98.0, 130.81, 155.56, 196.0], dur + 0.15, 0.35, 0.45, shimmer=0.10), st, 0.36)
+            for ts in np.arange(st + 0.25, en - 0.30, 1.35):
+                _add(bgm, drum, ts, 0.25)
+            _add(sfx, _boom(1.8, 125.0, 28.0), st + 0.35, 0.36)
+        elif mtheme == "s2d_shadow_tomb":
+            # Marja & Kriknak Deep Shadow Tomb: eerie insect-wing shimmer + haunting minor-second crypt choir
+            _add(bgm, _pad([73.42, 110.0, 146.83, 174.61, 220.0], dur + 0.15, 0.55, 0.70, shimmer=0.14), st, 0.31)
+            _add(sfx, _insect_wing_swarm(min(2.2, dur * 0.45), 4102 + int(sc.get("index", 0))), st + 0.28, 0.32, pan=-0.16)
+            for off, f, d in [(0.8, 587.33, 1.8), (3.4, 622.25, 1.6), (6.2, 523.25, 2.0)]:
+                if st + off < en - 0.6:
+                    _add(bgm, _note(f, d, 4.5), st + off, 0.048, pan=0.18)
+        elif mtheme == "s2d_toxic_carnival":
+            # Mganga Dead Jungle & Hair-Snip Trap: twisted dark tritone carnival pluck + toxic vial sizzle
+            _add(bgm, _pad([77.78, 110.0, 155.56, 185.0, 233.08], dur + 0.15, 0.40, 0.55, shimmer=0.13), st, 0.31)
+            trit = [311.13, 440.0, 466.16, 369.99, 622.25]
+            for k, ts in enumerate(np.arange(st + 0.25, en - 0.35, 0.62)):
+                _add(bgm, _note(trit[k % len(trit)], 0.32, 6.0), ts, 0.046, pan=0.22 if k % 2 else -0.22)
+            _add(sfx, _voodoo_flask_shatter(1.4, 4104 + int(sc.get("index", 0))), st + 0.32, 0.34, pan=0.16)
+        elif mtheme == "s2d_reaper_scar":
+            # Mina's Icy Gothic Grief & Scythe Fury: mournful gothic string chord + razor steel ring
+            is_act = preset in ("ai_i2v_mina_whirl", "ai_i2v_mina_hook")
+            _add(bgm, _pad([73.42, 110.0, 146.83, 174.61, 220.0], dur + 0.15, 0.35, 0.55, shimmer=0.12), st, 0.36 if is_act else 0.29)
+            _add(sfx, _scythe_reap_slash(1.6, 4106 + int(sc.get("index", 0))), st + 0.22, 0.52 if is_act else 0.32, pan=-0.16)
+            if is_act:
+                for ts in np.arange(st + 0.14, en - 0.24, 0.52):
+                    _add(bgm, drum, ts, 0.30)
+                _add(sfx, _boom(1.8, 220.0, 26.0), st + 0.30, 0.50)
+        elif mtheme == "s2d_imp_spark":
+            # Zip's Playful-Chaotic Abyssal Spark: sprightly mischievous arpeggio + dimensional suction/roll bounce!
+            is_act = preset in ("ai_i2v_zip_gobble", "ai_i2v_zip_roll")
+            _add(bgm, _pad([98.0, 146.83, 196.0, 246.94, 293.66], dur + 0.15, 0.25, 0.45, shimmer=0.14), st, 0.37 if is_act else 0.28)
+            arp = [587.33, 739.99, 880.0, 1174.66, 987.77, 783.99]
+            for k, ts in enumerate(np.arange(st + 0.18, en - 0.25, 0.34 if is_act else 0.54)):
+                _add(bgm, _note(arp[k % len(arp)], 0.22, 0.0), ts, 0.048, pan=0.25 if k % 2 else -0.25)
+            if preset == "ai_i2v_zip_gobble":
+                _add(sfx, _zip_gobble_vortex(2.2, 4109), st + 0.12, 0.62)
+                _add(sfx, _boom(1.6, 210.0, 26.0), st + 0.48, 0.48)
+            elif preset == "ai_i2v_zip_roll":
+                _add(sfx, _zip_roll_bounce_boom(min(3.0, dur - 0.2), 4110), st + 0.10, 0.62)
+                for ts in np.arange(st + 0.14, en - 0.24, 0.48):
+                    _add(bgm, drum, ts, 0.30)
+        elif mtheme == "s2d_glutton_awakes":
+            # Grakk Awakening & Border Raid Breach: subterranean abyssal sub-bass + rattling iron chains!
+            is_hook = preset == "ai_i2v_grakk_hook"
+            _add(bgm, _pad([61.74, 92.50, 123.47, 155.56, 185.0], dur + 0.15, 0.30, 0.45, shimmer=0.12), st, 0.38 if is_hook else 0.32)
+            for ts in np.arange(st + 0.20, en - 0.25, 0.72 if is_hook else 1.15):
+                _add(bgm, drum, ts, 0.28)
+            _add(sfx, _grakk_chain_hook(1.8, 4113 + int(sc.get("index", 0))), st + 0.22, 0.62 if is_hook else 0.38, pan=-0.12)
+            if is_hook:
+                _add(sfx, _shield_clang(1.0, 349.23, 4115), st + 0.42, 0.50, pan=0.20)
+                _add(sfx, _boom(1.9, 230.0, 24.0), st + 0.36, 0.54)
+        elif mtheme == "s2d_abyss_climax":
+            # Act III All 6/6 S2D Outcasts Converge -> Grakk World Devourer 3-Beat Finale!
+            is_peak = preset in ("marja_kriknak_crypt_1080p", "mina_zip_chaos_1080p", "abyss_devourer_climax_1080p", "ai_i2v_grakk_devour", "s2d_aftermath_zoomout")
+            ch = [65.41, 98.0, 130.81, 155.56, 261.63, 311.13] if is_peak else [73.42, 110.0, 146.83, 174.61, 220.0]
+            _add(bgm, _pad(ch, dur + 0.15, 0.15, 0.35, shimmer=0.18 if is_peak else 0.12), st, 0.46 if is_peak else 0.40)
+            for ts in np.arange(st + 0.10, en - 0.20, 0.48):
+                _add(bgm, drum, ts, 0.33)
+            arp = [392.0, 466.16, 587.33, 783.99, 698.46, 587.33]
+            for k, ts in enumerate(np.arange(st + 0.14, en - 0.20, 0.24)):
+                _add(bgm, _note(arp[k % len(arp)], 0.24, 0.0), ts, 0.052, pan=0.28 if k % 2 else -0.28)
+            if preset == "marja_kriknak_crypt_1080p":
+                _add(sfx, _insect_wing_swarm(2.0, 4116), st + 0.18, 0.44, pan=-0.20)
+                _add(sfx, _drone_dive_impact(2.2, 4117), st + 0.44, 0.48, pan=0.16)
+            elif preset == "ai_i2v_mina_hook":
+                _add(sfx, _voodoo_detonation_blast(2.0, 4118), st + 0.14, 0.48, pan=-0.20)
+                _add(sfx, _scythe_reap_slash(1.6, 4119), st + 0.34, 0.54, pan=0.20)
+                _add(sfx, _boom(1.8, 240.0, 24.0), st + 0.30, 0.50)
+            elif preset == "mina_zip_chaos_1080p":
+                _add(sfx, _dark_dominion_taunt(2.2, 4120), st + 0.16, 0.46, pan=-0.18)
+                _add(sfx, _zip_roll_bounce_boom(2.4, 4121), st + 0.42, 0.50, pan=0.18)
+            elif preset == "abyss_devourer_climax_1080p":
+                _add(sfx, _grakk_chain_hook(1.8, 4122), st + 0.14, 0.54)
+                _add(sfx, _riser(max(2.2, dur - 0.5), 95.0, 820.0), st + 0.28, 0.36)
+                _add(sfx, _boom(2.0, 195.0, 22.0), st + 0.36, 0.48)
+            elif preset == "ai_i2v_grakk_devour":
+                _add(sfx, _whoosh(1.2, 4123, 1.0), max(0.0, st - 0.18), 0.70)
+                _add(sfx, _grakk_devour_vortex(min(3.6, dur - 0.1), 4124), st + 0.08, 0.74)
+                _add(sfx, _boom(2.8, 305.0, 18.0), st + 0.20, 0.70)
+                _add(sfx, _shield_clang(1.0, 293.66, 4125), st + 0.46, 0.44, pan=0.22)
+                _add(sfx, _pad([61.74, 123.47, 185.0, 246.94, 369.99], 2.8, 0.08, 1.8, shimmer=0.28), st + 0.26, 0.38)
+            elif preset == "s2d_aftermath_zoomout":
+                _add(sfx, _grakk_chain_hook(1.6, 4126), st + 0.20, 0.36, pan=-0.16)
+                _add(sfx, _temple_bell(3.0, 92.50), st + 0.30, 0.36, pan=0.16)
+                _add(sfx, _whoosh(min(3.0, dur), 4127, 0.52), st + 0.10, 0.44)
+        elif mtheme == "s2d_epilogue_abyss":
+            # Darkly humorous fractured Epilogue: Mina high heels vs Zip + Mganga slinking toward S3B!
+            _add(bgm, _pad([73.42, 110.0, 146.83, 174.61, 220.0], dur + 0.15, 0.55, 0.85, shimmer=0.10), st, 0.25)
+            for off, f, d in [(0.7, 587.33, 1.5), (3.2, 659.25, 1.4), (5.8, 622.25, 1.8), (8.6, 523.25, 2.0)]:
+                if st + off < en - 0.6:
+                    _add(bgm, _note(f, d, 3.0), st + off, 0.052, pan=-0.14)
+        elif mtheme == "s2d_postcredit_afata":
+            # Maloch & Veera aiming Grakk's eternal hunger straight at Afata World Tree (S3A) -> hard black cut!
+            is_end_cut = sc.get("id") == "s24"
+            _add(bgm, _pad([61.74, 123.47, 155.56, 185.0], max(0.5, dur - (0.05 if is_end_cut else 0.0)), 0.55, 0.08 if is_end_cut else 0.40, shimmer=0.08), st, 0.23)
+            _add(sfx, _boom(2.0, 96.0, 24.0), st + 0.35, 0.40)
+            if is_end_cut:
+                _add(sfx, _grakk_chain_hook(1.5, 4128), st + max(0.4, dur * 0.34), 0.36, pan=-0.16)
+                bgm[int(en * SR) :] = 0.0
+        elif mtheme == "s2d_outro_echo":
+            # Delayed deep emerald-obsidian coda chord after hard black cut
+            _add(bgm, _pad([61.74, 123.47, 185.0, 246.94], max(0.6, dur - 0.45), 0.70, 1.2, shimmer=0.07), st + 0.40, 0.16)
         elif bt == "establishing":
             _add(bgm, _pad([73.42, 110.0, 146.83, 174.61], dur, 0.3, 0.25), st, 0.33)
             _add(sfx, _fire(dur), st, 0.22)
@@ -840,7 +1327,7 @@ def run_gate3(ep: Episode) -> Path:
                 _add(bgm, drum, ts, 0.28)
             _add(sfx, _riser(min(2.6, max(1.0, dur - 0.3)), 95.0, 480.0), max(st, en - 2.6), 0.22)
         elif bt == "climax":
-            is_high = preset in ("starfall_summon_1080p", "blade_storm_1080p", "bullet_storm_1080p", "holy_judgment_1080p", "sanctuary_bloom_1080p", "excalibur_summon_1080p", "frost_axe_1080p", "floral_blade_1080p", "embertrail_sweep_1080p", "scatter_bolt_1080p", "dual_balance_1080p", "holy_spear_convergence_1080p", "immortal_steed_1080p", "shadow_swarm_1080p", "soul_legion_1080p", "cataclysm_array_1080p", "inferno_bats_1080p", "purgatory_leap_1080p", "magic_prison_1080p", "thunderbird_summon_1080p", "solar_arrow_1080p", "chrono_vortex_1080p", "chrono_mortar_1080p", "chrono_slow_crush_1080p", "chrono_duo_dread_1080p", "archangel_judgment_1080p", "xeniel_splendor_1080p", "jinna_sanctum_1080p", "ignis_holyflame_1080p", "gildur_kingdom_1080p", "taara_steelbody_1080p", "ormarr_frenzy_1080p", "preyta_plague_1080p", "natalya_beam_1080p", "omen_arena_1080p", "zephys_skystrike_1080p", "ai_i2v_thunder_cone", "ai_i2v_thunder_blink", "ai_i2v_solar_burst", "ai_i2v_solar_rain", "ai_i2v_chrono_burst", "ai_i2v_chrono_glide", "ai_i2v_chrono_shield", "ai_i2v_archangel_path", "ai_i2v_archangel_wings", "ai_i2v_xeniel_shield", "ai_i2v_xeniel_hammer", "ai_i2v_jinna_beads", "ai_i2v_jinna_banish", "ai_i2v_ignis_fireball", "ai_i2v_ignis_rain", "ai_i2v_gildur_blast", "ai_i2v_gildur_punch", "ai_i2v_taara_leap", "ai_i2v_taara_whirlwind", "ai_i2v_ormarr_charge", "ai_i2v_ormarr_slam", "ai_i2v_preyta_breath", "ai_i2v_preyta_bomb", "ai_i2v_natalya_spirits", "ai_i2v_natalya_nova", "ai_i2v_omen_beckon", "ai_i2v_omen_parry", "ai_i2v_zephys_dash", "ai_i2v_zephys_flurry", "ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact", "ai_i2v_cataclysm_impact", "ai_i2v_inferno_impact", "ai_i2v_purgatory_impact", "ai_i2v_prison_impact", "ai_i2v_thunderbird_impact", "ai_i2v_solar_impact", "ai_i2v_chrono_impact", "ai_i2v_archangel_impact", "ai_i2v_xeniel_descent", "ai_i2v_jinna_vortex", "ai_i2v_ignis_purify", "ai_i2v_gildur_kingdom", "ai_i2v_taara_rampage", "ai_i2v_ormarr_frenzy", "ai_i2v_preyta_plague", "ai_i2v_natalya_beam", "ai_i2v_omen_execute", "ai_i2v_zephys_skystrike", "battlefield_epic_zoomout", "battlefield_breakout_zoomout", "thunder_aftermath_zoomout", "solar_aftermath_zoomout", "chrono_aftermath_zoomout", "archangel_aftermath_zoomout", "xeniel_aftermath_zoomout", "jinna_aftermath_zoomout", "ignis_aftermath_zoomout", "gildur_aftermath_zoomout", "taara_aftermath_zoomout", "ormarr_aftermath_zoomout", "preyta_aftermath_zoomout", "natalya_aftermath_zoomout", "omen_aftermath_zoomout", "zephys_aftermath_zoomout")
+            is_high = preset in ("starfall_summon_1080p", "blade_storm_1080p", "bullet_storm_1080p", "holy_judgment_1080p", "sanctuary_bloom_1080p", "excalibur_summon_1080p", "frost_axe_1080p", "floral_blade_1080p", "embertrail_sweep_1080p", "scatter_bolt_1080p", "dual_balance_1080p", "holy_spear_convergence_1080p", "immortal_steed_1080p", "shadow_swarm_1080p", "soul_legion_1080p", "cataclysm_array_1080p", "inferno_bats_1080p", "purgatory_leap_1080p", "magic_prison_1080p", "thunderbird_summon_1080p", "solar_arrow_1080p", "chrono_vortex_1080p", "chrono_mortar_1080p", "chrono_slow_crush_1080p", "chrono_duo_dread_1080p", "archangel_judgment_1080p", "xeniel_splendor_1080p", "jinna_sanctum_1080p", "ignis_holyflame_1080p", "gildur_kingdom_1080p", "taara_steelbody_1080p", "ormarr_frenzy_1080p", "preyta_plague_1080p", "natalya_beam_1080p", "omen_arena_1080p", "zephys_skystrike_1080p", "enzo_execution_1080p", "raz_flurry_1080p", "kriknak_drone_drop_1080p", "mganga_detonation_1080p", "mina_dominion_1080p", "zip_bloat_1080p", "grakk_devour_1080p", "ai_i2v_thunder_cone", "ai_i2v_thunder_blink", "ai_i2v_solar_burst", "ai_i2v_solar_rain", "ai_i2v_chrono_burst", "ai_i2v_chrono_glide", "ai_i2v_chrono_shield", "ai_i2v_archangel_path", "ai_i2v_archangel_wings", "ai_i2v_xeniel_shield", "ai_i2v_xeniel_hammer", "ai_i2v_jinna_beads", "ai_i2v_jinna_banish", "ai_i2v_ignis_fireball", "ai_i2v_ignis_rain", "ai_i2v_gildur_blast", "ai_i2v_gildur_punch", "ai_i2v_taara_leap", "ai_i2v_taara_whirlwind", "ai_i2v_ormarr_charge", "ai_i2v_ormarr_slam", "ai_i2v_preyta_breath", "ai_i2v_preyta_bomb", "ai_i2v_natalya_spirits", "ai_i2v_natalya_nova", "ai_i2v_omen_beckon", "ai_i2v_omen_parry", "ai_i2v_zephys_dash", "ai_i2v_zephys_flurry", "ai_i2v_enzo_hook", "ai_i2v_enzo_pursuit", "ai_i2v_raz_vacuum", "ai_i2v_raz_uppercut", "ai_i2v_kriknak_larva", "ai_i2v_kriknak_charge", "ai_i2v_mganga_toxic", "ai_i2v_mganga_wave", "ai_i2v_mina_whirl", "ai_i2v_mina_hook", "ai_i2v_zip_hex", "ai_i2v_zip_gobble", "ai_i2v_grakk_quake", "ai_i2v_grakk_hook", "ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact", "ai_i2v_cataclysm_impact", "ai_i2v_inferno_impact", "ai_i2v_purgatory_impact", "ai_i2v_prison_impact", "ai_i2v_thunderbird_impact", "ai_i2v_solar_impact", "ai_i2v_chrono_impact", "ai_i2v_archangel_impact", "ai_i2v_xeniel_descent", "ai_i2v_jinna_vortex", "ai_i2v_ignis_purify", "ai_i2v_gildur_kingdom", "ai_i2v_taara_rampage", "ai_i2v_ormarr_frenzy", "ai_i2v_preyta_plague", "ai_i2v_natalya_beam", "ai_i2v_omen_execute", "ai_i2v_zephys_skystrike", "ai_i2v_enzo_execute", "ai_i2v_raz_flurry", "ai_i2v_kriknak_dive", "ai_i2v_mganga_burst", "ai_i2v_mina_reap", "ai_i2v_zip_roll", "ai_i2v_grakk_devour", "battlefield_epic_zoomout", "battlefield_breakout_zoomout", "thunder_aftermath_zoomout", "solar_aftermath_zoomout", "chrono_aftermath_zoomout", "archangel_aftermath_zoomout", "xeniel_aftermath_zoomout", "jinna_aftermath_zoomout", "ignis_aftermath_zoomout", "gildur_aftermath_zoomout", "taara_aftermath_zoomout", "ormarr_aftermath_zoomout", "preyta_aftermath_zoomout", "natalya_aftermath_zoomout", "omen_aftermath_zoomout", "zephys_aftermath_zoomout", "enzo_aftermath_zoomout", "raz_aftermath_zoomout", "kriknak_aftermath_zoomout", "mganga_aftermath_zoomout", "mina_aftermath_zoomout", "zip_aftermath_zoomout", "grakk_aftermath_zoomout")
             ch = [98.0, 196.0, 293.66, 392.0, 587.33] if is_high else [73.42, 146.83, 220.0, 293.66, 349.23]
             _add(bgm, _pad(ch, dur + 0.15, 0.15, 0.35, shimmer=0.12 if is_high else 0.08), st, 0.45 if is_high else 0.40)
             for ts in np.arange(st + 0.1, en - 0.2, 0.625):
@@ -848,7 +1335,7 @@ def run_gate3(ep: Episode) -> Path:
             arp = [587.33, 698.46, 880.0, 1174.66, 880.0, 698.46]
             for k, ts in enumerate(np.arange(st + 0.15, en - 0.2, 0.3125)):
                 _add(bgm, _note(arp[k % len(arp)], 0.32, 0.0), ts, 0.05, pan=0.25 if k % 2 else -0.25)
-            if preset in ("starfall_summon_1080p", "blade_storm_1080p", "bullet_storm_1080p", "holy_judgment_1080p", "sanctuary_bloom_1080p", "excalibur_summon_1080p", "frost_axe_1080p", "floral_blade_1080p", "embertrail_sweep_1080p", "scatter_bolt_1080p", "dual_balance_1080p", "holy_spear_convergence_1080p", "immortal_steed_1080p", "shadow_swarm_1080p", "soul_legion_1080p", "cataclysm_array_1080p", "inferno_bats_1080p", "purgatory_leap_1080p", "magic_prison_1080p", "thunderbird_summon_1080p", "solar_arrow_1080p", "chrono_vortex_1080p", "chrono_mortar_1080p", "chrono_slow_crush_1080p", "chrono_duo_dread_1080p", "archangel_judgment_1080p", "xeniel_splendor_1080p", "jinna_sanctum_1080p", "ignis_holyflame_1080p", "gildur_kingdom_1080p", "taara_steelbody_1080p", "ormarr_frenzy_1080p", "preyta_plague_1080p", "natalya_beam_1080p", "omen_arena_1080p", "zephys_skystrike_1080p"):
+            if preset in ("starfall_summon_1080p", "blade_storm_1080p", "bullet_storm_1080p", "holy_judgment_1080p", "sanctuary_bloom_1080p", "excalibur_summon_1080p", "frost_axe_1080p", "floral_blade_1080p", "embertrail_sweep_1080p", "scatter_bolt_1080p", "dual_balance_1080p", "holy_spear_convergence_1080p", "immortal_steed_1080p", "shadow_swarm_1080p", "soul_legion_1080p", "cataclysm_array_1080p", "inferno_bats_1080p", "purgatory_leap_1080p", "magic_prison_1080p", "thunderbird_summon_1080p", "solar_arrow_1080p", "chrono_vortex_1080p", "chrono_mortar_1080p", "chrono_slow_crush_1080p", "chrono_duo_dread_1080p", "archangel_judgment_1080p", "xeniel_splendor_1080p", "jinna_sanctum_1080p", "ignis_holyflame_1080p", "gildur_kingdom_1080p", "taara_steelbody_1080p", "ormarr_frenzy_1080p", "preyta_plague_1080p", "natalya_beam_1080p", "omen_arena_1080p", "zephys_skystrike_1080p", "enzo_execution_1080p", "raz_flurry_1080p", "kriknak_drone_drop_1080p", "mganga_detonation_1080p", "mina_dominion_1080p", "zip_bloat_1080p", "grakk_devour_1080p"):
                 _add(sfx, _riser(max(2.0, dur - 0.6), 120.0, 760.0), st + 0.5, 0.28)
                 if preset == "thunderbird_summon_1080p":
                     _add(sfx, _lightning_crack(1.2, 2070), st + 0.25, 0.48, pan=-0.20)
@@ -947,6 +1434,51 @@ def run_gate3(ep: Episode) -> Path:
                     _add(sfx, _lightning_crack(1.2, 3309), st + max(1.0, dur - 1.6), 0.52, pan=0.18)
                     _add(sfx, _pad([110.0, 164.81, 220.0, 246.94, 329.63], max(1.8, dur - 0.35), 0.30, 0.65, shimmer=0.24), st + 0.22, 0.34)
                     _add(sfx, _boom(1.8, 160.0, 26.0), st + 0.30, 0.42)
+                elif preset == "enzo_execution_1080p":
+                    # Hành Quyết taut golden-crimson chain lock + sunlit inquisitor cathedral chimes + dawn brass swell
+                    _add(sfx, _chain_sickle_whip(1.8, 3407), st + 0.06, 0.56, pan=-0.16)
+                    _add(sfx, _chrono_chime(2.0, 587.33), st + 0.18, 0.44, pan=0.18)
+                    _add(sfx, _celestial_horn(2.4, 146.83), st + 0.26, 0.44, pan=-0.14)
+                    _add(sfx, _chain_sickle_whip(1.4, 3408), st + max(1.0, dur - 1.7), 0.50, pan=0.16)
+                    _add(sfx, _pad([146.83, 220.0, 293.66, 349.23, 440.0], max(1.8, dur - 0.35), 0.30, 0.65, shimmer=0.26), st + 0.22, 0.34)
+                    _add(sfx, _boom(1.8, 165.0, 26.0), st + 0.32, 0.42)
+                elif preset == "raz_flurry_1080p":
+                    # Tả Xung Hữu Đột roaring boxing inferno chi charge + heroic Norman brass horn swell
+                    _add(sfx, _flame_fist_whoosh(1.8, 3507), st + 0.06, 0.56)
+                    _add(sfx, _fire(max(1.8, dur - 0.4)), st + 0.14, 0.38)
+                    _add(sfx, _celestial_horn(2.4, 130.81), st + 0.22, 0.46, pan=-0.14)
+                    _add(sfx, _pad([130.81, 196.0, 261.63, 329.63, 392.0], max(1.8, dur - 0.35), 0.30, 0.65, shimmer=0.26), st + 0.22, 0.34)
+                    _add(sfx, _boom(1.9, 175.0, 24.0), st + 0.30, 0.44)
+                elif preset == "kriknak_drone_drop_1080p":
+                    # Hiểm Họa Không Trung obsidian beetle wing ascent + eerie larval target-lock shimmer + crypt bass swell
+                    _add(sfx, _insect_wing_swarm(min(2.6, dur - 0.3), 3607), st + 0.06, 0.58)
+                    _add(sfx, _riser(max(1.8, dur - 0.5), 115.0, 860.0), st + 0.25, 0.32)
+                    _add(sfx, _pad([73.42, 110.0, 146.83, 185.0, 220.0], max(1.8, dur - 0.35), 0.30, 0.65, shimmer=0.22), st + 0.20, 0.34)
+                    _add(sfx, _boom(1.8, 160.0, 24.0), st + 0.32, 0.42)
+                elif preset == "mganga_detonation_1080p":
+                    # Độc Dược 5-stack Voodoo skull lock -> eerie bubbling swamp resonance + sinister carnival chime riser
+                    _add(sfx, _voodoo_flask_shatter(min(2.2, dur - 0.3), 3707), st + 0.08, 0.54)
+                    _add(sfx, _riser(max(1.8, dur - 0.5), 125.0, 880.0), st + 0.25, 0.34)
+                    _add(sfx, _pad([77.78, 110.0, 155.56, 185.0, 233.08], max(1.8, dur - 0.35), 0.30, 0.65, shimmer=0.24), st + 0.20, 0.34)
+                    _add(sfx, _boom(1.8, 165.0, 24.0), st + 0.32, 0.42)
+                elif preset == "mina_dominion_1080p":
+                    # Ma Lực Bóng Tối scythe butt slam -> deep crimson taunt vortex surge + metallic revenge ring
+                    _add(sfx, _scythe_reap_slash(min(2.2, dur - 0.3), 3807), st + 0.06, 0.56)
+                    _add(sfx, _riser(max(1.8, dur - 0.5), 110.0, 840.0), st + 0.24, 0.34)
+                    _add(sfx, _pad([73.42, 110.0, 146.83, 174.61, 220.0], max(1.8, dur - 0.35), 0.30, 0.65, shimmer=0.24), st + 0.20, 0.34)
+                    _add(sfx, _boom(2.0, 175.0, 24.0), st + 0.30, 0.46)
+                elif preset == "zip_bloat_1080p":
+                    # Béo Đô Đô max balloon bloat charge -> shimmering dimensional cyan vortex + energetic riser for Lăn Long Lóc
+                    _add(sfx, _zip_gobble_vortex(min(2.2, dur - 0.3), 3907), st + 0.06, 0.54)
+                    _add(sfx, _riser(max(1.8, dur - 0.5), 140.0, 960.0), st + 0.22, 0.36)
+                    _add(sfx, _pad([98.0, 146.83, 196.0, 246.94, 293.66], max(1.8, dur - 0.35), 0.30, 0.65, shimmer=0.28), st + 0.20, 0.34)
+                    _add(sfx, _boom(1.8, 185.0, 26.0), st + 0.30, 0.44)
+                elif preset == "grakk_devour_1080p":
+                    # Nuốt Chửng hollow belly ribcage opening -> rattling chains + cavernous emerald soul-vacuum riser
+                    _add(sfx, _grakk_chain_hook(min(2.0, dur - 0.3), 4007), st + 0.06, 0.54)
+                    _add(sfx, _riser(max(1.8, dur - 0.5), 95.0, 740.0), st + 0.24, 0.36)
+                    _add(sfx, _pad([61.74, 92.50, 123.47, 155.56, 185.0], max(1.8, dur - 0.35), 0.30, 0.65, shimmer=0.26), st + 0.20, 0.36)
+                    _add(sfx, _boom(2.0, 170.0, 22.0), st + 0.30, 0.48)
             elif preset == "ai_i2v_thunder_cone":
                 for k, pn in enumerate((-0.35, 0.0, 0.35)):
                     _add(sfx, _lightning_crack(0.75, 2050 + k), st + 0.22 + k * 0.14, 0.50, pan=pn)
@@ -1140,7 +1672,97 @@ def run_gate3(ep: Episode) -> Path:
                     _add(sfx, _shield_clang(0.65, 392.0 + k * 40.0, 3366 + k), st + 0.14 + k * 0.13, 0.44, pan=-pn)
                 _add(sfx, _lightning_crack(0.95, 3372), st + 0.30, 0.48)
                 _add(sfx, _boom(1.9, 250.0, 24.0), st + 0.42, 0.58)
-            elif preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact", "ai_i2v_cataclysm_impact", "ai_i2v_inferno_impact", "ai_i2v_purgatory_impact", "ai_i2v_prison_impact", "ai_i2v_thunderbird_impact", "ai_i2v_solar_impact", "ai_i2v_chrono_impact", "ai_i2v_archangel_impact", "ai_i2v_xeniel_descent", "ai_i2v_jinna_vortex", "ai_i2v_ignis_purify", "ai_i2v_gildur_kingdom", "ai_i2v_taara_rampage", "ai_i2v_ormarr_frenzy", "ai_i2v_preyta_plague", "ai_i2v_natalya_beam", "ai_i2v_omen_execute", "ai_i2v_zephys_skystrike"):
+            elif preset == "ai_i2v_enzo_hook":
+                # Câu Hồn spinning sickle whip -> metallic chain snap locking onto Abyssal Commander armor
+                _add(sfx, _whoosh(0.45, 3450, 1.0), st + 0.04, 0.56, pan=-0.22)
+                _add(sfx, _chain_sickle_whip(1.9, 3451), st + 0.12, 0.68)
+                _add(sfx, _shield_clang(1.05, 440.0, 3452), st + 0.26, 0.54, pan=0.22)
+                _add(sfx, _boom(1.8, 235.0, 24.0), st + 0.30, 0.56)
+            elif preset == "ai_i2v_enzo_pursuit":
+                # Truy Bức high-speed side dash + violent chain yank hurling Commander into his vanguard
+                _add(sfx, _whoosh(0.38, 3460, 1.0), st + 0.04, 0.62, pan=0.26)
+                _add(sfx, _chain_sickle_whip(1.7, 3461), st + 0.10, 0.66, pan=-0.12)
+                for k, pn in enumerate((-0.32, 0.0, 0.32)):
+                    _add(sfx, _shield_clang(0.75, 369.99 + k * 48.0, 3462 + k), st + 0.24 + k * 0.14, 0.48, pan=pn)
+                _add(sfx, _boom(1.9, 245.0, 24.0), st + 0.34, 0.58)
+            elif preset == "ai_i2v_raz_vacuum":
+                # Cú Đấm Chân Không blistering fiery vacuum fireball shattering dark shields
+                _add(sfx, _whoosh(0.40, 3550, 1.0), st + 0.04, 0.58, pan=-0.22)
+                _add(sfx, _flame_fist_whoosh(1.8, 3551), st + 0.10, 0.70)
+                _add(sfx, _shield_clang(0.95, 349.23, 3552), st + 0.28, 0.50, pan=0.22)
+                _add(sfx, _boom(1.9, 240.0, 24.0), st + 0.26, 0.58)
+            elif preset == "ai_i2v_raz_uppercut":
+                # Cú Đấm Thăng Hoa explosive rising fire uppercut launching plague captains skyward
+                _add(sfx, _whoosh(0.42, 3560, 1.0), st + 0.04, 0.60)
+                _add(sfx, _flame_fist_whoosh(1.9, 3561), st + 0.10, 0.72)
+                _add(sfx, _fire(1.8), st + 0.16, 0.42)
+                _add(sfx, _boom(2.0, 255.0, 22.0), st + 0.20, 0.62)
+            elif preset == "ai_i2v_kriknak_larva":
+                # Ấu Trùng Quỷ venomous ghost-larvae swarm launch -> chitinous parasite latch & emerald-violet explosion!
+                _add(sfx, _insect_wing_swarm(1.6, 3650), st + 0.04, 0.62, pan=-0.18)
+                _add(sfx, _plague_acid_burst(1.8, 3651), st + 0.22, 0.64, pan=0.16)
+                _add(sfx, _shield_clang(0.90, 329.63, 3652), st + 0.30, 0.48, pan=0.20)
+                _add(sfx, _boom(1.8, 240.0, 24.0), st + 0.32, 0.58)
+            elif preset == "ai_i2v_kriknak_charge":
+                # Bọ Húc high-velocity armored horn rush slicing through knights + life-siphon hiss
+                _add(sfx, _whoosh(0.42, 3660, 1.0), st + 0.04, 0.62)
+                _add(sfx, _insect_wing_swarm(1.7, 3661), st + 0.08, 0.56)
+                for k, pn in enumerate((-0.30, 0.30)):
+                    _add(sfx, _shield_clang(0.85, 369.99 + k * 55.0, 3662 + k), st + 0.18 + k * 0.16, 0.52, pan=pn)
+                _add(sfx, _boom(1.9, 250.0, 22.0), st + 0.24, 0.60)
+            elif preset == "ai_i2v_mganga_toxic":
+                # Độc Khí glass poison flask shatter -> rolling green acid mist + Voodoo Tà Thuật mark tick
+                _add(sfx, _whoosh(0.38, 3750, 0.94), st + 0.04, 0.54, pan=-0.24)
+                _add(sfx, _voodoo_flask_shatter(1.8, 3751), st + 0.16, 0.62, pan=0.18)
+                _add(sfx, _plague_acid_burst(1.7, 3752), st + 0.26, 0.58, pan=0.20)
+                _add(sfx, _boom(1.6, 220.0, 26.0), st + 0.28, 0.52)
+            elif preset == "ai_i2v_mganga_wave":
+                # Độc Tố sweeping voodoo wave corroding squad to 5 stacks + shimmering heal swirl around Mganga
+                _add(sfx, _whoosh(0.50, 3760, 0.98), st + 0.06, 0.58, pan=-0.20)
+                _add(sfx, _voodoo_flask_shatter(1.7, 3761), st + 0.14, 0.56, pan=0.16)
+                _add(sfx, _plague_acid_burst(1.9, 3762), st + 0.22, 0.60)
+                _add(sfx, _chrono_chime(1.2, 622.25), st + 0.32, 0.38, pan=-0.28)
+                _add(sfx, _boom(1.8, 235.0, 24.0), st + 0.26, 0.56)
+            elif preset == "ai_i2v_mina_whirl":
+                # Vũ Điệu Lưỡi Hái + Lưỡi Hái Phục Hận blazing 360 crimson steel cleave shattering vanguard shields!
+                _add(sfx, _scythe_reap_slash(1.7, 3850), st + 0.04, 0.64, pan=-0.16)
+                _add(sfx, _whoosh(0.45, 3851, 1.0), st + 0.12, 0.58)
+                for k, pn in enumerate((-0.26, 0.28)):
+                    _add(sfx, _shield_clang(0.90, 349.23 + k * 48.0, 3852 + k), st + 0.20 + k * 0.14, 0.54, pan=pn)
+                _add(sfx, _boom(1.8, 245.0, 22.0), st + 0.26, 0.58)
+            elif preset == "ai_i2v_mina_hook":
+                # Lưỡi Hái Tử Thần phantom crimson scythe hook yanking fleeing crossbowman & squad straight inward!
+                _add(sfx, _whoosh(0.42, 3860, 1.0), st + 0.04, 0.62, pan=0.24)
+                _add(sfx, _chain_sickle_whip(1.5, 3861), st + 0.10, 0.62, pan=0.12)
+                _add(sfx, _scythe_reap_slash(1.5, 3862), st + 0.22, 0.58, pan=-0.18)
+                _add(sfx, _shield_clang(0.85, 392.0, 3863), st + 0.32, 0.48, pan=-0.10)
+                _add(sfx, _boom(1.8, 235.0, 24.0), st + 0.28, 0.56)
+            elif preset == "ai_i2v_zip_hex":
+                # Ác Hận violet-cyan curse orb snap -> chained arcane lightning jolting two Abyssal brutes!
+                _add(sfx, _whoosh(0.40, 3950, 1.0), st + 0.04, 0.58, pan=-0.20)
+                for k, pn in enumerate((-0.24, 0.26, 0.0)):
+                    _add(sfx, _lightning_crack(0.75, 3951 + k), st + 0.16 + k * 0.14, 0.52, pan=pn)
+                _add(sfx, _chrono_chime(1.1, 783.99), st + 0.28, 0.36, pan=0.14)
+                _add(sfx, _boom(1.7, 230.0, 26.0), st + 0.24, 0.54)
+            elif preset == "ai_i2v_zip_gobble":
+                # Khí Thôn cyan pocket-dimension suction vortex + Béo Đô Đô elastic puff swallowing Mganga!
+                _add(sfx, _zip_gobble_vortex(2.1, 3960), st + 0.04, 0.66)
+                _add(sfx, _whoosh(0.55, 3961, 1.0), st + 0.16, 0.56, pan=0.18)
+                _add(sfx, _voodoo_flask_shatter(0.85, 3962), st + 0.38, 0.38, pan=-0.16)
+                _add(sfx, _boom(1.6, 210.0, 26.0), st + 0.46, 0.52)
+            elif preset == "ai_i2v_grakk_quake":
+                # Huyết Tế armor retaliation burst -> Càn Quét seismic stomp slamming vanguard knights backward!
+                _add(sfx, _shield_clang(0.95, 293.66, 4050), st + 0.04, 0.54, pan=-0.16)
+                _add(sfx, _boom(2.2, 275.0, 20.0), st + 0.18, 0.68)
+                _add(sfx, _grakk_chain_hook(1.5, 4051), st + 0.24, 0.46, pan=0.14)
+                _add(sfx, _plague_acid_burst(1.6, 4052), st + 0.28, 0.42)
+            elif preset == "ai_i2v_grakk_hook":
+                # Xích Ma Quái whistling rusted iron chain launch across trench -> chestplate snag + violent pull!
+                _add(sfx, _whoosh(0.42, 4060, 1.0), st + 0.04, 0.62, pan=-0.22)
+                _add(sfx, _grakk_chain_hook(1.9, 4061), st + 0.06, 0.70)
+                _add(sfx, _shield_clang(1.0, 369.99, 4062), st + 0.38, 0.56, pan=0.22)
+                _add(sfx, _boom(1.8, 235.0, 24.0), st + 0.42, 0.54)
+            elif preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact", "ai_i2v_cataclysm_impact", "ai_i2v_inferno_impact", "ai_i2v_purgatory_impact", "ai_i2v_prison_impact", "ai_i2v_thunderbird_impact", "ai_i2v_solar_impact", "ai_i2v_chrono_impact", "ai_i2v_archangel_impact", "ai_i2v_xeniel_descent", "ai_i2v_jinna_vortex", "ai_i2v_ignis_purify", "ai_i2v_gildur_kingdom", "ai_i2v_taara_rampage", "ai_i2v_ormarr_frenzy", "ai_i2v_preyta_plague", "ai_i2v_natalya_beam", "ai_i2v_omen_execute", "ai_i2v_zephys_skystrike", "ai_i2v_enzo_execute", "ai_i2v_raz_flurry", "ai_i2v_kriknak_dive", "ai_i2v_mganga_burst", "ai_i2v_mina_reap", "ai_i2v_zip_roll", "ai_i2v_grakk_devour"):
                 _add(sfx, _whoosh(1.2, 91, 0.95), max(0.0, st - 0.25), 0.65)
                 if preset in ("ai_i2v_silver_impact", "ai_i2v_scatter_impact"):
                     for k in range(6):
@@ -1398,6 +2020,86 @@ def run_gate3(ep: Episode) -> Path:
                             _add(sfx, _lightning_crack(0.85, 3375 + k), t_b, 0.34, pan=pn)
                             _add(sfx, _shield_clang(0.80, 349.23 + k * 38.0, 3380 + k), t_b + 0.05, 0.30, pan=-pn)
                     _add(sfx, _pad([110.0, 164.81, 220.0, 246.94, 329.63, 440.0], 2.9, 0.08, 1.6, shimmer=0.26), st + 0.22, 0.28)
+                elif preset == "ai_i2v_enzo_execute":
+                    # Hành Quyết phantom zip along chain -> twin golden-crimson crescent sickle cleave -> obsidian armor shatter!
+                    _add(sfx, _chain_sickle_whip(1.5, 3470), st + 0.02, 0.48)
+                    _add(sfx, _whoosh(0.45, 3471, 1.0), st + 0.08, 0.48)
+                    _add(sfx, _execution_slash_burst(min(3.4, dur - 0.15), 3472), st + 0.14, 0.54)
+                    _add(sfx, _boom(2.7, 290.0, 18.0), st + 0.18, 0.46)
+                    for k, (pn, hz) in enumerate(((-0.42, 587.33), (0.42, 783.99), (-0.22, 880.0), (0.22, 1174.66))):
+                        t_b = st + 0.26 + k * 0.52
+                        if t_b < en - 0.15:
+                            _add(sfx, _shield_clang(0.75, 392.0 + k * 42.0, 3475 + k), t_b, 0.34, pan=pn)
+                            _add(sfx, _chrono_chime(1.1, hz), t_b + 0.04, 0.28, pan=-pn)
+                    _add(sfx, _pad([146.83, 220.0, 293.66, 349.23, 440.0, 587.33], 2.9, 0.08, 1.6, shimmer=0.28), st + 0.22, 0.30)
+                elif preset == "ai_i2v_raz_flurry":
+                    # Season 2C Finale Tả Xung Hữu Đột blazing twin-fist charge -> inferno blast + triumphant Norman brass chord!
+                    _add(sfx, _whoosh(0.48, 3570, 1.0), st + 0.02, 0.50)
+                    _add(sfx, _inferno_flurry_impact(min(3.4, dur - 0.15), 3571), st + 0.12, 0.56)
+                    _add(sfx, _fire(min(3.2, dur - 0.2)), st + 0.16, 0.36)
+                    _add(sfx, _boom(2.8, 300.0, 18.0), st + 0.18, 0.48)
+                    for k, pn in enumerate((-0.44, 0.44, -0.22, 0.22)):
+                        t_b = st + 0.26 + k * 0.52
+                        if t_b < en - 0.15:
+                            _add(sfx, _shield_clang(0.75, 329.63 + k * 45.0, 3575 + k), t_b, 0.34, pan=pn)
+                    _add(sfx, _celestial_horn(2.6, 130.81), st + 0.20, 0.38, pan=-0.16)
+                    _add(sfx, _celestial_horn(2.6, 196.0), st + 0.26, 0.34, pan=0.16)
+                    _add(sfx, _pad([130.81, 196.0, 261.63, 329.63, 392.0, 523.25], 2.9, 0.08, 1.6, shimmer=0.28), st + 0.22, 0.32)
+                elif preset == "ai_i2v_kriknak_dive":
+                    # Hiểm Họa Không Trung meteoric beetle dive slam -> tectonic crypt crater + emerald-violet venom explosion!
+                    _add(sfx, _insect_wing_swarm(0.65, 3670), st + 0.02, 0.52)
+                    _add(sfx, _whoosh(0.45, 3671, 1.0), st + 0.06, 0.54)
+                    _add(sfx, _drone_dive_impact(min(3.4, dur - 0.15), 3672), st + 0.12, 0.60)
+                    _add(sfx, _plague_acid_burst(min(2.6, dur - 0.2), 3673), st + 0.18, 0.40)
+                    _add(sfx, _boom(2.8, 310.0, 18.0), st + 0.16, 0.50)
+                    for k, pn in enumerate((-0.44, 0.44, -0.24, 0.24)):
+                        t_b = st + 0.24 + k * 0.50
+                        if t_b < en - 0.15:
+                            _add(sfx, _shield_clang(0.75, 293.66 + k * 42.0, 3675 + k), t_b, 0.34, pan=pn)
+                    _add(sfx, _pad([73.42, 110.0, 146.83, 185.0, 220.0, 293.66], 2.9, 0.08, 1.6, shimmer=0.26), st + 0.22, 0.30)
+                elif preset == "ai_i2v_mganga_burst":
+                    # Độc Dược finger-snap -> colossal 5-stack emerald-violet voodoo detonation across Dead Jungle!
+                    _add(sfx, _voodoo_flask_shatter(0.85, 3770), st + 0.02, 0.56)
+                    _add(sfx, _whoosh(0.42, 3771, 1.0), st + 0.08, 0.52)
+                    _add(sfx, _voodoo_detonation_blast(min(3.4, dur - 0.15), 3772), st + 0.14, 0.62)
+                    _add(sfx, _plague_acid_burst(min(2.6, dur - 0.2), 3773), st + 0.20, 0.44)
+                    _add(sfx, _boom(2.8, 305.0, 18.0), st + 0.18, 0.52)
+                    for k, pn in enumerate((-0.42, 0.42, 0.0)):
+                        t_b = st + 0.28 + k * 0.55
+                        if t_b < en - 0.15:
+                            _add(sfx, _lightning_crack(0.85, 3775 + k), t_b, 0.38, pan=pn)
+                    _add(sfx, _pad([77.78, 110.0, 155.56, 185.0, 233.08, 311.13], 2.9, 0.08, 1.6, shimmer=0.26), st + 0.24, 0.30)
+                elif preset == "ai_i2v_mina_reap":
+                    # Ma Lực Bóng Tối + 10-stack Lưỡi Hái Phục Hận cataclysmic golden-crimson scythe vortex cleave!
+                    _add(sfx, _scythe_reap_slash(1.2, 3870), st + 0.02, 0.60)
+                    _add(sfx, _whoosh(0.45, 3871, 1.0), st + 0.08, 0.56)
+                    _add(sfx, _dark_dominion_taunt(min(3.4, dur - 0.15), 3872), st + 0.14, 0.62)
+                    _add(sfx, _boom(2.8, 315.0, 18.0), st + 0.16, 0.54)
+                    for k, pn in enumerate((-0.42, 0.42, 0.0)):
+                        t_b = st + 0.24 + k * 0.52
+                        if t_b < en - 0.15:
+                            _add(sfx, _shield_clang(0.80, 311.13 + k * 45.0, 3875 + k), t_b, 0.38, pan=pn)
+                    _add(sfx, _pad([73.42, 110.0, 146.83, 174.61, 220.0, 293.66], 2.9, 0.08, 1.6, shimmer=0.26), st + 0.22, 0.30)
+                elif preset == "ai_i2v_zip_roll":
+                    # Lăn Long Lóc supersonic golden-cyan orb cannonball -> obsidian wall-bounce crash + airborne brutes!
+                    _add(sfx, _whoosh(0.45, 3970, 1.0), st + 0.02, 0.62)
+                    _add(sfx, _zip_roll_bounce_boom(min(3.4, dur - 0.12), 3971), st + 0.06, 0.66)
+                    _add(sfx, _boom(2.6, 305.0, 18.0), st + 0.20, 0.54)
+                    for k, pn in enumerate((-0.44, 0.44, 0.0)):
+                        t_b = st + 0.26 + k * 0.55
+                        if t_b < en - 0.15:
+                            _add(sfx, _lightning_crack(0.75, 3975 + k), t_b, 0.38, pan=pn)
+                    _add(sfx, _pad([98.0, 146.83, 196.0, 246.94, 293.66, 392.0], 2.9, 0.08, 1.6, shimmer=0.28), st + 0.22, 0.30)
+                elif preset == "ai_i2v_grakk_devour":
+                    # Season 2D Finale Nuốt Chửng abyssal soul-vacuum tornado swallowing entire raid squad!
+                    _add(sfx, _grakk_chain_hook(1.1, 4070), st + 0.02, 0.56)
+                    _add(sfx, _grakk_devour_vortex(min(3.5, dur - 0.10), 4071), st + 0.08, 0.68)
+                    _add(sfx, _boom(2.8, 310.0, 18.0), st + 0.16, 0.56)
+                    for k, pn in enumerate((-0.44, 0.44, 0.0)):
+                        t_b = st + 0.32 + k * 0.58
+                        if t_b < en - 0.15:
+                            _add(sfx, _shield_clang(0.80, 261.63 + k * 42.0, 4075 + k), t_b, 0.38, pan=pn)
+                    _add(sfx, _pad([61.74, 92.50, 123.47, 155.56, 185.0, 246.94], 2.9, 0.08, 1.6, shimmer=0.28), st + 0.22, 0.34)
                 elif preset == "ai_i2v_floral_impact":
                     for k in range(5):
                         _add(sfx, _note(987.77 + k * 140.0, 0.28, 0.0), st + 0.14 + k * 0.10, 0.16, pan=-0.40 + k * 0.20)
@@ -1407,7 +2109,7 @@ def run_gate3(ep: Episode) -> Path:
                     _add(sfx, _boom(2.4, 240.0, 26.0), st + 0.26, 0.62)
                     _add(sfx, _pad([293.66, 440.0, 587.33, 880.0], 2.2, 0.08, 1.4, shimmer=0.16), st + 0.28, 0.32)
                 _add(sfx, _boom(2.0, 210.0, 28.0), st + 0.32, 0.55)
-            elif preset in ("battlefield_epic_zoomout", "battlefield_breakout_zoomout", "thunder_aftermath_zoomout", "solar_aftermath_zoomout", "chrono_aftermath_zoomout", "archangel_aftermath_zoomout", "xeniel_aftermath_zoomout", "jinna_aftermath_zoomout", "ignis_aftermath_zoomout", "gildur_aftermath_zoomout", "taara_aftermath_zoomout", "ormarr_aftermath_zoomout", "preyta_aftermath_zoomout", "natalya_aftermath_zoomout", "omen_aftermath_zoomout", "zephys_aftermath_zoomout"):
+            elif preset in ("battlefield_epic_zoomout", "battlefield_breakout_zoomout", "thunder_aftermath_zoomout", "solar_aftermath_zoomout", "chrono_aftermath_zoomout", "archangel_aftermath_zoomout", "xeniel_aftermath_zoomout", "jinna_aftermath_zoomout", "ignis_aftermath_zoomout", "gildur_aftermath_zoomout", "taara_aftermath_zoomout", "ormarr_aftermath_zoomout", "preyta_aftermath_zoomout", "natalya_aftermath_zoomout", "omen_aftermath_zoomout", "zephys_aftermath_zoomout", "enzo_aftermath_zoomout", "raz_aftermath_zoomout", "kriknak_aftermath_zoomout", "mganga_aftermath_zoomout", "mina_aftermath_zoomout", "zip_aftermath_zoomout", "grakk_aftermath_zoomout"):
                 for off in [0.25, 0.95, 1.65, 2.25]:
                     if st + off < en:
                         _add(sfx, _boom(1.4, 165.0, 32.0), st + off, 0.36)
@@ -1462,6 +2164,34 @@ def run_gate3(ep: Episode) -> Path:
                     _add(sfx, _lightning_crack(1.4, 3395), st + 0.20, 0.36, pan=-0.18)
                     _add(sfx, _temple_bell(2.8, 110.0), st + 0.30, 0.32, pan=0.16)
                     _add(sfx, _pad([110.0, 164.81, 220.0, 246.94, 329.63], min(3.8, dur), 0.35, 1.5, shimmer=0.22), st + 0.18, 0.30)
+                elif preset == "enzo_aftermath_zoomout":
+                    _add(sfx, _chain_sickle_whip(1.5, 3495), st + 0.18, 0.32, pan=-0.18)
+                    _add(sfx, _chrono_chime(2.6, 587.33), st + 0.28, 0.34, pan=0.16)
+                    _add(sfx, _pad([146.83, 220.0, 293.66, 349.23, 440.0], min(3.8, dur), 0.35, 1.5, shimmer=0.24), st + 0.18, 0.30)
+                elif preset == "raz_aftermath_zoomout":
+                    _add(sfx, _celestial_horn(2.8, 130.81), st + 0.18, 0.40, pan=-0.16)
+                    _add(sfx, _fire(2.4), st + 0.22, 0.28)
+                    _add(sfx, _pad([130.81, 196.0, 261.63, 329.63, 392.0], min(3.8, dur), 0.35, 1.5, shimmer=0.26), st + 0.18, 0.32)
+                elif preset == "kriknak_aftermath_zoomout":
+                    _add(sfx, _insect_wing_swarm(2.2, 3695), st + 0.16, 0.34, pan=-0.16)
+                    _add(sfx, _temple_bell(3.0, 110.0), st + 0.24, 0.36, pan=0.14)
+                    _add(sfx, _pad([73.42, 110.0, 146.83, 185.0, 220.0], min(3.8, dur), 0.35, 1.5, shimmer=0.24), st + 0.18, 0.30)
+                elif preset == "mganga_aftermath_zoomout":
+                    _add(sfx, _voodoo_flask_shatter(1.8, 3795), st + 0.16, 0.34, pan=-0.16)
+                    _add(sfx, _temple_bell(3.0, 116.54), st + 0.26, 0.34, pan=0.16)
+                    _add(sfx, _pad([77.78, 110.0, 155.56, 185.0, 233.08], min(3.8, dur), 0.35, 1.5, shimmer=0.24), st + 0.18, 0.30)
+                elif preset == "mina_aftermath_zoomout":
+                    _add(sfx, _scythe_reap_slash(1.6, 3895), st + 0.16, 0.32, pan=-0.14)
+                    _add(sfx, _temple_bell(3.0, 110.0), st + 0.26, 0.36, pan=0.16)
+                    _add(sfx, _pad([73.42, 110.0, 146.83, 174.61, 220.0], min(3.8, dur), 0.35, 1.5, shimmer=0.24), st + 0.18, 0.30)
+                elif preset == "zip_aftermath_zoomout":
+                    _add(sfx, _whoosh(1.2, 3995, 0.72), st + 0.12, 0.42, pan=-0.16)
+                    _add(sfx, _scythe_reap_slash(1.4, 3996), st + 0.26, 0.34, pan=0.14)
+                    _add(sfx, _pad([98.0, 146.83, 196.0, 246.94, 293.66], min(3.8, dur), 0.35, 1.5, shimmer=0.24), st + 0.18, 0.30)
+                elif preset == "grakk_aftermath_zoomout":
+                    _add(sfx, _grakk_chain_hook(1.6, 4095), st + 0.14, 0.36, pan=-0.14)
+                    _add(sfx, _temple_bell(3.0, 92.50), st + 0.26, 0.36, pan=0.16)
+                    _add(sfx, _pad([61.74, 92.50, 123.47, 155.56, 185.0], min(3.8, dur), 0.35, 1.5, shimmer=0.24), st + 0.18, 0.32)
                 _add(sfx, _whoosh(min(2.8, dur), 92, 0.60), st + 0.1, 0.55)
             elif sc["id"] == "s08":
                 _add(sfx, _boom(1.8, 150.0, 34.0), st + 0.05, 0.45)

@@ -1,0 +1,406 @@
+{
+  "episode_id": "EP35",
+  "slug": "Raz_QuyenVuong_916",
+  "title": "[Fan-Made] RAZ — Quyền Vương: Nỗi Đau Đôi Tay Ăn Mòn, Mật Vụ Vua Thane & Cú Tả Xung Hữu Đột! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Raz (Quyền Vương)",
+  "theme_accent_rgb": [
+    255,
+    134,
+    64
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 80.36,
+  "bgm": "assets/audio/bgm_raz_blazing_fist.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Cầu Đá Đen Biên Ải Sương Độc (S2C ← Enzo EP34 s08 & Preyta EP30): Preyta Phục Kích Gián Điệp Norman",
+      "start": 0.0,
+      "end": 9.15,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "CẦU ĐÁ BIÊN ẢI · VÒNG VÂY DỊCH BỆNH",
+      "lines": [
+        {
+          "id": "l01_pr",
+          "cast_key": "preyta",
+          "speaker": "Preyta",
+          "start": 0.36,
+          "duration": 8.43,
+          "mood": "Trầm lạnh u uất đầy đe dọa khi vạch trần Raz là gián điệp của Vua Thane và đe dọa dịch bệnh hoại tử sẽ ăn mòn nát đôi tay anh lần nữa",
+          "text": "Bị lộ rồi, tên gián điệp của Vua Thane… dịch bệnh này sẽ ăn mòn nát đôi tay ngươi lần nữa!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Nỗi Ghê Tởm Mùi Thối Rữa & Ký Ức Đôi Tay Bị Ăn Mòn",
+      "start": 9.15,
+      "end": 14.76,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3501,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dramatic dark-fantasy AAA CGI vertical close-up portrait amid drifting green-grey toxic ash mist (solo character, strictly NO background soldiers): weathered bronze-tan scarred muscular Norman spy Raz with spiky platinum-white hair, intense glowing amber-orange eyes, dark crimson-and-black sleeveless fighter tunic grimaces with fierce disgust at the foul stench while raising one heavily bandage-wrapped fiery gauntlet glowing with hot molten orange flame fissures near the lower-right foreground as glowing embers float upward.",
+      "lines": [
+        {
+          "id": "l02_rz",
+          "cast_key": "raz",
+          "speaker": "Raz",
+          "start": 9.51,
+          "duration": 4.89,
+          "mood": "Sắc gọn mạnh mẽ đầy ghê tởm mùi thối rữa và căm hận nỗi đau đôi tay cũ từng bị dịch bệnh ăn mòn",
+          "text": "Ta ghét nhất cái mùi thối rữa này — nó chỉ nhắc ta nhớ mối hận đôi tay bị ăn mòn!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức Vương Quốc Norman (S1 ← Thane EP06): Lời Gửi Gắm Dưới Bầu Trời Xanh",
+      "start": 14.76,
+      "end": 21.68,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_th",
+          "cast_key": "thane",
+          "speaker": "Vua Thane",
+          "start": 15.12,
+          "duration": 6.2,
+          "mood": "Trầm ấm chính trực đầy uy nghiêm và tin tưởng sâu nặng khi giao mật lệnh nằm vùng cho Raz dưới bầu trời xanh Norman",
+          "text": "Norman gửi trọn niềm tin vào ngươi, Raz — bằng mọi giá phải sống sót trở về!"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Hồi Ức Thánh Điện (S2B ← Lauriel EP23): Ánh Sáng Chữa Lành Linh Hồn",
+      "start": 21.68,
+      "end": 28.01,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_lr",
+          "cast_key": "lauriel",
+          "speaker": "Lauriel",
+          "start": 22.04,
+          "duration": 5.61,
+          "mood": "Thanh thoát từ bi ấm áp thiêng liêng khi đôi cánh Đại Thiên Sứ phủ ánh sáng chữa lành linh hồn đổ nát cho Raz",
+          "text": "Bóng tối ăn mòn đôi tay ngươi, nhưng ánh sáng sẽ chữa lành linh hồn bất khuất ấy."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Chăm Chút Băng Quấn Đôi Tay & Khai Thế Đấm Bốc Bùng Lửa",
+      "start": 28.01,
+      "end": 33.06,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "lines": [
+        {
+          "id": "l05_rz",
+          "cast_key": "raz",
+          "speaker": "Raz",
+          "start": 28.37,
+          "duration": 4.33,
+          "mood": "Máu lửa kiên quyết đầy tự hào khi miết chặt băng quấn bảo vệ đôi tay rực lửa sẵn sàng đấm nát vòng vây dịch bệnh",
+          "text": "Ta chăm chút đôi tay này từng chút một — chỉ để đấm nát cái ổ dịch bệnh của ngươi!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Thực Chiến Cú Đấm Chân Không: Luồng Hỏa Kình Xé Toạc Sương Độc & Giáp Ma",
+      "start": 33.06,
+      "end": 38.5,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_raz_vacuum",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 16,
+      "face_lock": {
+        "max_frame": 16,
+        "ellipse": [
+          0.375,
+          0.292,
+          0.048,
+          0.04
+        ],
+        "track_box": [
+          0.29,
+          0.22,
+          0.46,
+          0.36
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3505,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring Raz's face. Kinetic dark-fantasy AAA CGI combat continuation of the exact starting frame on the dark stone border bridge: muscular white-haired Norman fighter Raz holds steady poised boxing punch stance on the upper-left with his scarred bronze face and amber eyes locked razor-sharp facing forward while his extended wrapped fiery gauntlet blasts a roaring molten orange-gold vacuum fireball shockwave straight across the toxic green mist, shattering the dark iron shields of the plague-armored guards on the right amid exploding fire sparks.",
+      "lines": [
+        {
+          "id": "l06_rz",
+          "cast_key": "raz",
+          "speaker": "Raz",
+          "start": 33.42,
+          "duration": 4.72,
+          "mood": "Sắc gọn bùng nổ đầy khí phách võ sĩ khi phóng Cú Đấm Chân Không xé toạc màn sương độc",
+          "text": "Nếm thử cú đấm chân không này đi — xuyên thủng sương độc, đánh vỡ sạch giáp ma!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Thực Chiến Cú Đấm Thăng Hoa: Quyền Kình Hỏa Diễm Hất Tung Tuyến Chặn",
+      "start": 38.5,
+      "end": 45.66,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_raz_uppercut",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 16,
+      "face_lock": {
+        "max_frame": 16,
+        "ellipse": [
+          0.372,
+          0.382,
+          0.048,
+          0.041
+        ],
+        "track_box": [
+          0.29,
+          0.31,
+          0.46,
+          0.45
+        ]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3506,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring Raz's face. Kinetic dark-fantasy AAA CGI combat continuation of the exact starting frame on the dark volcanic bridge: muscular white-haired Norman fighter Raz holds steady poised rising-uppercut combat stance with his scarred bronze face locked razor-sharp facing forward while an explosive roaring vertical pillar of crimson-orange fire erupts from his raised wrapped fiery fist, launching two heavily armored dark plague captains soaring upward amid flying ember sparks and shattering green mist.",
+      "lines": [
+        {
+          "id": "l07_pr",
+          "cast_key": "preyta",
+          "speaker": "Preyta",
+          "start": 38.86,
+          "duration": 6.44,
+          "mood": "Sững sờ pha tức giận lạnh gáy khi chứng kiến quyền kình rực lửa của tên gián điệp Norman hất tung cả tuyến chặn",
+          "text": "Tên gián điệp Norman điên cuồng này… quyền kình rực lửa của hắn hất tung cả tuyến chặn rồi!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào 1 — Khai Mở Tả Xung Hữu Đột: Hạ Tấn Tụ Vòng Xoáy Hỏa Kình",
+      "start": 45.66,
+      "end": 50.87,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "raz_flurry_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "lines": [
+        {
+          "id": "l08_rz",
+          "cast_key": "raz",
+          "speaker": "Raz",
+          "start": 46.02,
+          "duration": 4.49,
+          "mood": "Máu lửa hào hùng quyết tử bung trọn nội lực hướng về bầu trời xanh Norman phía trước",
+          "text": "Bầu trời xanh Norman đang đợi ta phía trước — Tả Xung Hữu Đột, mở đường máu!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào 2 — Cú Lao Tả Xung Hữu Đột Thổi Bay Toàn Tuyến Phục Kích (Im Lặng 4.0s)",
+      "start": 50.87,
+      "end": 54.87,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_raz_flurry",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v_facelock/s07b.mp4",
+      "max_frame": 18,
+      "face_lock": {
+        "max_frame": 18,
+        "ellipse": [
+          0.498,
+          0.285,
+          0.056,
+          0.048
+        ],
+        "track_box": [
+          0.41,
+          0.2,
+          0.59,
+          0.36
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "sfx_gain": 0.26,
+      "sfx_offset": 0.14,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3579,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO blinding flash covering Raz's face. Epic slow-motion dark-fantasy AAA CGI climax continuation of the exact starting frame on the shattered volcanic bridge: muscular white-haired Norman fighter Raz holds steady poised charging impact stance at center with his scarred bronze face razor-sharp facing forward while driving both blazing wrapped fists outward in a colossal radial inferno shockwave of molten orange-crimson fire, vaporizing the green toxic mist and blasting all four dark-armored Abyssal guards violently airborne outward amid shattered stone and blazing embers.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào 3 — Vượt Ranh Giới Hai Thế Giới Về Dưới Bầu Trời Xanh Norman",
+      "start": 54.87,
+      "end": 61.99,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "raz_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 55.23,
+          "duration": 6.4,
+          "mood": "Trầm ấm hào sảng đầy tự hào khi khép lại hành trình phá vây của Quyền Vương trở về dưới bầu trời xanh Norman",
+          "text": "Phá tan vòng vây Vực Thẳm, Quyền Vương mang mật tin sống còn về dưới trời xanh Norman."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Khép Season 2C [9/9] & Mở Đường Season 2D → Kriknak: Bọ Báo Tử Tầng Sâu Tỉnh Giấc",
+      "start": 61.99,
+      "end": 70.98,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_kr",
+          "cast_key": "kriknak",
+          "speaker": "Kriknak",
+          "start": 62.35,
+          "duration": 8.33,
+          "mood": "Trầm khàn lạnh rít rợn người từ tầng mộ sâu Vực Hỗn Mang, tuyệt đối trung thành khi nhắc tên chủ nhân Marja",
+          "text": "Điệp viên Norman đã thoát… nhưng tầng sâu Vực Thẳm này chỉ phục tùng duy nhất Marja."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở Chốt Mùa Season 2C [9/9] — Lời Thề Bảo Vệ Norman Dưới Bầu Trời Xanh",
+      "start": 70.98,
+      "end": 75.56,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3509,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic sunlit photorealistic dark-fantasy AAA CGI vertical close-up portrait under bright clear blue Norman sky (solo character, strictly NO background soldiers): weathered bronze-tan scarred muscular Norman fighter Raz with spiky platinum-white hair, glowing fierce amber eyes, dark crimson-and-black sleeveless fighter tunic gazes steadily into the camera with unyielding pride as warm sunlight illuminates his face and soft golden-orange embers drift up from his meticulously wrapped fiery gauntlets raised at chest height.",
+      "lines": [
+        {
+          "id": "l11_rz",
+          "cast_key": "raz",
+          "speaker": "Raz",
+          "start": 71.34,
+          "duration": 3.72,
+          "mood": "Sắc gọn trầm ổn máu lửa đầy khí phách bất khuất trước khi cắt đen đột ngột",
+          "text": "Đôi tay này còn cháy… Vực Thẳm đừng hòng chạm tới Norman."
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 75.56,
+      "end": 80.36,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "RAZ — QUYỀN VƯƠNG",
+    "question": "Khép lại Season 2C (9/9): Raz đã phá vây mang mật tin về cho Vua Thane — còn bí mật hãi hùng nào của Kriknak đang chực chờ ở Season 2D?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — Trọn bộ Season 2C (9/9), đón chờ Season 2D: Hậu Trường Vực Hỗn Mang!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "TẢ XUNG HỮU ĐỘT",
+      "ĐIỆP VIÊN QUYỀN VƯƠNG"
+    ],
+    "thumbnail_kicker": "CHỐT MÙA S2C · TẬP 9/9",
+    "summary": "Tập chốt mùa 9/9 của Season 2C: Quân Đoàn Vực Thẳm — Phẫn Nộ Phương Bắc & Điệp Viên Norman! Nối thẳng từ vách đá rìa Vực Hỗn Mang cuối EP34 Enzo: mang theo nỗi hận đôi tay cũ từng bị dịch bệnh của Preyta ăn mòn, lời gửi gắm từ Vua Thane dưới bầu trời xanh Norman và ơn chữa lành linh hồn của Đại Thiên Sứ Lauriel, Quyền Vương Raz tung trọn bộ Đấm Bốc, Cú Đấm Chân Không, Cú Đấm Thăng Hoa và cú lao Tả Xung Hữu Đột bùng lửa phá tan vòng vây hoại tử mang mật tin sống còn về Vương quốc Norman! Nhưng sâu dưới tầng mộ Vực Thẳm anh vừa thoát ra, bóng bọ tử thần Kriknak trung thành với Marja đã tỉnh giấc — mở màn Season 2D: Hậu Trường Vực Hỗn Mang!",
+    "alt_titles": [
+      "[Fan-Made] RAZ — Quyền Vương: Nỗi Đau Đôi Tay Ăn Mòn & Màn Phá Vây Tả Xung Hữu Đột Chốt Mùa S2C! #LienQuanMobile #Shorts",
+      "[Fan-Made] Vì Sao Raz Luôn Chăm Chút Đôi Tay & Sùng Bái Lauriel? Chốt Mùa 2C Cực Cháy! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Season 2C Tập Chốt 9/9: Điệp Viên Norman Raz Phá Vây Preyta & Hé Lộ Season 2D Kriknak! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Chính thức khép lại 9/9 tập Season 2C! Khoảnh khắc Raz nhớ bầu trời xanh Norman và tung Tả Xung Hữu Đột phá vòng vây Preyta có làm bạn nổi da gà không? Hẹn gặp ở Season 2D mở màn với Kriknak!"
+  }
+}

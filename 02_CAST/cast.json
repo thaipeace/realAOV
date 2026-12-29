@@ -361,6 +361,69 @@
       "style": "Giọng nam quý tộc trẻ miền Nam Sài Gòn khoảng 25 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc sáng sắc lạnh, lịch lãm nhưng thấm đẫm sự cuồng tín nghệ thuật hành quyết băng giá, tuyệt đối ít cười và coi thường mọi kẻ dị giáo; giữ cố định một tông giọng duy nhất, ngắt nghỉ gọn gàng lạnh gáy.",
       "subtitle_rgb": [255, 232, 186],
       "af": "highpass=f=76,equalizer=f=188:width_type=o:width=1.2:g=1.8,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    },
+    "raz": {
+      "label": "Raz — Quyền Vương / Điệp Viên Norman (Nam ~28t, sắc gọn mạnh mẽ, máu lửa kiên cường và trọng nghĩa khí)",
+      "label_short": "RAZ",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Puck",
+      "style": "Giọng nam võ sĩ chiến binh miền Nam Sài Gòn khoảng 28 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc gọn gàng sắc nét, mạnh mẽ máu lửa nhưng rắn rỏi kiên cường và nặng nghĩa khí của một điệp viên Norman nằm vùng giữa lòng Vực Hỗn Mang luôn nhớ về Vua Thane; giữ cố định một tông giọng duy nhất, ngắt nghỉ dứt khoát đầy quyết tâm.",
+      "subtitle_rgb": [255, 198, 148],
+      "af": "highpass=f=74,equalizer=f=178:width_type=o:width=1.2:g=1.9,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    },
+    "kriknak": {
+      "label": "Kriknak — Bọ Báo Tử Tầng Sâu Vực Hỗn Mang (Trầm khàn lạnh rít cổ xưa, tuyệt đối trung thành với Marja)",
+      "label_short": "KRIKNAK",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Algenib",
+      "style": "Giọng nam ma thú cổ đại miền Nam trầm khàn lạnh rít đầy uy áp rợn người vang lên từ tầng mộ sâu Vực Hỗn Mang, nói gọn gàng sắc lạnh tiết tấu dứt khoát không kéo dài, tuyệt đối trung thành với chủ nhân Marja; giữ cố định một tông giọng duy nhất.",
+      "subtitle_rgb": [196, 232, 182],
+      "af": "highpass=f=70,equalizer=f=150:width_type=o:width=1.2:g=2.1,aecho=0.85:0.75:44|90:0.20|0.10,acompressor=threshold=-18dB:ratio=2.5:attack=9:release=115:makeup=2dB,alimiter=limit=0.92"
+    },
+    "mganga": {
+      "label": "Mganga — Tên Hề Ma Quái / Vu Thuật Độc Sư (Nam ~29t, ranh mãnh quái dị, cười khẽ lạnh gáy ám ảnh giải phẫu)",
+      "label_short": "MGANGA",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Puck",
+      "style": "Giọng nam vu thuật độc sư miền Nam Sài Gòn khoảng 29 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc ranh mãnh quái dị, nhếch mép tò mò lạnh gáy pha chút phấn khích bệnh hoạn của tên hề ma quái ám ảnh thí nghiệm giải phẫu; giữ cố định một tông giọng duy nhất, tiết tấu sắc gọn đầy ma khí.",
+      "subtitle_rgb": [146, 255, 168],
+      "af": "highpass=f=76,equalizer=f=195:width_type=o:width=1.2:g=1.9,aecho=0.85:0.75:36|74:0.16|0.08,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    },
+    "nu_tu_te": {
+      "label": "Nữ Tư Tế Ngân Nguyệt — Chị Gái Lindis (Nữ ~27t, thanh tao chính trực, kiên quyết bảo vệ rừng thiêng)",
+      "label_short": "NỮ TƯ TẾ",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Erinome",
+      "style": "Giọng nữ trẻ miền Nam Sài Gòn khoảng 26 tuổi, giọng nữ thanh tao trong trẻo nhưng chính trực kiên quyết đầy uy nghiêm của nữ tư tế rừng thiêng bảo vệ sinh linh Rừng Nguyên Sinh; phát âm chuẩn phương ngữ miền Nam, giữ cố định một tông giọng nữ duy nhất.",
+      "subtitle_rgb": [216, 244, 255],
+      "af": "highpass=f=78,equalizer=f=190:width_type=o:width=1.2:g=1.7,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    },
+    "mina": {
+      "label": "Mina — Nữ Hoàng Lưỡi Hái (Nữ ~26t, trầm lạnh sắc bén băng giá, đầy vết thương lòng và sát khí)",
+      "label_short": "MINA",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Kore",
+      "style": "Giọng nữ miền Nam Sài Gòn khoảng 26 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc trầm lạnh sắc bén băng giá đầy sát khí và kiêu hãnh khép kín của Nữ Hoàng Lưỡi Hái Vực Hỗn Mang, dứt khoát không chút dịu dàng với kẻ thù; giữ cố định một tông giọng nữ duy nhất.",
+      "subtitle_rgb": [255, 178, 204],
+      "af": "highpass=f=75,equalizer=f=175:width_type=o:width=1.2:g=1.9,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    },
+    "zip": {
+      "label": "Zip — Tiểu Quỷ Tốc Độ Vực Hỗn Mang (Nhỏ nhắn lanh lẹ, nhát gan pha tinh nghịch nịnh nọt đáng yêu)",
+      "label_short": "ZIP",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Autonoe",
+      "style": "Giọng tiểu quỷ nhỏ nhắn lanh lẹ miền Nam Sài Gòn, âm sắc sáng nhanh nhẹn, vừa nhát gan run rẩy sợ hãi vừa tinh nghịch nịnh nọt đáng yêu của sinh vật vàng tròn tinh quái ở Vực Hỗn Mang; phát âm chuẩn phương ngữ miền Nam, giữ cố định một tông giọng duy nhất.",
+      "subtitle_rgb": [255, 238, 146],
+      "af": "highpass=f=88,equalizer=f=240:width_type=o:width=1.2:g=1.6,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=105:makeup=2dB,alimiter=limit=0.92"
+    },
+    "grakk": {
+      "label": "Grakk — Kẻ Phàm Ăn Đáy Vực Hỗn Mang (Cực trầm khàn vang sâu như lò linh hồn đói khát)",
+      "label_short": "GRAKK",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Sadaltager",
+      "style": "Giọng nam quái vật khổng lồ miền Nam cực trầm dày khàn đục, chậm rãi rợn gáy và vang vọng từ hố sâu địa ngục của Kẻ Phàm Ăn luôn bị dày vò bởi cơn đói linh hồn bất tận; phát âm chuẩn phương ngữ miền Nam, giữ cố định một tông giọng duy nhất.",
+      "subtitle_rgb": [152, 255, 198],
+      "af": "highpass=f=58,equalizer=f=120:width_type=o:width=1.2:g=2.8,aecho=0.85:0.78:48|96:0.24|0.12,acompressor=threshold=-18dB:ratio=2.5:attack=10:release=120:makeup=2dB,alimiter=limit=0.92"
     }
   }
 }

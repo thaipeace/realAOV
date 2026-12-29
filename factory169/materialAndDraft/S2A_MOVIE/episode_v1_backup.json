@@ -1,0 +1,1129 @@
+{
+  "episode_id": "S2A_MOVIE",
+  "slug": "Season2A_KhoiNguyenThanMa_ThanMaPhanLy_169",
+  "title": "[Fan-Made] SEASON 2A MOVIE — Khởi Nguyên Thần Ma: Edras, Volkath & Bốn Bóng Hồng Đọa Lạc | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Edras · Tamyn · Volkath · Marja · Kahlii · Ilumia · Veera · Maloch",
+  "theme_accent_rgb": [
+    214,
+    148,
+    255
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ · SEASON 2A MOVIE"
+  },
+  "duration_sec": 351.84,
+  "bgm": "assets/audio/bgm_s2a_movie_cinema.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Thánh Sơn Orphean Nứt Đôi Trong Bão Sét",
+      "start": 0.0,
+      "end": 10.2,
+      "beat_type": "establishing",
+      "music_theme": "s2_prologue_orphean",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "hook_banner": "SEASON 2A MOVIE · KHỞI NGUYÊN THẦN MA",
+      "lines": [
+        {
+          "id": "l01_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 0.4,
+          "duration": 9.25,
+          "mood": "Trầm hùng sử thi, mở màn bi tráng cho truyền thuyết ngàn năm về ngày Thần và Ma chia đôi đại lục",
+          "text": "Hơn một ngàn năm trước, khi Thánh Sơn Orphean nứt đôi trong bão sét… kỷ nguyên Thần Ma Phân Ly đã mở màn."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Volkath Bẻ Gãy Xiềng Xích Tháp Quang Minh",
+      "start": 10.2,
+      "end": 16.81,
+      "beat_type": "anomaly",
+      "music_theme": "s2_prologue_orphean",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 2201,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dark epic fantasy AAA CGI horizontal 16:9 close-up portrait atop storm-shattered Mount Orphean: Dark Lord Volkath with long black windswept hair, jagged obsidian horned crown, piercing glowing orange-crimson eyes and black lava-veined demonic plate armor shatters glowing golden light chains around his fists in a violent surge of crimson-violet abyssal fire and dark lightning. Natural fierce blinking, drifting embers and storm sparks, hyper-detailed cinema lighting.",
+      "lines": [
+        {
+          "id": "l02_vk",
+          "cast_key": "volkath",
+          "speaker": "Volkath",
+          "start": 10.6,
+          "duration": 5.66,
+          "mood": "Ngạo mạn trầm khàn, bùng cháy khinh miệt khi đập tan xiềng xích của Tháp Quang Minh",
+          "text": "Xiềng xích của Tháp Quang Minh… mà đòi trói được ý chí của Chúa Tể Hắc Ám sao?!"
+        }
+      ],
+      "max_frame": 27
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Chương I — Lời Thề Cổ Đại Giữa Edras Và Tamyn",
+      "start": 16.81,
+      "end": 33.49,
+      "beat_type": "normal",
+      "music_theme": "s2_orphean_oath",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s02.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "sfx_gain": 0.18,
+      "chapter_card": {
+        "eyebrow": "CHƯƠNG I",
+        "title": "THÁNH SƠN NỨT VỠ",
+        "subtitle": "Lời Thề Cổ Đại · Thánh Sơn Orphean — Tháp Quang Minh"
+      },
+      "location_tag": "THÁNH SƠN ORPHEAN",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 17.36,
+          "duration": 8.01,
+          "mood": "Trang trọng thiêng liêng như ký ức hoàng kim về buổi sơ khai của Tháp Quang Minh",
+          "text": "Thuở bình minh đại lục, Thánh Quang Đạo Sư Edras từng cùng Chiến Thần Tamyn lập lời thề bất diệt trên Thánh Sơn."
+        },
+        {
+          "id": "l04_ed",
+          "cast_key": "edras",
+          "speaker": "Edras",
+          "start": 25.73,
+          "duration": 7.21,
+          "mood": "Trầm vang uy nghiêm, chân thành căn dặn chiến hữu trước bầu trời Thánh Quang",
+          "text": "Tamyn, dù chiến tranh kéo dài ngàn năm… tuyệt đối đừng bao giờ sa đọa vào hắc ám!"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Chương I — Quang Minh Tứ Đại Mỹ Nhân & Vết Nứt Veda",
+      "start": 33.49,
+      "end": 44.38,
+      "beat_type": "suspicion",
+      "music_theme": "s2_orphean_oath",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s03.jpg",
+      "location_tag": "ĐIỆN PHÚC ÂM · THÁP QUANG MINH",
+      "lines": [
+        {
+          "id": "l05_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 33.89,
+          "duration": 9.94,
+          "mood": "Trầm lắng đầy dự cảm khi nhìn những bán thần kiệt xuất nhất Veda bắt đầu chia rẽ",
+          "text": "Dưới trướng Edras từng quy tụ những bán thần kiệt xuất nhất — nhưng sau lớp hào quang ấy, vết nứt niềm tin đã âm thầm lan rộng."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Chương I — Đêm Khe Nứt Vực Thẳm: Niềm Tin Của Marja",
+      "start": 44.38,
+      "end": 61.01,
+      "beat_type": "suspicion",
+      "music_theme": "s2_abyss_temptation",
+      "motion_level": "B",
+      "motion_preset": "slow_dolly_in",
+      "particles": "violet_smoke",
+      "mood": "dark_abyss",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "location_tag": "KHE NỨT VỰC THẲM",
+      "lines": [
+        {
+          "id": "l06_mj",
+          "cast_key": "marja",
+          "speaker": "Marja",
+          "start": 44.78,
+          "duration": 5.84,
+          "mood": "Sâu lắng ấm áp pha u uẩn kiên định khi âm thầm tin tưởng và mở lối cho Volkath trước chiến tranh",
+          "text": "Cả Tháp Quang Minh quay lưng với chàng… nhưng chỉ mình thiếp tin vào lý tưởng của chàng, Volkath."
+        },
+        {
+          "id": "l07_vk",
+          "cast_key": "volkath",
+          "speaker": "Volkath",
+          "start": 50.98,
+          "duration": 9.48,
+          "mood": "Trầm thấp quyến rũ mà đầy tính chiếm hữu khi trao mảnh hắc lực tím đỏ vào lòng bàn tay Marja",
+          "text": "Giữ lấy mảnh hắc lực này, Marja… nếu ánh sáng ruồng bỏ nàng, bóng tối sẽ đón nàng trở lại!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Chương I — Volkath Đánh Tan Thân Xác Sư Phụ Edras",
+      "start": 61.01,
+      "end": 74.27,
+      "beat_type": "climax",
+      "music_theme": "s2_schism_war",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_impact",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 2205,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Cataclysmic dark epic fantasy AAA CGI horizontal 16:9 slow-motion duel atop storm-torn Mount Orphean: silver-haired holy master Edras on the left in glowing white-gold plate armor braces his golden rune greatsword as fractures of blazing golden light shatter across his breastplate while horned Dark Lord Volkath on the right drives his dark-crimson abyssal halberd forward in a violent clash of blinding golden shockwaves and crimson-violet storm lightning.",
+      "lines": [
+        {
+          "id": "l08_vk",
+          "cast_key": "volkath",
+          "speaker": "Volkath",
+          "start": 61.41,
+          "duration": 5.42,
+          "mood": "Gằn giọng phẫn nộ và ngạo mạn khi trực diện công kích sư phụ Edras trên đỉnh Thánh Sơn",
+          "text": "Thầy vẫn mù quáng bảo vệ thứ ánh sáng giả tạo này sao, Edras?!"
+        },
+        {
+          "id": "l09_ed",
+          "cast_key": "edras",
+          "speaker": "Edras",
+          "start": 67.19,
+          "duration": 6.53,
+          "mood": "Kiên định bất khuất dù thân xác đang nứt vỡ thành ngàn mảnh ánh sáng",
+          "text": "Thân xác ta có thể tan biến… nhưng ánh sáng này không bao giờ tắt!"
+        }
+      ],
+      "max_frame": 20,
+      "face_lock": {
+        "max_frame": 20,
+        "ellipse": [
+          0.345,
+          0.252,
+          0.025,
+          0.052
+        ],
+        "track_box": [
+          0.295,
+          0.165,
+          0.395,
+          0.345
+        ],
+        "extra_faces": [
+          {
+            "label": "volkath",
+            "ellipse": [
+              0.654,
+              0.256,
+              0.024,
+              0.05
+            ],
+            "track_box": [
+              0.605,
+              0.155,
+              0.705,
+              0.345
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Chương I — Chiến Thần Tamyn Nén Hắc Ám Giữ Cấm Địa",
+      "start": 74.27,
+      "end": 90.05,
+      "beat_type": "normal",
+      "music_theme": "s2_abyss_temptation",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s06.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "location_tag": "CẤM ĐỊA THÁP QUANG MINH",
+      "lines": [
+        {
+          "id": "l10_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 74.67,
+          "duration": 10.15,
+          "mood": "Nặng nề trang nghiêm khi kể về gánh nặng ngàn năm đè lên vai Chiến Thần Tamyn",
+          "text": "Đòn phản loạn của Volkath đánh tan thân xác Edras — để lại Chiến Thần Tamyn một mình nén bản nguyên hắc ám giữ chặt Cấm Địa."
+        },
+        {
+          "id": "l11_tm",
+          "cast_key": "tamyn",
+          "speaker": "Tamyn",
+          "start": 85.18,
+          "duration": 4.32,
+          "mood": "Đanh thép cực đoan, siết chặt thương ánh sáng không cho phép một khoảnh khắc yếu mềm",
+          "text": "Chỉ cần một khoảnh khắc yếu mềm… Vực Hỗn Mang sẽ nuốt trọn Tháp Quang Minh!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07",
+      "act": "Chương I — Mùa Đông Truyền Quang Minh Thần Lực",
+      "start": 90.05,
+      "end": 103.17,
+      "beat_type": "aftermath",
+      "music_theme": "s2_quiet_lament",
+      "motion_level": "B",
+      "motion_preset": "snowstorm_pullout",
+      "mood": "icy_arctica",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s07.jpg",
+      "lines": [
+        {
+          "id": "l12_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 90.45,
+          "duration": 11.87,
+          "mood": "Chậm rãi ấm áp mà bi thương trong khoảng lặng đêm tuyết rơi khi tàn hồn Edras gửi gắm ánh sáng cho hậu thế",
+          "text": "Giữa mùa đông giá rét, tàn hồn Edras trao gần hết Quang Minh Thần Lực cho một thiếu niên thuần khiết — rồi một mình bước thẳng vào bóng tối."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s08",
+      "act": "Chương II — Đại Điện Phán Quyết: Ilumia Đày Marja",
+      "start": 103.17,
+      "end": 120.38,
+      "beat_type": "suspicion",
+      "music_theme": "s2_goddess_mask",
+      "motion_level": "B",
+      "motion_preset": "slow_dolly_in",
+      "particles": "ember",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s08.jpg",
+      "sfx": "game sound/mixkit-player-losing-or-failing-2042.wav",
+      "chapter_card": {
+        "eyebrow": "CHƯƠNG II",
+        "title": "BỐN BÓNG HỒNG ĐỌA LẠC",
+        "subtitle": "Ngục U Ảnh · Tháp Linh Hồn · Ngai Vàng Veda"
+      },
+      "location_tag": "ĐẠI ĐIỆN PHÁN QUYẾT · VEDA",
+      "lines": [
+        {
+          "id": "l13_il",
+          "cast_key": "ilumia",
+          "af": "default",
+          "speaker": "Ilumia",
+          "start": 103.72,
+          "duration": 9.77,
+          "mood": "Cao quý lạnh lẽo đầy cay nghiệt trả thù tình khi tuyên án đày Marja xuống Ngục U Ảnh",
+          "text": "Tước thần vị, đày xuống Ngục U Ảnh cho ảnh trùng gặm nhấm — cái giá của tình yêu ngọt ngào lắm nhỉ, Marja?!"
+        },
+        {
+          "id": "l14_mj",
+          "cast_key": "marja",
+          "speaker": "Marja",
+          "start": 113.85,
+          "duration": 5.98,
+          "mood": "Bình thản sắc lạnh, không một giọt nước mắt, khẳng định khí tiết trung thành với sư phụ Edras",
+          "text": "Ta giúp Volkath trước khi chiến tranh nổ ra — chưa từng một lần phản bội sư phụ Edras!"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "id": "s09",
+      "act": "Chương II — Đáy Ngục U Ảnh: Marja Nuôi Bầy Ảnh Trùng",
+      "start": 120.38,
+      "end": 128.91,
+      "beat_type": "anomaly",
+      "music_theme": "s2_prison_wraith",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v_facelock/s09.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "location_tag": "ĐÁY NGỤC U ẢNH",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 2209,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dark gothic epic fantasy AAA CGI horizontal 16:9 medium shot inside a shadowy subterranean stone dungeon: transformed Abyssal Marja with long dark purple hair, glowing radiant violet eyes and ornate black-violet armored sorceress gown stands completely calm as glowing spectral emerald-violet shadow serpents and ethereal worms coil gracefully around her arms and shoulders pulsing with dark arcane mist. Subtle breathing, billowing dark robes, eerie cinema lighting.",
+      "lines": [
+        {
+          "id": "l15_mj",
+          "cast_key": "marja",
+          "speaker": "Marja",
+          "start": 120.78,
+          "duration": 7.58,
+          "mood": "Thì thầm lạnh gáy mà đầy kiêu ngạo bất khuất khi nuôi lớn bầy Ảnh Trùng từ chính dòng máu pha hắc lực",
+          "text": "Cứ ăn đi, ăn cho thật no vào… thứ không giết chết được ta chỉ khiến ta mạnh hơn gấp bội!"
+        }
+      ],
+      "max_frame": 49,
+      "face_lock": {
+        "max_frame": 49,
+        "ellipse": [
+          0.495,
+          0.2,
+          0.038,
+          0.08
+        ],
+        "track_box": [
+          0.425,
+          0.085,
+          0.565,
+          0.315
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "id": "s10",
+      "act": "Chương II — Oán Hồn Vực Thẳm Phá Tan Phong Ấn",
+      "start": 128.91,
+      "end": 138.11,
+      "beat_type": "climax",
+      "music_theme": "s2_prison_wraith",
+      "motion_level": "B",
+      "motion_preset": "shadow_swarm_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s10.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "lines": [
+        {
+          "id": "l16_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 129.31,
+          "duration": 8.25,
+          "mood": "Hùng tráng rùng rợn khi chứng kiến Marja hóa thân Ác Hồn phá vỡ ngục tối cùng bầy Ảnh Trùng",
+          "text": "Ilumia ngỡ nàng sẽ chết mòn nơi đáy ngục — nào ngờ từ máu và hắc lực, Oán Hồn Vực Thẳm đã phá tan phong ấn!"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s11",
+      "act": "Chương II — Kahlii Rũ Bỏ Túi Da Rời Tháp Quang Minh",
+      "start": 138.11,
+      "end": 155.03,
+      "beat_type": "normal",
+      "music_theme": "s2_soul_tower",
+      "motion_level": "B",
+      "motion_preset": "cinematic_pan_right",
+      "particles": "firefly",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s11.jpg",
+      "location_tag": "VÁCH ĐÁ VỰC THẲM",
+      "lines": [
+        {
+          "id": "l17_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 138.51,
+          "duration": 9.35,
+          "mood": "Trầm buồn đầy thấu cảm về bước ngoặt bi tráng của Nữ Thần Chúc Phúc hòa ái nhất Veda",
+          "text": "Cũng vì bất mãn với trật tự lạnh lẽo của Veda, Nữ Thần Chúc Phúc Kahlii nghe lời Volkath tự nguyện rời bỏ ánh sáng."
+        },
+        {
+          "id": "l18_kh",
+          "cast_key": "kahlii",
+          "speaker": "Kahlii",
+          "start": 148.22,
+          "duration": 6.26,
+          "mood": "Dịu dàng nhưng kiên quyết phi thường trước khoảnh khắc nhảy xuống Vực Thẳm cứu rỗi phàm nhân",
+          "text": "Dung mạo chỉ là túi da thối rữa — thứ ta cần bảo vệ duy nhất là những linh hồn!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s12",
+      "act": "Chương II — Nữ Thần Nghiệp Chướng Dựng Tháp Linh Hồn",
+      "start": 155.03,
+      "end": 162.67,
+      "beat_type": "anomaly",
+      "music_theme": "s2_soul_tower",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s12.jpg",
+      "video": "assets/i2v_facelock/s12.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "location_tag": "THÁP LINH HỒN",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 2212,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Ethereal dark epic fantasy AAA CGI horizontal 16:9 medium close-up inside the luminous Soul Tower of the Abyss: transformed Kahlii with wavy dark raven hair, glowing cyan-violet eyes, ornate silver-turquoise runic halo, deep purple-teal sorceress gown and two translucent glowing cyan-violet spectral spirit arms floating gracefully behind her shoulders raises her hands as streams of gentle blue-violet mortal souls swirl skyward around towering obsidian spires. Calm serene expression, drifting spirit wisps.",
+      "lines": [
+        {
+          "id": "l19_kh",
+          "cast_key": "kahlii",
+          "speaker": "Kahlii",
+          "start": 155.43,
+          "duration": 6.69,
+          "mood": "Bình thản siêu thoát nhưng sắc bén như lời chất vấn vọng ngược lên ngai vàng Tháp Quang Minh",
+          "text": "Ta thấy ánh sáng rồi… còn trên ngai vàng kia, ai mới thật sự chìm trong bóng tối?"
+        }
+      ],
+      "max_frame": 32,
+      "face_lock": {
+        "max_frame": 32,
+        "ellipse": [
+          0.625,
+          0.352,
+          0.048,
+          0.1
+        ],
+        "track_box": [
+          0.545,
+          0.215,
+          0.705,
+          0.49
+        ]
+      }
+    },
+    {
+      "index": 13,
+      "id": "s13",
+      "act": "Chương II — Mặt Nạ Nữ Thần Ilumia & Cuộc Ly Tán Của Veera",
+      "start": 162.67,
+      "end": 181.75,
+      "beat_type": "suspicion",
+      "music_theme": "s2_goddess_mask",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s13.jpg",
+      "location_tag": "ĐIỆN CLOUD · THÁP QUANG MINH",
+      "lines": [
+        {
+          "id": "l20_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 163.07,
+          "duration": 9.43,
+          "mood": "Châm chọc ma mị, nụ cười mỉm lạnh gáy bóc trần quá khứ từng đứng thứ hai của Ilumia",
+          "text": "Mãi đứng thứ hai thuở trước… giờ đeo mặt nạ Nữ Thần lên, nàng có thấy lạnh không, Ilumia?"
+        },
+        {
+          "id": "l21_il",
+          "cast_key": "ilumia",
+          "af": "default",
+          "speaker": "Ilumia",
+          "start": 172.86,
+          "duration": 8.34,
+          "mood": "Lạnh băng tuyệt đối, uy quyền tối cao không cho phép bất kỳ kẻ nào đe dọa trật tự Veda",
+          "text": "Vẻ đẹp đầy mưu mô ấy không xứng tồn tại nơi Tháp Quang Minh — ta mới là ánh sáng duy nhất!"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "id": "s14",
+      "act": "Chương II — Volkath Dựng Lokheim & Trao Quỷ Kiếm Cho Maloch",
+      "start": 181.75,
+      "end": 199.69,
+      "beat_type": "normal",
+      "music_theme": "s2_lokheim_rise",
+      "motion_level": "B",
+      "motion_preset": "slow_dolly_out",
+      "particles": "ember",
+      "mood": "dark_abyss",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s14.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "location_tag": "ĐẠI ĐIỆN DUNG NHAM · LOKHEIM",
+      "lines": [
+        {
+          "id": "l22_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 182.15,
+          "duration": 9.76,
+          "mood": "Uy áp trầm hùng khi khắc họa đế chế bóng tối Vực Hỗn Mang thành hình dưới tay Volkath",
+          "text": "Rời bỏ Thánh Sơn, Volkath lập nên Vực Hỗn Mang — trao thanh Quỷ Kiếm cho Ma Vương Maloch để kìm chế dã tâm của Veera."
+        },
+        {
+          "id": "l23_vk",
+          "cast_key": "volkath",
+          "speaker": "Volkath",
+          "start": 192.27,
+          "duration": 6.87,
+          "mood": "Bá đạo tàn khốc khi ban vũ khí thống lĩnh cho Ma Vương Quản Ngục",
+          "text": "Cầm lấy Quỷ Kiếm, Maloch! Dùng đau khổ và trí tuệ của ngươi mà thống trị lũ ác quỷ!"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "id": "s15",
+      "act": "Chương II — Nghịch Lý Ma Vương Bên Lòng Veera",
+      "start": 199.69,
+      "end": 211.4,
+      "beat_type": "aftermath",
+      "music_theme": "s2_quiet_lament",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s15.jpg",
+      "lines": [
+        {
+          "id": "l24_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 200.09,
+          "duration": 10.56,
+          "mood": "Khẽ cười mềm mại pha chút tự đắc bí ẩn trước điểm yếu duy nhất của vị Ma Vương tàn bạo nhất địa ngục",
+          "text": "Volkath đặt chàng bên cạnh để kìm chế thiếp… thế mà Ma Vương bất bại lại chỉ ngủ ngon trong lòng thiếp sao?"
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "id": "s16",
+      "act": "Chương II — Đôi Cánh Bất Bại Của Maloch Trỗi Dậy",
+      "start": 211.4,
+      "end": 221.81,
+      "beat_type": "climax",
+      "music_theme": "s2_lokheim_rise",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s16.jpg",
+      "video": "assets/i2v/s16.mp4",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 2216,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Menacing dark epic fantasy AAA CGI horizontal 16:9 close-up portrait inside a volcanic hellfire cavern: colossal Demon Lord Maloch with curved obsidian horns, ferocious crimson-skinned horned demon face, blazing red eyes and lava-cracked spiked black steel armor roars fiercely as his massive unbroken crimson-black bat wings unfurl powerfully behind him amidst rising volcanic ash, lava sparks and roaring flames.",
+      "lines": [
+        {
+          "id": "l25_ml",
+          "cast_key": "maloch",
+          "speaker": "Maloch",
+          "start": 211.8,
+          "duration": 9.46,
+          "mood": "Gầm vang uy áp rung chuyển địa ngục, tràn đầy kiêu hãnh trước giờ xuất quân tổng tấn công",
+          "text": "Đôi cánh này bất bại! Hầm ngục chẳng còn đủ nữa — dẫn đại quân nghiền nát Tháp Quang Minh!"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "id": "s17",
+      "act": "Chương II — Giác Ngộ Song Diện Của Edras",
+      "start": 221.81,
+      "end": 229.88,
+      "beat_type": "anomaly",
+      "music_theme": "s2_dual_awakening",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s17.jpg",
+      "video": "assets/i2v/s17.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 2217,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Transcendent dark epic fantasy AAA CGI horizontal 16:9 close-up portrait in a cosmic storm: immortal master Edras with long flowing silver-white hair and stoic noble face awakens in dual light-and-dark enlightenment — luminous golden celestial rays shine from the left illuminating one golden eye while crackling crimson-violet abyssal lightning surges from the right illuminating his other crimson-violet eye. Subtle serene breathing, floating light motes and violet sparks.",
+      "lines": [
+        {
+          "id": "l26_ed",
+          "cast_key": "edras",
+          "speaker": "Edras",
+          "start": 222.21,
+          "duration": 7.12,
+          "mood": "Siêu thoát sâu lắng, vang vọng chân lý tối thượng khi làm chủ trọn vẹn cả Quang Minh lẫn Hắc Ám",
+          "text": "Hóa ra bóng tối không phải kẻ thù của ánh sáng… cả hai vốn là một vòng luân hồi!"
+        }
+      ],
+      "max_frame": 34
+    },
+    {
+      "index": 18,
+      "id": "s18",
+      "act": "Chương III — Đại Chiến Thần Ma Phân Ly Bùng Nổ",
+      "start": 229.88,
+      "end": 238.56,
+      "beat_type": "climax",
+      "music_theme": "s2_final_schism",
+      "motion_level": "B",
+      "motion_preset": "slow_dolly_out",
+      "particles": "war_ash",
+      "mood": "dark_abyss",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s18.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "chapter_card": {
+        "eyebrow": "CHƯƠNG III",
+        "title": "THẦN MA PHÂN LY",
+        "subtitle": "Đại Chiến Khởi Nguyên · Thánh Sơn Orphean"
+      },
+      "location_tag": "CHIẾN TUYẾN THÁNH SƠN ORPHEAN",
+      "lines": [
+        {
+          "id": "l27_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 230.43,
+          "duration": 7.58,
+          "mood": "Hùng tráng dồn dập mở màn đại chiến lịch sử giữa hai đại thế lực Thần và Ma",
+          "text": "Đêm đại chiến Khởi Nguyên bùng nổ — cả Tháp Quang Minh lẫn Vực Hỗn Mang dốc toàn bộ thần lực quyết chiến trên đỉnh Thánh Sơn!"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "id": "s19",
+      "act": "Chương III — Tamyn Tung Thánh Thương Quy Tụ",
+      "start": 238.56,
+      "end": 244.28,
+      "beat_type": "climax",
+      "music_theme": "s2_final_schism",
+      "motion_level": "B",
+      "motion_preset": "holy_spear_convergence_1080p",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s19.jpg",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "lines": [
+        {
+          "id": "l28_tm",
+          "cast_key": "tamyn",
+          "speaker": "Tamyn",
+          "start": 238.96,
+          "duration": 4.77,
+          "mood": "Sắc lạnh bùng nổ uy lực khi triệu hồi hàng chục đoản thương ánh sáng xé nát tiền tuyến ma tộc",
+          "text": "Bóng tối trong ta chỉ làm ngọn thương này sắc thêm — Thánh Thương Quy Tụ!"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "id": "s20",
+      "act": "Chương III — Veera Phóng Mưa Lửa Tiểu Quỷ",
+      "start": 244.28,
+      "end": 256.01,
+      "beat_type": "climax",
+      "music_theme": "s2_final_schism",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s20.jpg",
+      "video": "assets/i2v_facelock/s20.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 2220,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dramatic dark epic fantasy AAA CGI horizontal 16:9 ranged combat shot over a storm-lit chasm: Queen of the Night Veera hovering gracefully on the right with wide demonic bat wings, curved horns and dark violet-crimson armor casts glowing violet-crimson spectral Inferno Bats and blazing magenta fireballs sweeping across the dark sky toward distant golden-shielded Veda knights on the left. Swirling purple flames and glowing embers, cold victorious smirk.",
+      "lines": [
+        {
+          "id": "l29_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 244.68,
+          "duration": 10.78,
+          "mood": "Quyến rũ tàn nhẫn, ung dung tung đàn Tiểu Quỷ lửa tím thiêu đốt phòng tuyến đối phương",
+          "text": "Đêm nay ánh sáng của các ngươi sẽ tắt lịm — ra chơi với con mồi nào, Tiểu Quỷ!"
+        }
+      ],
+      "max_frame": 34,
+      "face_lock": {
+        "max_frame": 34,
+        "ellipse": [
+          0.64,
+          0.228,
+          0.023,
+          0.048
+        ],
+        "track_box": [
+          0.59,
+          0.135,
+          0.695,
+          0.32
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "id": "s21",
+      "act": "Chương III — Ilumia Kích Hoạt Thần Trận Giáng Trời",
+      "start": 256.01,
+      "end": 263.98,
+      "beat_type": "climax",
+      "music_theme": "s2_final_schism",
+      "motion_level": "B",
+      "motion_preset": "cataclysm_array_1080p",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s21.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l30_il",
+          "cast_key": "ilumia",
+          "af": "default",
+          "speaker": "Ilumia",
+          "start": 256.41,
+          "duration": 7.02,
+          "mood": "Uy nghiêm chói lòa vang vọng khắp trời cao khi triệu hồi pháp trận ánh sáng hủy diệt Thần Trận",
+          "text": "Không một bóng tối nào thoát khỏi ánh mắt Nữ Thần — giáng xuống đi, Thần Trận!"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "id": "s22",
+      "act": "Chương III — Volkath Bất Tử Ma Thân & Maloch Luyện Ngục",
+      "start": 263.98,
+      "end": 275.8,
+      "beat_type": "climax",
+      "music_theme": "s2_final_schism",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_impact",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s22.jpg",
+      "video": "assets/i2v_facelock/s22.mp4",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 2222,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Earth-shattering dark epic fantasy AAA CGI horizontal 16:9 slow-motion climax charge on Mount Orphean: Dark Lord Volkath on the left charges fiercely astride his towering flaming crimson-violet demonic warhorse raising his dark halberd while colossal winged Demon Lord Maloch leaps down from volcanic clouds on the right swinging his blazing lava Demon Blade downward, colliding head-on with descending golden beams of holy light in an explosive storm of crimson fire, molten lava and golden sparks.",
+      "lines": [
+        {
+          "id": "l31_vk",
+          "cast_key": "volkath",
+          "speaker": "Volkath",
+          "start": 264.38,
+          "duration": 5.99,
+          "mood": "Cuồng uy bá đạo khi cưỡi chiến mã hắc ám xung phong xuyên mưa thánh quang",
+          "text": "Mọi luật lệ Thần tộc đều phải quỳ gối — Bất Tử Ma Thân!"
+        },
+        {
+          "id": "l32_ml",
+          "cast_key": "maloch",
+          "speaker": "Maloch",
+          "start": 270.73,
+          "duration": 4.52,
+          "mood": "Gầm thét hung bạo giáng thanh Quỷ Kiếm từ trời cao nổ tung mặt đất",
+          "text": "Quỳ khóc dưới chân ta đi — Luyện Ngục!"
+        }
+      ],
+      "max_frame": 12,
+      "face_lock": {
+        "max_frame": 12,
+        "ellipse": [
+          0.343,
+          0.346,
+          0.02,
+          0.04
+        ],
+        "track_box": [
+          0.285,
+          0.255,
+          0.4,
+          0.45
+        ],
+        "extra_faces": [
+          {
+            "label": "maloch",
+            "ellipse": [
+              0.674,
+              0.278,
+              0.026,
+              0.052
+            ],
+            "track_box": [
+              0.6,
+              0.175,
+              0.75,
+              0.435
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "id": "s23",
+      "act": "Đại Cao Trào — Nhịp 1: Edras Song Diện Giáng Thế",
+      "start": 275.8,
+      "end": 284.51,
+      "beat_type": "climax",
+      "music_theme": "s2_final_schism",
+      "motion_level": "B",
+      "motion_preset": "mythic_schism_climax_1080p",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s23.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l33_ed",
+          "cast_key": "edras",
+          "speaker": "Edras",
+          "start": 276.2,
+          "duration": 7.76,
+          "mood": "Uy nghiêm tuyệt đối chấn động trời đất khi hợp nhất cả Quang Minh lẫn Hắc Ám tung chiêu cuối",
+          "text": "Cả Quang Minh lẫn Hắc Ám đều quy phục dưới lưỡi kiếm này — Thánh Quang Hủy Diệt!"
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "id": "s24",
+      "act": "Đại Cao Trào — Nhịp 2: Kiếm Khí Song Diện Chia Đôi Bầu Trời",
+      "start": 284.51,
+      "end": 288.36,
+      "beat_type": "climax",
+      "music_theme": "s2_final_schism",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_schism_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s24.jpg",
+      "video": "assets/i2v/s24.mp4",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "sfx_gain": 0.36,
+      "sfx_offset": 0.22,
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 2224,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Colossal dark epic fantasy AAA CGI horizontal 16:9 slow-motion ultimate shockwave impact across Mount Orphean sky: three titanic intertwined golden holy light and crimson-violet abyssal crescent slash waves erupt horizontally across the storm battlefield, cleaving apart raging crimson demon flames on the right and descending golden sky pillars on the left in a blinding dual-colored cosmic explosion that blasts storm clouds open across the heavens.",
+      "lines": []
+    },
+    {
+      "index": 25,
+      "id": "s25",
+      "act": "Đại Cao Trào — Nhịp 3: Đại Lục Athanor Vĩnh Viễn Phân Ly",
+      "start": 288.36,
+      "end": 299.21,
+      "beat_type": "climax",
+      "music_theme": "s2_final_schism",
+      "motion_level": "B",
+      "motion_preset": "battlefield_breakout_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s25.jpg",
+      "lines": [
+        {
+          "id": "l34_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 288.76,
+          "duration": 9.9,
+          "mood": "Hùng tráng lắng đọng khi ghi dấu cột mốc lịch sử chia đôi thế giới thành Thần và Ma",
+          "text": "Chỉ một lần trở về, Edras đã chặn đứng cuộc diệt vong — nhưng từ đêm đó, Thần và Ma vĩnh viễn chia đôi đại lục Athanor!"
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "id": "s26",
+      "act": "Hồi Kết — Điện Cloud: Cuộc Đối Thoại Ilumia & Edras",
+      "start": 299.21,
+      "end": 313.92,
+      "beat_type": "aftermath",
+      "music_theme": "s2_balance_epilogue",
+      "motion_level": "B",
+      "motion_preset": "cinematic_pan_left",
+      "particles": "firefly",
+      "mood": "golden_dawn",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s26.jpg",
+      "chapter_card": {
+        "eyebrow": "HỒI KẾT",
+        "title": "THẾ CÂN BẰNG VĨNH CỬU",
+        "subtitle": "Ánh Sáng · Bóng Tối · Bàn Cờ Mới"
+      },
+      "location_tag": "ĐIỆN CLOUD · BIỂN MÂY",
+      "lines": [
+        {
+          "id": "l35_il",
+          "cast_key": "ilumia",
+          "af": "default",
+          "speaker": "Ilumia",
+          "start": 299.76,
+          "duration": 7.6,
+          "mood": "Thận trọng xen lẫn kinh ngạc lạnh lẽo khi đối diện người thầy đã làm chủ cả bóng tối",
+          "text": "Thầy đã trở về… nhưng thứ sức mạnh trong người thầy giờ đây là thần hay ma?"
+        },
+        {
+          "id": "l36_ed",
+          "cast_key": "edras",
+          "speaker": "Edras",
+          "start": 307.72,
+          "duration": 5.65,
+          "mood": "Điềm tĩnh uy nghiêm vượt lên trên cả Thần lẫn Ma, tuyên ngôn giữ thế cân bằng vĩnh cửu",
+          "text": "Ánh sáng hay bóng tối… ta mới là kẻ giữ cân bằng!"
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "id": "s27",
+      "act": "Hồi Kết — Tháp Linh Hồn, Oán Hồn Marja & Tầm Nhìn Maloch",
+      "start": 313.92,
+      "end": 330.47,
+      "beat_type": "aftermath",
+      "music_theme": "s2_balance_epilogue",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s27.jpg",
+      "location_tag": "ĐẠI LỤC ATHANOR",
+      "lines": [
+        {
+          "id": "l37_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 314.32,
+          "duration": 10.47,
+          "mood": "Sâu lắng rộng mở trải dài tầm nhìn khắp đại lục nơi các thế lực mới đều đã vào vị trí",
+          "text": "Tháp Linh Hồn cứu rỗi muôn hồn lạc lối, Oán Hồn Vực Thẳm chờ ngày phán xét, còn đại quân Ma Vương hướng thẳng lên bình nguyên Athanor."
+        },
+        {
+          "id": "l38_mj",
+          "cast_key": "marja",
+          "speaker": "Marja",
+          "start": 325.15,
+          "duration": 4.77,
+          "mood": "Lạnh lẽo sắc bén đầy ám ảnh giữa làn sương tím",
+          "text": "Cứ chờ đấy… ngày ta trở về chính là ngày phán xét!"
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "id": "s28",
+      "act": "Post-Credit — Veera & Aleister Khai Màn Season 2B",
+      "start": 330.47,
+      "end": 345.34,
+      "beat_type": "anomaly",
+      "music_theme": "s2b_cliffhanger",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s28.jpg",
+      "video": "assets/i2v_facelock/s28.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "location_tag": "MẬT THẤT LOKHEIM · MỞ MÀN SEASON 2B",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 2298,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Both characters hold their exact head pose facing directly toward the camera with subtle calm breathing and natural blinking, strictly NO head turning, strictly NO wide open mouth. Dark gothic epic fantasy AAA CGI horizontal 16:9 shot inside Lokheim obsidian map sanctum: Queen of the Night Veera on the left keeps her composed subtle smirk facing camera while luminous glowing purple silk energy threads ripple smoothly from her outstretched fingers across the carved stone map; cunning trickster god Aleister on the right keeps his calm smug smirk facing camera while his blazing golden-violet triangular magic matrix spins and sparkles above his raised palm; vivid electric-blue lightning flashes across dark storm clouds over the distant mountain spire outside the central gothic arch.",
+      "lines": [
+        {
+          "id": "l39_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 330.87,
+          "duration": 5.88,
+          "mood": "Chậm rãi ma mị, nụ cười mỉm quyền lực khép lại thế cờ Season 2A và giật dây sang Season 2B",
+          "text": "Khi ta còn mỉm cười… cả đại lục đều là quân cờ!"
+        },
+        {
+          "id": "l40_al",
+          "cast_key": "aleister",
+          "speaker": "Aleister",
+          "start": 337.11,
+          "duration": 7.78,
+          "mood": "Trầm mượt trơn tru pha nụ cười mỉa mai xảo quyệt khi kích hoạt Ma Trận mở màn Thánh Chiến Tháp Quang Minh",
+          "text": "Trật tự Tháp Quang Minh chỉ là trò đùa — ván cờ thật sự bây giờ mới bắt đầu!"
+        }
+      ],
+      "max_frame": 40,
+      "face_lock": {
+        "max_frame": 40,
+        "ellipse": [
+          0.272,
+          0.3,
+          0.032,
+          0.068
+        ],
+        "track_box": [
+          0.215,
+          0.2,
+          0.335,
+          0.4
+        ],
+        "extra_faces": [
+          {
+            "label": "aleister",
+            "ellipse": [
+              0.762,
+              0.252,
+              0.032,
+              0.068
+            ],
+            "track_box": [
+              0.705,
+              0.15,
+              0.825,
+              0.355
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "index": 29,
+      "id": "s29",
+      "act": "Outro",
+      "start": 345.34,
+      "end": 351.84,
+      "beat_type": "ending",
+      "music_theme": "s2_outro_echo",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s25.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "SEASON 2A MOVIE — KHỞI NGUYÊN THẦN MA",
+    "question": "Khoảnh khắc nào khiến bạn nổi da gà nhất: Marja hóa Oán Hồn, Kahlii dựng Tháp Linh Hồn hay Edras Song Diện giáng thế?",
+    "cta": "Đón xem tiếp SEASON 2B: THÁNH CHIẾN THÁP QUANG MINH — Aleister, Tulen, Yorn, Lauriel, Xeniel, Jinna & Ignis!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s23.jpg",
+    "thumbnail_lines": [
+      "SEASON 2A MOVIE",
+      "KHỞI NGUYÊN THẦN MA"
+    ],
+    "thumbnail_kicker": "THẦN MA PHÂN LY · 16:9 FULL HD",
+    "summary": "Bộ phim điện ảnh AI 16:9 trọn vẹn của Season 2A — Khởi Nguyên Thần Ma: Edras, Volkath & Bốn Bóng Hồng Đọa Lạc! Dựng mới hoàn toàn cho khung ngang 1920×1080 theo cấu trúc sử thi 3 Hồi đa tuyến: từ lời thề cổ đại của Edras & Tamyn trên Thánh Sơn Orphean, cú phản loạn long trời của Volkath, bi kịch Ngục U Ảnh của Marja, bước ngoặt dựng Tháp Linh Hồn của Kahlii, chiếc mặt nạ hào quang lạnh lẽo của Ilumia, thế cờ ma mị của Veera cùng thanh Quỷ Kiếm bất bại của Maloch — hội tụ trong Đại Chiến Thần Ma Phân Ly khi Edras Song Diện giáng thế chia đôi đại lục Athanor, và Post-Credit Veera – Aleister khai màn Season 2B!",
+    "alt_titles": [
+      "[Fan-Made] SEASON 2A MOVIE — Khởi Nguyên Thần Ma: Edras, Volkath & Bốn Bóng Hồng Đọa Lạc | AOV Bình Nguyên Ký (16:9)",
+      "[Fan-Made] Toàn Cảnh Thần Ma Phân Ly: Edras, Tamyn, Volkath, Marja, Kahlii, Ilumia, Veera & Maloch | AOV AI Cinema",
+      "[Fan-Made] Khởi Nguyên Tháp Quang Minh & Vực Hỗn Mang — Đại Chiến Thánh Sơn Orphean | AOV Season 2A Movie 16:9"
+    ],
+    "pinned_comment": "Trong 8 huyền thoại Khởi Nguyên Thần Ma (Edras, Tamyn, Volkath, Marja, Kahlii, Ilumia, Veera, Maloch), nhân vật nào có bước ngoặt ám ảnh bạn nhất? Comment ngay để đón bản Movie 16:9 tiếp theo của Season 2B: Thánh Chiến Tháp Quang Minh nhé!"
+  }
+}

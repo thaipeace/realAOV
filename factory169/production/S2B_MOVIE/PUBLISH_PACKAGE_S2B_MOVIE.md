@@ -10,38 +10,44 @@
 
 ## 2. Mô tả / Caption (Copy trực tiếp)
 ```text
-Bộ phim điện ảnh AI 16:9 trọn vẹn của Season 2B — Thánh Chiến Tháp Quang Minh: Lôi Thần, Thiên Sứ & Thánh Hỏa! Dựng mới hoàn toàn cho khung ngang 1920×1080 theo cấu trúc sử thi 3 Chương đa tuyến: từ cú mê hoặc của Veera kéo thiên tài Aleister sa ngã lập bẫy Ngục Tù Vĩnh Hằng tại Hẻm Đá Đoạn Hồn, cơn thịnh nộ Lôi Điểu của Hoàng Tử Lôi Quang Tulen, mũi Tên Thần phàm nhân của Yorn, vòng xoáy Dòng Chảy Thời Không ấm áp mà đáng sợ của tiểu công chúa Alice, vũ điệu 1 cân 5 Đôi Cánh Thuần Khiết của Đại Thiên Sứ Lauriel, đôi cánh nhuốm máu Sứ Mệnh Cứu Thể của Xeniel, Kết Giới Xá Lợi bất hoại của Đại Thiền Sư Jinna — cho tới kỳ tích lửa đỏ địa ngục hóa Thánh Hỏa trắng sau 100 năm của lão học giả Ignis hội tụ cả 7 vị thủ hộ đánh tan đại quân Ma Vương Maloch!
+Bộ phim điện ảnh AI 16:9 trọn vẹn của Season 2B — Thánh Chiến Tháp Quang Minh: Lôi Thần, Thiên Sứ & Thánh Hỏa (Phiên bản V2 Liên Hoàn Chặt Chẽ)! Tái cấu trúc theo 1 trục mưu kế xuyên suốt 3 Chương xoay quanh ván cờ nội gián của Aleister: từ lời mê hoặc của Veera, bẫy Đoạn Hồn đốt cổ tay Yorn, đòn nhử ghìm chân Tulen, cú phá lõi kết giới ngoài gọi đại quân Maloch vây kín 3 mặt trận (Alice & Yorn giữ lối mòn, Lauriel 1 cân 5 Điện Gospel, Xeniel cánh nhuốm máu cứu Ilumia mở cổng hành hương cho Đại Thiền Sư Jinna càn lướt) nhằm trói chân đủ 6 chiến thần rồi trút mưa lửa đỏ địa ngục thiêu rụi Tháp Trầm Tư — cho tới biến số duy nhất khiến Aleister sững sờ: lòng thành ôm cổ thư của lão học giả tay không Ignis hồi sinh Thánh Hỏa Trắng trăm năm, hiệu triệu cả 7 vị thủ hộ hợp lực đánh tan đại quân Maloch và mở thẳng bàn cờ sang Season 2C (Phương Bắc), Season 3A (Afata) & Season 7B (Helios)!
 
 ⏱️ Mốc thời gian (Chapters):
 00:00 Mở màn — Vết Nứt Chí Mạng Trong Tháp Quang Minh
 00:09 Mở màn — Ác Thần Aleister Tuyên Chiến
 00:19 Chương I — Hồi Ức Thánh Điện: Con Của Ánh Sáng & Cơn Đố Kỵ
-00:38 Chương I — Veera Mê Hoặc Aleister Rời Bỏ Ánh Sáng
-00:58 Chương I — Hẻm Đá Đoạn Hồn: Bẫy Ngục Tù Vĩnh Hằng
-01:12 Chương I — Chiến Tuyến Thánh Sơn: Hoàng Tử Lôi Quang Nổi Giận
-01:29 Chương I — Tulen Tung Lôi Điểu Quét Sạch Tiền Tuyến
-01:34 Chương I — Yorn Giương Cung Ánh Sáng Phóng Tên Thần
-01:47 Chương I — Khoảng Lặng Nắng Sớm: Kẹo Ngọt Của Alice & Thiệp Mời Lauriel
-02:01 Chương II — Đại Quân Ma Vương Maloch Áp Sát Tháp Quang Minh
-02:11 Chương II — Alice Mở Dòng Chảy Thời Không Sát Cánh Cùng Yorn
-02:24 Chương II — Đại Thiên Sứ Lauriel Khai Mở Đại Phán Xét
-02:31 Chương II — Vũ Điệu Đôi Cánh Thuần Khiết 1 Cân 5
-02:38 Chương II — Đài Tiền Tuyến: Ám Sát Ilumia & Hào Quang Cứu Thế
-02:53 Chương II — Sứ Giả Thần Khải Xeniel Giáng Phàm Giữ Lối Hành Hương
-03:00 Chương II — Đại Thiền Sư Jinna Khổ Luyện Thanh Tẩy Linh Châu
-03:18 Chương II — Jinna Càn Lướt Bung Kết Giới Xá Lợi
-03:27 Chương II — Biển Lửa Đỏ Địa Ngục Nuốt Chửng Tháp Trầm Tư
-03:44 Chương III — Kỳ Tích Lửa Đỏ Hóa Thánh Hỏa Trắng
-03:52 Chương III — Sứ Giả Lửa Thiêng Ignis Giáng Mưa Thánh Hỏa
-04:00 Chương III — Ilumia Hiệu Triệu Bảy Vị Thủ Hộ Tổng Phản Công
-04:16 Chương III — Cánh Trái Hợp Kích: Alice, Tulen & Yorn Phá Ma Trận Aleister
-04:28 Chương III — Cánh Phải Hợp Kích: Xeniel, Lauriel & Jinna Chắn Quỷ Kiếm Maloch
-04:41 Đại Cao Trào — Nhịp 1: Đại Pháp Trận Hỏa Trận Thánh Hỏa Hợp Lực Bảy Thủ Hộ
-04:49 Đại Cao Trào — Nhịp 2: Cột Thánh Hỏa Trắng Quét Tan Đại Quân Vực Hỗn Mang
-04:53 Đại Cao Trào — Nhịp 3: Tháp Quang Minh Đứng Vững Giữa Tàn Tro Bạch Kim
-05:02 Hồi Kết — Bình Minh Điện Quang Minh: Lời Khiêm Nhường Của Ignis
-05:17 Hồi Kết — Bàn Cờ Của Veera & Đôi Cánh Maloch Hướng Về Phương Bắc & Afata
-05:25 Post-Credit — Aleister Cải Trang Tiến Về Miền Bão Cát Helios
+00:38 Chương I — Tháp Trầm Tư, Lò Thánh Hỏa Nguội & Mật Đồ Kết Giới
+00:57 Chương I — Veera Mê Hoặc Aleister Rời Bỏ Ánh Sáng
+01:17 Chương I — Hẻm Đá Đoạn Hồn: Bẫy Ngục Tù Vĩnh Hằng
+01:32 Chương I — Đòn Đánh Lạc Hướng Ghìm Chân Hoàng Tử Lôi Quang
+01:48 Chương I — Tulen Tung Lôi Điểu Quét Sạch Tiền Tuyến
+01:53 Chương I — Yorn Mang Vết Cháy Đoạn Hồn Phóng Tên Thần
+02:07 Chương I — Khoảng Lặng Nắng Sớm: Kẹo Ngọt Của Alice & Thiệp Mời Lauriel
+02:21 Chương I — Aleister Phá Lõi Kết Giới Ngoài Gọi Đại Quân Maloch
+02:31 Chương II — Đại Quân Ma Vương Maloch Áp Sát Tháp Quang Minh
+02:41 Chương II — Bản Đồ Ba Mặt Chiến Sự Đồng Thời
+02:58 Chương II — Mặt Trận 1: Alice Mở Dòng Chảy Thời Không Sát Cánh Yorn
+03:11 Chương II — Mặt Trận 2: Đại Thiên Sứ Lauriel Khai Mở Đại Phán Xét
+03:18 Chương II — Vũ Điệu Đôi Cánh Thuần Khiết 1 Cân 5
+03:25 Chương II — Mặt Trận 3: Ám Sát Ilumia & Hào Quang Cứu Thế
+03:40 Chương II — Sứ Giả Thần Khải Xeniel Giáng Phàm Giữ Lối Hành Hương
+03:48 Chương II — Hồi Ức Thiền Đường: Jinna & Lauriel Thanh Tẩy Linh Châu
+04:08 Chương II — Bàn Giao Cổng Hành Hương: Xeniel Mở Lối Cho Jinna
+04:19 Chương II — Jinna Càn Lướt Bung Kết Giới Xá Lợi
+04:29 Chương II — Đòn Chí Mạng Của Aleister: Thiêu Rụi Tháp Trầm Tư
+04:37 Chương II — Biển Lửa Đỏ Địa Ngục Nuốt Chửng Tháp Trầm Tư
+04:54 Chương III — Kỳ Tích Lửa Đỏ Hóa Thánh Hỏa Trắng
+05:03 Chương III — Sứ Giả Lửa Thiêng Ignis Giáng Mưa Thánh Hỏa
+05:11 Chương III — Cột Thánh Hỏa Trắng Xé Mây & Cú Sốc Của Aleister
+05:19 Chương III — Ilumia Hiệu Triệu Bảy Vị Thủ Hộ Tổng Phản Công
+05:37 Chương III — Cánh Trái Hợp Kích: Alice, Tulen & Yorn Phá Ma Trận Aleister
+05:47 Chương III — Cánh Phải Hợp Kích: Xeniel, Lauriel & Jinna Chắn Quỷ Kiếm Maloch
+05:59 Đại Cao Trào — Nhịp 1: Đại Pháp Trận Hỏa Trận Thánh Hỏa Hợp Lực Bảy Thủ Hộ
+06:07 Đại Cao Trào — Nhịp 2: Cột Thánh Hỏa Trắng Quét Tan Đại Quân Vực Hỗn Mang
+06:11 Đại Cao Trào — Nhịp 3: Tháp Quang Minh Đứng Vững Giữa Tàn Tro Bạch Kim
+06:20 Hồi Kết — Bình Minh Điện Quang Minh: Lời Khiêm Nhường Của Ignis
+06:35 Hồi Kết — Bàn Cờ Của Veera & Đôi Cánh Maloch Hướng Về Phương Bắc & Afata
+06:46 Post-Credit — Aleister Cải Trang Tiến Về Miền Bão Cát Helios
 
 🤖 Hình ảnh, chuyển động và giọng nói trong video được tạo bằng công nghệ AI.
 

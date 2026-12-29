@@ -1,0 +1,375 @@
+{
+  "episode_id": "EP36",
+  "slug": "Kriknak_BoBaoTu_916",
+  "title": "[Fan-Made] KRIKNAK — Bọ Báo Tử: Chiếc Sừng Gãy Trước Excalibur, Hợp Hồn Cùng Marja & Hiểm Họa Không Trung! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Kriknak (Bọ Báo Tử)",
+  "theme_accent_rgb": [
+    132,
+    236,
+    152
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 98.98,
+  "bgm": "assets/audio/bgm_kriknak_death_horn.wav",
+  "scenes": [
+    {
+      "id": "s00",
+      "act": "Mở màn — Tầng Mộ Sâu Vực Hỗn Mang (S2D ← Marja EP14 & S2C Post-Credit): Toán Truy Kích Phá Cửa Mộ Săn Dấu Vết Marja",
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "TẦNG MỘ SÂU VỰC THẲM · BỌ BÁO TỬ",
+      "lines": [
+        {
+          "id": "l01_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy",
+          "start": 0.36,
+          "duration": 5.54,
+          "mood": "Ngạo mạn khinh miệt đầy sát khí khi dẫn đội kỵ sĩ phá cổng mộ sâu truy lùng Marja",
+          "text": "Bám sát tàn khí của Marja! Chỉ là một con bọ hầm mộ — chém nát nó mà tiến vào!"
+        }
+      ],
+      "index": 0,
+      "start": 0.0,
+      "end": 6.26
+    },
+    {
+      "id": "s01",
+      "act": "Mở màn — Ánh Sáng Duy Nhất Của Kriknak: Ngay Cả Volkath Cũng Không Sai Khiến Nổi",
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "max_frame": 23,
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3601,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Menacing dark-fantasy AAA CGI vertical close-up portrait inside an ancient obsidian tomb amid drifting violet-emerald mist (solo character, strictly NO background soldiers): Kriknak the insectoid death beetle assassin with tall notched chitin rhinoceros horn glowing with cyan-emerald runes, fierce neon green-and-violet eyes, dark iridescent chitin armor and curved scythe claw raised subtly in the lower-right foreground twitches its mandibles sharply as bioluminescent mist swirls around its glowing horn.",
+      "lines": [
+        {
+          "id": "l02_kr",
+          "cast_key": "kriknak",
+          "speaker": "Kriknak",
+          "start": 6.62,
+          "duration": 10.33,
+          "mood": "Trầm khàn lạnh rít cổ xưa mà kiêu hãnh trung thành tuyệt đối khi khẳng định chỉ phục tùng duy nhất Marja",
+          "text": "Ngay cả Volkath cũng không có quyền sai khiến ta… ánh sáng duy nhất ta phụng sự là Marja!"
+        }
+      ],
+      "index": 1,
+      "start": 6.26,
+      "end": 17.31
+    },
+    {
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức Chiến Trường: Kriknak Lấy Sừng Chắn Thanh Excalibur Của Vua Thane Đến Gãy Nát",
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "lines": [
+        {
+          "id": "l03_th",
+          "cast_key": "thane",
+          "speaker": "Vua Thane",
+          "start": 17.67,
+          "duration": 6.28,
+          "mood": "Trầm vang uy nghiêm chính trực khi vung đại kiếm Excalibur rực sáng bổ thẳng xuống Marja và Kriknak",
+          "text": "Đứng lại, Oán Hồn Vực Thẳm! Thanh Excalibur này sẽ chấm dứt mọi tà khí của ngươi!"
+        }
+      ],
+      "index": 2,
+      "start": 17.31,
+      "end": 24.31
+    },
+    {
+      "id": "s03",
+      "act": "Hồi 1 — Hồi Ức Hầm Mộ (S2D ← Marja EP14): Marja Truyền Linh Lực Ghép Sừng Hợp Hồn & Nựng Sừng Kriknak",
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_mj",
+          "cast_key": "marja",
+          "speaker": "Marja",
+          "start": 24.67,
+          "duration": 8.91,
+          "mood": "Trầm ấm xúc động pha dịu dàng sâu lắng khi truyền tinh hoa ghép sừng mới và khẽ vuốt ve sừng của Kriknak",
+          "text": "Sừng của ngươi gãy vì ta… hãy nhận lấy tinh hoa này, từ nay cách ngàn dặm linh hồn ta và ngươi vẫn hợp làm một."
+        }
+      ],
+      "index": 3,
+      "start": 24.31,
+      "end": 33.94
+    },
+    {
+      "id": "s04",
+      "act": "Hồi 2 — Chiếc Sừng Ghép Hồn Cảm Ứng Ý Chủ Ngàn Dặm & Nội Tại Nhấm Nháp",
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "lines": [
+        {
+          "id": "l05_kr",
+          "cast_key": "kriknak",
+          "speaker": "Kriknak",
+          "start": 34.3,
+          "duration": 8.78,
+          "mood": "Sắc lạnh đầy sát ý trung thành khi chiếc sừng sáng rực cảm ứng ý Marja và cặp càng bùng độc quang",
+          "text": "Linh hồn chủ nhân vừa vang lên… cặp càng Nhấm Nháp này sẽ xé nát từng tên xâm nhập!"
+        }
+      ],
+      "index": 4,
+      "start": 33.94,
+      "end": 43.44
+    },
+    {
+      "id": "s05",
+      "act": "Hồi 2 — Thực Chiến Chiêu 1 Ấu Trùng Quỷ: Ký Sinh & Kích Nổ Giáp Địch",
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_kriknak_larva",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "face_lock": {
+        "ellipse": [0.46, 0.31, 0.11, 0.072],
+        "track_box": [0.28, 0.20, 0.64, 0.44],
+        "max_frame": 27
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3605,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring Kriknak's head. Kinetic dark-fantasy AAA CGI combat continuation of the exact starting frame inside a shadowed stone crypt: dark iridescent beetle assassin Kriknak holds a steady poised attack stance on the upper-left with its horned head and glowing neon green eyes locked razor-sharp facing forward while launching a streaming swarm of glowing emerald-violet ghostly parasitic larvae across the crypt that latch onto and violently detonate the steel shield and armor of the vanguard knight on the right amid bursting green venom sparks.",
+      "lines": [
+        {
+          "id": "l06_kr",
+          "cast_key": "kriknak",
+          "speaker": "Kriknak",
+          "start": 43.8,
+          "duration": 6.12,
+          "mood": "Lạnh rít tàn khốc dứt khoát khi phóng bầy ấu trùng phát sáng kích nổ hàng khiên địch",
+          "text": "Ký sinh vào xương tủy chúng đi — Ấu Trùng Quỷ, nổ tung!"
+        }
+      ],
+      "index": 5,
+      "start": 43.44,
+      "end": 50.28
+    },
+    {
+      "id": "s06",
+      "act": "Hồi 2 — Thực Chiến Chiêu 2 Bọ Húc: Đột Kích Húc Xuyên Giáp Sắt & Hút Sinh Lực",
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_kriknak_charge",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "face_lock": {
+        "ellipse": [0.55, 0.39, 0.10, 0.068],
+        "track_box": [0.38, 0.27, 0.70, 0.50],
+        "max_frame": 49
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3606,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring Kriknak's head. Kinetic dark-fantasy AAA CGI combat continuation of the exact starting frame inside the dark ancient crypt: dark iridescent beetle assassin Kriknak holds a steady forward horn-rush slashing stance at center-left with its horned head and glowing green-violet eyes razor-sharp while twin sweeping emerald-violet scythe waves tear straight through two heavily armored flanking knights on the right, shattering their iron shields and siphoning glowing violet-green soul essence back toward Kriknak.",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy",
+          "start": 50.64,
+          "duration": 4.16,
+          "mood": "Hoảng hốt kinh hãi pha gấp gáp khi chứng kiến Bọ Báo Tử húc xuyên giáp rồi bung cánh bay vút lên cao",
+          "text": "Giáp sắt cũng bị nó húc xuyên qua rồi! Cẩn thận — nó đang cất cánh lên trần mộ!"
+        }
+      ],
+      "index": 6,
+      "start": 50.28,
+      "end": 55.16
+    },
+    {
+      "id": "s07a",
+      "act": "Cao trào 1 — Khai Mở Hiểm Họa Không Trung: Bung Cánh Khóa Vòng Ngắm Tử Thần",
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "kriknak_drone_drop_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "lines": [
+        {
+          "id": "l08_kr",
+          "cast_key": "kriknak",
+          "speaker": "Kriknak",
+          "start": 55.52,
+          "duration": 7.61,
+          "mood": "Lạnh lẽo rợn người từ trên không trung vang xuống khi xòe đôi cánh mờ khóa chặt con mồi bên dưới",
+          "text": "Trốn dưới đất hay chạy khỏi hầm mộ đều vô ích — Hiểm Họa Không Trung!"
+        }
+      ],
+      "index": 7,
+      "start": 55.16,
+      "end": 63.49
+    },
+    {
+      "id": "s07b",
+      "act": "Cao trào 2 — Cú Bổ Nhào Hiểm Họa Không Trung Nghiền Nát Nền Mộ (Im Lặng 4.0s)",
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_kriknak_dive",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v_facelock/s07b.mp4",
+      "face_lock": {
+        "ellipse": [0.48, 0.475, 0.11, 0.068],
+        "track_box": [0.32, 0.36, 0.64, 0.58],
+        "max_frame": 25
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "sfx_gain": 0.28,
+      "sfx_offset": 0.14,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3679,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO blinding flash covering Kriknak's head. Epic slow-motion dark-fantasy AAA CGI climax continuation of the exact starting frame on the shattered ancient crypt floor: obsidian-violet beetle assassin Kriknak holds a steady poised impact crouch at center with its rune-etched horn and glowing neon green eyes razor-sharp and translucent wings flared wide as a colossal radial emerald-and-violet venom shockwave erupts outward across the cracked stone floor, blasting all four dark-armored hunting knights violently airborne amid flying obsidian rubble and bioluminescent venom sparks.",
+      "lines": [],
+      "index": 8,
+      "start": 63.49,
+      "end": 67.49
+    },
+    {
+      "id": "s07c",
+      "act": "Cao trào 3 — Toàn Cảnh Hầm Mộ Bình Lặng & Chiếc Sừng Ghép Hồn Hướng Về Marja",
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "kriknak_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 67.85,
+          "duration": 7.8,
+          "mood": "Trầm ấm lắng đọng đầy cảm phục trước lòng trung thành tuyệt đối của Bọ Báo Tử nơi tầng mộ sâu",
+          "text": "Mọi kẻ xâm nhập đều hóa tro bụi — chiếc sừng ghép hồn lại lặng lẽ hướng về ánh sáng duy nhất Marja."
+        }
+      ],
+      "index": 9,
+      "start": 67.49,
+      "end": 76.01
+    },
+    {
+      "id": "s08",
+      "act": "Hồi 4 — Mở Đường Season 2D [3/6] → Mganga: Ánh Mắt Giải Phẫu Bệnh Hoạn Của Tên Hề Ma Quái",
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_mg",
+          "cast_key": "mganga",
+          "speaker": "Mganga",
+          "start": 76.37,
+          "duration": 7.95,
+          "mood": "Ranh mãnh thích thú bệnh hoạn, cười khẽ lạnh gáy soi mói chiếc sừng ghép hồn của Kriknak từ trong sương độc lục",
+          "text": "Chà chà… cấu trúc chiếc sừng ghép hồn đó tuyệt thật! Cho ta mượn giải phẫu một chút đi, Bọ Báo Tử!"
+        }
+      ],
+      "index": 10,
+      "start": 76.01,
+      "end": 84.68
+    },
+    {
+      "id": "s09",
+      "act": "Kết mở Đơn Tuyến (`S2D [2/6] → [3/6] Mganga`) — Lời Cảnh Cáo Lạnh Gáy Của Kriknak",
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3609,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Chilling dark-fantasy AAA CGI vertical close-up portrait inside the shadowed abyssal tomb bathed in violet and emerald rim light (solo character, strictly NO background soldiers): Kriknak stares menacingly straight into the camera with fiercely narrowed glowing neon emerald-green eyes, mandibles twitching with lethal warning, tall rune-etched horn glowing brightly with Marja's violet-cyan spiritual light, and razor-sharp curved scythe claws gleaming with toxic mist in the foreground.",
+      "lines": [
+        {
+          "id": "l11_kr",
+          "cast_key": "kriknak",
+          "speaker": "Kriknak",
+          "start": 85.04,
+          "duration": 8.69,
+          "mood": "Sắc lạnh đầy căm ghét và uy hiếp rợn người ngay trước khi cắt đen đột ngột",
+          "text": "Cút đi với ánh mắt giải phẫu bẩn thỉu… đụng vào sừng của Marja, ngươi sẽ thành mồi!"
+        }
+      ],
+      "index": 11,
+      "start": 84.68,
+      "end": 94.18
+    },
+    {
+      "id": "s10",
+      "act": "Outro",
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": [],
+      "index": 12,
+      "start": 94.18,
+      "end": 98.98
+    }
+  ],
+  "outro_card": {
+    "title": "KRIKNAK — BỌ BÁO TỬ",
+    "question": "Sẵn sàng đỡ nhát Excalibur gãy nát sừng vì Marja — nhưng Kriknak lại ghét cay ánh mắt giải phẫu của tên hề Mganga! Đón xem tập 3/6 Season 2D nhé!",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — Season 2D (2/6): Tập tiếp theo EP37 Mganga — Tên Hề Ma Quái!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "HIỂM HỌA KHÔNG TRUNG",
+      "SỪNG GHÉP HỒN MARJA"
+    ],
+    "thumbnail_kicker": "SEASON 2D · TẬP 2/6",
+    "summary": "Tập 2/6 của Season 2D: Hậu Trường Vực Hỗn Mang — Trùng Độc, Vu Thuật & Ác Quỷ! Nối thẳng từ EP14 Marja và Post-Credit EP35 Raz: ngay cả Chúa Tể Volkath cũng không sai khiến nổi Bọ Báo Tử Kriknak — bởi ánh sáng duy nhất hắn phụng sự là Marja! Từng lao chắn nhát Excalibur của Vua Thane đến gãy nát sừng rồi được Marja bẻ tinh hoa ghép lại hợp nhất linh hồn cách ngàn dặm, Kriknak phô diễn trọn bộ Nhấm Nháp, Ấu Trùng Quỷ, Bọ Húc và cú bổ nhào Hiểm Họa Không Trung nghiền nát đội săn lùng, trước khi chạm mặt ánh mắt giải phẫu bệnh hoạn của tên hề vu thuật Mganga mở đường sang tập 3/6!",
+    "alt_titles": [
+      "[Fan-Made] KRIKNAK — Bọ Báo Tử: Vì Sao Chặn Excalibur Gãy Sừng Vì Marja & Ghét Cay Mganga? #LienQuanMobile #Shorts",
+      "[Fan-Made] Bí Mật Chiếc Sừng Hợp Hồn Của Kriknak: Cả Volkath Cũng Không Sai Khiến Nổi! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Season 2D Tập 2/6: Bọ Báo Tử Kriknak Tung Hiểm Họa Không Trung & Mở Đường Sang Mganga! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Ngay cả Volkath cũng không sai khiến nổi Kriknak — chỉ duy nhất Marja mới được nựng chiếc sừng ghép hồn của hắn! Bạn thấy chiêu Hiểm Họa Không Trung có đủ áp lực chưa? Đón xem tập 3/6 Mganga nhé!"
+  }
+}

@@ -2348,8 +2348,8 @@
     },
     "kriknak": {
       "name": "Kriknak",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP36",
+      "status": "gate6_done",
       "lore_status": "full_lore",
       "canon_anchor": "Bọ tử thần trung thành tuyệt đối với chủ nhân (Marja/Searcy), dùng sừng chắn nhát kiếm Claves Sancti của Thane đến gãy nát và được chủ nhân bẻ sừng mình ghép lại, hợp nhất linh hồn cách ngàn dặm vẫn thấu hiểu ý chủ.",
       "incoming_clues": [
@@ -2366,8 +2366,8 @@
     },
     "mganga": {
       "name": "Mganga",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP37",
+      "status": "gate6_done",
       "lore_status": "full_lore",
       "canon_anchor": "Kẻ cuồng quyền lực định buôn dã thú lấy hắc ma pháp bị tư tế bộ lạc ngăn cản → thảm sát tư tế (mối thù giết chị của Lindis), trốn vào rừng độc đào sâu vu thuật thành tri kỷ ma thuật của Veera và kẻ tạo ra Skud.",
       "incoming_clues": [
@@ -2395,8 +2395,8 @@
     },
     "zip": {
       "name": "Zip",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP39",
+      "status": "gate6_done",
       "lore_status": "full_lore",
       "canon_anchor": "Sinh vật bản địa đầu tiên có trí tuệ và văn minh ở Vực Hỗn Mang, được Veera nhắm nhân giống đội quân quỷ thông minh và giao Mganga nghiên cứu; bị lừa cắt lông nên nuốt chửng Mganga vào không gian bỏ túi trong bụng rồi được Veera giao cho Mina bảo vệ.",
       "incoming_clues": [
@@ -2976,8 +2976,8 @@
     },
     "enzo": {
       "name": "Enzo",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP34",
+      "status": "gate6_done",
       "lore_status": "profile_and_cross_lore",
       "canon_anchor": "Kẻ Hành Quyết dậy sớm nhất trên Tháp Quang Minh, ghét ngày mưa vì che khuất ánh sáng, coi việc thi hành án là nghệ thuật tối thượng để dập tắt mọi kẻ dị giáo (bức tranh máu của hắn còn được Florentino giấu riêng trong phòng).",
       "incoming_clues": [
@@ -3000,8 +3000,8 @@
     },
     "raz": {
       "name": "Raz",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP35",
+      "status": "gate6_done",
       "lore_status": "profile_and_cross_lore",
       "canon_anchor": "Quyền Vương Vương quốc Norman từng chấp nhận đôi tay bị ăn mòn để nằm vùng làm gián điệp ngay giữa lòng Vực Hỗn Mang; trung thành tuyệt đối với Vua Thane và sùng bái Đại Thiên Sứ Lauriel vì nàng đã chữa lành linh hồn đổ nát của anh.",
       "incoming_clues": [
@@ -3029,8 +3029,8 @@
     },
     "mina": {
       "name": "Mina",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP38",
+      "status": "gate6_done",
       "lore_status": "profile_and_cross_lore",
       "canon_anchor": "Nữ Hoàng Lưỡi Hái xuất thân Tân Liên Hiệp mang vết thương lòng không thể chạm tới về cha mẹ; căm ghét Lorion vì từng săn đuổi mình như con mồi, khó chịu khi Mganga tự nhận như cha, nhưng lại rất dịu dàng với động vật nhỏ (từng cùng Taara và Arduin đánh Norman ở EP09).",
       "incoming_clues": [
@@ -3053,8 +3053,8 @@
     },
     "grakk": {
       "name": "Grakk",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP40",
+      "status": "gate6_done",
       "lore_status": "profile_and_cross_lore",
       "canon_anchor": "Kẻ Phàm Ăn mang cơn đói linh hồn bất tận nơi đáy Vực Hỗn Mang, dùng móc xích địa ngục kéo gọn mọi kẻ thù vào vòng xoáy Nuốt Chửng để nuôi lớn cơn đói không bao giờ lấp đầy.",
       "incoming_clues": [

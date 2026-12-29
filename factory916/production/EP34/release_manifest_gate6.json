@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP34",
+  "packaged_at": "2026-12-25T13:43:25+0700",
+  "title": "[Fan-Made] ENZO — Kẻ Hành Quyết: Nghệ Thuật Tranh Máu, Xích Câu Hồn & Nhát Hành Quyết Rạng Đông! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP34/EP34_Enzo_KeHanhQuyet_916_FanMade.mp4",
+      "sha256": "22c5dad10df04444ccbdd6242c60e1e95e0bd0b23de3cf3c8775e2d178610aa4"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP34_Enzo_KeHanhQuyet_916_FanMade.mp4",
+      "sha256": "22c5dad10df04444ccbdd6242c60e1e95e0bd0b23de3cf3c8775e2d178610aa4"
+    },
+    "srt": {
+      "path": "factory916/production/EP34/EP34_Enzo_KeHanhQuyet_916.srt",
+      "sha256": "f21b7686829c5bdcd8eef2f4797dcbb42f260de42383591c2f3abba91f5468f0"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP34/EP34_cover_1080x1920.jpg",
+      "sha256": "b533cbcef9616f1482995f47d2a49b8a45cf3878e593a3748f8d2d3df5fdda7f"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP34/PUBLISH_PACKAGE_EP34.md",
+      "sha256": "68c72b1004d4685b144f9c98d7537c058943db96093f9fdce8a37721c12f5075"
+    }
+  }
+}

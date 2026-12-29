@@ -1,0 +1,1203 @@
+{
+  "episode_id": "S2C_MOVIE",
+  "slug": "Season2C_QuanDoanVucTham_DemPhaVayDeoRiuMau_169",
+  "title": "[Fan-Made] SEASON 2C MOVIE — Quân Đoàn Vực Thẳm: Đêm Phá Vây Đèo Rìu Máu | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Raz · Gildur · Taara · Ormarr · Preyta · Natalya · Omen · Zephys · Enzo",
+  "theme_accent_rgb": [
+    255,
+    182,
+    112
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ · SEASON 2C MOVIE"
+  },
+  "duration_sec": 370.86,
+  "bgm": "assets/audio/bgm_s2c_movie_cinema.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Sa Bàn Chiến Dịch Đèo Rìu Máu Tại Lokheim",
+      "start": 0.0,
+      "end": 8.74,
+      "beat_type": "establishing",
+      "music_theme": "s2c_prologue_north",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "hook_banner": "SEASON 2C MOVIE · ĐÊM PHÁ VÂY ĐÈO RÌU MÁU",
+      "lines": [
+        {
+          "id": "l01_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 0.4,
+          "duration": 7.79,
+          "mood": "Trầm hùng sử thi đầy kịch tính mở màn chiến dịch tập kích biên ải phương Bắc của Quân Đoàn Vực Thẳm",
+          "text": "Sau đêm Thánh Chiến Tháp Quang Minh, Quân Đoàn Vực Thẳm lập tức dàn trận đánh úp biên ải phương Bắc!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Điệp Viên Norman Raz Ẩn Mình Sao Chép Mật Lệnh",
+      "start": 8.74,
+      "end": 14.86,
+      "beat_type": "anomaly",
+      "music_theme": "s2c_prologue_north",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v_facelock/s01.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "location_tag": "ĐẠI SẢNH LOKHEIM",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 3601,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring face. Dark epic fantasy AAA CGI horizontal 16:9 medium close-up in shadowy obsidian war hall: undercover Norman martial spy Raz with short spiky silver-white hair, glowing amber eyes, scarred athletic build, crimson-and-black sleeveless vest and glowing magma-cracked wrapped fists holds his head and face completely steady poised facing 3/4 forward-right in shadow while subtle golden-crimson ember sparks drift gently off his tightly clenched bandaged fist and violet-red war torches flicker softly in the blurred abyssal hall behind him. Subtle calm breathing and natural blinking, strictly NO head turning.",
+      "lines": [
+        {
+          "id": "l02_rz",
+          "cast_key": "raz",
+          "speaker": "Raz",
+          "start": 9.14,
+          "duration": 5.17,
+          "mood": "Gọn gàng căng thẳng nhưng tràn đầy quyết tâm thép khi ghi nhớ mật lệnh năm đại tướng Vực Thẳm",
+          "text": "Năm đại tướng Vực Thẳm cùng xuất quân… bản mật lệnh này bằng mọi giá phải về tới Thành Norman!"
+        }
+      ],
+      "face_lock": {
+        "max_frame": 49,
+        "ellipse": [
+          0.398,
+          0.258,
+          0.056,
+          0.118
+        ],
+        "track_box": [
+          0.3,
+          0.08,
+          0.5,
+          0.42
+        ]
+      },
+      "max_frame": 49
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Chương I — Lòng Tham Gildur & Lời Khước Từ Của Đại Thiền Sư Jinna",
+      "start": 14.86,
+      "end": 32.91,
+      "beat_type": "normal",
+      "music_theme": "s2c_gilded_greed",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s02.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "sfx_gain": 0.18,
+      "chapter_card": {
+        "eyebrow": "CHƯƠNG I",
+        "title": "NGỌN LỬA NỔI LOẠN PHƯƠNG BẮC",
+        "subtitle": "Thành Bạch Xích · Dãy Núi Sắt · Pháo Đài Đèo Rìu Máu"
+      },
+      "location_tag": "THÁNH ĐƯỜNG VEDA · HỒI ỨC",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 15.41,
+          "duration": 8.23,
+          "mood": "Trang trọng sâu lắng lật mở nguồn cơn tham vọng bất tử của Vua Hoàng Kim Gildur",
+          "text": "Cơn bão phương Bắc bắt nguồn từ lòng tham Gildur, kẻ chất vàng cầu tiên tri nhưng bị Jinna khước từ."
+        },
+        {
+          "id": "l04_jn",
+          "cast_key": "jinna",
+          "speaker": "Jinna",
+          "start": 24.0,
+          "duration": 8.36,
+          "mood": "Điềm đạm uy nghiêm vang âm thần khí Linh Châu khi từ chối bán chân lý bằng vàng ròng",
+          "text": "Vàng ròng mua được ngai vị phàm trần… nhưng không bao giờ mua nổi một chữ từ chân lý!"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Chương I — Gildur Giam Taara & Veera Trao Thép Đen Vực Thẳm",
+      "start": 32.91,
+      "end": 51.34,
+      "beat_type": "suspicion",
+      "music_theme": "s2c_gilded_greed",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "particles": "violet_smoke",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s03.jpg",
+      "location_tag": "HẦM MỎ DÃY NÚI SẮT & NGỤC BĂNG",
+      "lines": [
+        {
+          "id": "l05_gd",
+          "cast_key": "gildur",
+          "speaker": "Gildur",
+          "start": 33.31,
+          "duration": 7.52,
+          "mood": "Lạnh lùng ngạo mạn thực dụng khi xé sắc lệnh tự do dân mỏ và ra lệnh giam giữ Taara",
+          "text": "Không cần tiên tri, ta tự dùng quặng phương Bắc nắm bất tử! Giam con đàn bà cứng đầu này lại!"
+        },
+        {
+          "id": "l06_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 41.19,
+          "duration": 9.6,
+          "mood": "Ma mị quyến rũ hiểm độc khi trao quyền năng thép đen Vực Thẳm thổi bùng cơn cuồng nộ của Taara",
+          "text": "Ánh sáng đã phản bội nàng rồi, Taara… cầm thép đen Vực Thẳm đi, cả phương Bắc sẽ run dưới chân nàng!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Chương I — Taara Đập Vỡ Tiền Đồn Vàng, Gildur Bung Vương Quốc Vàng Rút Lui",
+      "start": 51.34,
+      "end": 67.72,
+      "beat_type": "climax",
+      "music_theme": "s2c_iron_wrath",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_taara_rampage",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s04.jpg",
+      "video": "assets/i2v_facelock/s04.mp4",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "location_tag": "TIỀN ĐỒN HOÀNG KIM PHƯƠNG BẮC",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 3604,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring faces. Dark epic fantasy AAA CGI horizontal 16:9 boss clash in snowy golden outpost: fierce dark-armored warrior queen Taara on the left holds her head steady facing right in poised combat stance as fiery crimson-black steel rage aura erupts around her giant black warhammer slamming shattered golden pillars, while gilded Golden King Gildur on the right holds his bearded head steady facing left channeling a blazing golden energy barrier shield amidst flying golden sparks and swirling snowstorm.",
+      "lines": [
+        {
+          "id": "l07_tr",
+          "cast_key": "taara",
+          "speaker": "Taara",
+          "start": 51.74,
+          "duration": 7.41,
+          "mood": "Trầm khàn dữ dội bùng nổ căm hận khi vung đại chùy thép đen đập vỡ tiền đồn của Gildur",
+          "text": "Gildur! Nếm thử cơn phẫn nộ Núi Sắt đi — Thân Thể Thép nghiền nát cả tượng vàng của ngươi!"
+        },
+        {
+          "id": "l08_gd",
+          "cast_key": "gildur",
+          "speaker": "Gildur",
+          "start": 59.51,
+          "duration": 7.66,
+          "mood": "Lạnh lẽo thực dụng pha bực tức khi dựng Vương Quốc Vàng đỡ đòn rồi quyết rút về Tháp điều quân",
+          "text": "Kẻ điên cuồng! Vương Quốc Vàng — chặn nó lại, ta phải rút về Tháp Quang Minh điều quân thanh trừng!"
+        }
+      ],
+      "face_lock": {
+        "max_frame": 20,
+        "ellipse": [
+          0.306,
+          0.268,
+          0.022,
+          0.048
+        ],
+        "track_box": [
+          0.24,
+          0.16,
+          0.44,
+          0.38
+        ],
+        "extra_faces": [
+          {
+            "label": "gildur",
+            "ellipse": [
+              0.745,
+              0.3,
+              0.022,
+              0.05
+            ],
+            "track_box": [
+              0.66,
+              0.19,
+              0.86,
+              0.41
+            ]
+          }
+        ]
+      },
+      "max_frame": 20
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Chương I — Bão Tuyết Đèo Rìu Máu & Lời Thề Của Cuồng Chiến Ormarr",
+      "start": 67.72,
+      "end": 82.68,
+      "beat_type": "normal",
+      "music_theme": "s2c_bloody_axe",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s05.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "location_tag": "PHÁO ĐÀI TUYẾT ĐÈO RÌU MÁU",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 68.12,
+          "duration": 5.91,
+          "mood": "Hùng tráng gấp gáp khi binh đoàn thép đen của Taara áp sát pháo đài chắn biên giới Norman",
+          "text": "Gildur tháo chạy khiến bão tuyết phương Bắc đỏ lửa, đẩy pháo đài tộc Rìu Máu vào bờ diệt vong!"
+        },
+        {
+          "id": "l10_om",
+          "cast_key": "ormarr",
+          "speaker": "Ormarr",
+          "start": 74.39,
+          "duration": 7.74,
+          "mood": "Trầm vang hào sảng đầy nghĩa khí khi gã cuồng chiến bị lưu đày đứng lên bảo vệ danh dự bộ tộc",
+          "text": "Năm xưa ta lầm lỗi để tộc mang tiếng man di… hôm nay Ormarr xung phong đầu tiên, rút sau cùng!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Chương I — Ormarr Bùng Hiên Ngang Cản Mũi Đầu Của Taara",
+      "start": 82.68,
+      "end": 96.48,
+      "beat_type": "climax",
+      "music_theme": "s2c_bloody_axe",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_ormarr_frenzy",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 3606,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring face. Epic dark fantasy AAA CGI horizontal 16:9 combat shot at burning snowy Viking fortress gate: rugged bearded Bloody Axe berserker Ormarr in fur-lined iron armor stands firmly anchored at left-center holding his head and fierce face razor-sharp steady facing forward while blazing amber-orange battle shockwaves burst from his warhammer and broadsword sending dark black-steel raiders reeling backward amidst flying snow and red embers.",
+      "lines": [
+        {
+          "id": "l11_om",
+          "cast_key": "ormarr",
+          "speaker": "Ormarr",
+          "start": 83.08,
+          "duration": 6.14,
+          "mood": "Cuồng chiến rực lửa bất khuất hét vang câu tuyên ngôn kinh điển của bộ tộc Rìu Máu",
+          "text": "Đánh gục ta đi rồi nhìn ta đứng dậy! Máu tộc Rìu Máu không bao giờ biết quỳ gối!"
+        },
+        {
+          "id": "l12_tr",
+          "cast_key": "taara",
+          "speaker": "Taara",
+          "start": 89.58,
+          "duration": 6.35,
+          "mood": "Ngạo mạn dữ dội cảnh báo cả đại quân Vực Thẳm đang tập kết sau lưng nàng",
+          "text": "Cản được một mũi búa thôi sao? Sau lưng ta là cả Quân Đoàn Vực Thẳm sắp san phẳng đèo này!"
+        }
+      ],
+      "face_lock": {
+        "max_frame": 49,
+        "ellipse": [
+          0.382,
+          0.246,
+          0.026,
+          0.056
+        ],
+        "track_box": [
+          0.32,
+          0.15,
+          0.44,
+          0.34
+        ]
+      },
+      "max_frame": 49
+    },
+    {
+      "index": 7,
+      "id": "s07",
+      "act": "Chương I — Gildur Thỉnh Lệnh Enzo & Bức Tranh Máu Trong Phòng Florentino",
+      "start": 96.48,
+      "end": 113.1,
+      "beat_type": "normal",
+      "music_theme": "s2c_enzo_dawn",
+      "motion_level": "B",
+      "motion_preset": "cinematic_pan_right",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s07.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "location_tag": "THÁNH SƠN ORPHEAN · THƯ PHÒNG ROSENBURG",
+      "lines": [
+        {
+          "id": "l13_gd",
+          "cast_key": "gildur",
+          "speaker": "Gildur",
+          "start": 96.88,
+          "duration": 6.93,
+          "mood": "Kiêu ngạo xảo quyệt che giấu thất bại bằng cách kích động Tháp Quang Minh tung Kẻ Hành Quyết Enzo",
+          "text": "Phương Bắc đã hóa ổ dị giáo! Tháp Quang Minh cần lưỡi xích của Kẻ Hành Quyết Enzo ra tay!"
+        },
+        {
+          "id": "l14_fl",
+          "cast_key": "florentino",
+          "speaker": "Florentino",
+          "start": 104.17,
+          "duration": 8.38,
+          "mood": "Lịch lãm phong lưu pha chút rờn rợn thích thú khi ngắm bức tranh máu bí mật của Enzo trong phòng riêng",
+          "text": "Cậu ấy ghét ngày mưa và cuồng tín đến rợn người… nhưng bức tranh máu này đúng là tuyệt tác!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s08",
+      "act": "Chương II — Kỵ Sĩ Tai Ương Preyta Trỗi Dậy & Cái Nhìn Dè Chừng Của Veera",
+      "start": 113.1,
+      "end": 134.85,
+      "beat_type": "suspicion",
+      "music_theme": "s2c_plague_dirge",
+      "motion_level": "B",
+      "motion_preset": "slow_dolly_in",
+      "particles": "war_ash",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s08.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "chapter_card": {
+        "eyebrow": "CHƯƠNG II",
+        "title": "QUÂN ĐOÀN ĐỌA LẠC & CUỘC TRUY SÁT",
+        "subtitle": "Cánh Đồng Tai Ương · Ngục Dị Giáo · Hang Shadow · Mưa Rạng Đông"
+      },
+      "location_tag": "CÁNH ĐỒNG XÁC LẠNH SAU ĐÈO RÌU MÁU",
+      "lines": [
+        {
+          "id": "l15_pr",
+          "cast_key": "preyta",
+          "speaker": "Preyta",
+          "start": 113.65,
+          "duration": 10.37,
+          "mood": "Trầm lạnh u uất bi phẫn phán xét sự vô cảm của Thánh Đồ dát vàng Gildur bỏ mặc phàm nhân",
+          "text": "Thánh Đồ dát vàng bỏ mặc phàm nhân chết lạnh… vậy để dịch bệnh Siêu Khuẩn dạy chúng biết công bằng!"
+        },
+        {
+          "id": "l16_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 124.38,
+          "duration": 9.92,
+          "mood": "Sắc sảo dè chừng thăm dò bàn tay hắc ám sau lưng Preyta nhưng vẫn mượn bão độc mở đường tiến quân",
+          "text": "Ngươi bắt tay cội nguồn hắc ám nào sau lưng ta mặc kệ — miễn bão độc của ngươi mở đường!"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "id": "s09",
+      "act": "Chương II — Preyta Cưỡi Rồng Xương Nuốt Chửng Tháp Canh Biên Ải",
+      "start": 134.85,
+      "end": 143.67,
+      "beat_type": "climax",
+      "music_theme": "s2c_plague_dirge",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_preyta_plague",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v_facelock/s09.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "location_tag": "THÁP CANH BIÊN ẢI VEDA",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 3609,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring face. Dark epic fantasy AAA CGI horizontal 16:9 ranged aerial plague assault: hooded fallen priest Preyta hovering steadily on the left atop his skeletal Plague Wyvern holds his hooded head and glowing green eyes locked steady facing right while torrents of luminous emerald necrotic plague storm erupt forward engulfing an abandoned white-gold border watchtower in swirling toxic green mist and crumbling stone debris.",
+      "lines": [
+        {
+          "id": "l17_pr",
+          "cast_key": "preyta",
+          "speaker": "Preyta",
+          "start": 135.25,
+          "duration": 7.87,
+          "mood": "Lạnh lẽo phán xét không gào rú khi sương độc xanh phủ kín biên ải Tháp Quang Minh",
+          "text": "Sương độc đã phủ kín biên ải rồi… hôm nay mặt nạ Tháp Quang Minh sẽ mục rữa thành tro!"
+        }
+      ],
+      "face_lock": {
+        "max_frame": 49,
+        "ellipse": [
+          0.366,
+          0.212,
+          0.018,
+          0.036
+        ],
+        "track_box": [
+          0.32,
+          0.14,
+          0.42,
+          0.29
+        ]
+      },
+      "max_frame": 49
+    },
+    {
+      "index": 10,
+      "id": "s10",
+      "act": "Chương II — Veera Phá Ngục Dị Giáo Giải Thoát Natalya & Khúc Ru Bộ Tộc",
+      "start": 143.67,
+      "end": 162.29,
+      "beat_type": "normal",
+      "music_theme": "s2c_natalya_lullaby",
+      "motion_level": "B",
+      "motion_preset": "slow_dolly_out",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s10.jpg",
+      "location_tag": "NGỤC DỊ GIÁO THÁP QUANG MINH",
+      "lines": [
+        {
+          "id": "l18_nt",
+          "cast_key": "natalya",
+          "speaker": "Natalya",
+          "start": 144.07,
+          "duration": 6.82,
+          "mood": "Sâu lắng dịu buồn pha uất hận khi nhớ khúc hát ru bộ tộc cũ giữa xiềng xích ngục tối",
+          "text": "Khúc ru bộ tộc cũ còn chưa kịp hát hết… mà ánh sáng các ngươi đã giam ta như quái vật!"
+        },
+        {
+          "id": "l19_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 151.25,
+          "duration": 10.49,
+          "mood": "Trầm mượt lôi kéo khi mời gọi Natalya dự chén trà cùng Taara và mang Độc Nha Thú đánh Đèo Rìu Máu",
+          "text": "Phá xiềng đi, Natalya! Taara đang chờ nàng bên chén trà — và Đèo Rìu Máu cần phép Độc Nha Thú!"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s11",
+      "act": "Chương II — Natalya Phóng Tia Sáng Tử Vong Phá Tan Cổng Ngục",
+      "start": 162.29,
+      "end": 168.85,
+      "beat_type": "climax",
+      "music_theme": "s2c_natalya_lullaby",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_natalya_beam",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s11.jpg",
+      "video": "assets/i2v_facelock/s11.mp4",
+      "sfx": "game sound/mixkit-retro-video-game-bubble-laser-277.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 3611,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring face. Dark epic fantasy AAA CGI horizontal 16:9 ranged magic shot inside shattered stone prison corridor: horned dark mage Natalya standing poised on the left with her head and sharp face held completely steady facing right channels a blinding emerald-green energy Death Ray beam forward from her floating Venom-Fang Beast orb blasting white-gold prison guards backward amidst emerald plasma sparks and flying iron chains.",
+      "lines": [
+        {
+          "id": "l20_nt",
+          "cast_key": "natalya",
+          "speaker": "Natalya",
+          "start": 162.69,
+          "duration": 5.61,
+          "mood": "Sắc sảo lạnh lùng đầy uy lực khi phóng Tia Sáng Tử Vong quét tan đội canh ngục",
+          "text": "Gọi ta là hiểm họa địa ngục sao? Vậy hãy nhìn thẳng vào Tia Sáng Tử Vong này đi!"
+        }
+      ],
+      "face_lock": {
+        "max_frame": 34,
+        "ellipse": [
+          0.312,
+          0.27,
+          0.022,
+          0.046
+        ],
+        "track_box": [
+          0.26,
+          0.19,
+          0.37,
+          0.36
+        ]
+      },
+      "max_frame": 34
+    },
+    {
+      "index": 12,
+      "id": "s12",
+      "act": "Chương II — Hang Shadow: Lời Cảnh Báo Của Taara & Ma Vương Maloch Đánh Hơi Điệp Viên",
+      "start": 168.85,
+      "end": 188.22,
+      "beat_type": "suspicion",
+      "music_theme": "s2c_shadow_omen",
+      "motion_level": "B",
+      "motion_preset": "cinematic_pan_left",
+      "particles": "violet_smoke",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s12.jpg",
+      "location_tag": "HANG SHADOW · LÕI VỰC HỖN MANG",
+      "lines": [
+        {
+          "id": "l21_tr",
+          "cast_key": "taara",
+          "speaker": "Taara",
+          "start": 169.25,
+          "duration": 8.19,
+          "mood": "Hạ giọng cảnh báo nghiêm trọng nhắc Natalya về Quỷ Kiếm Omen ngang cơ Ma Vương Maloch",
+          "text": "Đừng bước vào Hang Shadow, Natalya — ngay cả Ma Vương Maloch từng đấu với Omen cũng bất phân thắng bại!"
+        },
+        {
+          "id": "l22_ml",
+          "cast_key": "maloch",
+          "speaker": "Maloch",
+          "start": 177.8,
+          "duration": 9.87,
+          "mood": "Cực trầm dày đầy uy áp đột ngột sắc lạnh khi đánh hơi thấy hơi thở điệp viên Raz ẩn trong bóng tối",
+          "text": "Gã điên tỉnh táo đó đã nhận lệnh dẫn tiên phong rồi… khoan đã, có mùi chuột nhắt ẩn trong bóng tối!"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "id": "s13",
+      "act": "Chương II — Omen Phóng Sát Vực Truy Sát Raz Trong Hang Shadow",
+      "start": 188.22,
+      "end": 198.27,
+      "beat_type": "climax",
+      "music_theme": "s2c_shadow_omen",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_omen_execute",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s13.jpg",
+      "video": "assets/i2v_facelock/s13.mp4",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 3613,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring face. Dark epic fantasy AAA CGI horizontal 16:9 underground cave ambush: pale-skinned cold-eyed abyssal commander Omen with dark armor and crimson energy chains anchored on the left holds his head and icy-calm face razor-sharp steady facing right as his jagged wrist-scythes whip glowing crimson Death's Beckon energy chains across the dark obsidian cavern tearing stone pillars apart while a shadowy fleeing figure darts through a rocky fissure on the far right.",
+      "lines": [
+        {
+          "id": "l23_on",
+          "cast_key": "omen",
+          "speaker": "Omen",
+          "start": 188.62,
+          "duration": 9.1,
+          "mood": "Lạnh băng tỉnh táo đến rợn người không hề gào thét khi tung xích Sát Vực khóa kẻ trộm tin",
+          "text": "Tiếng thở kẻ trộm tin nghe rõ thật… tâm trí ta lạnh như băng, đừng mơ thoát khỏi Sát Vực!"
+        }
+      ],
+      "face_lock": {
+        "max_frame": 49,
+        "ellipse": [
+          0.348,
+          0.172,
+          0.024,
+          0.048
+        ],
+        "track_box": [
+          0.29,
+          0.09,
+          0.41,
+          0.26
+        ]
+      },
+      "max_frame": 49
+    },
+    {
+      "index": 14,
+      "id": "s14",
+      "act": "Chương II — Mưa Rạng Đông: Zephys Luyện Thương, Ánh Nhìn Nakroth & Cuộc Chạm Trán Raz",
+      "start": 198.27,
+      "end": 212.23,
+      "beat_type": "normal",
+      "music_theme": "s2c_zephys_discipline",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s14.jpg",
+      "location_tag": "BIÊN ẢI MƯA RẠNG ĐÔNG",
+      "lines": [
+        {
+          "id": "l24_nk",
+          "cast_key": "nakroth",
+          "speaker": "Nakroth",
+          "start": 198.67,
+          "duration": 6.61,
+          "mood": "Trầm lạnh sắc bén pha chút mỉa mai điềm đạm từ vách đá khi nhận ra Zephys luôn dõi theo huyết mạch mình",
+          "text": "Trời chưa sáng đã luyện thương sao, Zephys? Huyết mạch ta khiến ngươi bận tâm hơn cả kẻ đang chạy trốn à?"
+        },
+        {
+          "id": "l25_zp",
+          "cast_key": "zephys",
+          "speaker": "Zephys",
+          "start": 205.64,
+          "duration": 6.04,
+          "mood": "Thờ ơ lạnh lùng tuyệt đối kỷ luật quân đội khi phát hiện Raz phá ngang buổi tập sáng",
+          "text": "Kẻ xâm nhập làm gián đoạn giờ tập sáng của ta… dù là gián điệp hay thám báo đều phải chết!"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "id": "s15",
+      "act": "Chương II — Zephys Tung Không Kích Chẻ Đôi Con Đường Thoát Của Raz",
+      "start": 212.23,
+      "end": 218.29,
+      "beat_type": "climax",
+      "music_theme": "s2c_zephys_discipline",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_zephys_skystrike",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s15.jpg",
+      "video": "assets/i2v_facelock/s15.mp4",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 3615,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring face. Dark epic fantasy AAA CGI horizontal 16:9 rainy dawn combat shot: dark-blue armored Immortal Lord Zephys poised cleanly on the left holds his dark-haired circlet-crowned cold-eyed face razor-sharp steady facing right as crackling electric-blue and violet death energy surges down his twin death-spears shattering the rain-slicked canyon cliff in a violent shockwave of blue lightning, rain spray and falling rock.",
+      "lines": [
+        {
+          "id": "l26_zp",
+          "cast_key": "zephys",
+          "speaker": "Zephys",
+          "start": 212.63,
+          "duration": 5.11,
+          "mood": "Dứt khoát sắt đá không cảm xúc thừa khi giáng mũi thương Không Kích chặn biên ải",
+          "text": "Kỷ luật của ta không cho phép bất kỳ bóng đen nào lọt qua biên ải — Không Kích!"
+        }
+      ],
+      "face_lock": {
+        "max_frame": 28,
+        "ellipse": [
+          0.392,
+          0.178,
+          0.024,
+          0.048
+        ],
+        "track_box": [
+          0.33,
+          0.1,
+          0.45,
+          0.26
+        ]
+      },
+      "max_frame": 28
+    },
+    {
+      "index": 16,
+      "id": "s16",
+      "act": "Chương II — Đường Hầm Hẻm Vực: Đôi Tay Quấn Băng Của Raz & Ký Ức Thane – Lauriel",
+      "start": 218.29,
+      "end": 232.77,
+      "beat_type": "aftermath",
+      "music_theme": "s2c_raz_memory",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "particles": "firefly",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s16.jpg",
+      "location_tag": "ĐƯỜNG HẦM HẺM VỰC · KÝ ỨC NORMAN & GOSPEL",
+      "lines": [
+        {
+          "id": "l27_rz",
+          "cast_key": "raz",
+          "speaker": "Raz",
+          "start": 218.69,
+          "duration": 5.91,
+          "mood": "Nén đau quyết tâm mạnh mẽ khi chịu mùi thối rữa và siết chặt băng bảo vệ đôi tay từng bị ăn mòn",
+          "text": "Mùi thối rữa lại gợi vết ăn mòn trên đôi tay này… nhưng ta đã hứa với Vua Thane sẽ trở về!"
+        },
+        {
+          "id": "l28_lr",
+          "cast_key": "lauriel",
+          "speaker": "Lauriel",
+          "start": 224.96,
+          "duration": 7.26,
+          "mood": "Thanh thoát từ bi ấm áp vang nhẹ trong ký ức khi chữa lành linh hồn đầy vết thương cho Raz",
+          "text": "Linh hồn ngươi mang quá nhiều vết xước rồi, chiến binh… hãy để ánh sáng chữa lành và giữ vững niềm tin!"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "id": "s17",
+      "act": "Chương II — Enzo Giáng Lưới Thanh Trừng Rạng Đông Khóa Chặt Cửa Hẻm Vực",
+      "start": 232.77,
+      "end": 240.43,
+      "beat_type": "climax",
+      "music_theme": "s2c_enzo_dawn",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_enzo_execute",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s17.jpg",
+      "video": "assets/i2v_facelock/s17.mp4",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "location_tag": "CỬA HẺM VỰC MƯA RẠNG ĐÔNG",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 3617,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring face. Dark epic fantasy AAA CGI horizontal 16:9 rainy dawn execution shot: pale aristocratic blond Veda Executioner Enzo in white-gold crimson-trimmed priest coat stands poised on the right holding his head and icy fanatic face razor-sharp steady facing left while luminous golden-crimson chained sickles whip outward slicing through pouring rain and mist toward dark vanguard silhouettes below.",
+      "lines": [
+        {
+          "id": "l29_ez",
+          "cast_key": "enzo",
+          "speaker": "Enzo",
+          "start": 233.17,
+          "duration": 6.71,
+          "mood": "Sáng sắc lạnh băng giá đầy cuồng tín nghệ thuật khi tung Câu Hồn khóa chặt cả hẻm vực",
+          "text": "Ta ghét ngày mưa che quang minh! Kẻ bước ra từ Vực Thẳm đều là dị giáo — Câu Hồn, Hành Quyết!"
+        }
+      ],
+      "face_lock": {
+        "max_frame": 49,
+        "ellipse": [
+          0.654,
+          0.186,
+          0.026,
+          0.052
+        ],
+        "track_box": [
+          0.59,
+          0.1,
+          0.72,
+          0.28
+        ]
+      },
+      "max_frame": 49
+    },
+    {
+      "index": 18,
+      "id": "s18",
+      "act": "Chương III — Hội Tụ Đèo Rìu Máu: Ormarr Nhảy Xuống Sát Cánh Cùng Raz",
+      "start": 240.43,
+      "end": 252.78,
+      "beat_type": "climax",
+      "music_theme": "s2c_grand_breakout_climax",
+      "motion_level": "B",
+      "motion_preset": "slow_dolly_out",
+      "particles": "ember",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s18.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "chapter_card": {
+        "eyebrow": "CHƯƠNG III",
+        "title": "ĐẠI CHIẾN ĐÈO RÌU MÁU",
+        "subtitle": "Cửu Tướng Hội Tụ · Cầu Đá Biên Giới Norman"
+      },
+      "location_tag": "CỬA NGÕ ĐÈO RÌU MÁU · RẠNG ĐÔNG",
+      "lines": [
+        {
+          "id": "l30_om",
+          "cast_key": "ormarr",
+          "speaker": "Ormarr",
+          "start": 240.98,
+          "duration": 6.09,
+          "mood": "Hào sảng vang dội đầy nghĩa khí khi nhảy xuống sát cánh mở đường cho điệp viên Norman",
+          "text": "Chàng trai Norman! Cầm mật báo mà xông lên — cánh sườn phương Bắc này để búa kiếm Rìu Máu cản!"
+        },
+        {
+          "id": "l31_rz",
+          "cast_key": "raz",
+          "speaker": "Raz",
+          "start": 247.43,
+          "duration": 4.8,
+          "mood": "Máu lửa kiên cường bùng cháy sĩ khí khi kề vai cùng lão tướng phương Bắc phá gọng kìm",
+          "text": "Đa tạ lão tướng Rìu Máu! Hôm nay ta và ông xé toang gọng kìm Quân Đoàn Vực Thẳm!"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "id": "s19",
+      "act": "Chương III — Cánh Sườn Đèo Rìu Máu: Ormarr Chặn Taara, Omen & Zephys",
+      "start": 252.78,
+      "end": 268.65,
+      "beat_type": "climax",
+      "music_theme": "s2c_grand_breakout_climax",
+      "motion_level": "B",
+      "motion_preset": "northern_frontline_clash_1080p",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s19.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "location_tag": "CÁNH SƯỜN TUYẾT ĐÈO RÌU MÁU",
+      "lines": [
+        {
+          "id": "l32_om",
+          "cast_key": "ormarr",
+          "speaker": "Ormarr",
+          "start": 253.18,
+          "duration": 7.92,
+          "mood": "Gầm vang cuồng chiến kiên cường giữ tường khiên tuyết trước ba đại tướng Vực Thẳm",
+          "text": "Taara, Omen hay Zephys kéo tới hết đi! Pháo đài Rìu Máu đứng vững thì Norman sẽ kịp phòng tuyến!"
+        },
+        {
+          "id": "l33_tr",
+          "cast_key": "taara",
+          "speaker": "Taara",
+          "start": 261.46,
+          "duration": 6.64,
+          "mood": "Dữ dội cuồng nộ thúc quân đập nát tường khiên để truy diệt điệp viên Raz trên cầu đá",
+          "text": "Lũ chiến binh cứng đầu! Đạp nát tường khiên này, không được để tên gián điệp kia qua cầu đá!"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "id": "s20",
+      "act": "Chương III — Cầu Đá Trung Tâm: Gọng Kìm Preyta – Natalya & Lưới Xích Enzo",
+      "start": 268.65,
+      "end": 283.26,
+      "beat_type": "climax",
+      "music_theme": "s2c_grand_breakout_climax",
+      "motion_level": "B",
+      "motion_preset": "abyssal_border_trap_1080p",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s20.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "location_tag": "CẦU ĐÁ BIÊN GIỚI NORMAN",
+      "lines": [
+        {
+          "id": "l34_pr",
+          "cast_key": "preyta",
+          "speaker": "Preyta",
+          "start": 269.05,
+          "duration": 7.48,
+          "mood": "Sắc lạnh phán xét khi tung bão dịch bệnh cùng Natalya khóa kín lối rút sau lưng Raz",
+          "text": "Tên gián điệp Norman! Mang mật lệnh Vực Thẳm chạy trốn sao — tan xác trong bão dịch bệnh đi!"
+        },
+        {
+          "id": "l35_ez",
+          "cast_key": "enzo",
+          "speaker": "Enzo",
+          "start": 276.89,
+          "duration": 5.82,
+          "mood": "Cuồng tín băng giá không phân biệt địch ta khi thả xích quang minh khép kín cầu đá",
+          "text": "Dịch bệnh hay gián điệp cũng nhuốm tà khí! Xích quang minh sẽ thanh trừng sạch cả hẻm vực này!"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "id": "s21",
+      "act": "Chương III — Gildur Lộ Bộ Mặt Thực Dụng Giữa Khói Lửa & Lời Mỉa Mai Của Natalya",
+      "start": 283.26,
+      "end": 298.22,
+      "beat_type": "climax",
+      "music_theme": "s2c_grand_breakout_climax",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "particles": "war_ash",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s21.jpg",
+      "location_tag": "ĐỒI ĐÁ SAU CHIẾN TUYẾN",
+      "lines": [
+        {
+          "id": "l36_gd",
+          "cast_key": "gildur",
+          "speaker": "Gildur",
+          "start": 283.66,
+          "duration": 7.95,
+          "mood": "Ngạo mạn lạnh lùng thực dụng đứng ngoài vòng nguy hiểm chờ cả hai phe kiệt sức",
+          "text": "Đẹp lắm, cứ giết nhau sạch sẽ đi! Kẻ sống sót sau cùng mới xứng đáng nắm vàng và quyền lực!"
+        },
+        {
+          "id": "l37_nt",
+          "cast_key": "natalya",
+          "speaker": "Natalya",
+          "start": 291.97,
+          "duration": 5.7,
+          "mood": "Sắc sảo khinh miệt cười lạnh lột trần sự giả nhân giả nghĩa của Thánh Đồ dát vàng",
+          "text": "Đồ giả nhân giả nghĩa! Đó mới là bộ mặt thật đằng sau ánh sáng Tháp Quang Minh sao?!"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "id": "s22",
+      "act": "Đại Cao Trào — Nhịp 1: Raz Kích Nổ Hỏa Quyền Norman Tả Xung Hữu Đột",
+      "start": 298.22,
+      "end": 304.47,
+      "beat_type": "climax",
+      "music_theme": "s2c_grand_breakout_climax",
+      "motion_level": "B",
+      "motion_preset": "border_breakout_climax_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s22.jpg",
+      "sfx": "game sound/mixkit-martial-arts-fast-punch-2047.wav",
+      "sfx_gain": 0.34,
+      "lines": [
+        {
+          "id": "l38_rz",
+          "cast_key": "raz",
+          "speaker": "Raz",
+          "start": 298.62,
+          "duration": 5.3,
+          "mood": "Bùng nổ máu lửa kiêu hùng dồn trọn sức mạnh đôi tay quấn băng xé toạc cả hai vòng vây",
+          "text": "Thánh Đồ hay Quân Đoàn Vực Thẳm cũng mặc! Vì Vua Thane và bầu trời Norman — Tả Xung Hữu Đột!"
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "id": "s23",
+      "act": "Đại Cao Trào — Nhịp 2: Cột Hỏa Quyền Phá Tan Gọng Kìm Cầu Đá (Im Lặng Thoại 4.0s)",
+      "start": 304.47,
+      "end": 308.47,
+      "beat_type": "climax",
+      "music_theme": "s2c_grand_breakout_climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_raz_flurry",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s23.jpg",
+      "video": "assets/i2v_facelock/s23.mp4",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "sfx_gain": 0.38,
+      "sfx_offset": 0.22,
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 3623,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring face. Explosive epic fantasy AAA CGI horizontal 16:9 grand climax breakout on a misty stone mountain bridge at breaking sunrise: athletic Norman martial fighter Raz with short spiky silver-white hair, glowing amber eyes, scarred crimson-and-black vest and magma-cracked bandaged fists centered in poised forward boxing stance holds his head and fierce determined face razor-sharp steady facing forward while a colossal crimson-gold blazing inferno punch shockwave erupts outward from his bandaged fists shattering swirling emerald plague waves on the left and snapping golden glowing chains on the right amidst flying fire embers and golden dawn sunbeams.",
+      "lines": [],
+      "face_lock": {
+        "max_frame": 26,
+        "ellipse": [
+          0.498,
+          0.242,
+          0.034,
+          0.072
+        ],
+        "track_box": [
+          0.44,
+          0.14,
+          0.56,
+          0.35
+        ]
+      },
+      "max_frame": 26
+    },
+    {
+      "index": 24,
+      "id": "s24",
+      "act": "Đại Cao Trào — Nhịp 3: Toàn Cảnh Đèo Rìu Máu & Vệt Lửa Hướng Về Norman",
+      "start": 308.47,
+      "end": 316.28,
+      "beat_type": "climax",
+      "music_theme": "s2c_grand_breakout_climax",
+      "motion_level": "B",
+      "motion_preset": "battlefield_breakout_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s24.jpg",
+      "lines": [
+        {
+          "id": "l39_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 308.87,
+          "duration": 6.86,
+          "mood": "Hùng tráng vang dội vinh danh màn đột phá cầu đá của Raz và khí phách giữ đèo của tộc Rìu Máu",
+          "text": "Đôi nắm đấm rực lửa xé toạc gọng kìm hai phe — trong khi búa kiếm Rìu Máu giữ vững đèo tuyết!"
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "id": "s25",
+      "act": "Chương III — Bình Minh Thành Tuyết: Ormarr Rửa Sạch Danh Dự Tộc Rìu Máu",
+      "start": 316.28,
+      "end": 323.14,
+      "beat_type": "aftermath",
+      "music_theme": "s2c_norman_blue_sky",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "particles": "firefly",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s25.jpg",
+      "location_tag": "THÀNH TUYẾT RÌU MÁU · BÌNH MINH",
+      "lines": [
+        {
+          "id": "l40_om",
+          "cast_key": "ormarr",
+          "speaker": "Ormarr",
+          "start": 316.68,
+          "duration": 5.91,
+          "mood": "Hào sảng tự hào đầy xúc động khi viện binh tới và danh dự bộ tộc Rìu Máu được khôi phục",
+          "text": "Viện binh tới rồi! Bộ tộc Rìu Máu đã rửa sạch danh dự — phương Bắc này không dễ nuốt đâu!"
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "id": "s26",
+      "act": "Hồi Kết — Bầu Trời Xanh Thành Norman: Raz Trao Mật Báo Cho Vua Thane",
+      "start": 323.14,
+      "end": 337.78,
+      "beat_type": "aftermath",
+      "music_theme": "s2c_norman_blue_sky",
+      "motion_level": "B",
+      "motion_preset": "cinematic_pan_right",
+      "particles": "firefly",
+      "mood": "golden_dawn",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s26.jpg",
+      "chapter_card": {
+        "eyebrow": "HỒI KẾT",
+        "title": "BẦU TRỜI XANH NORMAN",
+        "subtitle": "Mật Báo Điệp Viên · Át Chủ Bài Tầng Sâu Vực Thẳm"
+      },
+      "location_tag": "LÂU ĐÀI NORMAN · NẮNG SỚM",
+      "lines": [
+        {
+          "id": "l41_rz",
+          "cast_key": "raz",
+          "speaker": "Raz",
+          "start": 323.69,
+          "duration": 6.27,
+          "mood": "Rắn rỏi kiêu hãnh đầy trung thành khi quấn băng sạch sẽ trên đôi tay và trao mật báo cho Vua Thane",
+          "text": "Bẩm Vua Thane, mật báo Vực Thẳm đã về tới nơi… đôi tay này còn cháy, chúng đừng hòng chạm Norman!"
+        },
+        {
+          "id": "l42_th",
+          "cast_key": "thane",
+          "speaker": "Thane",
+          "start": 330.32,
+          "duration": 6.91,
+          "mood": "Trầm ấm điềm tĩnh uy nghiêm đầy tin cậy tri ân người điệp viên và bộ tộc phương Bắc",
+          "text": "Nhờ cậu và tộc Rìu Máu, Norman đã nhìn thấu toàn bộ Quân Đoàn Vực Thẳm trước cơn bão lớn!"
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "id": "s27",
+      "act": "Hồi Kết — Hai Bờ Tháp – Vực: Nắng Mới Của Enzo & Át Chủ Bài Của Veera",
+      "start": 337.78,
+      "end": 355.53,
+      "beat_type": "aftermath",
+      "music_theme": "s2c_postcredit_deep_tomb",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "particles": "violet_smoke",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s27.jpg",
+      "location_tag": "THÁNH SƠN ORPHEAN & BỜ VỰC HỖN MANG",
+      "lines": [
+        {
+          "id": "l43_ez",
+          "cast_key": "enzo",
+          "speaker": "Enzo",
+          "start": 338.18,
+          "duration": 6.71,
+          "mood": "Lạnh lẽo cuồng tín đầy ám ảnh khi mưa vừa tạnh trên Tháp Quang Minh",
+          "text": "Mưa đã tạnh rồi… nhưng nghệ thuật hành quyết những kẻ dị giáo mới chỉ vừa bắt đầu!"
+        },
+        {
+          "id": "l44_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 345.25,
+          "duration": 9.73,
+          "mood": "Mỉm cười lạnh gáy bình thản bên đôi cánh Maloch hướng ánh mắt xuống tầng mộ sâu Lokheim",
+          "text": "Bản đồ lộ rồi cũng chẳng sao… tầng sâu Vực Thẳm mới là át chủ bài thật sự của chúng ta!"
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "id": "s28",
+      "act": "Post-Credit — Tầng Mộ Sâu Vực Hỗn Mang: Kriknak Thức Tỉnh Phụng Sự Marja",
+      "start": 355.53,
+      "end": 364.36,
+      "beat_type": "anomaly",
+      "music_theme": "s2c_postcredit_deep_tomb",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s28.jpg",
+      "video": "assets/i2v_facelock/s28.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "location_tag": "TẦNG MỘ SÂU VỰC HỖN MANG · MỞ MÀN SEASON 2D",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 3628,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring face. Dark epic fantasy AAA CGI horizontal 16:9 ominous close-up portrait inside subterranean abyssal tomb: ancient obsidian-armored scarab demon lord Kriknak with sleek gleaming dark chitinous carapace, horned crest and glowing emerald-violet insectoid eyes holds his head completely steady facing camera while subtle violet-green shadow spores drift slowly around his shimmering jagged mandibles and translucent abyssal wing membranes twitch slightly in the darkness.",
+      "lines": [
+        {
+          "id": "l45_kr",
+          "cast_key": "kriknak",
+          "speaker": "Kriknak",
+          "start": 355.93,
+          "duration": 7.98,
+          "mood": "Trầm khàn lạnh rít cổ xưa đầy trung thành tuyệt đối với chủ nhân Marja trước khi cắt đen",
+          "text": "Kẻ gián điệp vừa thoát… nhưng tầng sâu Vực Thẳm này chỉ phục tùng duy nhất Marja!"
+        }
+      ],
+      "face_lock": {
+        "max_frame": 49,
+        "ellipse": [
+          0.502,
+          0.548,
+          0.068,
+          0.092
+        ],
+        "track_box": [
+          0.38,
+          0.38,
+          0.62,
+          0.7
+        ]
+      },
+      "max_frame": 49
+    },
+    {
+      "index": 29,
+      "id": "s29",
+      "act": "Outro",
+      "start": 364.36,
+      "end": 370.86,
+      "beat_type": "ending",
+      "music_theme": "s2c_outro_echo",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s24.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "SEASON 2C MOVIE — ĐÊM PHÁ VÂY ĐÈO RÌU MÁU",
+    "question": "Khoảnh khắc nào ở Đèo Rìu Máu khiến bạn ấn tượng nhất: Búa thép Taara, Hiên Ngang Ormarr, Sát Vực Omen, Xích rạng đông Enzo hay cú Tả Xung Hữu Đột của Raz?",
+    "cta": "Đón xem tiếp SEASON 2D: HẬU TRƯỜNG VỰC HỖN MANG (Marja · Kriknak · Mganga)!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s22.jpg",
+    "thumbnail_lines": [
+      "SEASON 2C MOVIE",
+      "ĐÊM PHÁ VÂY ĐÈO RÌU MÁU"
+    ],
+    "thumbnail_kicker": "QUÂN ĐOÀN VỰC THẲM · ĐIỆP VIÊN NORMAN · 16:9",
+    "summary": "Bộ phim điện ảnh AI 16:9 trọn vẹn của Season 2C — Quân Đoàn Vực Thẳm: Đêm Phá Vây Đèo Rìu Máu! Dựng mới hoàn toàn cho màn ảnh ngang 1920×1080 theo mạch điệp báo – chiến tranh 1 trục xuyên suốt: từ lòng tham bất tử của Vua Hoàng Kim Gildur tại Dãy Núi Sắt châm ngòi cơn phẫn nộ của Taara, cuộc tử thủ Đèo Rìu Máu của cuồng chiến Ormarr, sự trỗi dậy của hàng ngũ Đọa Lạc Giả Preyta – Natalya – Omen – Zephys và lệnh thanh trừng rạng đông từ Kẻ Hành Quyết Enzo — cho tới hành trình sinh tử của điệp viên Norman Raz ôm bản mật lệnh phá gọng kìm hai phe trên cầu đá Đèo Rìu Máu mang về bầu trời xanh cho Vua Thane!",
+    "alt_titles": [
+      "[Fan-Made] SEASON 2C MOVIE — Quân Đoàn Vực Thẳm: Đêm Phá Vây Đèo Rìu Máu | AOV Bình Nguyên Ký (16:9)",
+      "[Fan-Made] Đại Chiến Đèo Rìu Máu 16:9: Raz, Enzo, Ormarr, Taara, Gildur, Preyta, Natalya, Omen & Zephys",
+      "[Fan-Made] Điệp Viên Norman Raz Phá Vòng Vây Quân Đoàn Vực Thẳm | AOV Season 2C Movie Full HD"
+    ],
+    "pinned_comment": "Trong 9 vị tướng hội tụ tại Đèo Rìu Máu (Raz, Ormarr, Gildur, Taara, Preyta, Natalya, Omen, Zephys, Enzo), nhân vật nào làm bạn nổi da gà nhất? Bình luận ngay để đón Season 2D: Hậu Trường Vực Hỗn Mang cùng Marja và Kriknak nhé!"
+  }
+}

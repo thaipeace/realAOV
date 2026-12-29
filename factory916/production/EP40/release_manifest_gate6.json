@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP40",
+  "packaged_at": "2026-12-29T11:41:50+0700",
+  "title": "[Fan-Made] GRAKK — Kẻ Phàm Ăn: Lời Nguyền Đao Phủ Đói Linh Hồn, Xích Ma Quái & Xoáy Nuốt Chửng! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP40/EP40_Grakk_KePhamAn_916_FanMade.mp4",
+      "sha256": "ebb6d2c50aad715f07fb8d65f93b20d687bb93f6995ddf23710bdc0b016903a9"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP40_Grakk_KePhamAn_916_FanMade.mp4",
+      "sha256": "ebb6d2c50aad715f07fb8d65f93b20d687bb93f6995ddf23710bdc0b016903a9"
+    },
+    "srt": {
+      "path": "factory916/production/EP40/EP40_Grakk_KePhamAn_916.srt",
+      "sha256": "6bb7a92ef59f87f9412b93df9d2ba3f5c98e2638e3137d066b4482b634ed213d"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP40/EP40_cover_1080x1920.jpg",
+      "sha256": "59474df25ca71444952a5ae2003556d234d33a16479e1ce42b925c3b91c0b3cc"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP40/PUBLISH_PACKAGE_EP40.md",
+      "sha256": "755a2ea7753699da4dd1e014564d14f84c053e76573cafd3649c4c3c066edfad"
+    }
+  }
+}

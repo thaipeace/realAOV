@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP39",
+  "packaged_at": "2026-12-28T17:56:26+0700",
+  "title": "[Fan-Made] ZIP — Tiểu Quỷ Quái: Bụng Không Gian Nuốt Mganga, Nỗi Sợ Giày Cao Gót & Cú Lăn Long Lóc! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP39/EP39_Zip_TieuQuyQuai_916_FanMade.mp4",
+      "sha256": "70a90ecdef492be7edfb2bd2ed7d2c618ab84b51bcb9b82dca9c31faa8aeb5cc"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP39_Zip_TieuQuyQuai_916_FanMade.mp4",
+      "sha256": "70a90ecdef492be7edfb2bd2ed7d2c618ab84b51bcb9b82dca9c31faa8aeb5cc"
+    },
+    "srt": {
+      "path": "factory916/production/EP39/EP39_Zip_TieuQuyQuai_916.srt",
+      "sha256": "30d2fa07f12767a9660d555de12118769466927a1a07ddab3882455a02b4cc3e"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP39/EP39_cover_1080x1920.jpg",
+      "sha256": "129cf96160711a00c7dbeaf86200d7656edaecd28f0ed2505f39fe33c117f082"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP39/PUBLISH_PACKAGE_EP39.md",
+      "sha256": "f159ffb9d6a0360c9088a9202930057e39e685007dcf017013de814f1090aa0a"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP35",
+  "approved_by": "Chủ kênh",
+  "note": "Approved Staging — lên prod (Season 2C Finale 9/9)",
+  "timestamp": "2026-12-25T16:33:31+0700",
+  "episode_json_sha256": "386e29334c022b38f79a201aabf2749568e7b129015ed953d44ec6e650dea3d4",
+  "staging_mp4_sha256": "b341e501767519b1e40939ec1df5ce9c6a4a910abc08e3b5514c8e4b4ece8073",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

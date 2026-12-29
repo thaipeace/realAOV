@@ -1,0 +1,927 @@
+{
+  "episode_id": "S2D_MOVIE",
+  "slug": "Season2D_HauTruongVucHonMang_DemHonLoanTangSau_169",
+  "title": "[Fan-Made] SEASON 2D MOVIE — Hậu Trường Vực Hỗn Mang: Đêm Hỗn Loạn Tầng Sâu Lokheim | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Marja · Kriknak · Mganga · Mina · Zip · Grakk",
+  "theme_accent_rgb": [
+    126,
+    244,
+    174
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ · SEASON 2D MOVIE"
+  },
+  "duration_sec": 353.33,
+  "bgm": "assets/audio/bgm_s2d_movie_cinema.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Tầng Sâu Vực Hỗn Mang (← S2C_MOVIE): Sau Đêm Raz Trốn Thoát",
+      "start": 0.0,
+      "end": 8.88,
+      "beat_type": "establishing",
+      "music_theme": "s2d_abyss_overture",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-small-hit-in-a-game-2072.wav",
+      "hook_banner": "SEASON 2D MOVIE · ĐÊM HỖN LOẠN TẦNG SÂU",
+      "lines": [
+        {
+          "id": "l01_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 0.4,
+          "duration": 8.03,
+          "mood": "Trầm hùng sử thi đầy kịch tính mở màn hành trình bước xuống tầng sâu hỗn loạn nhất của Vực Hỗn Mang",
+          "text": "Sau đêm mật lệnh phương Bắc bị đánh cắp, Nữ Hoàng Veera buộc phải bước xuống tầng sâu hỗn loạn nhất của Vực Hỗn Mang!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Veera Bước Xuống Tầng Sâu Tìm Át Chủ Bài",
+      "start": 8.88,
+      "end": 21.83,
+      "beat_type": "anomaly",
+      "music_theme": "s2d_abyss_overture",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "location_tag": "TẦNG SÂU LOKHEIM",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 4101,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dark-fantasy AAA CGI horizontal 16:9 medium close-up in a shadowed subterranean obsidian corridor of Lokheim (solo character, strictly NO background people): horned Queen of the Night Veera holds her face and glowing eyes completely steady facing 3/4 forward-left with a dark calculating smile as faint wisps of smoke drift slowly past her dark bat wings and subtle ember light flickers across the obsidian arches behind her.",
+      "lines": [
+        {
+          "id": "l02_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 9.28,
+          "duration": 12.1,
+          "mood": "Trầm mượt ma mị đầy toan tính lạnh lùng khi xuống tầng sâu tìm át chủ bài mới",
+          "text": "Đội quân quái thú vô tri đã đủ mệt rồi… đêm nay ta sẽ biến những kẻ điên nơi đáy vực này thành át chủ bài!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Chương I — Ngục U Ảnh: Marja & Lòng Trung Thành Của Kriknak",
+      "start": 21.83,
+      "end": 44.3,
+      "beat_type": "normal",
+      "music_theme": "s2d_shadow_tomb",
+      "motion_level": "B",
+      "motion_preset": "slow_dolly_in",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s02.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "chapter_card": {
+        "eyebrow": "CHƯƠNG I",
+        "title": "ÁNH SÁNG ĐÁY MỘ & KẺ ĐIÊN VU ĐỘC",
+        "subtitle": "Ngục U Ảnh · Rừng Chết · Phòng Thí Nghiệm Đổ Nát"
+      },
+      "location_tag": "NGỤC U ẢNH · ĐÁY LOKHEIM",
+      "lines": [
+        {
+          "id": "l03_mr",
+          "cast_key": "marja",
+          "speaker": "Marja",
+          "start": 22.38,
+          "duration": 9.01,
+          "mood": "Trầm ấm sâu lắng u uẩn mà lạnh lùng tách biệt khi canh giữ ngọn lửa chờ Chúa Tể Volkath",
+          "text": "Mưu kế của Veera ngoài mặt đất chẳng liên quan tới ta… chỉ cần tầng mộ sâu này yên tĩnh chờ ngày Chúa Tể trở lại."
+        },
+        {
+          "id": "l04_kr",
+          "cast_key": "kriknak",
+          "speaker": "Kriknak",
+          "start": 31.77,
+          "duration": 12.08,
+          "mood": "Trầm khàn rít cổ xưa tuyệt đối trung thành với ánh sáng duy nhất Marja",
+          "text": "Trong bóng tối Vực Thẳm, chỉ mình Marja là ánh sáng. Kẻ nào dám bén mảng tới Ngục U Ảnh… đều phải tan xác!"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Chương I — Mganga Rình Giải Phẫu Giáp Cổ Đại Bị Kriknak & Marja Đuổi Cổ",
+      "start": 44.3,
+      "end": 65.86,
+      "beat_type": "suspicion",
+      "music_theme": "s2d_shadow_tomb",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l05_mg",
+          "cast_key": "mganga",
+          "speaker": "Mganga",
+          "start": 44.7,
+          "duration": 10.65,
+          "mood": "Ranh mãnh phấn khích bệnh hoạn đầy ám ảnh giải phẫu khi rình nhìn giáp cổ đại Kriknak",
+          "text": "Chà chà… cấu trúc giáp trùng cổ đại thật tuyệt mỹ! Cho chú xin một mảnh vỏ nghiên cứu chút thôi mà, khà khà!"
+        },
+        {
+          "id": "l06_kr",
+          "cast_key": "kriknak",
+          "speaker": "Kriknak",
+          "start": 55.73,
+          "duration": 9.68,
+          "mood": "Ghê tởm gầm rít hung dữ khi bị Mganga nhìn bằng ánh mắt giải phẫu",
+          "text": "Cút khỏi đây, gã hề bốc mùi độc! Ngươi còn nhìn ta bằng ánh mắt giải phẫu đó nữa, ta xé xác ngươi!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Chương I — Hồi Ức Rừng Chết (Gieo Mầm S3B & Dấu Vết Độc Cho Chương III)",
+      "start": 65.86,
+      "end": 83.86,
+      "beat_type": "normal",
+      "music_theme": "s2d_toxic_carnival",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s04.jpg",
+      "location_tag": "RỪNG CHẾT · BIÊN GIỚI AFATA",
+      "lines": [
+        {
+          "id": "l07_ntt",
+          "cast_key": "nu_tu_te",
+          "speaker": "Nữ Tư Tế",
+          "start": 66.26,
+          "duration": 5.91,
+          "mood": "Thanh tao chính trực phẫn uất khi chắn bảo vệ sinh linh rừng thiêng trước độc dược của Mganga",
+          "text": "Kẻ vu thuật tà ác! Dừng tay lại — đừng vấy bẩn khu rừng này bằng thứ độc dược ghê tởm đó!"
+        },
+        {
+          "id": "l08_mg",
+          "cast_key": "mganga",
+          "speaker": "Mganga",
+          "start": 72.55,
+          "duration": 10.86,
+          "mood": "Quái dị say mê lạnh gáy khi thu thập mẫu độc Rừng Chết và khao khát mẫu vật sống có trí tuệ",
+          "text": "Mùi nước mắt rừng thiêng hòa độc dược thật tuyệt… tiếc là vẫn thiếu một mẫu vật sống có trí tuệ để hoàn chỉnh!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Chương I — Phòng Thí Nghiệm Đổ Nát: Mganga Gọi 'Con Gái' Chọc Giận Mina",
+      "start": 83.86,
+      "end": 100.13,
+      "beat_type": "normal",
+      "music_theme": "s2d_reaper_scar",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s05.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "location_tag": "PHÒNG THÍ NGHIỆM MGANGA",
+      "lines": [
+        {
+          "id": "l09_mg",
+          "cast_key": "mganga",
+          "speaker": "Mganga",
+          "start": 84.26,
+          "duration": 8.15,
+          "mood": "Ngọt xớt bệnh hoạn giả vờ cha hiền khi giơ ống huyết thanh mới cho Mina",
+          "text": "Con gái ngoan của ta ơi… đừng vung lưỡi hái vội, cha vừa pha xong huyết thanh mới từ Rừng Chết cho con đấy!"
+        },
+        {
+          "id": "l10_mn",
+          "cast_key": "mina",
+          "speaker": "Mina",
+          "start": 92.79,
+          "duration": 6.89,
+          "mood": "Trầm lạnh sắc bén đầy chán ghét sát khí khi chém vỡ ống nghiệm cảnh cáo Mganga",
+          "text": "Câm miệng lại, Mganga! Ta chẳng phải con gái ai hết — thêm một chữ nữa, lưỡi hái này chém đôi ngươi!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Chương I — Hồi Ức Tân Liên Hiệp: Ấn Chú Lưỡi Hái, Lorion & Bước Ngoặt Veera",
+      "start": 100.13,
+      "end": 109.97,
+      "beat_type": "normal",
+      "music_theme": "s2d_reaper_scar",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s06.jpg",
+      "location_tag": "TÂN LIÊN HIỆP · HỒI ỨC",
+      "lines": [
+        {
+          "id": "l11_mn",
+          "cast_key": "mina",
+          "speaker": "Mina",
+          "start": 100.53,
+          "duration": 8.99,
+          "mood": "Trầm lắng băng giá pha uất ức sâu thẳm khi hồi tưởng nỗi đau gia đình và sự săn đuổi của Lorion",
+          "text": "Vì ấn chú này, cha mẹ ruồng bỏ ta rồi Lorion săn ta như con mồi… chỉ có Nữ Hoàng Veera trao cho ta sức mạnh!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07",
+      "act": "Chương I — Veera Mang Tia Lửa Văn Minh Zip Tới Giao Cho Mganga & Mina",
+      "start": 109.97,
+      "end": 129.61,
+      "beat_type": "normal",
+      "music_theme": "s2d_imp_spark",
+      "motion_level": "B",
+      "motion_preset": "cinematic_pan_right",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s07.jpg",
+      "location_tag": "SẢNH DUNG NHAM LOKHEIM",
+      "lines": [
+        {
+          "id": "l12_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 110.37,
+          "duration": 12.1,
+          "mood": "Uy quyền sắc sảo khi giới thiệu sinh vật đầu tiên biết rèn công cụ và giao nhiệm vụ cho Mganga cùng Mina",
+          "text": "Đủ rồi! Đây là sinh vật bản địa đầu tiên biết rèn công cụ. Mganga theo dõi nó — còn Mina, canh chừng gã hề này!"
+        },
+        {
+          "id": "l13_zp",
+          "cast_key": "zip",
+          "speaker": "Zip",
+          "start": 122.85,
+          "duration": 6.31,
+          "mood": "Lanh lẹ nịnh nọt tinh nghịch đáng yêu khi khoe tắm xà phòng thảo mộc đòi đi theo chị Mina",
+          "text": "Chị đại lưỡi hái đẹp quá… em tắm xà phòng thảo mộc thơm lắm, cho em đi theo chị bảo kê nha!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s08",
+      "act": "Chương II — Bẫy Cắt Lông Của Mganga Ở Hành Lang Tầng Giữa",
+      "start": 129.61,
+      "end": 145.96,
+      "beat_type": "normal",
+      "music_theme": "s2d_toxic_carnival",
+      "motion_level": "B",
+      "motion_preset": "slow_dolly_in",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s08.jpg",
+      "chapter_card": {
+        "eyebrow": "CHƯƠNG II",
+        "title": "BỤNG KHÔNG GIAN & CƠN ĐÓI ĐÁY VỰC",
+        "subtitle": "Hành Lang Tầng Giữa · Ngục U Ảnh · Hố Đáy Vực"
+      },
+      "location_tag": "HÀNH LANG TẦNG GIỮA",
+      "lines": [
+        {
+          "id": "l14_mg",
+          "cast_key": "mganga",
+          "speaker": "Mganga",
+          "start": 130.16,
+          "duration": 8.82,
+          "mood": "Ngọt xớt ranh mãnh giả vờ hiền lành lạnh gáy khi giơ kéo dụ cắt lông Zip lúc Mina vừa rời đi",
+          "text": "Chị Mina đi rồi, ngoan nào nhóc con… không đau đâu, chú chỉ cắt vài sợi lông làm thí nghiệm thôi mà!"
+        },
+        {
+          "id": "l15_zp",
+          "cast_key": "zip",
+          "speaker": "Zip",
+          "start": 139.36,
+          "duration": 6.15,
+          "mood": "Bực bội lanh lợi dứt khoát khi từ chối mắc lừa lần hai và tung Ác Hận trói sét",
+          "text": "Không đời nào, lần trước đau muốn xỉu! Nếm thử Ác Hận trói sét cả đám luôn nè!"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "id": "s09",
+      "act": "Chương II — Zip Tung Ác Hận & Mở Khí Thôn Nuốt Chửng Mganga Vào Bụng Không Gian",
+      "start": 145.96,
+      "end": 153.73,
+      "beat_type": "climax",
+      "music_theme": "s2d_imp_spark",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_zip_gobble",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v_facelock/s09.mp4",
+      "face_lock": {
+        "ellipse": [
+          0.77,
+          0.224,
+          0.025,
+          0.057
+        ],
+        "track_box": [
+          0.714,
+          0.134,
+          0.831,
+          0.319
+        ],
+        "min_corr": 0.45
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 4109,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dark-fantasy AAA CGI horizontal 16:9 action continuation of the exact starting frame inside the gothic obsidian corridor: puffed-up fluffy golden-yellow imp Zip remains firmly planted and grounded on both feet on the left side, keeping his mouth wide open radiating a spinning cyan-blue vacuum funnel rightward; on the right side, the floating dark plum-robed jester Mganga flails his arms and legs in comic panic drifting gradually leftward inside the swirling cyan rings alongside spinning iron shears and green vials while stunned bone brutes spark in the background.",
+      "lines": [
+        {
+          "id": "l16_mg",
+          "cast_key": "mganga",
+          "speaker": "Mganga",
+          "start": 146.36,
+          "duration": 6.92,
+          "mood": "Hoảng hốt trợn mắt nhưng kinh ngạc cuồng si khi bị Khí Thôn hút thẳng vào bụng không gian bỏ túi",
+          "text": "Khoan đã… lực hút quái gì thế này?! Bụng tên nhóc này chứa cả một không gian bỏ túi sao?!"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s10",
+      "act": "Chương II — Zip Lăn Long Lóc Phá Tường Ngục U Ảnh & Làm Nứt Sàn Hố Sâu",
+      "start": 153.73,
+      "end": 161.09,
+      "beat_type": "climax",
+      "music_theme": "s2d_imp_spark",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_zip_roll",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s10.jpg",
+      "video": "assets/i2v/s10.mp4",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 4110,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Kinetic dark-fantasy AAA CGI horizontal 16:9 action continuation of the exact starting frame on a cavernous obsidian stone bridge: a blazing golden-yellow and electric cyan spinning energy sphere with fluffy golden Zip curled inside rockets forward bouncing off a jagged obsidian crypt wall, shattering stone pillars and cracking the bridge floor open into glowing green fissures below amid tumbling rocks and golden-cyan sparks.",
+      "lines": [
+        {
+          "id": "l17_zp",
+          "cast_key": "zip",
+          "speaker": "Zip",
+          "start": 154.13,
+          "duration": 6.51,
+          "mood": "Hốt hoảng pha hào hứng mất phanh khi phồng Béo Đô Đô đầy bình và lăn đâm thủng tường hầm mộ",
+          "text": "Á á mất phanh rồi — Béo Đô Đô đầy bình quá, né ra hết đi, Lăn Long Lóc tới đây!"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s11",
+      "act": "Chương II — Xì Hơi Nhả Mganga Ngay Trước Mặt Kriknak Đang Phẫn Nộ",
+      "start": 161.09,
+      "end": 180.04,
+      "beat_type": "normal",
+      "music_theme": "s2d_shadow_tomb",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s11.jpg",
+      "lines": [
+        {
+          "id": "l18_kr",
+          "cast_key": "kriknak",
+          "speaker": "Kriknak",
+          "start": 161.49,
+          "duration": 10.19,
+          "mood": "Phẫn nộ khát máu rít lạnh khi Mganga phá tường Ngục U Ảnh lại còn mang món ăn dự trữ Zip tới tận miệng",
+          "text": "Gã hề độc dược dám phá tường Ngục U Ảnh… còn đem theo cả món ăn dự trữ béo ngậy tới tận miệng ta sao?!"
+        },
+        {
+          "id": "l19_mg",
+          "cast_key": "mganga",
+          "speaker": "Mganga",
+          "start": 172.06,
+          "duration": 7.53,
+          "mood": "Cười điên phấn khích khi xác nhận không gian bỏ túi rồi ném bình Độc Dược chống trả Kriknak",
+          "text": "Không gian bỏ túi có thật! Haha — tránh ra con bọ khổng lồ, nếm thử Độc Dược của ta đi!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s12",
+      "act": "Chương II — Tam Giác Hỗn Chiến: Mina Vung Vũ Điệu Lưỡi Hái Chắn Trước Zip",
+      "start": 180.04,
+      "end": 188.61,
+      "beat_type": "climax",
+      "music_theme": "s2d_reaper_scar",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_mina_whirl",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s12.jpg",
+      "video": "assets/i2v_facelock/s12.mp4",
+      "max_frame": 23,
+      "face_lock": {
+        "max_frame": 24,
+        "ellipse": [
+          0.502,
+          0.291,
+          0.018,
+          0.041
+        ],
+        "track_box": [
+          0.461,
+          0.218,
+          0.547,
+          0.37
+        ],
+        "min_corr": 0.45,
+        "extra_faces": [
+          {
+            "label": "mganga",
+            "ellipse": [
+              0.852,
+              0.402,
+              0.017,
+              0.039
+            ],
+            "track_box": [
+              0.812,
+              0.319,
+              0.896,
+              0.468
+            ]
+          }
+        ]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 4112,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Kinetic dark-fantasy AAA CGI horizontal 16:9 combat continuation of the exact starting frame inside a cracked obsidian crypt hall: silver-haired Reaper Queen Mina holds a steady commanding protective stance at center with her face crisp facing forward while sweeping her blazing crimson war-scythe in a bright red crescent arc, deflecting diving armored beetle Kriknak on the left and billowing green toxic clouds from jester Mganga on the right while little golden Zip clings safely behind her armored boots.",
+      "lines": [
+        {
+          "id": "l20_mn",
+          "cast_key": "mina",
+          "speaker": "Mina",
+          "start": 180.44,
+          "duration": 7.72,
+          "mood": "Băng giá uy áp dứt khoát khi vung lưỡi hái ngăn cả Kriknak lẫn Mganga bảo vệ Zip theo lệnh Veera",
+          "text": "Nữ Hoàng Veera giao nhóc này cho ta trông coi! Cả bọ độc lẫn gã hề điên — lùi hết khỏi lưỡi hái ta!"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "id": "s13",
+      "act": "Chương II — Sàn Đá Sụp Xuống Đáy Vực: Hồi Ức Nakroth & Sự Thức Tỉnh Của Grakk",
+      "start": 188.61,
+      "end": 208.3,
+      "beat_type": "suspicion",
+      "music_theme": "s2d_glutton_awakes",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s13.jpg",
+      "location_tag": "HỐ GIAM ĐÁY VỰC · THỨC TỈNH",
+      "lines": [
+        {
+          "id": "l21_nk",
+          "cast_key": "nakroth",
+          "speaker": "Nakroth",
+          "start": 189.01,
+          "duration": 5.88,
+          "mood": "Trầm lạnh sắc bén vọng lại từ ký ức hầm mộ Địa Ngục về cơn đói vô đáy của Grakk",
+          "text": "Bao nhiêu oan hồn tội lỗi cũng chẳng lấp đầy chiếc bụng rỗng của ngươi đâu, Grakk…"
+        },
+        {
+          "id": "l22_gk",
+          "cast_key": "grakk",
+          "speaker": "Grakk",
+          "start": 195.27,
+          "duration": 12.58,
+          "mood": "Cực trầm khàn rợn gáy vọng lên từ đáy vực sâu khi cơn rung chấn phá giấc ngủ đói khát",
+          "text": "Tiếng ồn nào vừa phá giấc ngủ đáy vực… trên đời này chỉ có hai thứ: ăn được và không ăn được!"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "id": "s14",
+      "act": "Chương II — Hai Cơn Bão Hội Tụ: Đội Đột Kích Lần Dấu Độc Rừng Chết Tràn Xuống Hẻm Đá",
+      "start": 208.3,
+      "end": 217.77,
+      "beat_type": "normal",
+      "music_theme": "s2d_glutton_awakes",
+      "motion_level": "B",
+      "motion_preset": "slow_dolly_out",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s14.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "location_tag": "CỬA NGÕ HẺM ĐÁ LOKHEIM",
+      "lines": [
+        {
+          "id": "l23_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy",
+          "start": 208.7,
+          "duration": 8.62,
+          "mood": "Đanh thép quyết liệt khi dẫn đội đột kích theo dấu độc Rừng Chết và mật báo Norman công phá tầng sâu",
+          "text": "Lần đúng vệt độc Rừng Chết và mật báo từ Norman rồi! Tầng sâu Vực Hỗn Mang đây — hàng trước giữ khiên, tuyến sau khóa góc bắn!"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "id": "s15",
+      "act": "Chương II — Xích Ma Quái Vút Ngang Sát Đuôi Zip & 6 Ác Quỷ Cùng Đối Diện Đội Đột Kích",
+      "start": 217.77,
+      "end": 227.74,
+      "beat_type": "climax",
+      "music_theme": "s2d_glutton_awakes",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_grakk_hook",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s15.jpg",
+      "video": "assets/i2v/s15.mp4",
+      "max_frame": 13,
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 4115,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Kinetic dark-fantasy AAA CGI horizontal 16:9 action continuation of the exact starting frame inside a massive stormy obsidian abyssal canyon: towering horned iron-armored Grakk on the left whips his colossal glowing emerald-trailed barbed meat-hook chain straight across the gorge shattering the steel shield of a frontline vanguard knight on the right while tiny golden Zip leaps frantically aside and eerie emerald soul flames surge from the cracked pit floor.",
+      "lines": [
+        {
+          "id": "l24_mr",
+          "cast_key": "marja",
+          "speaker": "Marja",
+          "start": 218.17,
+          "duration": 9.12,
+          "mood": "Lạnh lẽo uy nghiêm đáng sợ khi xuất hiện từ vòm mộ sâu ra lệnh Kriknak không để phàm nhân thoát tin",
+          "text": "Phàm nhân dám đặt chân vào tới tầng mộ sâu này sao? Kriknak — đừng để kẻ nào sống sót mang tin ra ngoài!"
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "id": "s16",
+      "act": "Chương III — Cánh Trái Hợp Kích (Marja + Kriknak): Ác Hồn & Hiểm Họa Không Trung",
+      "start": 227.74,
+      "end": 242.08,
+      "beat_type": "climax",
+      "music_theme": "s2d_abyss_climax",
+      "motion_level": "B",
+      "motion_preset": "marja_kriknak_crypt_1080p",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s16.jpg",
+      "chapter_card": {
+        "eyebrow": "CHƯƠNG III",
+        "title": "CƠN ÁC MỘNG ĐÁY VỰC HỖN MANG",
+        "subtitle": "Hội Tụ 6 Ác Quỷ Tầng Sâu Lokheim"
+      },
+      "location_tag": "HẺM ĐÁ ĐÁY VỰC · CÁNH TRÁI",
+      "lines": [
+        {
+          "id": "l25_mr",
+          "cast_key": "marja",
+          "speaker": "Marja",
+          "start": 228.29,
+          "duration": 6.1,
+          "mood": "Cao ngạo lạnh băng khi hóa hư vô Ác Hồn xuyên mưa tên ném sóng bóng tối làm chậm hàng giáo",
+          "text": "Mũi tên phàm trần sao chạm được Ác Hồn? Giữ chân chúng lại, Kriknak!"
+        },
+        {
+          "id": "l26_kr",
+          "cast_key": "kriknak",
+          "speaker": "Kriknak",
+          "start": 234.77,
+          "duration": 6.86,
+          "mood": "Khát máu gầm rít dữ dội khi giáng Hiểm Họa Không Trung chẻ nát tuyến khiên",
+          "text": "Theo lệnh ánh sáng của ta — Hiểm Họa Không Trung, nghiền nát chúng!"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "id": "s17",
+      "act": "Chương III — Trung Tâm Hẻm Đá: Mganga Nổ 5 Ấn Độc Dược & Mina Móc Lưỡi Hái Tử Thần",
+      "start": 242.08,
+      "end": 262.55,
+      "beat_type": "climax",
+      "music_theme": "s2d_abyss_climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_mina_hook",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s17.jpg",
+      "video": "assets/i2v_facelock/s17.mp4",
+      "face_lock": {
+        "ellipse": [
+          0.497,
+          0.239,
+          0.02,
+          0.044
+        ],
+        "track_box": [
+          0.453,
+          0.167,
+          0.544,
+          0.329
+        ],
+        "min_corr": 0.45,
+        "extra_faces": [
+          {
+            "label": "mganga",
+            "ellipse": [
+              0.184,
+              0.363,
+              0.018,
+              0.041
+            ],
+            "track_box": [
+              0.138,
+              0.278,
+              0.232,
+              0.435
+            ]
+          }
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 4117,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Kinetic dark-fantasy AAA CGI horizontal 16:9 combat continuation of the exact starting frame in the stormy volcanic gorge: on the left-center silver-haired Reaper Queen Mina stands grounded holding her face razor-sharp as glowing crimson spectral scythe hooks sweep across the gorge yanking fleeing crossbowmen inward through erupting green toxic clouds tossed by grinning jester Mganga on the far left amid flying sparks and dark stone dust.",
+      "lines": [
+        {
+          "id": "l27_mg",
+          "cast_key": "mganga",
+          "speaker": "Mganga",
+          "start": 242.48,
+          "duration": 11.89,
+          "mood": "Cười điên phấn khích bệnh hoạn khi kích nổ năm ấn Độc Dược lên đám xâm nhập",
+          "text": "Tuyệt vời, bao nhiêu mẫu vật sống tự chui xuống phòng thí nghiệm! Năm ấn Độc Dược — nổ tung hết đi!"
+        },
+        {
+          "id": "l28_mn",
+          "cast_key": "mina",
+          "speaker": "Mina",
+          "start": 254.75,
+          "duration": 7.35,
+          "mood": "Lạnh lẽo cuồng uy dứt khoát khi tung Lưỡi Hái Tử Thần móc ngược tuyến xạ thủ vào tầm Ma Lực Bóng Tối",
+          "text": "Chạy đi đâu hả lũ xạ thủ? Lưỡi Hái Tử Thần kéo hết vào đây — nhìn thẳng vào Ma Lực Bóng Tối của ta!"
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "id": "s18",
+      "act": "Chương III — Cánh Phải Hợp Kích (Mina + Zip): Ma Lực Bóng Tối & Lăn Long Lóc Gom Địch",
+      "start": 262.55,
+      "end": 277.26,
+      "beat_type": "climax",
+      "music_theme": "s2d_abyss_climax",
+      "motion_level": "B",
+      "motion_preset": "mina_zip_chaos_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s18.jpg",
+      "lines": [
+        {
+          "id": "l29_zp",
+          "cast_key": "zip",
+          "speaker": "Zip",
+          "start": 262.95,
+          "duration": 6.47,
+          "mood": "Hào hứng lanh lợi tinh nghịch khi phồng Béo Đô Đô tung Lăn Long Lóc đẩy cả đám địch về phía Grakk",
+          "text": "Chị Mina gom đẹp quá! Béo Đô Đô đầy bình — để em Lăn Long Lóc đẩy cả đám qua cho ông bụng rỗng kìa!"
+        },
+        {
+          "id": "l30_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy",
+          "start": 269.8,
+          "duration": 7.01,
+          "mood": "Hoảng loạn tuyệt vọng khi vừa bị Mina khiêu khích vừa bị Zip lăn đâm dồn vào tâm hẻm vực",
+          "text": "Trời ơi… vừa bị lưỡi hái khiêu khích, vừa bị cục lông vàng đâm văng — không rút kịp nữa rồi!"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "id": "s19",
+      "act": "ĐẠI CAO TRÀO — NHỊP 1: Grakk Phóng Xích Ma Quái & Mở Rộng Lò Bụng Nuốt Chửng",
+      "start": 277.26,
+      "end": 289.26,
+      "beat_type": "climax",
+      "music_theme": "s2d_abyss_climax",
+      "motion_level": "B",
+      "motion_preset": "abyss_devourer_climax_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s19.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "lines": [
+        {
+          "id": "l31_gk",
+          "cast_key": "grakk",
+          "speaker": "Grakk",
+          "start": 277.66,
+          "duration": 11.15,
+          "mood": "Gầm rền kinh hoàng vang khắp hẻm núi khi bẻ rộng lồng bụng rỗng khai mở đại chiêu Nuốt Chửng",
+          "text": "Bữa tiệc dọn sẵn tới miệng rồi… tất cả chui hết vào bụng ta đi — tuyệt chiêu Nuốt Chửng!"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "id": "s20",
+      "act": "ĐẠI CAO TRÀO — NHỊP 2: Cơn Lốc Nuốt Chửng Hội Tụ 6 Ác Quỷ Tầng Sâu (Im Lặng 4.0s)",
+      "start": 289.26,
+      "end": 293.26,
+      "beat_type": "climax",
+      "music_theme": "s2d_abyss_climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_grakk_devour",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s20.jpg",
+      "video": "assets/i2v/s20.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "sfx_gain": 0.28,
+      "sfx_offset": 0.14,
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 4121,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Controlled slow-motion dark-fantasy AAA CGI horizontal 16:9 grand climax continuation of the exact starting frame inside the stormy volcanic obsidian canyon: colossal horned iron-armored Grakk remains completely solid, firmly planted on both heavy boots at center with his armored torso, horned skull helm, and wide-open chained arms steady and intact while luminous emerald-green and ghostly teal soul-streams swirl inward into his glowing hollow iron-ribbed belly, gently pulling the four floating armored knights, shields, and crossbows closer inward while Marja, Kriknak, Mina, Zip, and Mganga remain clearly visible watching steadily from the dark storm-lit canyon ledges behind.",
+      "lines": []
+    },
+    {
+      "index": 21,
+      "id": "s21",
+      "act": "ĐẠI CAO TRÀO — NHỊP 3: Toàn Cảnh Hậu Chiến Hẻm Đá Đầy Giáp Rỗng",
+      "start": 293.26,
+      "end": 303.55,
+      "beat_type": "climax",
+      "music_theme": "s2d_abyss_climax",
+      "motion_level": "B",
+      "motion_preset": "s2d_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s21.jpg",
+      "lines": [
+        {
+          "id": "l32_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 293.66,
+          "duration": 9.44,
+          "mood": "Trầm sâu lắng đầy uy lực khi đúc kết bản chất đáng sợ của sáu ác quỷ tầng sâu Vực Hỗn Mang",
+          "text": "Sáu ác quỷ không chung lòng, nhưng hễ ai chạm vào tầng sâu Vực Hỗn Mang… đều chỉ hóa thành tro bụi và linh hồn!"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "id": "s22",
+      "act": "Hồi Kết — Mỗi Kẻ Một Ám Ảnh: Marja–Kriknak, Mina–Zip & Mganga Hướng Sang S3B",
+      "start": 303.55,
+      "end": 322.12,
+      "beat_type": "aftermath",
+      "music_theme": "s2d_epilogue_abyss",
+      "motion_level": "B",
+      "motion_preset": "cinematic_pan_right",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s22.jpg",
+      "chapter_card": {
+        "eyebrow": "HỒI KẾT",
+        "title": "MỖI KẺ MỘT ÁM ẢNH",
+        "subtitle": "Tầng Sâu Trở Lại Hỗn Loạn · Bóng Đêm Nhắm Tới Afata"
+      },
+      "lines": [
+        {
+          "id": "l33_mn",
+          "cast_key": "mina",
+          "speaker": "Mina",
+          "start": 304.1,
+          "duration": 6.31,
+          "mood": "Lạnh băng dứt khoát pha chút hài hước quen thuộc khi giơ giày cao gót dọa Zip tránh xa",
+          "text": "Chuyện xong rồi — đừng ôm chân ta nữa nhóc Zip, tránh xa đôi giày cao gót này ra!"
+        },
+        {
+          "id": "l34_mg",
+          "cast_key": "mganga",
+          "speaker": "Mganga",
+          "start": 310.79,
+          "duration": 10.88,
+          "mood": "Ranh mãnh lạnh gáy đầy dã tâm khi ôm sổ ghi chép không gian bỏ túi lẩn sang sương độc Rừng Nguyên Sinh",
+          "text": "Không gian bỏ túi lẫn mẫu độc Rừng Chết đều đã vào tay… lần tới tới lượt Rừng Nguyên Sinh nếm mùi thí nghiệm của ta!"
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "id": "s23",
+      "act": "Hồi Kết — Cầu Nối Trực Tiếp Season 3A: Maloch, Veera & Grakk Hướng Về Tổ Thụ Afata",
+      "start": 322.12,
+      "end": 336.23,
+      "beat_type": "aftermath",
+      "music_theme": "s2d_postcredit_afata",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s23.jpg",
+      "location_tag": "VÁCH ĐÁ LOKHEIM · HƯỚNG TỚI AFATA",
+      "lines": [
+        {
+          "id": "l35_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 322.52,
+          "duration": 13.26,
+          "mood": "Trầm mượt đầy hiểm họa khi cùng Maloch dẫn cơn đói của Grakk chĩa thẳng sang Rừng Nguyên Sinh Afata",
+          "text": "Đáy vực đã cạn linh hồn rồi, Grakk… phía trước là Rừng Nguyên Sinh Afata tràn ngập sinh khí đang chờ đại quân của chúng ta!"
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "id": "s24",
+      "act": "Post-Credit (→ Season 3A Tel'Annas): Lời Gầm Đói Khát Của Kẻ Phàm Ăn",
+      "start": 336.23,
+      "end": 346.83,
+      "beat_type": "anomaly",
+      "music_theme": "s2d_postcredit_afata",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s24.jpg",
+      "video": "assets/i2v/s24.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 960,
+      "i2v_height": 544,
+      "i2v_frames": 49,
+      "i2v_seed": 4124,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic chilling dark-fantasy AAA CGI horizontal 16:9 close-up portrait on a storm-lit volcanic obsidian cliff overlooking a glowing emerald World Tree forest far on the horizon (solo character, strictly NO background people): towering horned iron-helm executioner Grakk grips his colossal barbed meat-hook dripping luminous emerald soul-flames beside his blazing hollow iron-ribbed belly, glowing green eyes flaring intensely straight into camera as ghostly green soul wisps drift steadily upward through the storm air.",
+      "lines": [
+        {
+          "id": "l36_gk",
+          "cast_key": "grakk",
+          "speaker": "Grakk",
+          "start": 336.63,
+          "duration": 9.65,
+          "mood": "Cực trầm khàn rợn gáy đói khát hướng về Rừng Nguyên Sinh Afata ngay trước khi cắt đen đột ngột",
+          "text": "Mùi sinh khí Rừng Nguyên Sinh thật ngọt… ta… đói lắm rồi!"
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "id": "s25",
+      "act": "Outro",
+      "start": 346.83,
+      "end": 353.33,
+      "beat_type": "ending",
+      "music_theme": "s2d_outro_echo",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s24.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "SEASON 2D MOVIE — HẬU TRƯỜNG VỰC HỖN MANG",
+    "question": "Hoàn tất trọn bộ Kỷ Nguyên 2 (S2A–S2D)! Giữa 6 ác quỷ tầng sâu Lokheim — bạn ấn tượng cú Khí Thôn của Zip, lưỡi hái bảo kê của Mina hay xoáy Nuốt Chửng của Grakk nhất?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — Bước sang Season 3A: Rừng Nguyên Sinh Afata — Nữ Vương Tel'Annas!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s20.jpg",
+    "thumbnail_lines": [
+      "HẬU TRƯỜNG VỰC HỖN MANG",
+      "ĐÊM HỖN LOẠN TẦNG SÂU"
+    ],
+    "thumbnail_kicker": "SEASON 2D MOVIE · 16:9 FULL HD",
+    "summary": "Bản Điện Ảnh 16:9 Full HD tổng hợp liền mạch trọn bộ Season 2D: Hậu Trường Vực Hỗn Mang — Trùng Độc, Vu Thuật & Ác Quỷ! Sau đêm điệp viên Norman Raz trốn thoát mang bản đồ phương Bắc (Season 2C Movie), Nữ Hoàng Veera bước xuống tầng sâu hỗn loạn nhất Lokheim tìm át chủ bài có trí tuệ — tiểu quỷ Zip! Từ cuộc rình giải phẫu Kriknak trong Ngục U Ảnh của Marja, vệt độc Rừng Chết của Mganga, vết sẹo lưỡi hái của Mina, cho tới cú Khí Thôn nuốt chửng và Lăn Long Lóc đánh thức Kẻ Phàm Ăn Grakk đúng lúc đội đột kích biên giới tràn vào — xem trọn 6/6 ác quỷ dị biệt va chạm trên cùng một chiến trường trước khi cơn đói Vực Thẳm hướng thẳng về Tổ Thụ Rừng Nguyên Sinh Afata (Season 3A)!",
+    "alt_titles": [
+      "[Fan-Made] SEASON 2D MOVIE (16:9): Đêm Hỗn Loạn Tầng Sâu Vực Hỗn Mang — Marja, Kriknak, Mganga, Mina, Zip & Grakk! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Phim Lore Liên Quân 16:9 Full HD — Khi 6 Ác Quỷ Vực Hỗn Mang Hội Tụ & Cơn Đói Nhắm Tới Rừng Afata! | VẠN CHUYỆN",
+      "[Fan-Made] Hậu Trường Vực Hỗn Mang Movie: Bụng Không Gian Zip, Lưỡi Hái Mina & Đại Chiêu Nuốt Chửng Grakk! #LienQuanMobile"
+    ],
+    "pinned_comment": "Chúc mừng khép lại trọn bộ Kỷ Nguyên 2 (Season 2A · 2B · 2C · 2D) bản điện ảnh 16:9! Bạn mong chờ màn xuất hiện của Nữ Vương Tel'Annas trong Season 3A: Rừng Nguyên Sinh Afata không?"
+  }
+}

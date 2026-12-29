@@ -1,0 +1,13 @@
+{
+  "episode_id": "S2C_MOVIE",
+  "approved_by": "Chủ kênh",
+  "note": "Approved Staging",
+  "timestamp": "2026-12-26T14:20:30+0700",
+  "episode_json_sha256": "80732aa382fe11bafac40ffa7470acd1bf3023e1b2bf02f9bb21e33ee8ede11f",
+  "staging_mp4_sha256": "0f957ab6a78189f9a9fb48d1c70075393f8407e82fc1b3de158945c0e76f1349",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

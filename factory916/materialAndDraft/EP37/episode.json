@@ -1,0 +1,374 @@
+{
+  "episode_id": "EP37",
+  "slug": "Mganga_TenHeMaQuai_916",
+  "title": "[Fan-Made] MGANGA — Tên Hề Ma Quái: Thảm Sát Tư Tế, Rừng Chết Vu Độc & Kích Nổ 5 Tầng Độc Dược! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Mganga (Tên Hề Ma Quái)",
+  "theme_accent_rgb": [
+    146,
+    255,
+    168
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 96.75,
+  "bgm": "assets/audio/bgm_mganga_voodoo_carnival.wav",
+  "scenes": [
+    {
+      "id": "s00",
+      "act": "Mở màn — Đầm Lầy Rừng Chết (Dead Jungle): Tên Hề Ma Quái Giữa Sương Độc Săn Vật Thí Nghiệm",
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "hook_banner": "RỪNG CHẾT VU ĐỘC · TÊN HỀ MA QUÁI",
+      "lines": [
+        {
+          "id": "l01_mg",
+          "cast_key": "mganga",
+          "speaker": "Mganga",
+          "start": 0.36,
+          "duration": 9.36,
+          "mood": "Ranh mãnh thích thú pha cười khẽ lạnh gáy khi gạt mảnh bình thí nghiệm nứt giữa đầm lầy sương độc",
+          "text": "Bọ Báo Tử giữ chiếc sừng kỹ thật… nhưng ta đâu thiếu vật thí nghiệm giữa khu rừng độc này!"
+        }
+      ],
+      "index": 0,
+      "start": 0.0,
+      "end": 10.08
+    },
+    {
+      "id": "s01",
+      "act": "Mở màn — Đội Truy Sát Bộ Lạc Bao Vây Từ Xa Đòi Nợ Máu Các Tư Tế",
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3701,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Sinister dark-fantasy AAA CGI vertical close-up portrait inside the mist-shrouded Dead Jungle marsh (solo character in sharp focus, strictly NO blurred faces): sinister pale harlequin voodoo jester-alchemist Mganga with twin-pronged dark purple jester hood, bronze bells, purple-crimson clown eye markings, glowing neon-emerald eyes and stitched smirk slowly raises and swirls two glowing round glass flasks overflowing with bioluminescent green toxic mist and wisps of ghostly purple voodoo smoke.",
+      "lines": [
+        {
+          "id": "l02_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy",
+          "start": 10.44,
+          "duration": 6.11,
+          "mood": "Phẫn nộ đanh thép đầy căm thù khi dẫn đội truy sát vây chặt Mganga giữa đầm lầy",
+          "text": "Tên hề phản bộ tộc kia! Ngươi dám thảm sát các tư tế — hôm nay phải đền mạng!"
+        }
+      ],
+      "index": 1,
+      "start": 10.08,
+      "end": 16.91
+    },
+    {
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức Rừng Thiêng: Nữ Tư Tế Ngân Nguyệt Ngăn Mganga Buôn Dã Thú Cho Ác Quỷ",
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "lines": [
+        {
+          "id": "l03_ntt",
+          "cast_key": "nu_tu_te",
+          "speaker": "Nữ Tư Tế",
+          "start": 17.27,
+          "duration": 5.69,
+          "mood": "Thanh tao chính trực và kiên quyết uy nghiêm khi giơ trượng ánh trăng ngăn chặn âm mưu hắc ám của Mganga",
+          "text": "Dừng lại, Mganga! Ngươi không được buôn dã thú thiêng cho ác quỷ để đổi lấy hắc ma pháp!"
+        }
+      ],
+      "index": 2,
+      "start": 16.91,
+      "end": 23.32
+    },
+    {
+      "id": "s03",
+      "act": "Hồi 1 — Hồi Ức Đêm Thảm Sát Tư Tế: Dây Chuyền Trăng Bạc Nứt Thấm Độc Lục-Tím",
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_mg",
+          "cast_key": "mganga",
+          "speaker": "Mganga",
+          "start": 23.68,
+          "duration": 7.25,
+          "mood": "Lạnh lẽo tàn nhẫn pha tiếng cười khẽ đầy oán hận khi dập tắt ánh sáng bộ lạc",
+          "text": "Các ngươi dám cản đường quyền năng của ta sao? Vậy ánh sáng bộ lạc… cứ tắt vĩnh viễn đi!"
+        }
+      ],
+      "index": 3,
+      "start": 23.32,
+      "end": 31.29
+    },
+    {
+      "id": "s04",
+      "act": "Hồi 2 — Đầm Lầy Rừng Chết: Tri Kỷ Hắc Ma Pháp Veera Khai Mở Tầng Vu Độc Sâu Nhất",
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "lines": [
+        {
+          "id": "l05_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 31.65,
+          "duration": 8.4,
+          "mood": "Trầm mượt ma mị đầy tán thưởng hiểm độc khi trao truyền tinh hoa hắc ma pháp cho tri kỷ Mganga",
+          "text": "Rừng Chết nuôi dưỡng vu độc của ngươi tuyệt lắm, Mganga… hãy biến nó thành nỗi khiếp sợ của đại lục!"
+        }
+      ],
+      "index": 4,
+      "start": 31.29,
+      "end": 40.41
+    },
+    {
+      "id": "s05",
+      "act": "Hồi 2 — Thực Chiến Tầm Xa Chiêu 1 Độc Khí & Nội Tại Tà Thuật",
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_mganga_toxic",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "face_lock": {
+        "ellipse": [0.405, 0.185, 0.068, 0.044],
+        "track_box": [0.25, 0.09, 0.54, 0.30],
+        "max_frame": 33
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3715,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright beams or cones shooting from Mganga's hands. Subtle realistic dark-fantasy AAA CGI continuation of the exact starting frame inside the dark Dead Jungle marsh: sinister voodoo jester Mganga perches poised on the gnarled cypress root in the upper-left gently swirling his glowing emerald flask with his face razor-sharp, while down on the lower-right swamp floor thick emerald-green toxic mist billows organically outward from the already-shattered glass flask engulfing the two armored spear hunters and archer as the three translucent emerald-violet Voodoo skull marks bob and glow ominously above their heads.",
+      "lines": [
+        {
+          "id": "l06_mg",
+          "cast_key": "mganga",
+          "speaker": "Mganga",
+          "start": 40.77,
+          "duration": 7.87,
+          "mood": "Ranh mãnh chế nhạo đầy phấn khích khi giữ tầm xa ném bình Độc Khí khắc dấu ấn Tà Thuật lên đội hình địch",
+          "text": "Đừng lại gần quá chứ! Hít sâu vào — Độc Khí và dấu ấn Tà Thuật sẽ gặm nát giáp các ngươi!"
+        }
+      ],
+      "index": 5,
+      "start": 40.41,
+      "end": 49.0
+    },
+    {
+      "id": "s06",
+      "act": "Hồi 2 — Thực Chiến Tầm Xa Chiêu 2 Độc Tố: Rút Máu Đẩy 5 Tầng & Tự Hồi Lực",
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_mganga_wave",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "face_lock": {
+        "ellipse": [0.35, 0.398, 0.064, 0.042],
+        "track_box": [0.21, 0.31, 0.48, 0.50],
+        "max_frame": 15
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3706,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring Mganga's face. Kinetic dark-fantasy AAA CGI ranged mage combat continuation of the exact starting frame inside the dark Dead Jungle marsh: sinister voodoo jester Mganga holds a steady mocking ranged casting stance on the left with his painted clown face and glowing emerald eyes razor-sharp while sweeping a surging emerald-and-violet voodoo energy wave across the swamp straight into the three struggling hunters on the right as glowing green healing mist swirls gently around Mganga's coat.",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy",
+          "start": 49.36,
+          "duration": 6.83,
+          "mood": "Hoảng hốt cay đắng gấp gáp khi bị Mganga giữ khoảng cách rỉa Độc Tố liên hoàn không tài nào áp sát",
+          "text": "Hắn giữ khoảng cách ném Độc Tố liên hoàn! Chết tiệt — đòn độc vừa rút máu ta vừa hồi lực cho hắn!"
+        }
+      ],
+      "index": 6,
+      "start": 49.0,
+      "end": 56.55
+    },
+    {
+      "id": "s07a",
+      "act": "Cao trào 1 — Khai Mở Độc Dược: 5 Tầng Dấu Ấn Tà Thuật Rực Sáng",
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "mganga_detonation_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "lines": [
+        {
+          "id": "l08_mg",
+          "cast_key": "mganga",
+          "speaker": "Mganga",
+          "start": 56.91,
+          "duration": 6.79,
+          "mood": "Phấn khích điên cuồng ma mị khi dang tay chuẩn bị búng kích nổ 5 tầng Độc Dược",
+          "text": "Đủ năm tầng dấu ấn Tà Thuật rồi… cùng thưởng thức màn pháo hoa Độc Dược nào!"
+        }
+      ],
+      "index": 7,
+      "start": 56.55,
+      "end": 64.06
+    },
+    {
+      "id": "s07b",
+      "act": "Cao trào 2 — Cú Búng Tay Kích Nổ 5 Tầng Độc Dược Nhuộm Tím Đầm Lầy (Im Lặng 4.0s)",
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_mganga_burst",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v_facelock/s07b.mp4",
+      "face_lock": {
+        "ellipse": [0.495, 0.19, 0.068, 0.045],
+        "track_box": [0.35, 0.1, 0.64, 0.3],
+        "max_frame": 49
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "sfx_gain": 0.28,
+      "sfx_offset": 0.14,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3779,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO blinding flash covering Mganga's face. Epic slow-motion dark-fantasy AAA CGI climax continuation of the exact starting frame in the Dead Jungle marsh: sinister voodoo jester Mganga stands perched proudly on the upper-center cypress root with his painted clown face, jester hood, and glowing green eyes razor-sharp and arms flung wide in triumphant laughter as colossal twin pillars of blazing neon emerald-green poison and violet voodoo lightning erupt skyward from the marsh floor below, blasting all three armored hunters violently backward amid flying swamp water and glowing toxic sparks.",
+      "lines": [],
+      "index": 8,
+      "start": 64.06,
+      "end": 68.06
+    },
+    {
+      "id": "s07c",
+      "act": "Cao trào 3 — Toàn Cảnh Đầm Lầy Rừng Chết Phủ Khói Vu Độc",
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "mganga_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 68.42,
+          "duration": 6.92,
+          "mood": "Trầm ấm sâu lắng pha rùng mình trước đỉnh cao vu thuật hắc ám của gã hề đọa lạc",
+          "text": "Từ Rừng Chết đến mười căn phòng vu thuật, gã hề đọa lạc đã chạm tới đỉnh cao hắc ma pháp."
+        }
+      ],
+      "index": 9,
+      "start": 68.06,
+      "end": 75.7
+    },
+    {
+      "id": "s08",
+      "act": "Hồi 4 — Mật Thất 10 Căn Phòng Vu Thuật: Kỷ Vật Đa Tuyến Trăng Bạc & Búp Bê Lưỡi Hái",
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_mg",
+          "cast_key": "mganga",
+          "speaker": "Mganga",
+          "start": 76.06,
+          "duration": 8.79,
+          "mood": "Thì thầm ranh mãnh say mê bệnh hoạn khi ngắm hai kỷ vật trên bàn thí nghiệm giữa 10 căn phòng vu thuật",
+          "text": "Máu tư tế rừng sâu hay lưỡi hái ác mộng… thứ gì cũng sẽ thành kiệt tác trong tay ta!"
+        }
+      ],
+      "index": 10,
+      "start": 75.7,
+      "end": 85.21
+    },
+    {
+      "id": "s09",
+      "act": "Kết mở Vũ Trụ Trung Tính (Tập Cầu Nối) — Tuyên Ngôn Quyền Năng Của Tên Hề Ma Quái",
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3709,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Chilling dark-fantasy AAA CGI vertical close-up portrait inside a candlelit obsidian alchemy chamber bathed in upward eerie neon-emerald light (solo character, strictly NO background figures): sinister voodoo jester Mganga stares directly into the camera with razor-sharp glowing neon-emerald dissection eyes, slowly widening his stitched harlequin grin as thick swirling emerald-green toxic vapor and faint purple voodoo wisps curl gently upward from a boiling round glass potion flask held in the lower foreground.",
+      "lines": [
+        {
+          "id": "l11_mg",
+          "cast_key": "mganga",
+          "speaker": "Mganga",
+          "start": 85.57,
+          "duration": 5.93,
+          "mood": "Trầm sắc lạnh gáy, kiêu ngạo điên dại dứt khoát ngay trước khi cắt đen đột ngột",
+          "text": "Kẻ yếu cúi đầu trước quyền năng… còn ta thống trị nó!"
+        }
+      ],
+      "index": 11,
+      "start": 85.21,
+      "end": 91.95
+    },
+    {
+      "id": "s10",
+      "act": "Outro",
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": [],
+      "index": 12,
+      "start": 91.95,
+      "end": 96.75
+    }
+  ],
+  "outro_card": {
+    "title": "MGANGA — TÊN HỀ MA QUÁI",
+    "question": "Cuồng quyền năng đến mức thảm sát tư tế bộ lạc, trở thành tri kỷ hắc ma pháp của Veera — bạn đánh giá sao về cú búng tay kích nổ 5 tầng Độc Dược của Mganga?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ để khám phá trọn vẹn 124 vị tướng gốc đại lục Athanor!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "ĐỘC DƯỢC 5 TẦNG",
+      "TÊN HỀ MA QUÁI"
+    ],
+    "thumbnail_kicker": "VŨ TRỤ ATHANOR · VU ĐỘC",
+    "summary": "Tên Hề Ma Quái Mganga — kẻ cuồng quyền năng sẵn sàng buôn dã thú thiêng cho ác quỷ để đổi lấy hắc ma pháp! Khi bị các tư tế bộ lạc ngăn chặn, hắn tàn nhẫn thảm sát họ để lại mối huyết thù đẫm máu, rồi trốn sâu vào Rừng Chết giữa đầm lầy rắn độc, kết giao cùng tri kỷ hắc ma pháp Veera và chất đầy 10 căn phòng tài liệu vu thuật. Xem trọn bộ kỹ năng tầm xa Tà Thuật, Độc Khí, Độc Tố và cú búng tay kích nổ 5 tầng Độc Dược nhuộm tím cả Rừng Chết của gã hề đọa lạc bậc nhất Vực Hỗn Mang!",
+    "alt_titles": [
+      "[Fan-Made] MGANGA — Tên Hề Ma Quái: Thảm Sát Tư Tế, Tri Kỷ Của Veera & Cú Kích Nổ 5 Tầng Độc Dược! #LienQuanMobile #Shorts",
+      "[Fan-Made] Bí Mật 10 Căn Phòng Vu Thuật Của Mganga: Vì Sao Hắn Là Nỗi Khiếp Sợ Từ Vực Thẳm Đến Rừng Sâu? | AOV Bình Nguyên Ký",
+      "[Fan-Made] MGANGA — Gã Hề Đọa Lạc Rừng Chết: Kẻ Yếu Cúi Đầu Trước Quyền Năng, Còn Ta Thống Trị Nó! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Kẻ yếu cúi đầu trước quyền năng… còn ta thống trị nó! Bạn có nhận ra 2 món kỷ vật bí ẩn trên bàn thí nghiệm 10 căn phòng vu thuật của Mganga nhắc tới hai vị tướng nào không? Bình luận đoán thử nhé!"
+  }
+}

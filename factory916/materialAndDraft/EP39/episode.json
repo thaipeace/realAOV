@@ -1,0 +1,361 @@
+{
+  "episode_id": "EP39",
+  "slug": "Zip_TieuQuyQuai_916",
+  "title": "[Fan-Made] ZIP — Tiểu Quỷ Quái: Bụng Không Gian Nuốt Mganga, Nỗi Sợ Giày Cao Gót & Cú Lăn Long Lóc! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Zip (Tiểu Quỷ Quái)",
+  "theme_accent_rgb": [
+    255,
+    218,
+    102
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 100.95,
+  "bgm": "assets/audio/bgm_zip_abyssal_imp.wav",
+  "scenes": [
+    {
+      "id": "s00",
+      "act": "Mở màn — Đại Sảnh Vực Hỗn Mang (S2D ← EP38 Mina): Zip Ôm Chân Mina Bị Dọa Đá Bằng Giày Cao Gót",
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "hook_banner": "VỰC HỖN MANG · TIỂU QUỶ QUÁI",
+      "lines": [
+        {
+          "id": "l01_mn",
+          "cast_key": "mina",
+          "speaker": "Mina",
+          "start": 0.34,
+          "duration": 6.34,
+          "mood": "Lạnh lùng khó chịu pha chút bất lực khi nhấc đôi giày cao gót giáp sắt dọa đá bay nhóc Zip lì lợm đang ôm chân",
+          "text": "Đã bảo tránh xa đôi giày cao gót này ra rồi… còn ôm chân nữa là ta đá bay đấy, nhóc Zip!"
+        }
+      ],
+      "index": 0,
+      "start": 0.0,
+      "end": 7.02
+    },
+    {
+      "id": "s01",
+      "act": "Mở màn — Cận Cảnh Tiểu Quỷ Vàng Tròn Nhát Gan Pha Tinh Nghịch",
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3901,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Expressive dark-fantasy AAA CGI vertical close-up portrait inside a shadowy gothic obsidian Abyssal hall (solo cute-mischievous imp creature in razor-sharp focus, strictly NO background people): chubby fluffy golden-yellow imp Zip hugging his own bushy tail in comic panic slowly twitches his long dark-tipped ears and widens his glossy amber eyes with a cheeky fanged grin as faint violet sparks and gothic embers drift subtly around his golden fur.",
+      "lines": [
+        {
+          "id": "l02_zp",
+          "cast_key": "zip",
+          "speaker": "Zip",
+          "start": 7.36,
+          "duration": 6.84,
+          "mood": "Nhát gan líu ríu pha khoe khoang tinh nghịch nịnh nọt đáng yêu khi khoe tắm xà phòng thảo mộc và ước mơ cơ bụng 8 múi",
+          "text": "Á á đừng đá em! Em tắm xà phòng thảo mộc thơm lắm, sau này luyện tám múi bảo kê chị luôn đó!"
+        }
+      ],
+      "index": 1,
+      "start": 7.02,
+      "end": 14.54
+    },
+    {
+      "id": "s02",
+      "act": "Hồi 1 — Nền Tảng Canon: Tia Lửa Văn Minh Đầu Tiên Biết Đào Quặng Rèn Công Cụ Ở Vực Thẳm",
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 14.88,
+          "duration": 7.96,
+          "mood": "Trầm ấm sử thi đầy tôn trọng khi kể về tia lửa trí tuệ và văn minh hiếm hoi nảy sinh nơi đáy Vực Hỗn Mang",
+          "text": "Giữa đáy Vực Hỗn Mang chỉ biết ăn thịt lẫn nhau, tộc của Zip là tia lửa văn minh đầu tiên biết rèn công cụ."
+        }
+      ],
+      "index": 2,
+      "start": 14.54,
+      "end": 23.18
+    },
+    {
+      "id": "s03",
+      "act": "Hồi 1 — Tầm Nhìn Của Veera (← EP17): Giao Mganga Nghiên Cứu Xây Đội Quân Ác Quỷ Thông Minh",
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 23.52,
+          "duration": 11.62,
+          "mood": "Trầm mượt ma mị đầy thích thú toan tính chiến lược khi giao Mganga theo dõi sinh vật biết tư duy đầu tiên",
+          "text": "Một sinh vật biết tư duy ư? Mganga, theo dõi nó đi… ta muốn gây dựng đội quân ác quỷ thông minh!"
+        }
+      ],
+      "index": 3,
+      "start": 23.18,
+      "end": 35.48
+    },
+    {
+      "id": "s04",
+      "act": "Hồi 2 — Bẫy Cắt Lông Của Mganga (← EP37): Nụ Cười 'Hiền Lành' Đáng Sợ Dụ Cắt Vài Sợi Lông",
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "lines": [
+        {
+          "id": "l05_mg",
+          "cast_key": "mganga",
+          "speaker": "Mganga",
+          "start": 35.82,
+          "duration": 8.71,
+          "mood": "Ngọt xớt ranh mãnh giả vờ hiền lành lạnh gáy rồi bật cười khà khà khi giơ kéo dụ cắt lông Zip",
+          "text": "Ngoan nào nhóc con, không đau đâu… chú chỉ cắt vài sợi lông làm thí nghiệm thôi mà, khà khà!"
+        }
+      ],
+      "index": 4,
+      "start": 35.48,
+      "end": 44.87
+    },
+    {
+      "id": "s05",
+      "act": "Hồi 2 — Thực Chiến Chiêu 1 Ác Hận: Ném Cầu Nguyền Trói Sét Ma Thú Chắn Đường",
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_zip_hex",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v/s05.mp4",
+      "max_frame": 37,
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3905,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO blinding flash hiding Zip's face. Kinetic dark-fantasy AAA CGI combat continuation of the exact starting frame in a misty obsidian Abyssal hall: fluffy golden-yellow imp Zip stands fiercely planted at lower-left with his expressive furry face and glowing amber eyes locked crisp facing forward while crackling violet-cyan arcane curse orbs and jagged purple hex lightning chains erupt across the right, violently jolting and staggering two hunched Abyssal bone-venom brutes amid flying sparks.",
+      "lines": [
+        {
+          "id": "l06_zp",
+          "cast_key": "zip",
+          "speaker": "Zip",
+          "start": 45.21,
+          "duration": 5.26,
+          "mood": "Bực bội lanh lợi dứt khoát pha tinh quái khi từ chối mắc lừa lần hai và tung Chiêu 1 Ác Hận trói sét cả đám",
+          "text": "Không đời nào, lần trước đau muốn xỉu! Nếm thử Ác Hận trói chung cả đám luôn nè!"
+        }
+      ],
+      "index": 5,
+      "start": 44.87,
+      "end": 50.81
+    },
+    {
+      "id": "s06",
+      "act": "Hồi 2 — Thực Chiến Chiêu 2 Khí Thôn & Nội Tại Béo Đô Đô: Nuốt Chửng Mganga Vào Bụng Không Gian",
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_zip_gobble",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v/s06.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3966,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO portal opening behind Zip. Exact continuation of the starting frame in the gothic obsidian hall: fluffy golden-yellow imp Zip remains firmly planted and grounded on both feet on the left side of the frame, keeping his mouth wide open radiating a spinning cyan-blue vacuum funnel toward the right; strictly Zip does NOT jump or spin. On the right side, the floating purple jester Mganga flails his hands and legs in panic while drifting gradually leftward toward Zip's open mouth inside the swirling cyan rings alongside spinning green flasks and shears.",
+      "lines": [
+        {
+          "id": "l07_mg",
+          "cast_key": "mganga",
+          "speaker": "Mganga",
+          "start": 51.15,
+          "duration": 8.28,
+          "mood": "Hoảng hốt trợn mắt nhưng vỡ òa kinh ngạc cuồng si khi bị lực hút Khí Thôn lôi thẳng vào bụng không gian bỏ túi của Zip",
+          "text": "Khoan đã… lực hút quái gì thế này?! Bụng tên nhóc này chứa cả một không gian bỏ túi sao?!"
+        }
+      ],
+      "index": 6,
+      "start": 50.81,
+      "end": 59.77
+    },
+    {
+      "id": "s07a",
+      "act": "Cao trào 1 — Nội Tại Béo Đô Đô Đầy Bình: Tụ Lực Quả Cầu Ma Pháp Trên Cầu Đá Vực Thẳm",
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "zip_bloat_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "lines": [
+        {
+          "id": "l08_zp",
+          "cast_key": "zip",
+          "speaker": "Zip",
+          "start": 60.11,
+          "duration": 6.52,
+          "mood": "Hào hứng tinh nghịch đầy uy lực khi phồng to tối đa Béo Đô Đô và hô lớn chiêu cuối Lăn Long Lóc",
+          "text": "Béo Đô Đô đầy bình rồi nha! Chuẩn bị né ra hết đi — tuyệt chiêu Lăn Long Lóc đây!"
+        }
+      ],
+      "index": 7,
+      "start": 59.77,
+      "end": 66.97
+    },
+    {
+      "id": "s07b",
+      "act": "Cao trào 2 — Cú Đâm & Nảy Tường Lăn Long Lóc Quét Sạch Ma Thú (Im Lặng 4.0s)",
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_zip_roll",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "max_frame": 31,
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "sfx_gain": 0.3,
+      "sfx_offset": 0.14,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3979,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Epic slow-motion dark-fantasy AAA CGI climax continuation of the exact starting frame on a cavernous obsidian Abyssal bridge: a colossal blazing golden-yellow and cyan-blue kinetic energy cannonball sphere powered by Zip rockets forward down the stone bridge, slamming explosively off a jagged obsidian pillar with concentric glowing shockwave rings, shattering dark stone slabs and blasting armored Abyssal brutes violently airborne amid cascading rubble and electric cyan-violet sparks.",
+      "lines": [],
+      "index": 8,
+      "start": 66.97,
+      "end": 70.97
+    },
+    {
+      "id": "s07c",
+      "act": "Cao trào 3 — Hậu Chiến Xì Hơi Nhả Mganga & Mina Chĩa Lưỡi Hái Bảo Vệ Zip Theo Lệnh Veera",
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "zip_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_mn",
+          "cast_key": "mina",
+          "speaker": "Mina",
+          "start": 71.31,
+          "duration": 7.14,
+          "mood": "Băng giá uy nghiêm sắc lẹm khi sải bước chắn ngang giữa Zip và Mganga, chĩa mũi lưỡi hái cảnh cáo tên hề",
+          "text": "Nữ Hoàng Veera giao nhóc này cho ta trông coi. Ngươi còn dám động một sợi lông của nó… tự biết hậu quả!"
+        }
+      ],
+      "index": 9,
+      "start": 70.97,
+      "end": 78.79
+    },
+    {
+      "id": "s08",
+      "act": "Hồi 4 — Mở Đường Season 2D [6/6] → Grakk: Vết Nứt Đáy Vực Đánh Thức Kẻ Phàm Ăn & Xích Ma Quái",
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_gk",
+          "cast_key": "grakk",
+          "speaker": "Grakk",
+          "start": 79.13,
+          "duration": 12.2,
+          "mood": "Cực trầm khàn rợn gáy đói khát vọng từ đáy vực sâu khi đánh hơi thấy linh hồn và cục lông vàng Zip",
+          "text": "Tiếng ồn nào vừa phá giấc ngủ đáy vực… mùi linh hồn và một cục lông béo ngậy thơm quá!"
+        }
+      ],
+      "index": 10,
+      "start": 78.79,
+      "end": 91.67
+    },
+    {
+      "id": "s09",
+      "act": "Kết mở Đơn Tuyến (`S2D [5/6] → [6/6] Grakk`) — Zip Xù Lông Bỏ Chạy Gọi Chị Mina",
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3909,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic dark-fantasy AAA CGI vertical close-up portrait inside the cracked obsidian Abyssal hall bathed in eerie glowing emerald soul-flames rising from below (solo character, strictly NO background figures): chubby fluffy golden-yellow imp Zip stares straight into camera with huge glossy amber eyes wide in comic terror, long dark-tipped ears shooting straight up, fluffy golden fur bristling nervously with tiny violet sparks as emerald mist swirls gently behind him.",
+      "lines": [
+        {
+          "id": "l11_zp",
+          "cast_key": "zip",
+          "speaker": "Zip",
+          "start": 92.01,
+          "duration": 3.8,
+          "mood": "Hoảng hốt thất thanh đầy hài hước khi thấy móc xích của Grakk và co giò chạy theo chị Mina ngay trước khi cắt đen",
+          "text": "Quái vật móc xích tỉnh rồi! Chị Mina ơi, đợi em với!"
+        }
+      ],
+      "index": 11,
+      "start": 91.67,
+      "end": 96.15
+    },
+    {
+      "id": "s10",
+      "act": "Outro",
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": [],
+      "index": 12,
+      "start": 96.15,
+      "end": 100.95
+    }
+  ],
+  "outro_card": {
+    "title": "ZIP — TIỂU QUỶ QUÁI",
+    "question": "Giữa màn dùng Khí Thôn nuốt gọn Mganga vào bụng không gian và cú chạy trốn Kẻ Phàm Ăn Grakk để bám theo chị Mina — bạn thích khoảnh khắc nào của nhóc Zip nhất?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — Season 2D (5/6): Tập chốt mùa EP40 Grakk — Kẻ Phàm Ăn!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "KHÍ THÔN · LĂN LONG LÓC",
+      "TIỂU QUỶ QUÁI ZIP"
+    ],
+    "thumbnail_kicker": "SEASON 2D · TẬP 5/6",
+    "summary": "Tập 5/6 của Season 2D: Hậu Trường Vực Hỗn Mang — Trùng Độc, Vu Thuật & Ác Quỷ! Nối thẳng từ EP38 Mina: sinh vật bản địa đầu tiên biết rèn công cụ tạo nên tia lửa văn minh ở Vực Thẳm — tiểu quỷ Zip lanh lẹ, nhát gan sợ giày cao gót của Mina nhưng lại khiến cả Veera và Mganga sửng sốt khi mở không gian bỏ túi Khí Thôn nuốt chửng tên hề vào bụng! Xem trọn bộ kỹ năng Béo Đô Đô, Ác Hận, Khí Thôn và đại chiêu Lăn Long Lóc nảy tường chấn động đáy vực, vô tình đánh thức Kẻ Phàm Ăn Grakk mở đường sang tập chốt mùa 6/6!",
+    "alt_titles": [
+      "[Fan-Made] ZIP — Tiểu Quỷ Quái: Nuốt Chửng Mganga Bằng Khí Thôn, Sợ Giày Cao Gót Mina & Đánh Thức Grakk! #LienQuanMobile #Shorts",
+      "[Fan-Made] Cốt Truyện Zip Liên Quân: Sinh Vật Có Trí Tuệ Đầu Tiên Ở Vực Thẳm & Chiếc Bụng Không Gian Bỏ Túi! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Season 2D Tập 5/6: Tiểu Quỷ Zip Tung Lăn Long Lóc & Gặp Kẻ Phàm Ăn Grakk Đáy Vực! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Nhìn bé xíu tắm xà phòng thảo mộc mơ 8 múi vậy thôi chứ mở Khí Thôn nuốt gọn cả Mganga vào bụng không gian bỏ túi đó! Bạn có hóng tập chốt mùa Season 2D EP40 Grakk không?"
+  }
+}

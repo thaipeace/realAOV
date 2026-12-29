@@ -1,0 +1,406 @@
+{
+  "episode_id": "EP34",
+  "slug": "Enzo_KeHanhQuyet_916",
+  "title": "[Fan-Made] ENZO — Kẻ Hành Quyết: Nghệ Thuật Tranh Máu, Xích Câu Hồn & Nhát Hành Quyết Rạng Đông! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Enzo (Kẻ Hành Quyết)",
+  "theme_accent_rgb": [
+    238,
+    184,
+    96
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 87.14,
+  "bgm": "assets/audio/bgm_enzo_executioner.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Phế Tích Biên Ải Mưa Rạng Đông (S2C ← Zephys EP33 s08): Toán Dị Giáo Vực Thẳm Khinh Miệt Chấp Pháp Quan",
+      "start": 0.0,
+      "end": 6.93,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "PHẾ TÍCH BIÊN ẢI · RẠNG ĐÔNG MƯA LẠNH",
+      "lines": [
+        {
+          "id": "l01_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Dị Giáo",
+          "start": 0.36,
+          "duration": 6.21,
+          "mood": "Khinh miệt giễu cợt đầy ngạo mạn khi toán dị giáo Vực Thẳm giẫm cờ mặt trời và thấy Tháp Quang Minh chỉ cử duy nhất một gã mặc áo choàng trắng xuống giữa trời mưa",
+          "text": "Tháp Quang Minh hết người rồi sao? Lại chỉ cử một gã mặc áo choàng trắng xuống chịu chết giữa mưa?"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Sự Ghê Tởm Ngày Mưa & Ánh Mắt Băng Giá Của Kẻ Hành Quyết",
+      "start": 6.93,
+      "end": 14.56,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3401,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dramatic dark-fantasy AAA CGI vertical close-up portrait in cold dawn rain (solo character, strictly NO background soldiers): pale unsmiling aristocratic inquisitor Enzo with neat platinum-blonde hair, icy golden-amber eyes, ivory-white and crimson embroidered inquisitor coat with ornate gold pauldrons gazes straight into the camera with cold fanatical disdain as fine raindrops fall past the gleaming silver curved blade and wrapped steel chains of his sickle held near the right edge.",
+      "lines": [
+        {
+          "id": "l02_en",
+          "cast_key": "enzo",
+          "speaker": "Enzo",
+          "start": 7.29,
+          "duration": 6.91,
+          "mood": "Sáng sắc lạnh băng giá không hề cười, thấm đẫm sự ghê tởm mây mưa che khuất quang minh và coi khinh lũ dị giáo làm bẩn bình minh",
+          "text": "Ta ghét nhất những ngày mưa che khuất quang minh — lũ dị giáo các ngươi càng làm bẩn bình minh."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức Tháp Quang Minh: Kẻ Dậy Sớm Nhất & Đạo Nghệ Thuật Hành Quyết",
+      "start": 14.56,
+      "end": 22.98,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 14.92,
+          "duration": 7.7,
+          "mood": "Trầm ấm trang trọng đầy sức nặng khi giới thiệu Enzo là người dậy sớm nhất Tháp Quang Minh và tôn sùng thi hành án như nghệ thuật tối thượng",
+          "text": "Là kẻ dậy sớm nhất trên Tháp Quang Minh, Enzo tôn sùng hành quyết như một môn nghệ thuật tối thượng."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Bí Mật Dinh Thự Rosenburg (S1 ← Florentino EP08): Bức Tranh Máu Cất Giấu Riêng",
+      "start": 22.98,
+      "end": 31.09,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_fl",
+          "cast_key": "florentino",
+          "speaker": "Florentino",
+          "start": 23.34,
+          "duration": 7.39,
+          "mood": "Trầm mượt lịch lãm pha chút rùng mình đầy thích thú quý tộc khi cầm hoa hồng ngắm bức tranh nhuộm máu lạnh người của Enzo cất giấu trong phòng riêng",
+          "text": "Tranh nhuộm máu của ngươi lạnh đến rợn người đấy Enzo… bảo sao ta phải giấu kỹ trong phòng riêng."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Bùng Sáng Tín Niệm: Giữ Chuẩn Cự Ly Rìa Mũi Tỏa Liêm",
+      "start": 31.09,
+      "end": 38.4,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "lines": [
+        {
+          "id": "l05_en",
+          "cast_key": "enzo",
+          "speaker": "Enzo",
+          "start": 31.45,
+          "duration": 6.59,
+          "mood": "Lạnh lùng điềm tĩnh chuẩn xác như nghệ sĩ đo nét vẽ khi căng cặp tỏa liêm rực ánh vàng đỏ ở rìa cự ly chí mạng",
+          "text": "Cứ giữ đúng khoảng cách ấy — ở rìa mũi tỏa liêm này, tín niệm quang minh mới cắt ngọt nhất!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Thực Chiến Câu Hồn: Quăng Xích Lưỡi Hái Khóa Chặt Tên Chỉ Huy Dị Giáo",
+      "start": 38.4,
+      "end": 44.82,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_enzo_hook",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 16,
+      "face_lock": {
+        "max_frame": 16,
+        "ellipse": [
+          0.422,
+          0.285,
+          0.042,
+          0.036
+        ],
+        "track_box": [
+          0.35,
+          0.22,
+          0.5,
+          0.35
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3405,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash hiding Enzo's face. Kinetic dark-fantasy AAA CGI combat continuation of the exact starting frame in rainy ruined stone courtyard: pale unsmiling platinum-blonde inquisitor Enzo in ivory-white crimson-gold coat holds poised stance with his face razor-sharp while whipping his glowing golden-crimson chained sickle taut across the rain, locking blazing sacred chains tightly around the bulky dark-armored Abyssal Commander and jolting him off balance amid flying rain spray and golden-crimson sparks.",
+      "lines": [
+        {
+          "id": "l06_en",
+          "cast_key": "enzo",
+          "speaker": "Enzo",
+          "start": 38.76,
+          "duration": 5.7,
+          "mood": "Sắc lạnh kiêu ngạo coi kẻ địch như bức phác họa khi lưỡi Câu Hồn vừa khóa chặt vào giáp ngực tên Chỉ huy",
+          "text": "Lưỡi câu hồn đã khóa chặt — dù ngươi vùng vẫy thế nào cũng chỉ là nét phác đầu tiên!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 2 — Thực Chiến Truy Bức: Lướt Chớp Kéo Giật Sợi Xích Quật Vỡ Đội Hình Dị Giáo",
+      "start": 44.82,
+      "end": 50.16,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_enzo_pursuit",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 15,
+      "face_lock": {
+        "max_frame": 15,
+        "ellipse": [
+          0.7,
+          0.275,
+          0.048,
+          0.041
+        ],
+        "track_box": [
+          0.61,
+          0.2,
+          0.79,
+          0.34
+        ]
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3466,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO bright flash obscuring Enzo's face. Kinetic dark-fantasy AAA CGI combat continuation of the exact starting frame in the rainy ruined courtyard: pale unsmiling platinum-blonde inquisitor Enzo holds steady poised mid-leap combat stance in the upper-right with his head and face locked razor-sharp facing forward while his ivory-crimson coat tails billow violently in storm wind and his black-gloved hands pull the blazing golden-crimson sacred sickle-chain taut, sending golden sparks and splashing rainwater exploding around the bound dark-armored Abyssal Commander tumbling across the wet flagstones below.",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Dị Giáo",
+          "start": 45.18,
+          "duration": 4.62,
+          "mood": "Hoảng loạn gầm lên khi bị sợi xích Câu Hồn của Enzo siết chặt kéo giật làm vỡ tan cả đội hình dị giáo",
+          "text": "Xích của hắn siết chặt quá… tên cuồng tín điên rồ này kéo vỡ cả đội hình rồi!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào 1 — Khai Mở Hành Quyết: Tia Nắng Rạng Đông Phá Mây & Kéo Căng Xích Thánh Quang",
+      "start": 50.16,
+      "end": 57.29,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "enzo_execution_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "lines": [
+        {
+          "id": "l08_en",
+          "cast_key": "enzo",
+          "speaker": "Enzo",
+          "start": 50.52,
+          "duration": 6.41,
+          "mood": "Sáng sắc lạnh uy nghiêm cuồng tín như tuyên đọc bản án cuối cùng khi ánh nắng đầu tiên xuyên mây và sợi xích Hành Quyết căng rực",
+          "text": "Bức họa thanh trừng sắp hoàn tất rồi — quỳ xuống và đón nhận nhát hành quyết!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào 2 — Cú Lướt Hành Quyết Chém Xuyên Toàn Tuyến Dị Giáo (Im Lặng 4.0s)",
+      "start": 57.29,
+      "end": 61.29,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_enzo_execute",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v_facelock/s07b.mp4",
+      "max_frame": 18,
+      "face_lock": {
+        "max_frame": 18,
+        "ellipse": [
+          0.5,
+          0.365,
+          0.036,
+          0.031
+        ],
+        "track_box": [
+          0.43,
+          0.3,
+          0.57,
+          0.43
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "sfx_gain": 0.26,
+      "sfx_offset": 0.14,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3479,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO blinding flash covering Enzo's face. Epic slow-motion dark-fantasy AAA CGI climax continuation of the exact starting frame in golden dawn light piercing rain: pale unsmiling platinum-blonde inquisitor Enzo in ivory-white crimson-gold coat surges cleanly forward at center with his face razor-sharp while sweeping both chained silver sickles outward in twin blinding golden-white and blood-crimson crescent energy arcs, shattering the obsidian armor and blasting all five Abyssal raiders airborne amid golden sparks and rain mist.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào 3 — Thung Lũng Phế Tích Quang Mây Rạng Đông & Bóng Kẻ Hành Quyết Không Nụ Cười",
+      "start": 61.29,
+      "end": 71.84,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "enzo_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 61.65,
+          "duration": 9.83,
+          "mood": "Trầm sâu lạnh gáy khắc họa sự vô cảm tuyệt đối không nụ cười không thương xót của Enzo trước mọi kẻ ngáng đường quang minh",
+          "text": "Không một nụ cười, chẳng chút thương xót — với Enzo, mọi kẻ ngáng đường quang minh đều phải tắt thở."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Mở Đường S2C → Raz [9/9]: Điệp Viên Norman Rìa Vực Thẳm Trước Lưới Thanh Trừng",
+      "start": 71.84,
+      "end": 77.15,
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_rz",
+          "cast_key": "raz",
+          "speaker": "Raz",
+          "start": 72.2,
+          "duration": 4.49,
+          "mood": "Sắc gọn mạnh mẽ căng thẳng mà kiên quyết đầy nghĩa khí khi nhìn lưới thanh trừng của Tháp siết sát biên giới và quyết tâm đưa mật tin về cho Vua Thane",
+          "text": "Lưới thanh trừng của Tháp siết tới biên giới rồi… ta phải đưa mật tin về cho Vua Thane!"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở Đơn Tuyến S2C → Raz [9/9] — Tuyên Ngôn Nghệ Thuật Hành Quyết Dưới Nắng Sớm",
+      "start": 77.15,
+      "end": 82.34,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 3409,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic golden-dawn sunlit photorealistic dark-fantasy AAA CGI vertical close-up portrait (solo character, strictly NO background soldiers): pale unsmiling aristocratic inquisitor Enzo with neat platinum-blonde hair, ivory-white and crimson embroidered coat with ornate gold pauldrons gazes straight into the camera with piercing cold golden-amber eyes as warm sunrise rays break across half his face and fine golden dust drifts past the gleaming silver curved blade and steel chain held beside his shoulder.",
+      "lines": [
+        {
+          "id": "l11_en",
+          "cast_key": "enzo",
+          "speaker": "Enzo",
+          "start": 77.51,
+          "duration": 4.33,
+          "mood": "Sáng sắc lạnh băng giá bình thản đến rợn người trước khi cắt đen đột ngột",
+          "text": "Mưa đã tạnh… nghệ thuật hành quyết mới chỉ bắt đầu."
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 82.34,
+      "end": 87.14,
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "ENZO — KẺ HÀNH QUYẾT",
+    "question": "Season 2C (8/9): Giữa lằn ranh thanh trừng lạnh gáy của Enzo và Vực Thẳm, liệu điệp viên Norman Raz có thoát thân mang mật tin về cho Vua Thane?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — Season 2C (8/9), Tập chốt 9/9 Raz sắp lên sóng!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "XÍCH CÂU HỒN",
+      "HÀNH QUYẾT RẠNG ĐÔNG"
+    ],
+    "thumbnail_kicker": "SEASON 2C · TẬP 8/9",
+    "summary": "Tập 8/9 của Season 2C: Quân Đoàn Vực Thẳm — Phẫn Nộ Phương Bắc & Điệp Viên Norman! Nối thẳng từ khoảnh khắc rạng đông cuối EP33 Zephys: là kẻ dậy sớm nhất trên Tháp Quang Minh và căm ghét những ngày mưa che khuất ánh sáng, Thánh Đồ Kẻ Hành Quyết Enzo coi việc thi hành án là môn nghệ thuật tối thượng — lạnh lùng đến mức ngay cả những bức họa nhuộm đỏ của hắn cũng phải được Florentino cất giấu kỹ trong phòng riêng ở Rosenburg! Giáng xuống phế tích biên ải quét sạch toán dị giáo Vực Thẳm bằng trọn bộ Tín Niệm, Câu Hồn, Truy Bức và cú lướt Hành Quyết rực nắng rạng đông, lưới truy quét tàn khốc của Enzo lập tức ép chặt điệp viên nằm vùng của Vương quốc Norman — Quyền Vương Raz ở Tập chốt 9/9!",
+    "alt_titles": [
+      "[Fan-Made] ENZO — Kẻ Hành Quyết: Bí Mật Bức Tranh Máu Florentino Giấu & Xích Câu Hồn Rạng Đông! #LienQuanMobile #Shorts",
+      "[Fan-Made] Đừng Để Mưa Che Ánh Sáng Của Enzo: Cú Lướt Hành Quyết Chém Tan Toán Dị Giáo! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Season 2C Tập 8/9: Kẻ Hành Quyết Enzo Thanh Trừng Biên Ải & Mở Đường Tập Chốt Raz! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Bạn có từng biết những bức tranh nhuộm đỏ lạnh gáy của Enzo lại được chính Florentino giấu kỹ trong phòng riêng không? Đón chờ Tập chốt 9/9 của Season 2C: Quyền Vương Raz phá vây Vực Thẳm mang mật tin về cho Vua Thane!"
+  }
+}

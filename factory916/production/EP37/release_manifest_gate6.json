@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP37",
+  "packaged_at": "2026-12-28T13:27:12+0700",
+  "title": "[Fan-Made] MGANGA — Tên Hề Ma Quái: Thảm Sát Tư Tế, Rừng Chết Vu Độc & Kích Nổ 5 Tầng Độc Dược! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP37/EP37_Mganga_TenHeMaQuai_916_FanMade.mp4",
+      "sha256": "4cfc570de37a78439ad41b92afd81a038efa224a6a4aea3fb43f3a277f4f47ed"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP37_Mganga_TenHeMaQuai_916_FanMade.mp4",
+      "sha256": "4cfc570de37a78439ad41b92afd81a038efa224a6a4aea3fb43f3a277f4f47ed"
+    },
+    "srt": {
+      "path": "factory916/production/EP37/EP37_Mganga_TenHeMaQuai_916.srt",
+      "sha256": "8c97db2db8b443bdd3da1c5ece231939feaa7fa6fe67f40ff7796edc6512ea19"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP37/EP37_cover_1080x1920.jpg",
+      "sha256": "3587d746f2f1145306176e0395d82570fa28d177a47d062adf7d57baf10f33b5"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP37/PUBLISH_PACKAGE_EP37.md",
+      "sha256": "d9d60c688a444804bacc5fb09ea82ce56ebc1ed20f965130c115791fefb2a075"
+    }
+  }
+}

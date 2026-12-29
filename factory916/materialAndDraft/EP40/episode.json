@@ -1,0 +1,361 @@
+{
+  "episode_id": "EP40",
+  "slug": "Grakk_KePhamAn_916",
+  "title": "[Fan-Made] GRAKK — Kẻ Phàm Ăn: Lời Nguyền Đao Phủ Đói Linh Hồn, Xích Ma Quái & Xoáy Nuốt Chửng! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Grakk (Kẻ Phàm Ăn)",
+  "theme_accent_rgb": [
+    118,
+    246,
+    164
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 120.76,
+  "bgm": "assets/audio/bgm_grakk_the_glutton.wav",
+  "scenes": [
+    {
+      "id": "s00",
+      "act": "Mở màn — Hành Lang Đáy Vực (S2D ← EP39 Zip): Móc Xích Ma Quái Suýt Tóm Đuôi Zip",
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "VỰC HỖN MANG · KẺ PHÀM ĂN",
+      "lines": [
+        {
+          "id": "l01_zp",
+          "cast_key": "zip",
+          "speaker": "Zip",
+          "start": 0.3,
+          "duration": 5.7,
+          "mood": "Hoảng hốt thất thanh líu ríu khi vắt chân lên cổ chạy trốn móc xích khổng lồ của Grakk và gọi chị Mina",
+          "text": "Á á cái móc xích to quá! Chị Mina ơi chạy lẹ lên, con quỷ bụng rỗng đó đuổi theo kìa!"
+        }
+      ],
+      "index": 0,
+      "start": 0.0,
+      "end": 6.3
+    },
+    {
+      "id": "s01",
+      "act": "Mở màn — Cận Cảnh Uy Áp Của Kẻ Phàm Ăn Giữa Lửa Linh Hồn",
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4001,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Terrifying dark-fantasy AAA CGI vertical close-up portrait inside a cavernous cracked obsidian Abyssal hall (solo towering armored demon in razor-sharp focus, strictly NO background people): hulking horned iron-helm executioner Grakk slowly tilts his skull-visored helmet forward with blazing emerald-green demonic eyes while eerie luminous emerald-green and violet ghostly soul-flames swirl vividly inside his jagged hollow iron-ribbed belly cavity and his heavy chained meat-hook rattles subtly in the green mist.",
+      "lines": [
+        {
+          "id": "l02_gk",
+          "cast_key": "grakk",
+          "speaker": "Grakk",
+          "start": 6.6,
+          "duration": 12.28,
+          "mood": "Cực trầm khàn rợn gáy chậm rãi đói khát khi thu sợi xích sắt và tuyên bố câu cửa miệng kinh điển của Kẻ Phàm Ăn",
+          "text": "Hừ, cục lông vàng chạy nhanh đấy… nhưng trên đời này chỉ có hai thứ: ăn được và không ăn được!"
+        }
+      ],
+      "index": 1,
+      "start": 6.3,
+      "end": 19.18
+    },
+    {
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức Hầm Mộ Địa Ngục (← EP02 Nakroth & EP33 Zephys): Lời Nguyền Đao Phủ Đói Linh Hồn",
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "lines": [
+        {
+          "id": "l03_nk",
+          "cast_key": "nakroth",
+          "speaker": "Nakroth",
+          "start": 19.48,
+          "duration": 8.53,
+          "mood": "Trầm lạnh sắc bén dứt khoát đầy khinh thường lạnh lẽo của Phán Quan Địa Ngục trước cơn đói bất tận của Grakk",
+          "text": "Từ đao phủ cắn xé oan hồn tới lời nguyền đói khát vĩnh viễn… Grakk, bao nhiêu linh hồn tội lỗi cũng chẳng lấp đầy ngươi!"
+        }
+      ],
+      "index": 2,
+      "start": 19.18,
+      "end": 28.31
+    },
+    {
+      "id": "s03",
+      "act": "Hồi 1 — Điện Núi Lửa Vực Thẳm (← EP17 Veera & EP18 Maloch): Giao Kèo Quân Đoàn Hắc Ám",
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l04_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 28.61,
+          "duration": 13.87,
+          "mood": "Trầm mượt ma mị đầy hứa hẹn thao túng khi cùng Ma Vương Maloch chiêu dụ Grakk bằng bữa tiệc linh hồn ngoài mặt đất",
+          "text": "Ma Vương Maloch sắp dẫn quân xuất chinh… theo bọn ta đi Grakk, mọi tù binh và linh hồn ngoài kia đều thuộc về ngươi!"
+        }
+      ],
+      "index": 3,
+      "start": 28.31,
+      "end": 42.78
+    },
+    {
+      "id": "s04",
+      "act": "Hồi 2 — Hẻm Đá Biên Giới Vực Thẳm: Đội Đột Kích 2 Kỵ Sĩ Khiên & 1 Chỉ Huy Pháp Sư Nã Đòn",
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "lines": [
+        {
+          "id": "l05_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy",
+          "start": 43.08,
+          "duration": 6.4,
+          "mood": "Đanh thép quyết liệt khi chỉ huy hai kỵ sĩ khiên ép sát và tuyến sau giữ tầm dồn hỏa lực vào Grakk",
+          "text": "Quái vật xích sắt Vực Thẳm đây rồi! Hàng trước giữ khiên ép sát — tuyến sau giữ tầm dồn hỏa lực!"
+        }
+      ],
+      "index": 4,
+      "start": 42.78,
+      "end": 49.78
+    },
+    {
+      "id": "s05",
+      "act": "Hồi 2 — Thực Chiến Nội Tại Huyết Tế & Chiêu 1 Càn Quét Hất Lùi Hàng Trước",
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_grakk_quake",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v/s05.mp4",
+      "max_frame": 31,
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4058,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Dark moody gritty realism continuation of the exact starting frame in the stormy dark basalt canyon: colossal dark-iron armored Grakk stands towering and razor-sharp in the center, lifting his heavy iron boot and stomping heavily onto the cracked stone floor so dark rock slabs shatter upward with subtle emerald-green fissures and billowing grey dust clouds, staggering the two small armored knights backward on the left and right while distant white lightning flickers softly in the stormy dark clouds.",
+      "lines": [
+        {
+          "id": "l06_gk",
+          "cast_key": "grakk",
+          "speaker": "Grakk",
+          "start": 50.08,
+          "duration": 10.0,
+          "mood": "Trầm vang cuồng bạo khoái trá khi Huyết Tế nổ phản đòn và dậm đất tung Càn Quét câm lặng kỵ sĩ địch",
+          "text": "Đánh ta càng mạnh, Huyết Tế nổ càng đau! Nếm thử Càn Quét cho im miệng hết đi!"
+        }
+      ],
+      "index": 5,
+      "start": 49.78,
+      "end": 60.38
+    },
+    {
+      "id": "s06",
+      "act": "Hồi 2 — Thực Chiến Chiêu 2 Thương Hiệu Xích Ma Quái: Móc Thẳng Chỉ Huy Tuyến Sau Từ Tầm Xa",
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_grakk_hook",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v/s06.mp4",
+      "max_frame": 21,
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4006,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Kinetic dark-fantasy AAA CGI action continuation of the exact starting frame in a smoky rocky Abyssal gorge: hulking horned iron-armored Grakk stands firmly planted on the left side whipping his colossal glowing emerald-lit iron chain taut, yanking the massive barbed meat-hook latched onto the armored backline mage captain on the right violently airborne leftward through the swirling green mist toward Grakk amid sparks and flying stone dust.",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy",
+          "start": 60.68,
+          "duration": 6.1,
+          "mood": "Hoảng loạn thất thanh kinh hoàng khi bị Xích Ma Quái móc trúng từ tầm xa kéo thẳng về sát mặt Grakk",
+          "text": "Khoan… khoảng cách xa thế này mà Xích Ma Quái vẫn móc trúng sao?! Cứu ta — nó kéo thẳng vào mặt rồi!"
+        }
+      ],
+      "index": 6,
+      "start": 60.38,
+      "end": 67.08
+    },
+    {
+      "id": "s07a",
+      "act": "Cao trào 1 — Khai Mở Lò Linh Hồn Bụng Rỗng & Lá Chắn Hắc Ám Trước Khi Nuốt Chửng",
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "grakk_devour_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "lines": [
+        {
+          "id": "l08_gk",
+          "cast_key": "grakk",
+          "speaker": "Grakk",
+          "start": 67.38,
+          "duration": 11.65,
+          "mood": "Gầm rền uy áp rợn người khi dang rộng hai tay xích bẻ toang khung xương bụng rỗng khai mở tuyệt chiêu Nuốt Chửng",
+          "text": "Tất cả chui hết vào bụng ta đi! Mở rộng lò linh hồn — tuyệt chiêu Nuốt Chửng!"
+        }
+      ],
+      "index": 7,
+      "start": 67.08,
+      "end": 79.33
+    },
+    {
+      "id": "s07b",
+      "act": "Cao trào 2 — Cơn Lốc Nuốt Chửng Hút Trọn Đội Quân Đột Kích (Im Lặng 4.0s)",
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_grakk_devour",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "sfx_gain": 0.28,
+      "sfx_offset": 0.14,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4079,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Epic slow-motion dark-fantasy AAA CGI climax continuation of the exact starting frame in the stormy dark basalt canyon: colossal horned iron-armored Grakk stands unshakable at center with his jagged iron-ribbed hollow belly blazing wide open, pulling a roaring swirling tornado cone of luminous emerald-green and ghostly teal soul-streams straight inward into his glowing torso furnace while all three armored raid warriors float helplessly airborne amid drifting dark boulders, shields, and green mist.",
+      "lines": [],
+      "index": 8,
+      "start": 79.33,
+      "end": 83.33
+    },
+    {
+      "id": "s07c",
+      "act": "Cao trào 3 — Toàn Cảnh Hậu Chiến Hẻm Vực: Giáp Rỗng Vương Vãi & Cơn Đói Chưa Bao Giờ Nguôi",
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "grakk_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l09_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 83.63,
+          "duration": 8.74,
+          "mood": "Trầm sâu lắng đầy ám ảnh khi kể về thân xác ngày càng to lớn và cơn đói bất tận không bao giờ lấp đầy của Grakk",
+          "text": "Nuốt trọn cả đội quân, thân xác Grakk càng lớn mạnh — nhưng cơn đói linh hồn trong hắn chưa bao giờ nguôi."
+        }
+      ],
+      "index": 9,
+      "start": 83.33,
+      "end": 92.67
+    },
+    {
+      "id": "s08",
+      "act": "Hồi 4 — Mở Đường Season 3A (Rừng Nguyên Sinh Afata · Tel'Annas): Maloch, Veera & Grakk Hướng Về Tổ Thụ",
+      "beat_type": "aftermath",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_ash",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l10_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 92.97,
+          "duration": 12.82,
+          "mood": "Trầm mượt đầy hiểm họa khơi gợi cơn đói của Grakk khi đứng cùng Maloch chỉ thẳng sang Rừng Nguyên Sinh Afata phía chân trời",
+          "text": "Đáy vực cạn hồn rồi, Grakk… phía trước là Rừng Nguyên Sinh Afata tràn ngập sinh khí đang chờ ngươi!"
+        }
+      ],
+      "index": 10,
+      "start": 92.67,
+      "end": 106.09
+    },
+    {
+      "id": "s09",
+      "act": "Kết mở Chốt Mùa (`S2D [6/6] → Season 3A Afata`) — Lời Gầm Đói Khát Của Kẻ Phàm Ăn",
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4009,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic terrifying dark-fantasy AAA CGI vertical close-up portrait on a storm-lit obsidian cliff bathed in emerald-green soul-fire glow (solo character, strictly NO background figures): hulking horned iron-helm executioner Grakk grips his colossal barbed meat-hook upright beside his blazing hollow emerald-green soul-furnace belly, glowing green eyes flaring intensely straight into camera as ghostly green soul wisps drift steadily upward through the dark storm air.",
+      "lines": [
+        {
+          "id": "l11_gk",
+          "cast_key": "grakk",
+          "speaker": "Grakk",
+          "start": 106.39,
+          "duration": 9.27,
+          "mood": "Cực trầm khàn rợn gáy đói khát hướng về Rừng Nguyên Sinh Afata ngay trước khi cắt đen đột ngột",
+          "text": "Mùi sinh khí Rừng Nguyên Sinh thật ngọt… ta… đói lắm rồi!"
+        }
+      ],
+      "index": 11,
+      "start": 106.09,
+      "end": 115.96
+    },
+    {
+      "id": "s10",
+      "act": "Outro",
+      "beat_type": "ending",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": [],
+      "index": 12,
+      "start": 115.96,
+      "end": 120.76
+    }
+  ],
+  "outro_card": {
+    "title": "GRAKK — KẺ PHÀM ĂN",
+    "question": "Khép lại trọn bộ Season 2D: Hậu Trường Vực Hỗn Mang — bạn sợ cú kéo Xích Ma Quái từ xa hay xoáy Nuốt Chửng của Kẻ Phàm Ăn Grakk hơn?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — Chốt mùa Season 2D (6/6)! Bước sang Season 3A: Rừng Nguyên Sinh Afata — Nữ Vương Tel'Annas!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "XÍCH MA QUÁI · NUỐT CHỬNG",
+      "KẺ PHÀM ĂN GRAKK"
+    ],
+    "thumbnail_kicker": "SEASON 2D · CHỐT MÙA 6/6",
+    "summary": "Tập chốt mùa 6/6 của Season 2D: Hậu Trường Vực Hỗn Mang — Trùng Độc, Vu Thuật & Ác Quỷ! Nối thẳng từ EP39 Zip: từ gã đao phủ Địa Ngục bị nguyền rủa bụng rỗng chỉ ăn được linh hồn phải tìm tới Nakroth và Zephys, cho tới giao kèo gia nhập quân đoàn Ma Vương Maloch và Nữ Hoàng Veera! Xem trọn bộ kỹ năng Huyết Tế, Càn Quét, cú móc thương hiệu Xích Ma Quái kéo thẳng tuyến sau từ tầm xa và đại chiêu Nuốt Chửng hút gọn cả đội hình — mở đường trực tiếp sang Season 3A: Rừng Nguyên Sinh Afata!",
+    "alt_titles": [
+      "[Fan-Made] GRAKK — Kẻ Phàm Ăn: Cú Móc Xích Ma Quái, Đại Chiêu Nuốt Chửng & Lời Nguyền Đói Linh Hồn! #LienQuanMobile #Shorts",
+      "[Fan-Made] Chốt Mùa Season 2D (6/6): Quá Khứ Đao Phủ Địa Ngục Của Grakk & Bước Ngoặt Nhắm Tới Rừng Afata! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Season 2D Tập Cuối: Kẻ Phàm Ăn Grakk Trỗi Dậy Sau EP39 Zip & Mở Màn Season 3A Tel'Annas! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Trên đời chỉ có hai thứ: ăn được và không ăn được! Chúc mừng trọn bộ Season 2D (6/6) và toàn bộ Kỷ nguyên 2 hoàn tất — bạn đã sẵn sàng bước vào Season 3A: Rừng Nguyên Sinh Afata cùng Nữ Vương Tel'Annas chưa?"
+  }
+}
