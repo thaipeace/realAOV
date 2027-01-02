@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP46",
+  "packaged_at": "2027-01-01T11:04:11+0700",
+  "title": "[Fan-Made] BALDUM — Nhân Mã Thần Lực: Bi Kịch Bất Tử Cô Độc, 1000 Năm Gác Khe Nứt & Đại Chiêu Địa Giam! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP46/EP46_Baldum_NhanMaThanLuc_916_FanMade.mp4",
+      "sha256": "54cef9f07121c95446bbac7ca32ed1df4616e768046ecf84ab9ddca08fbe77f9"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP46_Baldum_NhanMaThanLuc_916_FanMade.mp4",
+      "sha256": "54cef9f07121c95446bbac7ca32ed1df4616e768046ecf84ab9ddca08fbe77f9"
+    },
+    "srt": {
+      "path": "factory916/production/EP46/EP46_Baldum_NhanMaThanLuc_916.srt",
+      "sha256": "8b7c65b158e4bd675fb8130753bd3f984bc61c4b214a9d1a57631d61ba498b54"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP46/EP46_cover_1080x1920.jpg",
+      "sha256": "b7f17906e3d8d725c9e7e2862e0a8f1e5837011b14171b24a2f2dd84b7097a9b"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP46/PUBLISH_PACKAGE_EP46.md",
+      "sha256": "293bf09526b75af7bccc8879d16f4ea840b5f0e214e1d7379d8e9236d8155a6b"
+    }
+  }
+}

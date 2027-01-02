@@ -1,0 +1,431 @@
+{
+  "episode_id": "EP46",
+  "slug": "Baldum_NhanMaThanLuc_916",
+  "title": "[Fan-Made] BALDUM — Nhân Mã Thần Lực: Bi Kịch Bất Tử Cô Độc, 1000 Năm Gác Khe Nứt & Đại Chiêu Địa Giam! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Baldum (Nhân Mã Thần Lực)",
+  "theme_accent_rgb": [
+    248,
+    218,
+    138
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 121.22,
+  "bgm": "assets/audio/bgm_ep46_baldum.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Khe Nứt Vực Thẳm Dưới Chân Núi Tuyết Orpheus: Quân Tiên Phong Lokheim Trào Lên Gặp Huyền Thoại Nhân Mã",
+      "start": 0.0,
+      "end": 7.21,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "hook_banner": "NHÂN MÃ THẦN LỰC",
+      "lines": [
+        {
+          "id": "l01_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Lokheim",
+          "start": 0.3,
+          "duration": 6.55,
+          "mood": "Ngạo mạn khinh thường khi dẫn quân tràn khỏi Khe Nứt Vực Thẳm bắt gặp bóng dáng nhân mã cổ đại",
+          "text": "Huyền thoại nhân mã tưởng đã tuyệt chủng rồi chứ? Một tên già cỗi dám chặn cả quân đoàn Lokheim sao!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Cận Cảnh Cột Tổ Thần Lực Rực Sáng Mảnh Andura: Baldum Giữ Vững Tuyến Đầu Rừng Verno",
+      "start": 7.21,
+      "end": 14.67,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4601,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Epic dark-fantasy AAA CGI vertical close-up portrait of ancient immortal Centaur Guardian Baldum standing amidst drifting mountain snow flurries beneath storm clouds (solo centaur warrior in razor-sharp focus): weathered noble silver-bearded warrior keeps his fierce stern face and glowing amber-gold eyes rock-steady as wind blows through his long silver-white mane and braided beard, while the radiant cyan-gold Andura Shard inlaid in his upright Cosmic Totem pulses brightly beside his mossy bronze-stone pauldron.",
+      "lines": [
+        {
+          "id": "l02_bd",
+          "cast_key": "baldum",
+          "speaker": "Baldum",
+          "start": 7.51,
+          "duration": 6.8,
+          "mood": "Trầm vang đanh thép rắn rỏi như đá núi tuyên bố lời thề bảo vệ rừng Verno",
+          "text": "Ta đã chờ các ngươi suốt một nghìn năm ở Khe Nứt này… đừng hòng bước một tấc vào rừng Verno!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Bi Kịch Bất Tử Của Mảnh Andura: 12 Vòng Chạy Tang Cô Độc Quanh Ngôi Mộ Tộc Nhân Mã Cuối Cùng",
+      "start": 14.67,
+      "end": 33.15,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 14.97,
+          "duration": 8.15,
+          "mood": "Trầm lắng bi thương kể về Mảnh Andura thời gian ban sự bất tử nhưng để lại Baldum trơ trọi giữa trần gian",
+          "text": "Cột Tổ Thần Lực mang Mảnh Andura giúp Baldum bất tử… nhưng lại khiến ông đơn độc chôn cất cả bộ tộc."
+        },
+        {
+          "id": "l04_bd",
+          "cast_key": "baldum",
+          "speaker": "Baldum",
+          "start": 23.47,
+          "duration": 9.32,
+          "mood": "Sâu lắng đau đáu nỗi cô độc nghìn năm khi nhớ lại 12 vòng chạy tang chỉ có gió rít làm bạn (phát âm rõ hai chữ Cột Tổ)",
+          "text": "Mười hai vòng chạy quanh mộ người thân cuối cùng… không một ai chạy bên cạnh, chỉ còn gió rít và Cột Tổ."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Lời Hẹn Ngàn Năm Cùng Y'bneth (← EP45): Trồng Rừng Verno Trên Mộ Tộc & Gác Khe Nứt Phương Bắc",
+      "start": 33.15,
+      "end": 52.28,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l05_yb",
+          "cast_key": "ybneth",
+          "speaker": "Y'bneth",
+          "start": 33.45,
+          "duration": 8.66,
+          "mood": "Ấm áp chân thành đầy tin cậy gửi gắm Khe Nứt phương Bắc cho bạn thân Baldum (phát âm rõ tên riêng Verno đọc là Vơ-nô)",
+          "text": "Ta sẽ chăm sóc nhánh rễ trên mộ tộc ông hóa thành rừng Verno… còn Khe Nứt phương Bắc, nhờ ông nhé!"
+        },
+        {
+          "id": "l06_bd",
+          "cast_key": "baldum",
+          "speaker": "Baldum",
+          "start": 42.46,
+          "duration": 9.46,
+          "mood": "Trang nghiêm sâu lắng giàu tình cảm khi coi từng nhành hoa rừng Verno là máu thịt gia đình",
+          "text": "Cánh rừng ấy mọc lên từ máu thịt tổ tiên ta… mỗi bông hoa, nhành cây đều là gia đình ta."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Thực Chiến Nội Tại Cường Tráng: Xương Thép Cơ Đá Chặn Đứng Đòn Ma Tộc & Giáng Đòn Cột Tổ",
+      "start": 52.28,
+      "end": 62.82,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "baldum_fortitude_charge_1080p",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Lokheim",
+          "start": 52.58,
+          "duration": 3.78,
+          "mood": "Hung bạo tàn độc ra lệnh xông lên chém nát vị nhân mã cổ đại (phát âm rõ tên riêng Verno đọc là Vơ-nô)",
+          "text": "Đạp nát lão nhân mã đó! Mở toang đường xuống rừng Verno!"
+        },
+        {
+          "id": "l08_bd",
+          "cast_key": "baldum",
+          "speaker": "Baldum",
+          "start": 56.71,
+          "duration": 5.75,
+          "mood": "Vững chãi kiêu hùng không chút nao núng khi Nội tại Cường Tráng đánh bật lưỡi đao ma tộc",
+          "text": "Xương thép cơ đá này đâu dễ gục ngã… nếm thử sức nặng của Cột Tổ Thần Lực đi!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Chiêu 1 Vật Tổ Vỗ Tất: Phi Nước Đại Bốn Vó Sấm Sét Hất Ngược Tướng Ma Tộc Qua Đầu",
+      "start": 62.82,
+      "end": 68.29,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_baldum_toss",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 46,
+      "face_lock": {
+        "max_frame": 47,
+        "ellipse": [
+          0.44,
+          0.33,
+          0.044,
+          0.032
+        ],
+        "track_box": [
+          0.35,
+          0.27,
+          0.53,
+          0.39
+        ],
+        "min_corr": 0.45
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4605,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO jumping out of frame, strictly NO giant glowing blobs. Kinetic dark-fantasy AAA CGI vertical mountain battle continuation of the exact starting frame on the snowy rocky cliff pass: colossal silver-bearded Centaur Guardian Baldum stays firmly grounded and anchored in center-left with his stern face and glowing amber eyes razor-sharp while swinging his cyan-gold Cosmic Totem cleanly upward in a mighty arc that flings a jagged black-iron Abyssal melee warrior spinning backward overhead through flying snow, granite splinters, and cyan-gold energy sparks.",
+      "lines": [
+        {
+          "id": "l09_bd",
+          "cast_key": "baldum",
+          "speaker": "Baldum",
+          "start": 63.12,
+          "duration": 4.81,
+          "mood": "Hùng dũng vang rền tung chiêu 1 Vật Tổ Vỗ Tất hất tung kẻ thù",
+          "text": "Hàng tiền tuyến của các ngươi chỉ có vậy sao? Vật Tổ Vỗ Tất!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 3 — Lật Kèo Độc Tôn: Chiêu 2 Địa Chấn Giậm Vó Đá Nứt Tung Xé Tan Đội Hình Ma Tộc",
+      "start": 68.29,
+      "end": 73.08,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_baldum_stomp",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 12,
+      "face_lock": {
+        "max_frame": 13,
+        "ellipse": [
+          0.532,
+          0.235,
+          0.038,
+          0.03
+        ],
+        "track_box": [
+          0.45,
+          0.18,
+          0.62,
+          0.29
+        ],
+        "min_corr": 0.45
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4606,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO jumping out of frame, strictly NO overexposed whiteout. Kinetic dark-fantasy AAA CGI vertical mountain battle continuation of the exact starting frame on the snowy stone cliff: colossal immortal Centaur Guardian Baldum stays rock-steady centered in upper midground with his silver-bearded face sharp and fierce while stamping his stone-plated hooves powerfully onto the fractured granite, sending pulsing concentric cyan-gold seismic shockwaves rippling across the snow that stagger and shatter the balance of the surrounding horned Abyssal Commander and hooded dark mage amid flying frost and gravel.",
+      "lines": [
+        {
+          "id": "l10_bd",
+          "cast_key": "baldum",
+          "speaker": "Baldum",
+          "start": 68.59,
+          "duration": 4.13,
+          "mood": "Uy mãnh trầm vang đánh thức mặt đất bằng chiêu 2 Địa Chấn",
+          "text": "Nghe tiếng vó nhân mã đánh thức mặt đất đi… Địa Chấn!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào 1 — Đại Chiêu Địa Giam: Vòm Đá Khổng Lồ Giam Kín Địch & Baldum Bật Nhảy Giơ Cao Cột Tổ (1080p)",
+      "start": 73.08,
+      "end": 80.27,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "wild_prison_summon_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "lines": [
+        {
+          "id": "l11_bd",
+          "cast_key": "baldum",
+          "speaker": "Baldum",
+          "start": 73.38,
+          "duration": 6.53,
+          "mood": "Hào sảng uy nghiêm vang dội núi rừng khi giáng Cột Tổ Thần Lực khai mở đại chiêu Địa Giam",
+          "text": "Quyền năng Mảnh Andura chôn vùi mọi bóng tối… Địa Giam, đóng chặt!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào 2 — Baldum Nhảy Xuống Đập Bể Nát Vòm Đá Địa Giam Nổ Tung Toán Quân Lokheim (Im Lặng 3.0s)",
+      "start": 80.27,
+      "end": 83.27,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_baldum_prison_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "max_frame": 32,
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "sfx_gain": 0.28,
+      "sfx_offset": 0.12,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4688,
+      "i2v_prompt": "Locked static wide tripod camera with fixed framing and strictly NO zoom-in, strictly NO scene cut, strictly NO camera rotation, strictly NO dark boulders blocking the lens, controlled dark snowy mountain twilight exposure without screen whiteout. Smooth slow-motion AAA dark-fantasy CGI vertical climax continuation of the exact starting frame on the snowy rocky mountain pass: colossal four-legged Centaur Guardian Baldum drives his blazing cyan-gold Cosmic Totem heavily downward smashing completely through the crown of the giant fractured granite stone prison dome, blowing the thick curved stone dome walls outward into hundreds of flying granite chunks, glowing cyan-gold Andura shockwave sparks, and swirling snow as the four black-iron Lokheim invaders blast violently outward through the collapsing stone dome.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào 3 — Zoom Out Toàn Cảnh Tấm Lưng Huyền Thoại Chắn Trước Rừng Verno & Quân Đoàn Afata",
+      "start": 83.27,
+      "end": 91.91,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "baldum_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l12_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 83.57,
+          "duration": 7.98,
+          "mood": "Trầm hùng đầy xúc động khi toàn quân Afata nhìn thấy tấm lưng huyền thoại nhân mã sống lại giữa chiến trường",
+          "text": "Tấm lưng sừng sững của vị nhân mã huyền thoại đã thắp lại ngọn lửa bất khuất cho cả chiến tuyến Afata."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Rung Chấn Vực Thẳm & Dấu Vết Tán Lá Verno: Chú Tắc Kè Ẩn Thân Krizzix Thức Giấc (→ EP47)",
+      "start": 91.91,
+      "end": 111.08,
+      "beat_type": "aftermath",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l13_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 92.21,
+          "duration": 8.73,
+          "mood": "Trầm lắng gợi mở khi Khe Nứt rền vang báo hiệu đại chiến và ánh mắt tinh nghịch lộ diện trong tán rừng Verno",
+          "text": "Khe Nứt lại rền vang báo hiệu bóng tối sắp tràn về… nhưng Y'bneth không còn đơn độc giữ rừng Verno nữa."
+        },
+        {
+          "id": "l14_kz",
+          "cast_key": "krizzix",
+          "speaker": "Krizzix",
+          "start": 101.29,
+          "duration": 9.43,
+          "mood": "Lanh lợi hơi càu nhàu lười biếng đầy hài hước nhưng chân thành nhớ lời hứa giúp bạn thân Y'bneth",
+          "text": "Chậc, lại sắp đánh nhau to rồi sao? Đã lỡ hứa với lão gỗ Y'bneth làm thủ vệ rừng thì biết sao giờ!"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết Mở Đơn Tuyến (→ Krizzix EP47) — Lời Thề Bất Hủ Của Nhân Mã Cuối Cùng Dưới Rạng Đông Tuyết Giá",
+      "start": 111.08,
+      "end": 116.42,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4609,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic epic AAA CGI vertical chest-up hero portrait of ancient Centaur Guardian Baldum illuminated by cold golden-amber dawn light across snowy Mt. Orpheus peaks (solo warrior in razor-sharp focus, strictly NO background people): weathered silver-bearded warrior keeps his noble stern face and blazing amber eyes completely steady with unshakable protective resolve as mountain snow flurries drift gently across his braided silver hair, bronze-stone pauldrons, and glowing cyan-gold Andura Cosmic Totem.",
+      "lines": [
+        {
+          "id": "l15_bd",
+          "cast_key": "baldum",
+          "speaker": "Baldum",
+          "start": 111.38,
+          "duration": 4.68,
+          "mood": "Hùng tráng trầm sâu vang vọng như lời thề ngàn năm ngay trước khi cắt đen đột ngột",
+          "text": "Mỗi nhành cây là gia đình ta… bước qua xác ta đi!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 116.42,
+      "end": 121.22,
+      "beat_type": "ending",
+      "music_theme": "",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "BALDUM — NHÂN MÃ THẦN LỰC",
+    "question": "Bạn xúc động nhất 12 vòng chạy tang cô độc của vị nhân mã cuối cùng, lời thề bảo vệ gia đình hoa cỏ Verno hay đại chiêu Địa Giam chôn vùi quân đoàn Lokheim?",
+    "cta": "Đón xem tập tiếp theo Season 3A: Tư Tế Ẩn Thân Krizzix — Chú tắc kè lười biếng nhưng trọng lời hứa bên Đại Thụ Y'bneth!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "1000 NĂM CÔ ĐỘC",
+      "NHÂN MÃ BALDUM"
+    ],
+    "thumbnail_kicker": "AOV · BÌNH NGUYÊN KÝ · SEASON 3A",
+    "summary": "Sở hữu Cột Tổ Thần Lực chứa Mảnh Andura quyền năng thời gian giúp bất tử, chiến binh Nhân Mã Baldum lại mang bi kịch đau đớn nhất Athanor: đơn độc nhìn cả bộ tộc ra đi và một mình chạy đủ 12 vòng tiễn biệt quanh ngôi mộ người thân cuối cùng! Chính lúc ấy, người bạn tri kỷ Y'bneth đã trao nhánh rễ Tổ Thụ Bình Minh hóa thành cả Rừng Verno trên phần mộ tổ tiên và nhờ Baldum canh gác Khe Nứt Vực Thẳm phương Bắc suốt 1.000 năm. Khi bóng tối Lokheim tràn lên, Huyền Thoại Nhân Mã tái xuất tung trọn bộ Cường Tráng, Vật Tổ Vỗ Tất, Địa Chấn và đại chiêu Địa Giam bảo vệ 'gia đình' hoa cỏ Verno — đồng thời đánh thức chú tắc kè ẩn thân Krizzix bên tán rừng xanh!",
+    "alt_titles": [
+      "[Fan-Made] BALDUM — Nhân Mã Thần Lực: Bi Kịch Bất Tử Cô Độc, 1000 Năm Gác Khe Nứt & Đại Chiêu Địa Giam! #LienQuanMobile #Shorts",
+      "[Fan-Made] 12 Vòng Chạy Tang Cô Độc Của Nhân Mã Cuối Cùng Baldum & Lời Thề Giữ Rừng Verno Cùng Y'bneth! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Mỗi Nhành Cây Là Gia Đình Ta! Baldum Tái Xuất Chắn Quân Đoàn Lokheim Bằng Địa Giam! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Mỗi bông hoa, mỗi nhành cây rừng Verno đều là gia đình của Baldum! Bạn ấn tượng nhất bi kịch 12 vòng chạy tang cô độc hay cú mở Địa Giam cân cả chiến tuyến của Nhân Mã Thần Lực?"
+  }
+}

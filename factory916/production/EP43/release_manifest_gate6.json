@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP43",
+  "packaged_at": "2026-12-31T14:22:38+0700",
+  "title": "[Fan-Made] LUMBURR — Khổng Lồ Đá: Ý Chí Đất Mẹ, Bức Tường Liên Minh & Long Trời Lở Đất! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP43/EP43_Lumburr_KhongLoDa_916_FanMade.mp4",
+      "sha256": "5efa3230df256726dbc6425ffe2828a2d2b1c08603a985df97f0258867ef6c30"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP43_Lumburr_KhongLoDa_916_FanMade.mp4",
+      "sha256": "5efa3230df256726dbc6425ffe2828a2d2b1c08603a985df97f0258867ef6c30"
+    },
+    "srt": {
+      "path": "factory916/production/EP43/EP43_Lumburr_KhongLoDa_916.srt",
+      "sha256": "731c9a2c187bbc4458029a835737b46d4a1cadfb45e5757e82159fe2d55c9e24"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP43/EP43_cover_1080x1920.jpg",
+      "sha256": "b9b74b06434916997eabf86abf4cc5dbcc939c12224e90fb6af9ae48595891d9"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP43/PUBLISH_PACKAGE_EP43.md",
+      "sha256": "782e012f56716679fbe4d5edad7d6c2398c5a0a27d3420d0f0c1b109f8c94f6e"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP44",
+  "approved_by": "thainguyendev",
+  "note": "Approved by user — ready for Gate 6 Production",
+  "timestamp": "2026-12-31T18:54:10+0700",
+  "episode_json_sha256": "316e3b64b40601d435769905ffaa607e9fb217ddc3f729d4f01cf05eb050f94a",
+  "staging_mp4_sha256": "e0133f08db130d98e18ec75e343a0cd30d86333c34e9ff3450e6220ae79b19bd",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

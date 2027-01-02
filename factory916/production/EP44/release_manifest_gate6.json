@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP44",
+  "packaged_at": "2026-12-31T18:54:12+0700",
+  "title": "[Fan-Made] ELAND'ORR — Du Hiệp Tinh Linh: Bi Kịch Đèn Linh Hồn, Đại Chiêu Phá Kén & Lời Thề Tri Kỷ Richter! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP44/EP44_Elandorr_DuHiepTinhLinh_916_FanMade.mp4",
+      "sha256": "e0133f08db130d98e18ec75e343a0cd30d86333c34e9ff3450e6220ae79b19bd"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP44_Elandorr_DuHiepTinhLinh_916_FanMade.mp4",
+      "sha256": "e0133f08db130d98e18ec75e343a0cd30d86333c34e9ff3450e6220ae79b19bd"
+    },
+    "srt": {
+      "path": "factory916/production/EP44/EP44_Elandorr_DuHiepTinhLinh_916.srt",
+      "sha256": "5ed8f19739bbe7fe8863104fc74e8c8b2874a6fdb9227a98bbf18b06deef2314"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP44/EP44_cover_1080x1920.jpg",
+      "sha256": "780ef13d005d2dd2b819596bffe2cce569f6950a78d85c87420ece740422dd4b"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP44/PUBLISH_PACKAGE_EP44.md",
+      "sha256": "2e13c95e3813a1bb2b1278c0be287b8b1090358af9838491de267e24a6b76075"
+    }
+  }
+}

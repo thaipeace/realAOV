@@ -1,0 +1,431 @@
+{
+  "episode_id": "EP45",
+  "slug": "Ybneth_DaiThuVienCo_916",
+  "title": "[Fan-Made] Y'BNETH — Đại Thụ Viễn Cổ: Gác Giấc Mơ Phiêu Du, Hạt Giống Sinh Mệnh & Lời Hẹn Trăm Năm Cùng Baldum! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Y'bneth (Đại Thụ Viễn Cổ)",
+  "theme_accent_rgb": [
+    144,
+    246,
+    166
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 115.15,
+  "bgm": "assets/audio/bgm_ep45_ybneth.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Ranh Giới Rừng Verno Bốc Cháy: Quân Tiên Phong Vực Thẳm Phóng Hỏa Đánh Thức Cổ Thụ Khổng Lồ",
+      "start": 0.0,
+      "end": 5.15,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "hook_banner": "ĐẠI THỤ VIỄN CỔ",
+      "lines": [
+        {
+          "id": "l01_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Vực Thẳm",
+          "start": 0.3,
+          "duration": 4.49,
+          "mood": "Hung bạo ngạo mạn vung đại đao lửa ra lệnh đốt cháy biên giới rừng Verno",
+          "text": "Mở đường tiến vào Afata! Thiêu rụi cánh rừng Verno này thành tro đi!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Cận Cảnh Cổ Thụ Thức Giấc: Y'bneth Mở Bừng Đôi Mắt Lục Bảo Đáp Lời Kẻ Phóng Hỏa",
+      "start": 5.15,
+      "end": 12.64,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4501,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Epic high-fantasy AAA CGI vertical close-up portrait of ancient treefolk guardian Y'bneth standing amidst warm glowing fire embers and drifting emerald forest leaves in the night woods (solo treant face in razor-sharp focus): majestic sculpted oak-bark guardian keeps his warm expressive wooden face and luminous emerald-amber eyes completely steady with a spirited confident protective smile as glowing emerald sap-runes pulse softly along his mossy bark brow, emerald leaves tremble gently on his branch crown, and bright forest pollen and orange embers drift slowly past.",
+      "lines": [
+        {
+          "id": "l02_yb",
+          "cast_key": "ybneth",
+          "speaker": "Y'bneth",
+          "start": 5.45,
+          "duration": 6.83,
+          "mood": "Sôi nổi hóm hỉnh ấm áp nhưng vang rền khí phách kiên định khi tự xưng ý nghĩa cái tên Bảo Vệ",
+          "text": "Ấy khoan đã, mấy vị khách bất lịch sự… tên ta theo tiếng cổ Athanor nghĩa là Bảo Vệ đó!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức Nhánh Rễ Tổ Thụ Bình Minh: Gác Giấc Mơ Phiêu Du Trồng Nên Rừng Verno Trên Mộ Tộc Nhân Mã",
+      "start": 12.64,
+      "end": 29.54,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 12.94,
+          "duration": 8.95,
+          "mood": "Trầm ấm sử thi kể về bản chất sôi nổi khác biệt và sự hy sinh tự nguyện ở lại giữ rừng của Y'bneth",
+          "text": "Khác đồng loại trầm lặng, Y'bneth từng mơ bứng rễ chu du thế gian… nhưng ông ở lại vì lời hứa rừng xanh."
+        },
+        {
+          "id": "l04_yb",
+          "cast_key": "ybneth",
+          "speaker": "Y'bneth",
+          "start": 22.24,
+          "duration": 6.94,
+          "mood": "Trầm ấm tự hào chan chứa tình cảm nhắc về nhánh rễ Tổ Thụ Bình Minh trao cho bạn thân Baldum (phát âm rõ tên riêng Verno đọc là Vơ-nô)",
+          "text": "Từ nhánh rễ Tổ Thụ trên mộ tộc nhân mã… ta đã vun trồng nên cả rừng Verno này!"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Đêm Thanh Bình Ranh Giới Verno (← Rourke EP10, Krixi EP01 & Eland'orr EP44)",
+      "start": 29.54,
+      "end": 43.56,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l05_rk",
+          "cast_key": "rourke",
+          "speaker": "Rourke",
+          "start": 29.84,
+          "duration": 4.93,
+          "mood": "Sảng khoái hào sảng đầy trân trọng khi trò chuyện thâu đêm cùng người bạn cổ thụ giữ yên đường thương mại",
+          "text": "Nhờ ông giữ yên rừng Verno mà con đường thương mại này mới bình an tới tận hôm nay!"
+        },
+        {
+          "id": "l06_yb",
+          "cast_key": "ybneth",
+          "speaker": "Y'bneth",
+          "start": 35.12,
+          "duration": 8.08,
+          "mood": "Vui vẻ sôi nổi ấm áp đón làn gió Elborne từ Krixi và mong Eland'orr sớm ghé đàn khúc nhạc mới (phát âm rõ chữ khúc nhạc mới)",
+          "text": "Gió Elborne của Krixi vừa mang bình yên tới… giá mà cậu bạn Eland'orr sớm ghé đàn khúc nhạc mới!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Thực Chiến Nội Tại Đất Mẹ & Chiêu 1 Dây Leo Giữ Chân Toán Phóng Hỏa",
+      "start": 43.56,
+      "end": 55.07,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "verno_thorns_surge_1080p",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Vực Thẳm",
+          "start": 43.86,
+          "duration": 3.52,
+          "mood": "Khinh miệt hung tợn xua quân chém rìu lửa vào thân gỗ của Y'bneth",
+          "text": "Chỉ là một khúc gỗ mục! Chém đứt rễ nó ra cho ta!"
+        },
+        {
+          "id": "l08_yb",
+          "cast_key": "ybneth",
+          "speaker": "Y'bneth",
+          "start": 47.73,
+          "duration": 6.98,
+          "mood": "Vững chãi đầy nội lực khi bụi cỏ Đất Mẹ bùng sáng hồi phục vỏ gỗ rồi tung Dây Leo gai quật địch",
+          "text": "Đất Mẹ vẫn ôm lấy ta trong từng bụi cỏ… Dây Leo, giữ chân các ngươi lại nào!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Cường Hóa 5 Tầng Chiêu 1: Bùng Giáp Ngọc Lục Bảo Húc Tông Cây Đổ",
+      "start": 55.07,
+      "end": 60.9,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_ybneth_rush",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 14,
+      "face_lock": {
+        "max_frame": 15,
+        "ellipse": [
+          0.518,
+          0.332,
+          0.06,
+          0.036
+        ],
+        "track_box": [
+          0.42,
+          0.27,
+          0.62,
+          0.39
+        ],
+        "min_corr": 0.45
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4505,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO jumping out of frame, strictly NO giant glowing blobs. Kinetic high-fantasy AAA CGI vertical night combat continuation of the exact starting frame inside the torchlit Verno forest clearing: massive oak-bark guardian Y'bneth stays firmly anchored in the left-center foreground with his sculpted wooden face and glowing emerald eyes razor-sharp and steady as emerald shield energy pulses over his broad mossy bark shoulders and his towering redwood shoulder impact sends two dark-armored shadow raiders stumbling violently backward across swirling forest leaves, splinters, and sparks.",
+      "lines": [
+        {
+          "id": "l09_yb",
+          "cast_key": "ybneth",
+          "speaker": "Y'bneth",
+          "start": 55.37,
+          "duration": 5.17,
+          "mood": "Hào sảng vang rền uy lực tung cú húc Cây Đổ hất văng quân địch",
+          "text": "Đủ năm nhịp rồi… nếm thử cú húc Cây Đổ của rừng Verno đi!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 3 — Lật Kèo Độc Tôn: Chiêu 2 Thiên Nhiên Vỗ Về Gom Choáng Cả Đội Hình Địch",
+      "start": 60.9,
+      "end": 67.62,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_ybneth_clap",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 34,
+      "face_lock": {
+        "max_frame": 35,
+        "ellipse": [
+          0.578,
+          0.268,
+          0.068,
+          0.04
+        ],
+        "track_box": [
+          0.47,
+          0.2,
+          0.69,
+          0.34
+        ],
+        "min_corr": 0.45
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4506,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO jumping out of frame, strictly NO overexposed whiteout. Kinetic dark-fantasy AAA CGI vertical night combat continuation of the exact starting frame in the Verno forest clearing: massive ancient treefolk guardian Y'bneth stands rock-steady centered in upper midground with his sculpted oak face and glowing emerald eyes sharp as two sweeping walls of glowing emerald-vine branches slam inward from left and right toward center, pulling and slamming the panicked flame-mage and horned Abyssal Commander together in a swirling shockwave of glowing green leaves, dust, and crushed fire sparks.",
+      "lines": [
+        {
+          "id": "l10_yb",
+          "cast_key": "ybneth",
+          "speaker": "Y'bneth",
+          "start": 61.2,
+          "duration": 6.06,
+          "mood": "Sôi nổi uy lực đầy bản lĩnh gom gọn toàn bộ quân phóng hỏa bằng Thiên Nhiên Vỗ Về",
+          "text": "Đừng chạy tán loạn nữa… để Thiên Nhiên Vỗ Về gom hết các ngươi lại một chỗ!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào 1 — Triệu Hồi Đại Chiêu Hạt Giống Sinh Mệnh: Giấc Mộng Ngàn Thu Khai Mở Kết Giới Rừng (1080p)",
+      "start": 67.62,
+      "end": 76.54,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "natures_realm_summon_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "lines": [
+        {
+          "id": "l11_yb",
+          "cast_key": "ybneth",
+          "speaker": "Y'bneth",
+          "start": 67.92,
+          "duration": 8.26,
+          "mood": "Trầm vang hùng tráng thiêng liêng gọi sức mạnh Tổ Thụ Bình Minh khai mở Hạt Giống Sinh Mệnh",
+          "text": "Ngủ một giấc ngàn thu, đánh thức cả khu rừng… Hạt Giống Sinh Mệnh, khai mở!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào 2 — Cơn Mưa 20 Đợt Hạt Giống Sinh Mệnh Quét Tan Toán Xâm Lược (Im Lặng 3.0s)",
+      "start": 76.54,
+      "end": 79.54,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_ybneth_seeds_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "max_frame": 16,
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "sfx_gain": 0.28,
+      "sfx_offset": 0.12,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4573,
+      "i2v_prompt": "Locked static wide tripod camera with fixed framing and strictly NO zoom-in, strictly NO scene cut, strictly NO camera rotation, strictly NO dark objects flying into lens, controlled dark moonlit forest exposure without screen whiteout. Smooth slow-motion AAA high-fantasy CGI vertical climax continuation of the exact starting frame inside Verno Woods: ancient rooted oak guardian Y'bneth remains firmly planted in the upper center glowing in emerald slumber armor while dozens of luminous golden-emerald Nature's Realm glowing seeds rain swiftly downward from the starry canopy, erupting in sparkling emerald shockwaves and drifting leaves across the forest floor as the horned Abyssal Commander, flame mage, and two shadow raiders reel backward in shock and swirling dust.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào 3 — Zoom Out Toàn Cảnh Rừng Verno Tái Sinh Xanh Mướt Dưới Bình Minh",
+      "start": 79.54,
+      "end": 90.17,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "verno_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l12_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 79.84,
+          "duration": 9.97,
+          "mood": "Trầm ấm sâu lắng đầy xúc động trích dẫn triết lý thời gian của Y'bneth khi rừng Verno tái sinh",
+          "text": "Thời gian công bằng mà cũng thật tàn nhẫn… nhưng chừng nào rễ còn bám đất, rừng Verno sẽ không bao giờ gục ngã."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Mạch Rễ Truyền Hướng Bắc Tới Khe Nứt Vực Thẳm: Lời Đáp Của Nhân Mã Baldum (→ EP46)",
+      "start": 90.17,
+      "end": 105.22,
+      "beat_type": "aftermath",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l13_yb",
+          "cast_key": "ybneth",
+          "speaker": "Y'bneth",
+          "start": 90.47,
+          "duration": 7.41,
+          "mood": "Ấm áp thân tình chan chứa nhớ nhung gửi lời hỏi thăm người bạn tri kỷ trăm năm chưa gặp",
+          "text": "Ở tận Khe Nứt phương Bắc kia… người bạn trăm năm chưa gặp, ông vẫn ổn chứ, Baldum?"
+        },
+        {
+          "id": "l14_bd",
+          "cast_key": "baldum",
+          "speaker": "Baldum",
+          "start": 98.23,
+          "duration": 6.63,
+          "mood": "Trầm vang rắn rỏi kiêu hùng đáp lời bạn cũ từ giữa gió tuyết Khe Nứt phương Bắc",
+          "text": "Đừng lo, Y'bneth… chừng nào ta còn thở, lũ ma tộc đừng hòng chạm vào khu rừng này!"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết Mở Đơn Tuyến (→ Baldum EP46) — Nụ Cười Bình Minh Tin Tưởng Của Đại Thụ Viễn Cổ",
+      "start": 105.22,
+      "end": 110.35,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4509,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic poetic AAA CGI vertical chest-up portrait of ancient oak-bark forest guardian Y'bneth bathed in warm golden dawn sunbeams streaming through emerald Verno Woods canopy (solo guardian in razor-sharp focus, strictly NO background people): Y'bneth keeps his warm expressive oak-bark face and radiant amber-emerald eyes completely steady with a serene trusting heroic smile as tiny glowing golden-green life seeds, sunlit pollen motes, and lush emerald leaves sway gently in the peaceful morning breeze.",
+      "lines": [
+        {
+          "id": "l15_yb",
+          "cast_key": "ybneth",
+          "speaker": "Y'bneth",
+          "start": 105.52,
+          "duration": 4.47,
+          "mood": "Ấm áp vững chãi đầy tin tưởng gửi gắm phương Bắc cho Baldum ngay trước khi cắt đen đột ngột (phát âm rõ tên riêng Verno đọc là Vơ-nô)",
+          "text": "Rừng Verno đã có ta… phần còn lại, trông cậy ở ông đó!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 110.35,
+      "end": 115.15,
+      "beat_type": "ending",
+      "music_theme": "",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "Y'BNETH — ĐẠI THỤ VIỄN CỔ",
+    "question": "Bạn ấn tượng nhất sự hy sinh gác giấc mơ phiêu du trồng nên Rừng Verno, đại chiêu Hạt Giống Sinh Mệnh hay tình bạn trăm năm giữa Y'bneth và Nhân Mã Baldum?",
+    "cta": "Đón xem tập tiếp theo Season 3A: Nhân Mã Thần Lực Baldum — Vị thủ vệ ngàn năm canh giữ Khe Nứt Vực Thẳm!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "ĐẠI THỤ BẢO HỘ",
+      "Y'BNETH VERNO"
+    ],
+    "thumbnail_kicker": "AOV · BÌNH NGUYÊN KÝ · SEASON 3A",
+    "summary": "Khác hẳn đồng loại Dân-cây trầm lặng, Đại Thụ Viễn Cổ Y'bneth vốn sôi nổi, tò mò và từng mơ ước bứng rễ chu du khắp Athanor. Thế nhưng vì lời hứa với người bạn tri kỷ Baldum và những sinh linh rừng xanh, ông đã tự nguyện ở lại vun tưới một nhánh rễ Tổ Thụ Bình Minh trên phần mộ bộ tộc nhân mã thành cả Rừng Verno bạt ngàn — giữ yên con đường thương mại cùng Lão Tướng Rourke và lắng nghe nhịp thở rừng Elborne từ Krixi – Eland'orr! Khi toán tiên phong Vực Thẳm phóng hỏa biên giới, Y'bneth thức giấc tung trọn bộ Đất Mẹ, Dây Leo – Cây Đổ, Thiên Nhiên Vỗ Về và Giấc Mộng Ngàn Thu Hạt Giống Sinh Mệnh — đồng thời gửi nhịp rễ cây hướng về phương Bắc gọi tên vị chiến binh nhân mã trăm năm chưa gặp: Baldum!",
+    "alt_titles": [
+      "[Fan-Made] Y'BNETH — Đại Thụ Viễn Cổ: Gác Giấc Mơ Phiêu Du, Hạt Giống Sinh Mệnh & Lời Hẹn Trăm Năm Cùng Baldum! #LienQuanMobile #Shorts",
+      "[Fan-Made] Nguồn Gốc Rừng Verno: Vì Sao Thần Cây Y'bneth Từ Bỏ Ước Mơ Chu Du Để Ở Lại Bảo Vệ Rừng? | AOV Bình Nguyên Ký",
+      "[Fan-Made] Y'bneth & Baldum — Tình Bạn Ngàn Năm Giữa Đại Thụ Viễn Cổ Và Nhân Mã Khe Nứt! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Rừng Verno đã có Y'bneth, còn Khe Nứt phương Bắc đã có Baldum! Bạn thích tính cách sôi nổi hiền hậu của Y'bneth hay khoảnh khắc gọi tên người bạn trăm năm Baldum ở cuối tập hơn?"
+  }
+}

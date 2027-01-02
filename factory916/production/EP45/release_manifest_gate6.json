@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP45",
+  "packaged_at": "2027-01-01T00:17:59+0700",
+  "title": "[Fan-Made] Y'BNETH — Đại Thụ Viễn Cổ: Gác Giấc Mơ Phiêu Du, Hạt Giống Sinh Mệnh & Lời Hẹn Trăm Năm Cùng Baldum! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP45/EP45_Ybneth_DaiThuVienCo_916_FanMade.mp4",
+      "sha256": "31bc986495707ed34647eea8ef5c52eb5a6ecf300e49597b6029df24260a83c1"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP45_Ybneth_DaiThuVienCo_916_FanMade.mp4",
+      "sha256": "31bc986495707ed34647eea8ef5c52eb5a6ecf300e49597b6029df24260a83c1"
+    },
+    "srt": {
+      "path": "factory916/production/EP45/EP45_Ybneth_DaiThuVienCo_916.srt",
+      "sha256": "70d90e4c871ec3d5aafb2ce33266e661023a83dcfebf0f6f4d4474a551b4e7d5"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP45/EP45_cover_1080x1920.jpg",
+      "sha256": "f1d05d3e1ab33547d83f465eaf3813bf381d43fc7630684727bd684174fe886a"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP45/PUBLISH_PACKAGE_EP45.md",
+      "sha256": "6b73d36b8c8cb58b18a62ebcca3ffdf9af2831b1376dad690825bd99f6fe5c33"
+    }
+  }
+}

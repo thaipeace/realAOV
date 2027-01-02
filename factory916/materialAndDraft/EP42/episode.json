@@ -1,0 +1,426 @@
+{
+  "episode_id": "EP42",
+  "slug": "Zill_MaPhongBa_916",
+  "title": "[Fan-Made] ZILL — Ma Phong Ba: Lời Thề Gió Tự Do, Ngàn Năm Tự Trách & Đại Chiêu Phong Ba! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Zill (Ma Phong Ba)",
+  "theme_accent_rgb": [
+    128,
+    246,
+    212
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 98.58,
+  "bgm": "assets/audio/bgm_ep42_zill.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Hẻm Núi Rừng Afata Sau Trận EP41: Đội Tập Kích Vu Hồi Ma Tộc Lao Thẳng Về Tổ Thụ Bình Minh",
+      "start": 0.0,
+      "end": 6.72,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "MA PHONG BA",
+      "lines": [
+        {
+          "id": "l01_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy ma tộc",
+          "start": 0.3,
+          "duration": 6.06,
+          "mood": "Khàn trầm hiểm độc hối thúc quân đánh úp hẻm núi ngay sau khi Tel'Annas vừa thức tỉnh ở EP41",
+          "text": "Nữ Vương vừa tỉnh giấc đã cạn lực rồi — lao qua hẻm núi, cắt đầu ả trước khi kịp trở tay!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Ngọn Cổ Thụ Trong Màn Gió Ngọc: Zill Hiện Hình Chặn Đứng Đội Tập Kích",
+      "start": 6.72,
+      "end": 11.95,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4201,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Moody high-fantasy AAA CGI vertical close-up portrait atop an ancient mossy Primeval Forest branch (solo wind elemental warrior in razor-sharp focus, strictly NO background people): cold chiseled jade-pale wind elemental guardian Zill keeps his face completely steady with glowing emerald-cyan eyes narrowing dangerously beneath his dark emerald-bronze hooded cowl as swirling translucent teal-jade wind ribbons, glowing cyan mist wisps, emerald forest leaves, and the luminous crescent wind blades at his sides shimmer smoothly in the forest gale.",
+      "lines": [
+        {
+          "id": "l02_zl",
+          "cast_key": "zill",
+          "speaker": "Zill",
+          "start": 7.02,
+          "duration": 4.57,
+          "mood": "Trầm lạnh sắc gọn đầy cảnh cáo khi hiện hình giữa làn sương gió chắn trước Tổ Thụ",
+          "text": "Muốn chạm vào Nữ Vương… các ngươi đã hỏi ngọn gió của Rừng Nguyên Sinh chưa?"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức 1.000 Năm Trước: Từ Chối Danh Vị Thủ Hộ Giả & Lập Lời Thề Gió Tự Do Với Tel'Annas",
+      "start": 11.95,
+      "end": 26.29,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l03_ta",
+          "cast_key": "telannas",
+          "speaker": "Tel'Annas",
+          "start": 12.25,
+          "duration": 6.45,
+          "mood": "Trang nghiêm ấm áp đầy trân trọng khi trao ấn chương Thủ Hộ Giả cho Zill sau đại chiến Hắc Ám lần 1",
+          "text": "Ngươi đã chém sạch hàng chục ma tộc… hãy nhận danh vị Thủ Hộ Giả của cánh rừng này, Zill."
+        },
+        {
+          "id": "l04_zl",
+          "cast_key": "zill",
+          "speaker": "Zill",
+          "start": 19.05,
+          "duration": 6.88,
+          "mood": "Trầm tĩnh kiêu hãnh tự do nhưng quyết liệt tuyệt đối trung thành với Nữ Vương Tel'Annas",
+          "text": "Gió tự do không cần xiềng xích danh vị… nhưng khi người cần, ta sẽ xé xác mọi kẻ thù cho người!"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Hồi Đáp EP41 s03 & EP01 Krixi: Ngàn Năm Không Ăn Không Ngủ Tự Trách Bên Kén Pha Lê",
+      "start": 26.29,
+      "end": 39.85,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l05_kx",
+          "cast_key": "krixi",
+          "speaker": "Krixi",
+          "start": 26.59,
+          "duration": 6.0,
+          "mood": "Mềm mại xót xa trầm lắng khi cảm nhận luồng gió lạnh của Zill vẫn lặng lẽ canh gác suốt ngàn năm",
+          "text": "Lại là luồng gió đó… ngàn năm rồi, anh ấy vẫn chẳng chịu rời khỏi đây dù chỉ một đêm."
+        },
+        {
+          "id": "l06_zl",
+          "cast_key": "zill",
+          "speaker": "Zill",
+          "start": 32.94,
+          "duration": 6.55,
+          "mood": "Trầm lạnh nén chặt nỗi day dứt tự trách sâu kín vì không chặn nổi tà khí Volkath cho Nữ Vương",
+          "text": "Ta chẳng cần ăn uống hay nghỉ ngơi… chỉ tự trách vì sao năm đó không chặn nổi tà khí cho người!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Không Chiến Giữa Hẻm Núi Afata: Song Phong Đao Bay Xé Cánh Ma Thú Rồi Xoáy Ngược Thu Về",
+      "start": 39.85,
+      "end": 51.67,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "wind_blade_aerial_1080p",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy ma tộc",
+          "start": 40.15,
+          "duration": 5.54,
+          "mood": "Ngạo mạn cười gằn khinh địch khi thấy Zill đơn độc lao lên giữa bầu trời hẻm núi",
+          "text": "Một con tinh linh gió đơn độc đòi cản cả đội quân trên trời sao? Xé xác nó!"
+        },
+        {
+          "id": "l08_zl",
+          "cast_key": "zill",
+          "speaker": "Zill",
+          "start": 46.04,
+          "duration": 5.27,
+          "mood": "Sắc lạnh kiêu ngạo làm chủ tuyệt đối không trung khi phóng Song Phong Đao khứ hồi cắt đôi ma thú",
+          "text": "Trên không là lãnh địa của ta… Phong Đao, xoay ngược cắt đôi chúng đi!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Mặt Đất Biến Ảo: Khắc Đủ 3 Dấu Ấn Bão Tố & Tung Phong Độn Dịch Chuyển Sát Lưng Địch",
+      "start": 51.67,
+      "end": 57.43,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_zill_windshift",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 34,
+      "face_lock": {
+        "max_frame": 35,
+        "ellipse": [
+          0.512,
+          0.292,
+          0.044,
+          0.032
+        ],
+        "track_box": [
+          0.425,
+          0.232,
+          0.595,
+          0.345
+        ],
+        "min_corr": 0.45
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4255,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO jumping out of frame. Kinetic high-fantasy AAA CGI vertical ground combat continuation of the exact starting frame inside the rocky mossy Afata forest gorge: hooded wind elemental warrior Zill stays poised and firmly hovering in place on the left holding his sharp hooded face and upper torso completely steady while his glowing jade-cyan cyclone lower tail swirls rapidly and his twin curved crescent blades flash with cyan wind arcs, causing the three glowing cyan storm slash marks on the staggering winged demon brute's dark chestplate on the lower-right to flare violently with bursting emerald-cyan wind sparks, swirling forest leaves, and flying gravel dust.",
+      "lines": [
+        {
+          "id": "l09_zl",
+          "cast_key": "zill",
+          "speaker": "Zill",
+          "start": 51.97,
+          "duration": 5.1,
+          "mood": "Lạnh lẽo sắc bén đầy tự tin khi tiếp đất khắc đủ 3 dấu ấn Bão Tố rồi kích hoạt Phong Độn",
+          "text": "Tưởng ta chỉ biết đánh trên trời sao? Đủ ba dấu ấn Bão Tố… Phong Độn!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 3 — Lật Kèo Độc Tôn: Thân Thể Nguyên Tố Tản Thành Làn Gió Né Sạch Ma Đạn Tuyến Sau",
+      "start": 57.43,
+      "end": 63.17,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_zill_elemental",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 47,
+      "face_lock": {
+        "max_frame": 49,
+        "ellipse": [
+          0.526,
+          0.214,
+          0.056,
+          0.042
+        ],
+        "track_box": [
+          0.425,
+          0.145,
+          0.615,
+          0.275
+        ],
+        "min_corr": 0.45,
+        "skip_frames": [
+          19,
+          20
+        ]
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4206,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Kinetic dark-fantasy AAA CGI vertical combat continuation of the exact starting frame beside the mossy canyon cliff wall: wind elemental assassin Zill keeps his sharp hooded face and glowing emerald eyes completely steady while crossing his luminous twin crescent wind blades as swirling crimson-violet abyssal magic bolts fired by the panicked hooded dark mage below streak harmlessly straight through Zill's translucent dispersing jade-cyan wind-mist torso amid glowing emerald sparks and rushing canyon mist.",
+      "lines": [
+        {
+          "id": "l10_zl",
+          "cast_key": "zill",
+          "speaker": "Zill",
+          "start": 57.73,
+          "duration": 5.08,
+          "mood": "Khinh miệt lạnh tanh bình thản khi hóa làn gió luồn qua loạt ma đạn hắc ám",
+          "text": "Chém vào hư không à? Ma thuật của các ngươi còn chậm hơn cả tiếng lá rơi!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào 1 — Triệu Hồi Đại Chiêu Phong Ba Giữa Cột Lốc Xanh Ngọc Cuộn Lên Tận Mây (1080p)",
+      "start": 63.17,
+      "end": 69.48,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "tempest_hurricane_summon_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "lines": [
+        {
+          "id": "l11_zl",
+          "cast_key": "zill",
+          "speaker": "Zill",
+          "start": 63.47,
+          "duration": 5.65,
+          "mood": "Hùng tráng quyết liệt vang vọng giữa cuồng phong khi trả lời thề ngàn năm bằng chiêu cuối Phong Ba",
+          "text": "Ngàn năm nợ Nữ Vương một lời thề… hôm nay trả bằng cơn cuồng phong này! Phong Ba!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào 2 — Cuồng Phong Phong Ba Không Thể Khóa Mục Tiêu Xé Nát Cả Đội Tập Kích (Im Lặng 3.0s)",
+      "start": 69.48,
+      "end": 72.48,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_zill_tornado_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "sfx_gain": 0.28,
+      "sfx_offset": 0.12,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4273,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, controlled dramatic forest exposure without screen whiteout. Slow-motion AAA dark-fantasy CGI vertical climax continuation of the exact starting frame inside the Afata forest gorge: a colossal swirling jade-emerald and platinum tornado vortex slashes rapidly in razor-sharp glowing crescent wind-blade arcs through the armored winged demon brutes and the hooded dark mage, hurling shattered black iron armor fragments, cracked shields, torn dark cloaks, glowing cyan wind sparks, and emerald forest leaves dramatically outward through dense swirling mist while mossy cliffs remain clearly visible on both sides.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào 3 — Zoom Out Toàn Cảnh Hẻm Núi Afata Yên Bão Với Khiên Giáp Ma Tộc Vỡ Vụn",
+      "start": 72.48,
+      "end": 81.35,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "zill_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l12_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 72.78,
+          "duration": 8.21,
+          "mood": "Trầm ấm sử thi đầy kính nể khi khắc họa uy danh không thể khóa mục tiêu của Ma Phong Ba",
+          "text": "Không thể khóa mục tiêu, không ai kịp nhìn rõ hình bóng… chỉ còn lại vết chém lạnh băng của Ma Phong Ba."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Cửa Hẻm Núi Rung Chuyển: Bóng Khổng Lồ Lumburr Nghiền Tàn Quân & Zill Chế Giễu (→ EP43 Lumburr)",
+      "start": 81.35,
+      "end": 87.89,
+      "beat_type": "aftermath",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l13_zl",
+          "cast_key": "zill",
+          "speaker": "Zill",
+          "start": 81.65,
+          "duration": 5.88,
+          "mood": "Điềm tĩnh pha chút châm biếm lạnh lùng đặc trưng khi lướt gió nhìn Lumburr nện sập tàn quân ma tộc",
+          "text": "Tới chậm rồi, tảng đá già… đánh đấm kiểu gì mà nặng nề cồng kềnh vậy, Lumburr?"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở (S3A [3/11] → EP43 Lumburr) — Tuyên Ngôn Gió Tự Do Canh Gác Bình Minh Tổ Thụ",
+      "start": 87.89,
+      "end": 93.78,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4209,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic poetic AAA CGI vertical close-up portrait high above the sunlit dawn clouds overlooking the distant Primeval Forest World Tree (solo wind elemental character, strictly NO background people): cold chiseled wind guardian Zill holds his face and luminous emerald-cyan eyes completely steady with a quiet resolute softness as warm golden dawn rays pierce the mist behind him and glowing jade wind wisps, floating leaves, and shimmering teal energy particles drift gracefully across his dark emerald hood and shoulders.",
+      "lines": [
+        {
+          "id": "l14_zl",
+          "cast_key": "zill",
+          "speaker": "Zill",
+          "start": 88.19,
+          "duration": 5.14,
+          "mood": "Trầm dịu kiên định sâu lắng đầy trung thành tuyệt đối ngay trước khi tan vào gió và cắt đen đột ngột",
+          "text": "Gió tự do không cần danh vị… chỉ cần Nữ Vương bình yên."
+        }
+      ],
+      "max_frame": 40
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 93.78,
+      "end": 98.58,
+      "beat_type": "ending",
+      "music_theme": "",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "ZILL — MA PHONG BA",
+    "question": "Bạn ấn tượng pha Song Phong Đao không chiến, chuỗi Bão Tố + Phong Độn áp sát hay đại chiêu Phong Ba không thể khóa mục tiêu của Zill hơn?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — Đón xem Season 3A Tập 4/11: Khổng Lồ Đá Lumburr — Bức Tường Đại Địa Afata!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "LỜI THỀ NGÀN NĂM",
+      "MA PHONG BA ZILL"
+    ],
+    "thumbnail_kicker": "SEASON 3A · TẬP 3/11 · RỪNG AFATA",
+    "summary": "Tập 3/11 của Season 3A: Rừng Nguyên Sinh Afata — nối thẳng ngay sau trận thức tỉnh của Nữ Vương Tel'Annas (EP41)! Từng từ chối danh vị Thủ Hộ Giả vì gió tự do không chịu xiềng xích, hóa thân nguyên tố gió Zill vẫn lặng lẽ không ăn không ngủ, tự trách mình suốt 1.000 năm bên kén pha lê của Nữ Vương. Khi đội tập kích vu hồi Vực Hỗn Mang lao qua hẻm núi nhắm vào Tổ Thụ, Ma Phong Ba hiện hình trình diễn trọn bộ kỹ năng Phong Đao khứ hồi trên không, 3 dấu ấn Bão Tố + Phong Độn dưới đất, thân thể nguyên tố né sạch ma đạn và đại chiêu Phong Ba không thể khóa mục tiêu — trước khi khẽ trêu chọc dáng vẻ cồng kềnh của Lumburr, mở đường trực tiếp sang EP43 Khổng Lồ Đá Lumburr!",
+    "alt_titles": [
+      "[Fan-Made] ZILL — Ma Phong Ba: Từ Chối Danh Vị Thủ Hộ Giả, Ngàn Năm Canh Kén Tel'Annas & Phong Ba Xé Xác Ma Tộc! #LienQuanMobile #Shorts",
+      "[Fan-Made] Season 3A Rừng Afata: Vì Sao Zill Không Cần Ăn Ngủ & Chê Lumburr Quá Cồng Kềnh? | AOV Bình Nguyên Ký",
+      "[Fan-Made] Ma Phong Ba Zill Làm Chủ Cả Không Chiến Lẫn Mặt Đất — Mở Đường Sang EP43 Lumburr! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Gió tự do không cần danh vị… chỉ cần Nữ Vương bình yên! Bạn có nhận ra cảnh kén pha lê đêm trăng nối khớp y hệt EP41 Tel'Annas & EP01 Krixi không? Đón xem tập tiếp theo EP43 Khổng Lồ Đá Lumburr nhé!"
+  }
+}

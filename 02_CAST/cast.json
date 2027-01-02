@@ -424,6 +424,78 @@
       "style": "Giọng nam quái vật khổng lồ miền Nam cực trầm dày khàn đục, chậm rãi rợn gáy và vang vọng từ hố sâu địa ngục của Kẻ Phàm Ăn luôn bị dày vò bởi cơn đói linh hồn bất tận; phát âm chuẩn phương ngữ miền Nam, giữ cố định một tông giọng duy nhất.",
       "subtitle_rgb": [152, 255, 198],
       "af": "highpass=f=58,equalizer=f=120:width_type=o:width=1.2:g=2.8,aecho=0.85:0.78:48|96:0.24|0.12,acompressor=threshold=-18dB:ratio=2.5:attack=10:release=120:makeup=2dB,alimiter=limit=0.92"
+    },
+    "telannas": {
+      "label": "Tel'Annas — Nữ Vương Tinh Linh (Hiện tại, cao quý điềm tĩnh uy nghiêm rạng rỡ Sao Mai)",
+      "label_short": "TEL'ANNAS",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "style": "Giọng nữ vương tinh linh miền Nam Sài Gòn khoảng 29 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc thanh thoát cao quý, điềm tĩnh tự tại, ấm áp với đồng đội nhưng sắc lạnh đầy uy nghiêm tối thượng trước ma tộc — đồng nhất tuyệt đối với giọng Zephyr từ ký ức EP01; giữ cố định một tông giọng duy nhất, ngắt nghỉ khoan thai đầy nội lực.",
+      "subtitle_rgb": [248, 240, 186],
+      "af": "highpass=f=76,equalizer=f=185:width_type=o:width=1.2:g=1.8,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    },
+    "zill": {
+      "label": "Zill — Ma Phong Ba / Thân Vệ Nguyên Tố Gió (Nam ~27t, trầm lạnh gọn sắc, điềm tĩnh ít lời đầy sát khí thanh thoát)",
+      "label_short": "ZILL",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Orus",
+      "style": "Giọng nam nguyên tố gió miền Nam Sài Gòn khoảng 27 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc trầm lạnh, gọn sắc, điềm tĩnh ít lời nhưng ẩn chứa sát khí thanh thoát và lòng trung thành tuyệt đối dành cho Nữ Vương Tel'Annas; giữ cố định một tông giọng duy nhất, ngắt nghỉ sắc bén như lưỡi gió không lên gân sáo rỗng.",
+      "subtitle_rgb": [168, 252, 232],
+      "af": "highpass=f=74,equalizer=f=175:width_type=o:width=1.2:g=1.9,aecho=0.88:0.78:32|68:0.14|0.07,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    },
+    "lumburr": {
+      "label": "Lumburr — Khổng Lồ Đá / Hóa Thân Đất Mẹ (Cực trầm ấm rền vang cổ xưa, điềm tĩnh uy nghiêm bất khuất)",
+      "label_short": "LUMBURR",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Sadaltager",
+      "style": "Giọng nam cổ đại khổng lồ miền Nam Sài Gòn cực trầm ấm, khoan thai, trầm ổn uy nghiêm và cộng hưởng sâu lắng như tiếng núi đá chuyển mình của hóa thân Đất Mẹ; phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, điềm tĩnh chính trực giàu lòng che chở — tuyệt đối KHÔNG gào thét khàn đục kiểu quái vật hung tợn; giữ cố định một tông giọng duy nhất, ngắt nghỉ nặng ký vững chãi như ngọn núi.",
+      "subtitle_rgb": [255, 224, 158],
+      "af": "highpass=f=56,equalizer=f=115:width_type=o:width=1.2:g=2.6,aecho=0.86:0.78:42|86:0.20|0.10,acompressor=threshold=-18dB:ratio=2.5:attack=10:release=120:makeup=2dB,alimiter=limit=0.92"
+    },
+    "elandorr": {
+      "label": "Eland'orr — Du Hiệp Tinh Linh (Nam ~24t, thanh tao ấm mượt giàu chất thơ, sâu lắng nỗi cô độc mà kiên định)",
+      "label_short": "ELAND'ORR",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Enceladus",
+      "style": "Giọng nam tinh linh trẻ miền Nam Sài Gòn khoảng 24 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc ấm mượt thanh tao, giàu chất thơ nghệ sĩ pha chút sâu lắng cô độc dịu dàng nhưng cực kỳ bình tĩnh và kiên định khi bảo vệ linh hồn và đồng đội; giữ cố định một tông giọng duy nhất, tiết tấu mềm mại truyền cảm.",
+      "subtitle_rgb": [164, 248, 255],
+      "af": "highpass=f=76,equalizer=f=185:width_type=o:width=1.2:g=1.8,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=110:makeup=2dB,alimiter=limit=0.92"
+    },
+    "richter": {
+      "label": "Richter — Thợ Săn Quỷ Đời Đầu (Nam ~38t, trầm khàn phong trần từng trải, cảnh giác mà thật thà trọng nghĩa khí)",
+      "label_short": "RICHTER",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Algenib",
+      "style": "Giọng nam kiếm sĩ trung niên miền Nam Sài Gòn khoảng 38 tuổi, phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, âm sắc trầm hơi khàn phong trần sương gió từng trải của cựu Thợ Săn Quỷ mang đầy vết thương lòng, ban đầu cảnh giác lạnh lùng nhưng ẩn chứa sự chân thành, ấm áp và nghĩa khí sâu sắc; tuyệt đối KHÔNG gào thét kiểu quái vật; giữ cố định một tông giọng duy nhất.",
+      "subtitle_rgb": [236, 224, 198],
+      "af": "highpass=f=70,equalizer=f=155:width_type=o:width=1.2:g=2.0,acompressor=threshold=-18dB:ratio=2.5:attack=9:release=115:makeup=2dB,alimiter=limit=0.92"
+    },
+    "ybneth": {
+      "label": "Y'bneth — Đại Thụ Viễn Cổ / Thần Cây Rừng Verno (Trầm ấm vang gỗ nhưng sôi nổi, hiền hậu, dí dỏm giàu sức sống)",
+      "label_short": "Y'BNETH",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Iapetus",
+      "style": "Giọng nam thần cây cổ thụ miền Nam Sài Gòn trầm ấm vang rền chất gỗ nhưng tuyệt đối KHÔNG trầm lặng khô cứng: cực kỳ sôi nổi, hiền hậu, hóm hỉnh ấm áp và tràn đầy sức sống thân thiện khi trò chuyện cùng bạn bè, nhưng khi bảo vệ rừng Verno thì vang rền khí phách vững chãi uy nghiêm của vị Đại Thụ 263cm; phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, giữ cố định một tông giọng duy nhất.",
+      "subtitle_rgb": [176, 255, 186],
+      "af": "highpass=f=62,equalizer=f=135:width_type=o:width=1.2:g=2.2,aecho=0.88:0.80:34|72:0.12|0.06,acompressor=threshold=-18dB:ratio=2.5:attack=9:release=115:makeup=2dB,alimiter=limit=0.92"
+    },
+    "baldum": {
+      "label": "Baldum — Nhân Mã Thần Lực (Nam chiến binh cổ đại, cực trầm vang thép đá, rắn rỏi chính trực hào khí ngàn năm)",
+      "label_short": "BALDUM",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Alnilam",
+      "style": "Giọng nam chiến binh nhân mã cổ đại miền Nam Sài Gòn cực trầm vang rắn rỏi như thép đá, chính trực, kiêu hùng và nặng tình bộ tộc của vị thủ vệ nghìn năm canh giữ Khe Nứt Vực Thẳm; phát âm chuẩn phương ngữ miền Nam xuyên suốt mọi câu, nói dứt khoát uy lực trầm ổn, giữ cố định một tông giọng duy nhất.",
+      "subtitle_rgb": [255, 226, 156],
+      "af": "highpass=f=60,equalizer=f=130:width_type=o:width=1.2:g=2.3,aecho=0.87:0.78:36|76:0.14|0.07,acompressor=threshold=-18dB:ratio=2.5:attack=9:release=115:makeup=2dB,alimiter=limit=0.92"
+    },
+    "krizzix": {
+      "label": "Krizzix — Tư Tế Ẩn Thân / Tắc Kè Rừng Verno (Lanh lợi, lười biếng hay càu nhàu hài hước nhưng trọng lời hứa)",
+      "label_short": "KRIZZIX",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Puck",
+      "style": "Giọng nam trẻ lanh lợi miền Nam Sài Gòn kiểu chú tinh linh tắc kè nhỏ nhắn tinh nghịch, hơi uể oải lười biếng hay càu nhàu hài hước nhưng chân thành và cực kỳ trọng lời hứa với bạn thân Y'bneth; phát âm chuẩn phương ngữ miền Nam tự nhiên sống động, giữ cố định một tông giọng duy nhất.",
+      "subtitle_rgb": [178, 255, 198],
+      "af": "highpass=f=84,equalizer=f=215:width_type=o:width=1.2:g=1.7,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=105:makeup=2dB,alimiter=limit=0.92"
     }
   }
 }

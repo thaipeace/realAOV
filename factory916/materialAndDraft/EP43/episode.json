@@ -1,0 +1,422 @@
+{
+  "episode_id": "EP43",
+  "slug": "Lumburr_KhongLoDa_916",
+  "title": "[Fan-Made] LUMBURR — Khổng Lồ Đá: Ý Chí Đất Mẹ, Bức Tường Liên Minh & Long Trời Lở Đất! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Lumburr (Khổng Lồ Đá)",
+  "theme_accent_rgb": [
+    248,
+    194,
+    98
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 124.09,
+  "bgm": "assets/audio/bgm_ep43_lumburr.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Cửa Hẻm Núi Afata Sau EP42 s08: Zill Lướt Gió Báo Tin Cánh Quân Thiết Giáp Thứ Hai Của Vực Hỗn Mang",
+      "start": 0.0,
+      "end": 7.54,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "KHỔNG LỒ ĐÁ",
+      "lines": [
+        {
+          "id": "l01_zl",
+          "cast_key": "zill",
+          "speaker": "Zill",
+          "start": 0.3,
+          "duration": 6.88,
+          "mood": "Lạnh lẽo điềm tĩnh pha chút trêu chọc nối thẳng từ EP42 s08 khi thấy cánh quân thiết giáp Vực Hỗn Mang tràn xuống",
+          "text": "Phía sau vẫn còn một cánh quân thiết giáp… chậm chạp cồng kềnh như ông có cản nổi không, tảng đá già?"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Cận Cảnh Gương Mặt Đá Rêu Cổ Đại: Đôi Mắt Hổ Phách Của Đất Mẹ Bừng Sáng",
+      "start": 7.54,
+      "end": 17.02,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4301,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Majestic dark-fantasy AAA CGI vertical close-up portrait inside the rocky mossy Afata forest gorge (solo ancient Earth Elemental colossus in razor-sharp focus, strictly NO background people): weathered craggy granite colossus Lumburr holds his noble sculpted mossy stone face completely steady as his warm glowing amber-gold eyes brighten with ancient resolve, warm golden-amber magma ley-line veins pulse steadily across his broad granite shoulders, and fine golden rock dust and emerald leaves drift gently upward around his massive stone form.",
+      "lines": [
+        {
+          "id": "l02_lb",
+          "cast_key": "lumburr",
+          "speaker": "Lumburr",
+          "start": 7.84,
+          "duration": 8.82,
+          "mood": "Trầm ấm khoan thai vững chãi như núi đá đáp trả nhẹ nhàng lời trêu chọc của Zill",
+          "text": "Gió chỉ biết lướt qua… còn núi đá sinh ra là để chặn bão. Để ta lo phía này."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức Ngàn Năm: Luật Tự Nhiên Không Can Dự Vào Chiến Tranh Người Và Thú",
+      "start": 17.02,
+      "end": 34.71,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 17.32,
+          "duration": 8.01,
+          "mood": "Trầm ấm sử thi trang nghiêm kể về hàng nghìn năm trung lập tôn trọng quy luật tự nhiên của Lumburr",
+          "text": "Ngàn năm canh giữ Đất Mẹ, hóa thân nguyên tố Thổ chưa từng xen vào chiến tranh giữa Người và Thú."
+        },
+        {
+          "id": "l04_lb",
+          "cast_key": "lumburr",
+          "speaker": "Lumburr",
+          "start": 25.68,
+          "duration": 8.67,
+          "mood": "Điềm đạm cổ xưa siêu thoát khi đứng trên đỉnh núi quan sát quy luật sinh tồn của tự nhiên",
+          "text": "Kẻ mạnh sống sót… đó là quy luật của tự nhiên. Ta không can dự vào ân oán phàm trần."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Bước Ngoặt: Lửa Địa Ngục Phản Tự Nhiên Thiêu Rụi Rừng Xanh Khiến Ngọn Núi Bước Ra",
+      "start": 34.71,
+      "end": 52.27,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l05_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 35.01,
+          "duration": 9.01,
+          "mood": "Trầm hùng bi tráng khi lửa Địa Ngục hủy diệt đất lành buộc ngọn núi ngàn năm rời khỏi im lặng",
+          "text": "Nhưng khi lửa Địa Ngục thiêu rụi mọi sinh linh và bẻ gãy quy luật đất trời… ngọn núi ngàn năm đã bước ra."
+        },
+        {
+          "id": "l06_lb",
+          "cast_key": "lumburr",
+          "speaker": "Lumburr",
+          "start": 44.37,
+          "duration": 7.54,
+          "mood": "Trầm rền uy nghiêm kiên quyết không dung thứ kẻ phá hủy Đất Mẹ và tự nhiên",
+          "text": "Bọn chúng hủy diệt cả Đất Mẹ… ta phải quét sạch mọi kẻ dám nghịch lại tự nhiên!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Bức Tường Hộ Mệnh: Nội Tại Ỷ Mạnh Vệ Yếu Che Chắn Nữ Tinh Linh Bị Thương",
+      "start": 52.27,
+      "end": 66.8,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "earth_bastion_protect_1080p",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy ma tộc",
+          "start": 52.57,
+          "duration": 5.89,
+          "mood": "Ngạo mạn khinh thường khi xua đội thiết giáp vung rìu đánh vào Lumburr đang che cho tinh linh",
+          "text": "Một đống đá vụn cổ lỗ sĩ đòi làm lá chắn cho lũ tinh linh sao? Đập nát nó!"
+        },
+        {
+          "id": "l08_lb",
+          "cast_key": "lumburr",
+          "speaker": "Lumburr",
+          "start": 58.81,
+          "duration": 7.63,
+          "mood": "Ấm áp trầm ổn đầy chở che vững như bàn thạch khi kích hoạt giáp đá Ỷ Mạnh Vệ Yếu",
+          "text": "Đứng sau lưng ta… chừng nào ta còn đứng đây, lớp giáp của Đất Mẹ sẽ giữ mạng cho ngươi!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Chấn Động Sơn Hà: Chiêu 1 Đất Bằng Dậy Sóng Hất Tung Tuyến Đầu Thiết Giáp",
+      "start": 66.8,
+      "end": 75.99,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_lumburr_shatter",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 48,
+      "face_lock": {
+        "max_frame": 49,
+        "ellipse": [
+          0.498,
+          0.34,
+          0.068,
+          0.056
+        ],
+        "track_box": [
+          0.415,
+          0.27,
+          0.58,
+          0.405
+        ],
+        "min_corr": 0.45
+      },
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4355,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO glowing spheres, fireballs, or giant glowing blobs. Kinetic high-fantasy AAA CGI vertical ground combat continuation of the exact starting frame on the rocky mossy Afata forest trail: colossal weathered grey-granite Earth Elemental Lumburr keeps his solid stone body, sculpted face, and dark grey rocky right fist firmly planted and unchanged in shape on the cracked ground while thin natural golden cracks shimmer along the broken forest floor, tossing sharp grey stone splinters, swirling brown dust clouds, and green leaves forcefully backward as the two dark-iron armored horned abyssal demon brutes on the lower-right stumble and recoil backward.",
+      "lines": [
+        {
+          "id": "l09_lb",
+          "cast_key": "lumburr",
+          "speaker": "Lumburr",
+          "start": 67.1,
+          "duration": 8.53,
+          "mood": "Trầm vang đầy uy lực nặng ký như núi đè khi tung chiêu 1 Đất Bằng Dậy Sóng",
+          "text": "Cồng kềnh ư? Nếm thử sức nặng của hàng vạn năm đất đá đi — Đất Bằng Dậy Sóng!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 3 — Lật Kèo Độc Tôn: Chiêu 2 Bất Khả Cản Phá Húc Xuyên Mưa Ma Hỏa Tuyến Sau",
+      "start": 75.99,
+      "end": 84.52,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_lumburr_rampage",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 48,
+      "face_lock": {
+        "max_frame": 49,
+        "ellipse": [
+          0.445,
+          0.285,
+          0.058,
+          0.05
+        ],
+        "track_box": [
+          0.37,
+          0.22,
+          0.52,
+          0.345
+        ],
+        "min_corr": 0.45
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4306,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO jumping out of frame. Kinetic dark-fantasy AAA CGI vertical combat continuation of the exact starting frame across the misty mossy clearing: colossal mossy granite guardian Lumburr keeps his sculpted stone face and glowing amber eyes rock-steady braced behind his massive glowing golden-amber earth shield aura as crimson-violet abyssal hellfire bolts fired by the panicked hooded skeletal dark mage in the lower-right shatter harmlessly into golden sparks against Lumburr's luminous granite shoulder barrier amid swirling dust, flying moss, and seismic glowing floor cracks.",
+      "lines": [
+        {
+          "id": "l10_lb",
+          "cast_key": "lumburr",
+          "speaker": "Lumburr",
+          "start": 76.29,
+          "duration": 7.87,
+          "mood": "Bất khuất hào hùng kiên định không lay chuyển khi húc xuyên màn ma hỏa bằng Bất Khả Cản Phá",
+          "text": "Lửa tà ma đòi chặn một ngọn núi đang lao tới sao? Bất Khả Cản Phá!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào 1 — Triệu Hồi Đại Chiêu Long Trời Lở Đất Giữa Dòng Địa Mạch Vàng Rực (1080p)",
+      "start": 84.52,
+      "end": 94.17,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "earth_splitter_summon_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "lines": [
+        {
+          "id": "l11_lb",
+          "cast_key": "lumburr",
+          "speaker": "Lumburr",
+          "start": 84.82,
+          "duration": 8.99,
+          "mood": "Hùng tráng vang dội uy quyền cổ xưa tối thượng khi đọc tuyên ngôn kinh điển triệu hồi Long Trời Lở Đất",
+          "text": "Tro tàn về tro tàn… cát bụi về cát bụi! Long Trời Lở Đất!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào 2 — Đại Khe Nứt Nham Thạch Long Trời Lở Đất Xé Toạc Hẻm Núi (Im Lặng 3.0s)",
+      "start": 94.17,
+      "end": 97.17,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_lumburr_quake_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "sfx_gain": 0.3,
+      "sfx_offset": 0.1,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4373,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, controlled dramatic dark-forest exposure without screen whiteout. Slow-motion AAA dark-fantasy CGI vertical climax continuation of the exact starting frame inside the rocky mossy Afata forest gorge: the colossal blazing golden-amber tectonic magma faultline rips wider straight down the canyon floor erupting massive glowing granite rock spires upward while the horned Abyssal Demon Commander, two dark-iron armored demon brutes, and the hooded dark mage tumble violently skyward in slow-motion amid flying dark armor shards, cracked shields, boulders, golden magma embers, and rising dust clouds while dark mossy canyon cliffs remain clearly visible on both sides.",
+      "lines": [],
+      "max_frame": 22
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào 3 — Zoom Out Toàn Cảnh Biên Giới Rừng Nguyên Sinh Afata Yên Bình Dưới Nắng Sớm",
+      "start": 97.17,
+      "end": 105.52,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "lumburr_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l12_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 97.47,
+          "duration": 7.69,
+          "mood": "Trầm ấm hào hùng kính nể tôn vinh bức tường phòng thủ đáng tin cậy nhất của Liên Minh",
+          "text": "Mỗi bước chân là một trận địa chấn… bức tường đáng tin cậy nhất của Liên Minh chưa từng biết lùi bước."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Bìa Rừng Elborne Hoàng Hôn: Đèn Linh Hồn Thanh Tẩy Vết Nứt Tà Khí & Bóng Eland'orr (→ EP44 Eland'orr)",
+      "start": 105.52,
+      "end": 112.41,
+      "beat_type": "aftermath",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l13_nt",
+          "cast_key": "nu_tu_te",
+          "speaker": "Nữ tư tế tinh linh",
+          "start": 105.82,
+          "duration": 6.23,
+          "mood": "Thanh tao trang nghiêm xen chút lo lắng khẩn trương khi phát hiện vết nứt tà khí rỉ ra cần Đèn Linh Hồn thanh tẩy",
+          "text": "Mặt đất đã yên… nhưng vết nứt tà khí vẫn còn rỉ ra — mau đưa Đèn Linh Hồn lại thanh tẩy!"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở (S3A [4/11] → EP44 Eland'orr) — Lời Thề Ngọn Núi Bất Diệt Dưới Nắng Bình Minh",
+      "start": 112.41,
+      "end": 119.29,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4309,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic majestic AAA CGI vertical close-up portrait overlooking the sunlit emerald mountains of Afata at golden dawn (solo ancient Earth Elemental colossus, strictly NO background people): noble weathered mossy-granite guardian Lumburr keeps his sculpted stone face and warm glowing amber-gold eyes completely steady gazing serenely forward as golden morning sunbeams stream across the misty emerald peaks behind him and glowing warm golden pollen motes, delicate forest leaves, and soft luminous earth aura particles drift calmly past his moss-covered granite shoulders.",
+      "lines": [
+        {
+          "id": "l14_lb",
+          "cast_key": "lumburr",
+          "speaker": "Lumburr",
+          "start": 112.71,
+          "duration": 6.13,
+          "mood": "Trầm ấm vững chãi bất khuất tuyệt đối ngay trước khi cắt đen đột ngột",
+          "text": "Chừng nào mặt đất còn đây… chẳng kẻ nào bước qua được ta."
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 119.29,
+      "end": 124.09,
+      "beat_type": "ending",
+      "music_theme": "",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "LUMBURR — KHỔNG LỒ ĐÁ",
+    "question": "Bạn ấn tượng lớp giáp Đất Mẹ Ỷ Mạnh Vệ Yếu, cú húc Bất Khả Cản Phá xuyên ma hỏa hay đại chiêu Long Trời Lở Đất xé toạc hẻm núi của Lumburr hơn?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — Đón xem Season 3A Tập 5/11: Eland'orr — Tiếng Đàn Đèn Linh Hồn!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "Ý CHÍ ĐẤT MẸ",
+      "KHỔNG LỒ ĐÁ LUMBURR"
+    ],
+    "thumbnail_kicker": "SEASON 3A · TẬP 4/11 · RỪNG AFATA",
+    "summary": "Tập 4/11 của Season 3A: Rừng Nguyên Sinh Afata — nối thẳng 1 giây sau lời trêu chọc của Ma Phong Ba Zill (EP42)! Hàng nghìn năm canh giữ Đất Mẹ, hóa thân nguyên tố Thổ Lumburr sống theo quy luật tự nhiên và chưa từng xen vào xung đột giữa Người và Thú. Chỉ khi lửa Địa Ngục thiêu rụi đất lành, ngọn núi đá cổ đại mới bước ra trở thành bức tường đáng tin cậy nhất của Liên Minh — kích hoạt Ỷ Mạnh Vệ Yếu che chở tinh linh bị thương, nện Đất Bằng Dậy Sóng, húc Bất Khả Cản Phá xuyên mưa ma hỏa và xé toạc chiến trường bằng Long Trời Lở Đất! Nhưng vết nứt tà khí còn rỉ lại ở bìa rừng Elborne buộc tinh linh phải mang Đèn Linh Hồn ra thanh tẩy, mở đường trực tiếp sang EP44 Eland'orr!",
+    "alt_titles": [
+      "[Fan-Made] LUMBURR — Khổng Lồ Đá: Vì Sao Không Xen Vào Chiến Tranh Người–Thú & Đại Chiêu Long Trời Lở Đất! #LienQuanMobile #Shorts",
+      "[Fan-Made] Season 3A Rừng Afata: Bức Tường Đất Mẹ Lumburr Đáp Trả Zill & Mở Đường Sang Đèn Linh Hồn Eland'orr! | AOV Bình Nguyên Ký",
+      "[Fan-Made] Khổng Lồ Đá Lumburr — Tro Tàn Về Tro Tàn, Quét Sạch Quân Vực Hỗn Mang! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Chừng nào mặt đất còn đây… chẳng kẻ nào bước qua được ta! Bạn thấy pha đáp trả Zill của tảng đá già Lumburr ngầu cỡ nào? Đón xem tập tiếp theo EP44 Eland'orr — Tiếng Đàn Đèn Linh Hồn nhé!"
+  }
+}

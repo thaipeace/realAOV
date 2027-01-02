@@ -1,0 +1,27 @@
+{
+  "episode_id": "S2D_MOVIE",
+  "packaged_at": "2026-12-30T09:39:36+0700",
+  "title": "[Fan-Made] SEASON 2D MOVIE — Hậu Trường Vực Hỗn Mang: Đêm Hỗn Loạn Tầng Sâu Lokheim | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory169/production/S2D_MOVIE/S2D_MOVIE_Season2D_HauTruongVucHonMang_DemHonLoanTangSau_169_FanMade.mp4",
+      "sha256": "d070cf981637641a57542cfc6331558e7d746689f283b0992af566c665bae4a3"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_VIDEOS/S2D_MOVIE_Season2D_HauTruongVucHonMang_DemHonLoanTangSau_169_FanMade.mp4",
+      "sha256": "d070cf981637641a57542cfc6331558e7d746689f283b0992af566c665bae4a3"
+    },
+    "srt": {
+      "path": "factory169/production/S2D_MOVIE/S2D_MOVIE_Season2D_HauTruongVucHonMang_DemHonLoanTangSau_169.srt",
+      "sha256": "f1269e9da1cc94223f589a50b3fb01163a4d3656bc688e4e32da4c4f06776ad9"
+    },
+    "thumbnail": {
+      "path": "factory169/production/S2D_MOVIE/S2D_MOVIE_thumbnail_1280x720.jpg",
+      "sha256": "e49b59bbed17a8e55a65673286565185b81b25c0ac99b7786589383219e3df97"
+    },
+    "publish_package": {
+      "path": "factory169/production/S2D_MOVIE/PUBLISH_PACKAGE_S2D_MOVIE.md",
+      "sha256": "b3bc06c22fbf2351360bad14345adcae898c2c623cced675dca292b5ba1cd6ff"
+    }
+  }
+}

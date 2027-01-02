@@ -1,0 +1,13 @@
+{
+  "episode_id": "S2D_MOVIE",
+  "approved_by": "User",
+  "note": "Approved Gate 5 Staging for S2D_MOVIE 16:9 Full HD (353.33s, 26 scenes, 8 MLX Wan2.2 I2V + Multi-Face Face-Lock QC, 36 Gemini TTS lines, 100% canon causal chain).",
+  "timestamp": "2026-12-30T09:39:27+0700",
+  "episode_json_sha256": "899d560e55339686013cae1e7eae4bdde3c5c586450d9e89bc44f5655f247d79",
+  "staging_mp4_sha256": "d070cf981637641a57542cfc6331558e7d746689f283b0992af566c665bae4a3",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

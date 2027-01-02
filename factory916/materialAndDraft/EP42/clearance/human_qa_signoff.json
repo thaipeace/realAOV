@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP42",
+  "approved_by": "Chủ kênh",
+  "note": "Approved Staging",
+  "timestamp": "2026-12-31T10:19:14+0700",
+  "episode_json_sha256": "79495c006f351286a6505273934950746a288ad46b88946503f3151ba9cd4770",
+  "staging_mp4_sha256": "bf2ba0400f97a5a59c9f3c75bad74a96c5e85d88dd87f4744d8f0a9545b7a57b",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

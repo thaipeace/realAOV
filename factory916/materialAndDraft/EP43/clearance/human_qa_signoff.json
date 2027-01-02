@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP43",
+  "approved_by": "Chủ kênh",
+  "note": "Approved Staging",
+  "timestamp": "2026-12-31T14:22:32+0700",
+  "episode_json_sha256": "078e6ec052098067e1748b7d1abf83c8bd7822ebe5a0e895298bb5dfe0bfae13",
+  "staging_mp4_sha256": "5efa3230df256726dbc6425ffe2828a2d2b1c08603a985df97f0258867ef6c30",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

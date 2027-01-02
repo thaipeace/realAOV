@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP41",
+  "packaged_at": "2026-12-30T11:46:49+0700",
+  "title": "[Fan-Made] TEL'ANNAS — Nữ Vương Tinh Linh: Giấc Ngủ Ngàn Năm, Mũi Tên Xuyên Tim Volkath & Hỗn Mang Tiễn! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP41/EP41_TelAnnas_NuVuongTinhLinh_916_FanMade.mp4",
+      "sha256": "4da4b847da6b3a2d297aa53e1f52e700bac640e6f44252f9f35403caeea019eb"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP41_TelAnnas_NuVuongTinhLinh_916_FanMade.mp4",
+      "sha256": "4da4b847da6b3a2d297aa53e1f52e700bac640e6f44252f9f35403caeea019eb"
+    },
+    "srt": {
+      "path": "factory916/production/EP41/EP41_TelAnnas_NuVuongTinhLinh_916.srt",
+      "sha256": "12465171d04f4208c99474d9a6f53171f94d3f5a395ebe238529c5cab4b72e46"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP41/EP41_cover_1080x1920.jpg",
+      "sha256": "51017db8aeb4d8bfe4afe73a57035cdd171db7c0cb35f19b6653a949b4114d91"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP41/PUBLISH_PACKAGE_EP41.md",
+      "sha256": "eae9a4403fa8d6a69aa1d514e8f2a167b27503fc871d72be7e8303828862e7d4"
+    }
+  }
+}

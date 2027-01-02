@@ -9,7 +9,7 @@ Kiến trúc & cam kết biên tập của **`VẠN CHUYỆN · AOV - BÌNH NGUY
 
 ---
 
-## Các Tập Đã Sản Xuất (`40 / 124` — Mốc Cố Định Vũ Trụ)
+## Các Tập Đã Sản Xuất (`47 / 124` — Mốc Cố Định Vũ Trụ)
 
 | Tập | Tướng chính | Season Playlist chứa tập này | Trạng thái |
 | :-: | :--- | :--- | :--- |
@@ -53,6 +53,13 @@ Kiến trúc & cam kết biên tập của **`VẠN CHUYỆN · AOV - BÌNH NGUY
 | **EP38** | **Mina** *(Nữ Hoàng Lưỡi Hái)* | `S2D` `[4/6]` | ✅ **Gate 6 Production hoàn tất** *(9:16 · Nối thẳng từ Mganga EP37 → Zip)* |
 | **EP39** | **Zip** *(Tiểu Quỷ Quái)* | `S2D` `[5/6]` | ✅ **Gate 6 Production hoàn tất** *(9:16 · Nối thẳng từ Mina EP38 → Grakk)* |
 | **EP40** | **Grakk** *(Kẻ Phàm Ăn)* | `S2D` `[6/6]` | ✅ **Gate 6 Production hoàn tất** *(9:16 · Chốt mùa Season 2D! Mở đường sang Season 3A Afata)* |
+| **EP41** | **Tel'Annas** *(Nữ Vương Tinh Linh)* | `S3A` `[2/11]` | ✅ **Gate 6 Production hoàn tất** *(9:16 · Mở màn Kỷ Nguyên 3 — Nối từ Maloch EP18 & Grakk EP40 → Zill)* |
+| **EP42** | **Zill** *(Ma Phong Ba)* | `S3A` `[3/11]` | ✅ **Gate 6 Production hoàn tất** *(9:16 · Nối từ Tel'Annas EP41 & Krixi EP01 → Lumburr EP43)* |
+| **EP43** | **Lumburr** *(Khổng Lồ Đá)* | `S3A` `[4/11]` | ✅ **Gate 6 Production hoàn tất** *(9:16 · Nối từ Zill EP42 → Eland'orr EP44)* |
+| **EP44** | **Eland'orr** *(Du Hiệp Tinh Linh)* | `🔁 S3A` `[5/11]`, `S4A` `[7/7]` | ✅ **Gate 6 Production hoàn tất** *(9:16 · Tập cầu nối trung tính dùng chung S3A & S4A)* |
+| **EP45** | **Y'bneth** *(Đại Thụ Viễn Cổ)* | `S3A` `[7/11]` | ✅ **Gate 6 Production hoàn tất** *(9:16 · Nối từ Krixi EP01 & Eland'orr EP44 → Baldum EP46)* |
+| **EP46** | **Baldum** *(Nhân Mã Thần Lực)* | `S3A` `[8/11]` | ✅ **Gate 6 Production hoàn tất** *(9:16 · Nối từ Y'bneth EP45 → Krizzix EP47)* |
+| **EP47** | **Krizzix** *(Tư Tế Ẩn Thân)* | `S3A` `[9/11]` | ✅ **Gate 6 Production hoàn tất** *(9:16 · Hoàn tất mạch mới Season 3A! Nối từ Baldum EP46 & Y'bneth EP45 → Veera EP17 & Helen EP05)* |
 
 ---
 
@@ -65,9 +72,9 @@ Kiến trúc & cam kết biên tập của **`VẠN CHUYỆN · AOV - BÌNH NGUY
 | **#3** | **`S2B`** | **Thánh Chiến Tháp Quang Minh — Lôi Thần, Thiên Sứ & Thánh Hỏa** | `Veera`✅🔁 → `Aleister`✅🔁 → `Tulen`✅ → `Yorn`✅ → `Alice`✅ → `Lauriel`✅ → `Xeniel`✅ → `Jinna`✅ → `Ignis`✅ | **9 / 9** *(🎉 HOÀN TẤT 100%!)* |
 | **#4** | **`S2C`** | **Quân Đoàn Vực Thẳm — Phẫn Nộ Phương Bắc & Điệp Viên Norman** | `Gildur`✅ → `Taara`✅ → `Ormarr`✅ → `Preyta`✅ → `Natalya`✅ → `Omen`✅ → `Zephys`✅ → `Enzo`✅ → `Raz`✅ | **9 / 9** *(🎉 HOÀN TẤT 100%!)* |
 | **#5** | **`S2D`** | **Hậu Trường Vực Hỗn Mang — Trùng Độc, Vu Thuật & Ác Quỷ** | `Marja`✅🔁 → `Kriknak`✅ → `Mganga`✅🔁 → `Mina`✅ → `Zip`✅ → `Grakk`✅ | **6 / 6** *(🎉 HOÀN TẤT 100%!)* |
-| **#6** | **`S3A`** | **Rừng Nguyên Sinh Afata — Giấc Ngủ Ngàn Năm & Tổ Thụ Bình Minh** | `Maloch`✅🔁 → `Tel'Annas`🆕 → `Zill`🆕 → `Lumburr`🆕 → `Eland'orr`🆕 → `Krixi`✅ → `Y'bneth`🆕 → `Baldum`🆕 → `Krizzix`🆕 → `Veera`✅🔁 → `Helen`✅ | **4 / 11** *(7 mới)* |
+| **#6** | **`S3A`** | **Rừng Nguyên Sinh Afata — Giấc Ngủ Ngàn Năm & Tổ Thụ Bình Minh** | `Maloch`✅🔁 → `Tel'Annas`✅ → `Zill`✅ → `Lumburr`✅ → `Eland'orr`✅🔁 → `Krixi`✅ → `Y'bneth`✅ → `Baldum`✅ → `Krizzix`✅ → `Veera`✅🔁 → `Helen`✅ | **11 / 11** *(🎉 HOÀN TẤT 100%!)* |
 | **#7** | **`S3B`** | **Hoang Dã & Biển Sâu Afata — Linh Thú, Tinh Linh & Hải Quái** | `Mganga`✅🔁 → `Lindis`🆕 → `Arum`🆕 → `Aya`🆕 → `Erin`🆕 → `Dyadia`🆕 → `TeeMee`🆕 → `Zuka`🆕 → `Kil'Groth`🆕 → `Cresht`🆕 → `Chaugnar`🆕 → `Slimz`🆕 | **1 / 12** *(11 mới)* |
-| **#8** | **`S4A`** | **Trường Thành Norman — Phù Thủy Carano & Thợ Săn Quỷ Đời Đầu** | `D'Arcy`🆕 → `Sephera`🆕 → `Keera`🆕 → `Annette`🆕 → `Errol`🆕 → `Richter`🆕 → `Eland'orr`🔁 | **0 / 7** *(6 mới)* |
+| **#8** | **`S4A`** | **Trường Thành Norman — Phù Thủy Carano & Thợ Săn Quỷ Đời Đầu** | `D'Arcy`🆕 → `Sephera`🆕 → `Keera`🆕 → `Annette`🆕 → `Errol`🆕 → `Richter`🆕 → `Eland'orr`✅🔁 | **1 / 7** *(6 mới)* |
 | **#9** | **`S4B`** | **Đêm Carano Bốc Cháy — Hắc Dạ Trỗi Dậy & Thiên Mệnh** | `Lorion`🆕 → `Iggy`🆕 → `Dirak`🆕 → `Paine`🆕 → `Liliana`🆕 → `Heino`🆕 → `Ata`🆕 | **0 / 7** |
 | **#10** | **`S5`** | **Thành Phố Cơ Khí Mildar — Xưởng Rèn Moren & Những Kẻ Ở Lại** | `Omega`🆕 → `Skud`🆕 → `Moren`🆕 → `Elsu`🆕 → `Rourke`✅🔁 → `Fennik`🆕 → `Celica`🆕 → `Wisp`🆕 → `Max`🆕 → `Roxie`🆕 → `Biron`🆕 → `Capheny`🆕 | **1 / 12** *(11 mới)* |
 | **#11** | **`S6A`** | **Hội Ám Hoàng — Mạng Lưới Kazell & Bóng Ma Gia Tộc Videl** | `Valhein`✅ → `Violet`🆕 → `Quillen`🆕 → `Amily`🆕 → `Veera`✅🔁 → `Lorion`🔁 → `Veres`🆕 → `Thorne`🆕 → `Allain`🆕 → `Butterfly`🆕 → `Capheny`🔁 → `Bonnie`🆕 → `Goverra`🆕 → `Ishar`🆕 | **2 / 14** *(10 mới)* |
@@ -86,7 +93,7 @@ Kiến trúc & cam kết biên tập của **`VẠN CHUYỆN · AOV - BÌNH NGUY
 Mọi tập sau xuất hiện trong ≥ 2 Season Playlist (**bắt buộc dùng Kết mở vũ trụ trung tính**):
 - **4 Seasons:** `Veera` ✅ *(S2A, S2B, S3A, S6A)*
 - **3 Seasons:** `Edras` ✅ *(S2A, S7A, S9)* · `Maloch` ✅ *(S2A, S3A, S8B)*
-- **2 Seasons:** `Tamyn` ✅ *(S2A, S9)* · `Marja` ✅ *(S2A, S2D)* · `Ilumia` ✅ *(S2A, S7A)* · `Aleister` ✅ *(S2B, S7B)* · `Mganga` ✅ *(S2D, S3B)* · `Eland'orr` *(S3A, S4A)* · `Errol` *(S4A, S8B)* · `Richter` *(S4A, S6B)* · `Lorion` *(S4B, S6A)* · `Rourke` ✅ *(S1, S5)* · `Capheny` *(S5, S6A)* · `Valhein` ✅ *(S6A, S8A)* · `Violet` *(S6A, S9)* · `Bonnie` *(S6A, S8A)* · `Ryoma` *(S8B, S8C)*
+- **2 Seasons:** `Tamyn` ✅ *(S2A, S9)* · `Marja` ✅ *(S2A, S2D)* · `Ilumia` ✅ *(S2A, S7A)* · `Aleister` ✅ *(S2B, S7B)* · `Mganga` ✅ *(S2D, S3B)* · `Eland'orr` ✅ *(S3A, S4A)* · `Errol` *(S4A, S8B)* · `Richter` *(S4A, S6B)* · `Lorion` *(S4B, S6A)* · `Rourke` ✅ *(S1, S5)* · `Capheny` *(S5, S6A)* · `Valhein` ✅ *(S6A, S8A)* · `Violet` *(S6A, S9)* · `Bonnie` *(S6A, S8A)* · `Ryoma` *(S8B, S8C)*
 
 ## Danh Sách 6 Mục Không Sản Xuất Riêng (Ngoài Tướng Gốc Athanor)
 - **5 nhân vật Collab bản quyền ngoài (loại trừ an toàn bản quyền):** `Superman`, `The Flash`, `Wonder Woman` *(DC Comics)* · `Charlotte` *(SNK)* · `Wiro` *(Wiro Sableng)*.

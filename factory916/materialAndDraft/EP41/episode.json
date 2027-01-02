@@ -1,0 +1,392 @@
+{
+  "episode_id": "EP41",
+  "slug": "TelAnnas_NuVuongTinhLinh_916",
+  "title": "[Fan-Made] TEL'ANNAS — Nữ Vương Tinh Linh: Giấc Ngủ Ngàn Năm, Mũi Tên Xuyên Tim Volkath & Hỗn Mang Tiễn! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Tel'Annas (Nữ Vương Tinh Linh)",
+  "theme_accent_rgb": [
+    246,
+    224,
+    132
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 112.91,
+  "bgm": "assets/audio/bgm_telannas_morning_star.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Rừng Nguyên Sinh Afata Bốc Cháy (S3A ← EP18 Maloch & EP40 Grakk): Maloch Phá Kết Giới Ép Nữ Vương Tỉnh Giấc",
+      "start": 0.0,
+      "end": 9.55,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "hook_banner": "SEASON 3A · SAO MAI THỨC TỈNH",
+      "lines": [
+        {
+          "id": "l01_ml",
+          "cast_key": "maloch",
+          "speaker": "Maloch",
+          "start": 0.3,
+          "duration": 8.89,
+          "mood": "Trầm vang cuồng bạo ngạo mạn khi vung Quỷ Kiếm chém vỡ kết giới rừng thiêng ép Tel'Annas thức tỉnh",
+          "text": "Một ngàn năm trốn trong kén rồi, Tel'Annas — bước ra đây cho ta lấy lại tà khí của Chúa Tể!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Cận Cảnh Thức Tỉnh Trong Lõi Tổ Thụ Bình Minh",
+      "start": 9.55,
+      "end": 17.27,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4101,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Radiant dark-fantasy AAA CGI vertical close-up portrait inside the luminous crystal heart of the World Tree (solo regal character in razor-sharp focus, strictly NO background people): champagne-blonde Elven Queen Tel'Annas holds her ageless serene face steady with luminous emerald-gold eyes gazing forward fiercely as glowing golden starlight motes, gentle golden hair strands, and faint dark shadowy energy wisps drift gracefully around her emerald-gold tiara and ancient elven bow.",
+      "lines": [
+        {
+          "id": "l02_ta",
+          "cast_key": "telannas",
+          "speaker": "Tel'Annas",
+          "start": 9.85,
+          "duration": 7.06,
+          "mood": "Thanh thoát cao quý mà lạnh lẽo uy nghiêm khi phá kén ngàn năm đáp trả lời khiêu khích của Maloch",
+          "text": "Ngươi tưởng một ngàn năm giấc ngủ… đủ để bẻ gãy cánh cung của Rừng Nguyên Sinh sao, Maloch?"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Hồi Ức 1.000 Năm Trước: Mũi Tên Xuyên Tim Volkath & Phản Phệ Tà Khí",
+      "start": 17.27,
+      "end": 35.14,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 17.57,
+          "duration": 9.14,
+          "mood": "Trầm ấm sử thi bi tráng kể lại khoảnh khắc mũi tên định mệnh xuyên tim Volkath đổi lấy cơn phản phệ tà khí",
+          "text": "Ngàn năm trước, mũi tên nàng xuyên tim Chúa Tể Volkath… đổi lại là cơn phản phệ tà khí ăn sâu huyết mạch."
+        },
+        {
+          "id": "l04_vk",
+          "cast_key": "volkath",
+          "speaker": "Volkath",
+          "start": 27.05,
+          "duration": 7.73,
+          "mood": "Trầm khàn tàn độc ngạo nghễ khi gục ngã vẫn nguyền rủa tà khí ăn mòn thân xác Nữ Vương Tinh Linh",
+          "text": "Mũi tên hay lắm, Tinh Linh Vương… hãy ôm lấy bóng tối của ta mà mục rữa đi!"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Bờ Hồ Elborne: Đèn Linh Hồn (→ Eland'orr), Lời Gửi Gắm Khớp EP01 Krixi & Bóng Zill Tự Trách",
+      "start": 35.14,
+      "end": 52.43,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l05_ta",
+          "cast_key": "telannas",
+          "speaker": "Tel'Annas",
+          "start": 35.44,
+          "duration": 10.82,
+          "mood": "Dịu dàng sâu lắng ấm áp đầy tin tưởng khi dặn dò bạn thuở nhỏ Krixi trước giấc ngủ ngàn năm",
+          "text": "Ta chẳng biết đàn ca, chỉ biết giương cung… khi ta chìm vào giấc ngủ, nhịp thở của Afata giao lại cho muội, Krixi."
+        },
+        {
+          "id": "l06_kx",
+          "cast_key": "krixi",
+          "speaker": "Krixi",
+          "start": 46.6,
+          "duration": 5.47,
+          "mood": "Mềm mại cảm động nhưng kiên cường quyết tâm gánh vác lời hứa giữ rừng Afata chờ tỷ tỷ tỉnh giấc",
+          "text": "Tỷ cứ yên tâm ngủ đi… muội sẽ giữ cánh rừng này tới ngày ánh sao mai trở lại!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Trảng Rừng Rực Lửa: Maloch Khinh Miệt Xua Đội Tiên Phong (2 Ma Thú Cận Chiến + 1 Pháp Sư Tuyến Sau)",
+      "start": 52.43,
+      "end": 62.4,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "slow_pull_out_firelight",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-boxer-getting-hit-2055.wav",
+      "lines": [
+        {
+          "id": "l07_ml",
+          "cast_key": "maloch",
+          "speaker": "Maloch",
+          "start": 52.73,
+          "duration": 9.31,
+          "mood": "Khinh miệt hung bạo ngạo mạn khi cho rằng tà khí Volkath đã rút cạn sức lực Tel'Annas",
+          "text": "Mười thế kỷ ôm tà khí Volkath trong người — thân xác ngươi giờ chỉ còn là vỏ rỗng, xông lên!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Thực Chiến Tầm Xa 15m Trên Cành Đại Thụ: Nội Tại Sao Trời & Chiêu 1 Ưng Nhãn",
+      "start": 62.4,
+      "end": 70.64,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_telannas_eagle",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 17,
+      "face_lock": {
+        "max_frame": 18,
+        "ellipse": [0.422, 0.169, 0.044, 0.033],
+        "track_box": [0.343, 0.120, 0.500, 0.216],
+        "min_corr": 0.45
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4105,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Kinetic high-fantasy AAA CGI vertical action continuation of the exact starting frame high in the burning primeval forest canopy: champagne-blonde Elven Queen Tel'Annas stands poised and firmly balanced on the massive mossy tree bough holding her face sharp and steady as she unleashes a gleaming streak of golden starlight arrows diagonally downward from her radiant golden-emerald longbow, shattering the dark iron shields of two charging demon brutes far below on the forest floor amid bright golden sparks and swirling embers.",
+      "lines": [
+        {
+          "id": "l08_ta",
+          "cast_key": "telannas",
+          "speaker": "Tel'Annas",
+          "start": 62.7,
+          "duration": 7.58,
+          "mood": "Sắc lạnh kiêu hãnh tự tin tuyệt đối khi đứng trên cao tung Sao Trời và Ưng Nhãn tầm xa phá vỡ hàng khiên",
+          "text": "Ngàn năm không làm ta suy yếu… nó dạy ta thuần phục chính bóng tối của các ngươi! Ưng Nhãn — khai tiễn!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 3 — Lật Kèo Độc Tôn: Làm Chủ Hắc Lực Tung Chiêu 2 Ám Tiễn Xuyên Thấu Khóa Tuyến Sau",
+      "start": 70.64,
+      "end": 77.91,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_telannas_penetrate",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 27,
+      "face_lock": {
+        "max_frame": 28,
+        "ellipse": [0.319, 0.172, 0.031, 0.023],
+        "track_box": [0.255, 0.138, 0.389, 0.219],
+        "min_corr": 0.45
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4106,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Kinetic dark-fantasy AAA CGI vertical combat continuation of the exact starting frame across the misty moonlit forest clearing: Elven Queen Tel'Annas stands tall and steady on the upper-left ancient root ledge keeping her face razor-sharp as three synchronized blazing golden-white and dark-obsidian shadow arrows streak diagonally rightward across the clearing, piercing straight through the staggered frontline demon brutes and pinning the hooded dark abyssal mage at the lower-right backline amid glowing energy ripples and flying forest leaves.",
+      "lines": [
+        {
+          "id": "l09_ta",
+          "cast_key": "telannas",
+          "speaker": "Tel'Annas",
+          "start": 70.94,
+          "duration": 6.61,
+          "mood": "Lạnh lẽo uy quyền khi điều khiển chính tà khí Volkath phóng 3 mũi Ám Tiễn khóa cứng toàn bộ địch",
+          "text": "Tà khí của Volkath giờ nghe theo mũi tên ta! Nếm thử Ám Tiễn xuyên thấu đi!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào 1 — Triệu Hồi Đại Chiêu Hỗn Mang Tiễn Trên Tán Tổ Thụ (1080p)",
+      "start": 77.91,
+      "end": 83.84,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "chaos_arrow_summon_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "lines": [
+        {
+          "id": "l10_ta",
+          "cast_key": "telannas",
+          "speaker": "Tel'Annas",
+          "start": 78.21,
+          "duration": 5.27,
+          "mood": "Hùng tráng vang dội uy nghiêm tối thượng khi giương căng dây cung hội tụ Hỗn Mang Tiễn bảo vệ sinh linh Afata",
+          "text": "Vì sinh linh và phẩm giá của vạn vật Afata… Hỗn Mang Tiễn!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào 2 — Mũi Hỗn Mang Tiễn Xoắn Kép Xuyên Nát Đội Tiên Phong Ma Tộc (Im Lặng 3.0s)",
+      "start": 83.84,
+      "end": 86.84,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_chaos_arrow_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "sfx_gain": 0.28,
+      "sfx_offset": 0.12,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4173,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, controlled dark-moody exposure without screen whiteout. Slow-motion AAA dark-fantasy CGI vertical climax continuation of the exact starting frame inside the dark mossy forest clearing: the colossal glowing golden-amber energy arrow wrapped in crackling dark black-gold lightning stays anchored sharply into the smoking crater floor as the dark mossy forest trees remain clearly visible on both sides while the two airborne dark-iron armored demon brutes, the hooded skeletal mage, dark shield, stone chunks, glowing embers, and green leaves tumble slowly outward through rising smoke rings across the crater.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào 3 — Zoom Out Toàn Cảnh Rừng Nguyên Sinh Afata Rực Ánh Bình Minh Sao Trời",
+      "start": 86.84,
+      "end": 94.9,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "telannas_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l11_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 87.14,
+          "duration": 7.4,
+          "mood": "Trầm ấm hào hùng đầy cảm hứng khi chứng kiến ánh sao mai quét sạch bóng tối và sự trở về của Nữ Vương",
+          "text": "Mười thế kỷ trôi qua không để lại một vết thời gian… Nữ Vương Tinh Linh đã thực sự trở về!"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Rìa Rừng Bình Minh: Maloch Lùi Vào Mây Bão & Bóng Nguyên Tố Gió Zill Hiện Hình (→ EP42 Zill)",
+      "start": 94.9,
+      "end": 104.12,
+      "beat_type": "aftermath",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l12_ml",
+          "cast_key": "maloch",
+          "speaker": "Maloch",
+          "start": 95.2,
+          "duration": 8.56,
+          "mood": "Trầm khàn hiểm độc đầy thách thức khi rút vào mây bão mỉa mai thân vệ gió Zill trước cơn bão tiếp theo",
+          "text": "Khá lắm, Nữ Vương Tinh Linh… nhưng ngọn gió hộ vệ bên cạnh ngươi gánh nổi cơn bão tiếp theo không?"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết mở (`S3A [2/11] → EP42 Zill`) — Tuyên Ngôn Ánh Sao Mai Bất Diệt",
+      "start": 104.12,
+      "end": 108.11,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4109,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic majestic AAA CGI vertical close-up portrait in the dawn-lit Primeval Forest of Afata (solo character, strictly NO background people): regal champagne-blonde Elven Queen Tel'Annas holds her face and glowing emerald-gold eyes completely steady gazing resolutely forward with warm golden Morning Star sunlight streaming through the ancient emerald canopy behind her as golden pollen motes, delicate hair strands, and faint luminous starlight sparks drift gently along her ornate elven bow.",
+      "lines": [
+        {
+          "id": "l13_ta",
+          "cast_key": "telannas",
+          "speaker": "Tel'Annas",
+          "start": 104.42,
+          "duration": 3.24,
+          "mood": "Thanh thoát trang nghiêm kiên định bất khuất tuyên thệ bảo vệ Afata ngay trước khi cắt đen đột ngột",
+          "text": "Ánh sao mai… sẽ mãi bảo vệ mảnh đất này!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 108.11,
+      "end": 112.91,
+      "beat_type": "ending",
+      "music_theme": "",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "TEL'ANNAS — NỮ VƯƠNG TINH LINH",
+    "question": "Mở màn Kỷ Nguyên 3: Rừng Nguyên Sinh Afata! Bạn ấn tượng khoảnh khắc Tel'Annas thuần hóa tà khí Volkath bắn Ám Tiễn hay cú Hỗn Mang Tiễn quét sạch quân Maloch hơn?",
+    "cta": "Theo dõi VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ — Đón xem Season 3A Tập 3/11: Ma Phong Ba Zill — Thân Vệ Ngàn Năm Tự Trách!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "GIẤC NGỦ NGÀN NĂM",
+      "NỮ VƯƠNG TEL'ANNAS"
+    ],
+    "thumbnail_kicker": "SEASON 3A · MỞ MÀN KỶ NGUYÊN 3",
+    "summary": "Tập 2/11 mở màn Kỷ Nguyên 3 — Season 3A: Rừng Nguyên Sinh Afata (Giấc Ngủ Ngàn Năm & Tổ Thụ Bình Minh)! Nối thẳng từ EP18 Maloch và Post-Credit EP40 Grakk / S2D Movie: một ngàn năm trước, mũi tên của Nữ Vương Tinh Linh Tel'Annas xuyên tim Chúa Tể Hắc Ám Volkath cứu vạn vật nhưng bị tà khí phản phệ buộc nàng tự phong ấn, giao lại nhịp thở Afata cho bạn thuở nhỏ Krixi (khớp EP01) trong ánh Đèn Linh Hồn và nỗi tự trách ngàn năm của thân vệ Zill! Nay khi Maloch thảm sát rừng ép nàng tỉnh giấc, ánh sao mai thức tỉnh với khả năng thuần hóa trọn vẹn hắc lực — tung trọn Sao Trời, Ưng Nhãn, Ám Tiễn và đại chiêu Hỗn Mang Tiễn quét sạch quân xâm lược, mở đường trực tiếp sang EP42 Ma Phong Ba Zill!",
+    "alt_titles": [
+      "[Fan-Made] TEL'ANNAS — Nữ Vương Tinh Linh: Bắn Xuyên Tim Volkath, Thuần Hóa Tà Khí & Hỗn Mang Tiễn! #LienQuanMobile #Shorts",
+      "[Fan-Made] Mở Màn Season 3A Rừng Afata: Vì Sao Tel'Annas Ngủ 1.000 Năm & Lời Hứa Với Krixi? | AOV Bình Nguyên Ký",
+      "[Fan-Made] Nữ Vương Tel'Annas Thức Tỉnh Đập Tan Quân Maloch — Mở Đường Sang Ma Phong Ba Zill! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Ánh sao mai sẽ mãi bảo vệ mảnh đất này! Chính thức mở màn Kỷ Nguyên 3 — Season 3A: Rừng Nguyên Sinh Afata! Bạn có nhận ra câu dặn dò Krixi bên hồ Elborne khớp y hệt EP01 không? Đón xem tập tiếp theo EP42 Ma Phong Ba Zill nhé!"
+  }
+}

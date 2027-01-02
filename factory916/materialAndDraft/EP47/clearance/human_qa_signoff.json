@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP47",
+  "approved_by": "thainguyendev",
+  "note": "Approved Staging",
+  "timestamp": "2027-01-02T09:40:26+0700",
+  "episode_json_sha256": "2b89ee66a016945eaeacf13d15a0944d49d7038c1761d764825119d0f7f983a8",
+  "staging_mp4_sha256": "f84b7bbec0812c7535f0b1d44841375e230bb5c3efdb09a9decf32e1c5a15845",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

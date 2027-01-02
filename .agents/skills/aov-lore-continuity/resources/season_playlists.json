@@ -1102,8 +1102,8 @@
     },
     "telannas": {
       "name": "Tel’Annas",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP41",
+      "status": "gate6_done",
       "lore_status": "full_lore",
       "canon_anchor": "Nữ Vương Tinh Linh bắn mũi tên định mệnh xuyên tim Chúa Tể Hắc Ám Volkath trong Hắc Ám Xâm Lăng lần 1, cứu vạn vật nhưng bị tà khí phản phệ buộc phải tự phong ấn ngủ 1.000 năm; 1.000 năm sau, cuộc thảm sát của Maloch buộc nàng phá phong ấn thức tỉnh với khả năng làm chủ hoàn toàn sức mạnh hắc ám.",
       "incoming_clues": [
@@ -1131,8 +1131,8 @@
     },
     "elandorr": {
       "name": "Eland’orr",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP44",
+      "status": "gate6_done",
       "lore_status": "full_lore",
       "canon_anchor": "Sau trận chiến lần 1, vì tò mò làm hỏng Đèn Linh Hồn khiến tà khí tràn ra cướp đi gia đình và bạn bè, Eland'orr chịu giam cầm hàng trăm năm; nhận ra linh hồn họ vẫn sống trong đèn, khi được thả anh rời rừng sang đất loài người đàn hát cứu rỗi linh hồn — và kết tri kỷ với Thợ Săn Quỷ Richter bên đống lửa trại.",
       "incoming_clues": [
@@ -1184,8 +1184,8 @@
     },
     "baldum": {
       "name": "Baldum",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP46",
+      "status": "gate6_done",
       "lore_status": "full_lore",
       "canon_anchor": "Chiến binh Nhân Mã bất tử cuối cùng nhờ Mảnh Andura (Cosmic Totem), phải đơn độc chôn cất người thân cuối cùng; đại thụ Y'bneth tặng nhánh rễ Tổ Thụ Bình Minh trồng trên mộ tộc nhân tạo nên rừng Verno và nhờ Baldum canh giữ Khe Nứt Vực Thẳm suốt 1.000 năm — cho đến ngày Volkath trở lại, ông tái xuất bảo vệ 'gia đình' hoa cỏ Verno.",
       "incoming_clues": [
@@ -1213,8 +1213,8 @@
     },
     "krizzix": {
       "name": "Krizzix",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP47",
+      "status": "gate6_done",
       "lore_status": "full_lore",
       "canon_anchor": "Kẻ lười biếng mang dòng máu cổ long bỏ trốn ngôi Đại Tư Tế sang ăn chực ngủ nhờ bạn thân Y'bneth; bị Y'bneth nói chưa đủ tầm gánh định mệnh nên tự ái thề khổ luyện — đến cuộc xâm lăng Vực Hỗn Mang, khả năng tàng hình của cậu cứu sống vô số đồng đội và đưa về tình báo sống còn.",
       "incoming_clues": [
@@ -3077,8 +3077,8 @@
     },
     "zill": {
       "name": "Zill",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP42",
+      "status": "gate6_done",
       "lore_status": "profile_and_cross_lore",
       "canon_anchor": "Thân vệ nguyên tố gió tuyệt đối trung thành với Nữ Vương Tel'Annas (trong mắt Zill chỉ có Nữ Vương là quan trọng nhất); luôn dằn vặt tự trách kể từ khi nàng chìm vào giấc ngủ ngàn năm, và thường chê phong cách chiến đấu của đại địa Lumburr quá cồng kềnh.",
       "incoming_clues": [
@@ -3101,8 +3101,8 @@
     },
     "lumburr": {
       "name": "Lumburr",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP43",
+      "status": "gate6_done",
       "lore_status": "full_lore",
       "canon_anchor": "Hóa thân ý chí của Đất Mẹ sở hữu quyền năng nguyên tố Thổ, trầm lặng canh giữ mặt đất và muôn loài hàng nghìn năm, sẵn sàng chấn động sơn hà ngăn bước quân xâm lược khi sự cân bằng tự nhiên bị phá vỡ.",
       "incoming_clues": [
@@ -3125,8 +3125,8 @@
     },
     "ybneth": {
       "name": "Y’bneth",
-      "episode_id": null,
-      "status": "planned",
+      "episode_id": "EP45",
+      "status": "gate6_done",
       "lore_status": "profile_and_cross_lore",
       "canon_anchor": "Thần cây Elborne nhận truyền thừa từ Tổ Thụ Bình Minh, mang cái tên cổ Athanor nghĩa là 'Bảo Vệ'; vị thủ hộ sôi nổi của cả rừng Verno, thích nghe tiếng đàn mới của Eland'orr và trò chuyện thâu đêm cùng Rourke nơi ranh giới thương mại.",
       "incoming_clues": [

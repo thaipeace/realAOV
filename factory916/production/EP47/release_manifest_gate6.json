@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP47",
+  "packaged_at": "2027-01-02T09:40:29+0700",
+  "title": "[Fan-Made] KRIZZIX — Tư Tế Ẩn Thân: Kẻ Lười Mang Huyết Mạch Cổ Long, Lời Hứa Với Y'bneth & Màn Khói Cứu Nguy! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP47/EP47_Krizzix_TuTeAnThan_916_FanMade.mp4",
+      "sha256": "f84b7bbec0812c7535f0b1d44841375e230bb5c3efdb09a9decf32e1c5a15845"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP47_Krizzix_TuTeAnThan_916_FanMade.mp4",
+      "sha256": "f84b7bbec0812c7535f0b1d44841375e230bb5c3efdb09a9decf32e1c5a15845"
+    },
+    "srt": {
+      "path": "factory916/production/EP47/EP47_Krizzix_TuTeAnThan_916.srt",
+      "sha256": "d6fa1f47afadd9131d66576717e902c574144a232a7a43e6f7faf9c9d7eb8cd6"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP47/EP47_cover_1080x1920.jpg",
+      "sha256": "f99dda9ef386a1d819cb2978af149bcbdda6fae798fc00ab1ef0bf66f6abc7be"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP47/PUBLISH_PACKAGE_EP47.md",
+      "sha256": "bfe40561033c7a01fedbf9d35c6fa07d1fb371bdb4abbb7953ca0511de47dbeb"
+    }
+  }
+}

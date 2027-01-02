@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP41",
+  "approved_by": "User",
+  "note": "Approved Gate 5 Staging for EP41 Tel'Annas (9:16 Vertical Short, 112.91s, 12 scenes, 5 MLX Wan2.2 I2V + 1080p Face-Lock QC on s05/s06, 13 Gemini TTS lines, S3A 2/11 Era 3 opener).",
+  "timestamp": "2026-12-30T11:46:46+0700",
+  "episode_json_sha256": "6cd6c8feff6faa09f1b1897268959a4c94390ac50fa51b3d9289a28b0a53323f",
+  "staging_mp4_sha256": "4da4b847da6b3a2d297aa53e1f52e700bac640e6f44252f9f35403caeea019eb",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

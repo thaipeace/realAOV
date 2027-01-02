@@ -1,0 +1,13 @@
+{
+  "episode_id": "EP45",
+  "approved_by": "thainguyendev",
+  "note": "Approved by user — ready for Gate 6 Production",
+  "timestamp": "2027-01-01T00:17:56+0700",
+  "episode_json_sha256": "37d073849c34f9403da24729331bc53c53cf7892eec9b3d5dc2c26167299b45b",
+  "staging_mp4_sha256": "31bc986495707ed34647eea8ef5c52eb5a6ecf300e49597b6029df24260a83c1",
+  "points_approved": [
+    2,
+    3,
+    4
+  ]
+}

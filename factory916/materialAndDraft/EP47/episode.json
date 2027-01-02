@@ -1,0 +1,462 @@
+{
+  "episode_id": "EP47",
+  "slug": "Krizzix_TuTeAnThan_916",
+  "title": "[Fan-Made] KRIZZIX — Tư Tế Ẩn Thân: Kẻ Lười Mang Huyết Mạch Cổ Long, Lời Hứa Với Y'bneth & Màn Khói Cứu Nguy! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "hero": "Krizzix (Tư Tế Ẩn Thân)",
+  "theme_accent_rgb": [
+    158,
+    248,
+    182
+  ],
+  "branding": {
+    "series_name": "AOV - BÌNH NGUYÊN KÝ"
+  },
+  "duration_sec": 118.31,
+  "bgm": "assets/audio/bgm_ep47_krizzix.wav",
+  "scenes": [
+    {
+      "index": 0,
+      "id": "s00",
+      "act": "Mở màn — Vòng Vây Rìa Rừng Verno: Ma Tộc Vây Bắt Trinh Sát Afata Dưới Ánh Mắt Ẩn Thân Của Krizzix",
+      "start": 0.0,
+      "end": 6.76,
+      "beat_type": "establishing",
+      "motion_level": "B",
+      "motion_preset": "rack_focus_drift",
+      "transition_in": "fade_black",
+      "image": "assets/keyframes/s00.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "hook_banner": "TƯ TẾ ẨN THÂN",
+      "lines": [
+        {
+          "id": "l01_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Vực Hỗn Mang",
+          "start": 0.3,
+          "duration": 6.1,
+          "mood": "Hung bạo đắc thắng vây chặt hai trinh sát rừng bị thương đòi cướp mật báo (phát âm thật rõ tên riêng Verno thành hai âm tiết mở Vơ-nô kết thúc bằng âm ô, tuyệt đối không đọc thành Vơ-nông)",
+          "text": "Hết đường chạy rồi lũ trinh sát rừng Verno! Giao cuộn mật báo ra, không thì chết hết ở đây!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "s01",
+      "act": "Mở màn — Cận Cảnh Bóng Mờ Ngụy Trang Trên Cành Cây: Krizzix Càu Nhàu Đúng Chất Kẻ Lười Trọng Nghĩa",
+      "start": 6.76,
+      "end": 14.02,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "whip_pan_right",
+      "image": "assets/keyframes/s01.jpg",
+      "video": "assets/i2v/s01.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4701,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Stylized-realistic AAA dark-fantasy CGI vertical close-up portrait of Forest Chameleon Spirit Krizzix perched among moonlit emerald leaves on a high Verno oak branch (solo chameleon creature in razor-sharp focus, strictly NO background people): nimble emerald-turquoise scaled chameleon spirit keeps his expressive golden-amber half-lidded eyes and wry cheeky smirk completely steady as shimmering translucent cyan-green camouflage light ripples gently across his giant-leaf hood and glowing amber priest lantern staff, while fireflies and night leaves drift softly past.",
+      "lines": [
+        {
+          "id": "l02_kz",
+          "cast_key": "krizzix",
+          "speaker": "Krizzix",
+          "start": 7.06,
+          "duration": 6.6,
+          "mood": "Lười biếng càu nhàu hài hước kiểu bị phá giấc ngủ trưa nhưng vẫn sẵn sàng ra tay cứu đồng đội",
+          "text": "Hừ… ngày nào ta cũng phải ngủ đủ mười bốn tiếng, sao các ngươi cứ thích làm ồn đúng giờ ăn quả vậy hả!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "act": "Hồi 1 — Kẻ Lười Bỏ Trốn Ngôi Đại Tư Tế: Chê Vương Miện Nặng Đầu, Ôm Đĩa Quả Chín Chạy Thẳng Vào Rừng",
+      "start": 14.02,
+      "end": 30.36,
+      "beat_type": "normal",
+      "motion_level": "B",
+      "motion_preset": "pan_right_flashback",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s02.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l03_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 14.32,
+          "duration": 8.29,
+          "mood": "Trầm ấm có chút dí dỏm kể chuyện thiên tài lười biếng Krizzix bỏ trốn ngôi Đại Tư Tế",
+          "text": "Mang dòng máu Cổ Long hiếm có nhưng lười hết thuốc chữa, Krizzix bỏ trốn ngay ngày được phong làm Đại Tư Tế."
+        },
+        {
+          "id": "l04_kz",
+          "cast_key": "krizzix",
+          "speaker": "Krizzix",
+          "start": 22.96,
+          "duration": 7.04,
+          "mood": "Tinh nghịch cà khịa hài hước tự do tự tại nhớ lại lúc vơ vài quả chín bỏ chạy",
+          "text": "Ngồi trên tế đàn đọc kinh cả ngày khác gì ở tù! Thôi ta mượn tạm mấy trái chín rồi chuồn đây!"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "act": "Hồi 1 — Lời Hứa Khổ Luyện Với Bạn Thân Y'bneth (← EP45): Đừng Khinh Dòng Máu Cổ Long Của Ta!",
+      "start": 30.36,
+      "end": 47.12,
+      "beat_type": "suspicion",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "luma_wipe",
+      "image": "assets/keyframes/s03.jpg",
+      "lines": [
+        {
+          "id": "l05_yb",
+          "cast_key": "ybneth",
+          "speaker": "Y'bneth",
+          "start": 30.66,
+          "duration": 7.79,
+          "mood": "Hiền hậu ấm áp vừa đưa quả chín vừa cười nhẹ trêu cậu bạn nhỏ chưa đủ sức gánh định mệnh",
+          "text": "Tình bạn đâu cần trả ơn, ăn thêm trái chín đi… với lại cậu chưa đủ sức dính vào định mệnh của ta đâu."
+        },
+        {
+          "id": "l06_kz",
+          "cast_key": "krizzix",
+          "speaker": "Krizzix",
+          "start": 38.8,
+          "duration": 7.96,
+          "mood": "Tự ái bật dậy phồng má cãi ngay đầy kiêu hãnh khoe dòng máu Cổ Long và thề sẽ giúp bạn",
+          "text": "Ê khúc gỗ già, đừng coi thường ta! Trong người ta có máu Cổ Long đó… cứ chờ xem, ta thề sẽ giúp ông!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "act": "Hồi 2 — Thực Chiến Nội Tại Ẩn Đột: Bất Ngờ Tập Kích Từ Màn Ngụy Trang Làm Chậm Cả Toán Ma Tộc",
+      "start": 47.12,
+      "end": 57.45,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "krizzix_ambush_bolt_1080p",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s04.jpg",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "lines": [
+        {
+          "id": "l07_ch",
+          "cast_key": "chi_huy",
+          "speaker": "Chỉ huy Vực Hỗn Mang",
+          "start": 47.42,
+          "duration": 3.74,
+          "mood": "Ngạc nhiên giận dữ khi tia phép bất ngờ giáng xuống từ bụi cây làm chậm cả toán lính",
+          "text": "Cái quái gì từ bụi cây bắn ra vậy? Con tắc kè ranh kia, đứng lại!"
+        },
+        {
+          "id": "l08_kz",
+          "cast_key": "krizzix",
+          "speaker": "Krizzix",
+          "start": 51.51,
+          "duration": 5.58,
+          "mood": "Tinh nghịch đắc ý khi kích hoạt chuẩn Nội tại Ẩn Đột cứu nguy hai trinh sát",
+          "text": "Bất ngờ chưa mấy gã chậm chạp? Quà chào sân từ Nội tại Ẩn Đột đây!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "act": "Hồi 2 — Chiêu 1 Ngụy Trang Đơn Lẻ: Hóa Bóng Mờ Lướt Xuyên Địch Phá Vỡ Giáp Phép & Giáp Vật Lý",
+      "start": 57.45,
+      "end": 65.06,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_krizzix_stealth",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s05.jpg",
+      "video": "assets/i2v_facelock/s05.mp4",
+      "max_frame": 34,
+      "face_lock": {
+        "max_frame": 35,
+        "ellipse": [
+          0.33,
+          0.415,
+          0.115,
+          0.068
+        ],
+        "track_box": [
+          0.18,
+          0.32,
+          0.48,
+          0.5
+        ],
+        "min_corr": 0.45
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4705,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO jumping out of frame, strictly NO giant glowing blobs. Kinetic AAA dark-fantasy CGI vertical night forest combat continuation of the exact starting frame in Verno Woods: nimble emerald chameleon spirit Krizzix stays sharply framed in center-left foreground with his cheeky golden-eyed face razor-sharp as translucent iridescent emerald-cyan stealth light trails ripple off his giant-leaf cloak while two dark-armored Abyssal melee warriors slash empty air behind him and glowing purple-cyan armor-shred runes crack across their iron breastplates amid swirling night leaves.",
+      "lines": [
+        {
+          "id": "l09_kz",
+          "cast_key": "krizzix",
+          "speaker": "Krizzix",
+          "start": 57.75,
+          "duration": 6.95,
+          "mood": "Lanh lẹ trêu tức hả hê khi bật Ngụy Trang Đơn Lẻ lướt qua phá giáp địch",
+          "text": "Chém hụt rồi nhé! Ngụy Trang Đơn Lẻ… sẵn tiện phá luôn lớp giáp sắt của các ngươi!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "act": "Hồi 3 — Lật Kèo Độc Tôn: Chiêu 2 Vạn Vật Hấp Dẫn Kéo Choáng Cả Toán Địch & Bọc Lá Chắn Đồng Đội",
+      "start": 65.06,
+      "end": 70.97,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_krizzix_pull",
+      "transition_in": "whip_pan_left",
+      "image": "assets/keyframes/s06.jpg",
+      "video": "assets/i2v_facelock/s06.mp4",
+      "max_frame": 34,
+      "face_lock": {
+        "max_frame": 35,
+        "ellipse": [
+          0.505,
+          0.435,
+          0.095,
+          0.062
+        ],
+        "track_box": [
+          0.38,
+          0.36,
+          0.63,
+          0.51
+        ],
+        "extra_faces": [
+          {
+            "label": "scout_left",
+            "ellipse": [
+              0.656,
+              0.397,
+              0.025,
+              0.017
+            ],
+            "track_box": [
+              0.61,
+              0.365,
+              0.7,
+              0.435
+            ]
+          },
+          {
+            "label": "scout_right",
+            "ellipse": [
+              0.722,
+              0.403,
+              0.023,
+              0.017
+            ],
+            "track_box": [
+              0.685,
+              0.372,
+              0.765,
+              0.44
+            ]
+          }
+        ],
+        "min_corr": 0.45
+      },
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4766,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation, strictly NO jumping out of frame, strictly NO floating vertical hoop, strictly NO giant neon ring or portal in midair, strictly NO overexposed whiteout. Subtle dark-fantasy AAA CGI vertical night combat continuation of the exact starting frame inside Verno Woods clearing: agile chameleon spirit Krizzix stands firmly planted in center foreground gripping his glowing amber lantern staff steady with his face razor-sharp as the luminous emerald-gold rune circle FLAT on the mossy forest ground swirls softly inward with tiny floating leaves and pebbles, golden stun sparks crackle around the staggered horned Abyssal Commander on the left and hooded dark mage on the right, and the soft hexagonal green-gold shield shimmers steadily behind Krizzix around the two rescued elven scouts.",
+      "lines": [
+        {
+          "id": "l10_kz",
+          "cast_key": "krizzix",
+          "speaker": "Krizzix",
+          "start": 65.36,
+          "duration": 5.25,
+          "mood": "Sắc nét hào hứng tung Chiêu 2 Vạn Vật Hấp Dẫn gom choáng địch tạo lá chắn bảo vệ đồng đội",
+          "text": "Đứng im vào một chỗ xem nào… Vạn Vật Hấp Dẫn, kéo gọn hết lại đây!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "s07a",
+      "act": "Cao trào 1 — Triệu Hồi Đại Chiêu Ngụy Trang Đồng Bộ: Kích Hoạt Huyết Mạch Cổ Long Trùm Màn Khói Tàng Hình (1080p)",
+      "start": 70.97,
+      "end": 76.96,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "camo_smoke_summon_1080p",
+      "transition_in": "zoom_punch",
+      "image": "assets/keyframes/s07a.jpg",
+      "sfx": "game sound/mixkit-medieval-show-fanfare-announcement-226.wav",
+      "lines": [
+        {
+          "id": "l11_kz",
+          "cast_key": "krizzix",
+          "speaker": "Krizzix",
+          "start": 71.27,
+          "duration": 5.33,
+          "mood": "Hào hùng bản lĩnh bất ngờ bùng phát huyết mạch Cổ Long kích hoạt Màn Khói Ẩn Thân đưa cả đội thoát hiểm",
+          "text": "Viện binh chúng tới rồi! Nắm chặt tay ta… Ngụy Trang Đồng Bộ, biến mất cùng ta nào!"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "s07b",
+      "act": "Cao trào 2 — Màn Khói Ẩn Thân Bùng Tỏa: Cả Đội Tàng Hình Lướt Thoát Qua Giữa Vòng Vây Ma Tộc (Im Lặng 3.0s)",
+      "start": 76.96,
+      "end": 79.96,
+      "beat_type": "climax",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v_krizzix_vanish_impact",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07b.jpg",
+      "video": "assets/i2v/s07b.mp4",
+      "sfx": "game sound/mixkit-magic-glitter-shot-2353.wav",
+      "sfx_gain": 0.28,
+      "sfx_offset": 0.12,
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4773,
+      "i2v_prompt": "Locked static wide tripod camera with fixed framing and strictly NO zoom-in, strictly NO scene cut, strictly NO camera rotation, strictly NO dark objects blocking lens, controlled dark moonlit night exposure without screen whiteout. Smooth slow-motion AAA dark-fantasy CGI vertical climax continuation of the exact starting frame inside the moonlit Verno forest clearing: a swirling veil of luminous emerald-cyan camouflage mist expands outward as translucent shimmering ghostly-camouflaged silhouettes of Krizzix and the two rescued elven scouts glide swiftly past the bewildered horned Abyssal Commander and black-iron soldiers who slash blindly into empty sparkling mist amidst drifting glowing leaves.",
+      "lines": []
+    },
+    {
+      "index": 9,
+      "id": "s07c",
+      "act": "Cao trào 3 — Zoom Out Toàn Cảnh Rừng Verno Sương Sớm: Mật Báo An Toàn Về Tới Hậu Cứ Afata",
+      "start": 79.96,
+      "end": 88.75,
+      "beat_type": "climax",
+      "motion_level": "B",
+      "motion_preset": "krizzix_aftermath_zoomout",
+      "transition_in": "cut",
+      "image": "assets/keyframes/s07c.jpg",
+      "lines": [
+        {
+          "id": "l12_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 80.26,
+          "duration": 8.13,
+          "mood": "Trầm ấm đầy trân trọng tôn vinh công lao thầm lặng cứu sống vô số đồng đội của kẻ lười biếng trọng lời hứa",
+          "text": "Krizzix có thể lười biếng ham ăn… nhưng một khi đã hứa với bạn thân, cậu chưa từng bỏ rơi bất kỳ ai."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "s08",
+      "act": "Hồi 4 — Bóng Tối Tràn Tới Cửa Rừng Elborne (→ Veera EP17 & Helen EP05): Nữ Hoàng Bóng Đêm Nhắm Thẳng Tổ Thụ!",
+      "start": 88.75,
+      "end": 107.95,
+      "beat_type": "aftermath",
+      "motion_level": "C",
+      "motion_preset": "static_hold_light_sweep",
+      "transition_in": "fade_white_soft",
+      "image": "assets/keyframes/s08.jpg",
+      "lines": [
+        {
+          "id": "l13_nd",
+          "cast_key": "nguoi_dan",
+          "speaker": "Người dẫn truyện",
+          "start": 89.05,
+          "duration": 9.02,
+          "mood": "Trầm lắng kịch tính cảnh báo đại nạn Vực Hỗn Mang đang áp sát cửa rừng Elborne (phát âm rõ tên riêng Verno đọc là Vơ-nô)",
+          "text": "Mật báo vừa kịp đưa về rừng Verno… thì từ màn sương tím cửa rừng, kẻ đứng sau cuộc tập kích đã lộ diện."
+        },
+        {
+          "id": "l14_vr",
+          "cast_key": "veera",
+          "speaker": "Veera",
+          "start": 98.42,
+          "duration": 9.17,
+          "mood": "Trầm mượt ma mị hiểm độc đầy toan tính khi chuẩn bị tập kích Tổ Thụ dẫn thẳng sang biến cố Payna và Helen (phát âm tách bạch rõ từng âm tiết cụm Tổ Thụ Bình Minh — Tổ dấu hỏi, Thụ dấu nặng — tuyệt đối không đọc nhịu thành thụ thụ)",
+          "text": "Cứu được vài tên trinh sát thì sao chứ? Đêm nay, Tổ Thụ Bình Minh sẽ chìm trong biển lửa!"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "s09",
+      "act": "Kết Mở Đơn Tuyến (→ Veera EP17 & Helen EP05) — Nụ Cười Tự Do Của Kẻ Thủ Hộ Không Cần Danh Vọng",
+      "start": 107.95,
+      "end": 113.51,
+      "beat_type": "anomaly",
+      "motion_level": "D",
+      "motion_preset": "ai_i2v",
+      "transition_in": "dissolve",
+      "image": "assets/keyframes/s09.jpg",
+      "video": "assets/i2v/s09.mp4",
+      "sfx": "game sound/mixkit-unlock-new-item-game-notification-254.wav",
+      "i2v_width": 544,
+      "i2v_height": 960,
+      "i2v_frames": 49,
+      "i2v_seed": 4709,
+      "i2v_prompt": "Locked static tripod camera, strictly NO scene cut, strictly NO camera rotation. Iconic heartwarming AAA CGI vertical chest-up hero portrait of Forest Chameleon Spirit Krizzix perched high on a sunlit Verno Woods branch bathed in golden dawn sunbeams (solo creature in razor-sharp focus, strictly NO background people): nimble emerald-turquoise chameleon spirit keeps his expressive golden eyes and proud cheeky confident smile completely steady while holding his ripe fruit and glowing amber lantern staff as translucent cyan camouflage sparkles and sunlit forest leaves drift softly around his giant-leaf hood.",
+      "lines": [
+        {
+          "id": "l15_kz",
+          "cast_key": "krizzix",
+          "speaker": "Krizzix",
+          "start": 108.25,
+          "duration": 4.9,
+          "mood": "Hài hước sảng khoái đầy bản lĩnh khép lại lời hứa với Y'bneth ngay trước khi cắt đen đột ngột",
+          "text": "Danh vọng Đại Tư Tế gì chứ… ta chỉ cần tự do và giữ lời hứa!"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "s10",
+      "act": "Outro",
+      "start": 113.51,
+      "end": 118.31,
+      "beat_type": "ending",
+      "music_theme": "",
+      "motion_level": "A",
+      "motion_preset": "static_hold",
+      "transition_in": "hard_black_cut",
+      "image": "assets/keyframes/s09.jpg",
+      "lines": []
+    }
+  ],
+  "outro_card": {
+    "title": "KRIZZIX — TƯ TẾ ẨN THÂN",
+    "question": "Bạn thích nhất tính cách lười mê ăn quả bỏ trốn ngôi Đại Tư Tế, lời thề khổ luyện vì bạn thân Y'bneth hay màn Màn Khói Ẩn Thân giải cứu đồng đội của Krizzix?",
+    "cta": "Mạch mới Season 3A hoàn tất! Xem tiếp chặng kết Veera (EP17) & Helen (EP05) trong Playlist Season 3A — Rừng Nguyên Sinh Afata!"
+  },
+  "publish": {
+    "thumbnail_source": "assets/keyframes/s09.jpg",
+    "thumbnail_lines": [
+      "TẮC KÈ CỔ LONG",
+      "TƯ TẾ KRIZZIX"
+    ],
+    "thumbnail_kicker": "AOV · BÌNH NGUYÊN KÝ · SEASON 3A",
+    "summary": "Mang trong mình dòng máu Cổ Long hiếm có nhưng lại lười chảy thây, chúa mê ăn quả và ngủ đủ 14 tiếng mỗi ngày — Krizzix vơ vội vài trái chín trên bàn thờ rồi bỏ trốn khỏi ngôi vị Đại Tư Tế sang ăn chực ngủ nhờ bạn thân Y'bneth! Chỉ vì một câu nói của Y'bneth rằng cậu chưa đủ sức gánh định mệnh, lòng tự ái Cổ Long trỗi dậy khiến Krizzix thề khổ luyện và tuyệt đối giữ trọn lời hứa. Khi quân Vực Hỗn Mang tràn xuống rìa rừng Verno, kẻ lười biếng ấy bất ngờ tỏa sáng với trọn bộ Ẩn Đột, Ngụy Trang Đơn Lẻ, Vạn Vật Hấp Dẫn và Ngụy Trang Đồng Bộ (Màn Khói Ẩn Thân) cứu sống đồng đội cùng mật báo — ngay trước khi Nữ Hoàng Bóng Đêm Veera lộ diện nhắm vào Tổ Thụ Bình Minh!",
+    "alt_titles": [
+      "[Fan-Made] KRIZZIX — Tư Tế Ẩn Thân: Kẻ Lười Mang Huyết Mạch Cổ Long, Lời Hứa Với Y'bneth & Màn Khói Cứu Nguy! #LienQuanMobile #Shorts",
+      "[Fan-Made] Vì Sao Krizzix Bỏ Trốn Ngôi Đại Tư Tế Đi Ăn Chực Y'bneth Rồi Trở Thành Anh Hùng Thầm Lặng? | AOV Bình Nguyên Ký",
+      "[Fan-Made] Tắc Kè Ẩn Thân Krizzix — Lười Biếng Ham Ăn Nhưng Chưa Từng Nuốt Lời Hứa! | VẠN CHUYỆN · AOV"
+    ],
+    "pinned_comment": "Lười ngủ đủ 14 tiếng nhưng đã hứa với Y'bneth là không chạy trốn! Bạn khoái độ lầy của Krizzix hay pha Màn Khói Ẩn Thân cứu cả đội hơn?"
+  }
+}

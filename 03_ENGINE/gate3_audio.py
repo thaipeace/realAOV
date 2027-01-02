@@ -681,6 +681,294 @@ def _grakk_devour_vortex(dur_s: float = 3.2, seed: int = 4030) -> np.ndarray:
     return (np.tanh((roar * (0.55 + 0.35 * np.sin(np.pi * p)) + sub + wail) * 1.34) * 0.84 * _env(n, 0.012, 0.42)).astype(np.float32)
 
 
+def _starlight_bow_volley(dur_s: float = 1.8, seed: int = 4110) -> np.ndarray:
+    """Ưng Nhãn & Ám Tiễn celestial elven bowstring twang -> whistling starlight-chaos piercing arrows."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 2900.0) / 1100.0) ** 2) + 0.65 * np.exp(-0.5 * ((f - 880.0) / 360.0) ** 2)
+    whistle = np.fft.irfft(spec * bp, n).astype(np.float32)
+    whistle /= max(np.max(np.abs(whistle)), 1e-6)
+    twang = (np.sin(2 * np.pi * (440.0 + 320.0 * np.exp(-t * 9.0)) * t) * 0.36 + np.sin(2 * np.pi * 880.0 * t) * 0.22) * np.exp(-t * 4.5)
+    chime = (np.sin(2 * np.pi * 1174.66 * t) * 0.22 + np.sin(2 * np.pi * 1760.0 * t) * 0.14) * np.exp(-t * 2.4)
+    return (np.tanh((twang + chime + whistle * np.exp(-t * 1.4) * 0.56) * 1.28) * 0.80 * _env(n, 0.004, 0.24)).astype(np.float32)
+
+
+def _chaos_arrow_detonation(dur_s: float = 3.0, seed: int = 4170) -> np.ndarray:
+    """Hỗn Mang Tiễn supersonic starlight + abyssal chaos dual-helix piercing shockwave explosion."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 1400.0) / 850.0) ** 2) + 0.85 * np.exp(-0.5 * ((f - 210.0) / 130.0) ** 2)
+    blast = np.fft.irfft(spec * bp, n).astype(np.float32)
+    blast /= max(np.max(np.abs(blast)), 1e-6)
+    hit = np.exp(-np.maximum(0.0, t - 0.18) * 2.2) * (t >= 0.18)
+    sub = np.sin(2 * np.pi * (190.0 * np.exp(-np.maximum(0.0, t - 0.18) * 3.4) + 34.0) * t) * hit * 0.84
+    star = (np.sin(2 * np.pi * 587.33 * t) * 0.24 + np.sin(2 * np.pi * 880.0 * t) * 0.20 + np.sin(2 * np.pi * 1174.66 * t) * 0.14) * hit
+    return (np.tanh((blast * (0.48 + 0.42 * hit) + sub + star) * 1.32) * 0.84 * _env(n, 0.008, 0.36)).astype(np.float32)
+
+
+def _wind_blade_gale(dur_s: float = 1.8, seed: int = 4210) -> np.ndarray:
+    """EP42 Zill Phong Đao & Phong Độn: razor-sharp spinning crescent wind blades + airy jade forest gale whistle."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    p = t / max(dur_s, 1e-6)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 1950.0) / 760.0) ** 2) + 0.72 * np.exp(-0.5 * ((f - 620.0) / 260.0) ** 2)
+    gale = np.fft.irfft(spec * bp, n).astype(np.float32)
+    gale /= max(np.max(np.abs(gale)), 1e-6)
+    spin = 0.55 + 0.45 * np.sin(2 * np.pi * (5.2 + 3.0 * p) * t)
+    blade_ring = (np.sin(2 * np.pi * (740.0 + 480.0 * np.sin(np.pi * p)) * t) * 0.26 + np.sin(2 * np.pi * 1480.0 * t) * 0.14) * np.exp(-t * 2.2)
+    flute = np.sin(2 * np.pi * (587.33 + 12.0 * np.sin(2 * np.pi * 5.0 * t)) * t) * 0.14 * np.sin(np.pi * p)
+    return (np.tanh((gale * spin * 0.72 + blade_ring + flute) * 1.28) * 0.80 * _env(n, 0.008, 0.26)).astype(np.float32)
+
+
+def _tempest_hurricane_slash(dur_s: float = 3.0, seed: int = 4270) -> np.ndarray:
+    """EP42 Zill Phong Ba ultimate cyclone: howling tempest vortex + 5 rapid razor wind-blade slashes + pressure drop."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    p = t / max(dur_s, 1e-6)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 1350.0) / 880.0) ** 2) + 0.90 * np.exp(-0.5 * ((f - 280.0) / 160.0) ** 2)
+    cyclone = np.fft.irfft(spec * bp, n).astype(np.float32)
+    cyclone /= max(np.max(np.abs(cyclone)), 1e-6)
+    slashes = np.zeros(n, dtype=np.float32)
+    for k, t0 in enumerate((0.14, 0.56, 1.02, 1.48, 1.98)):
+        if t0 < dur_s - 0.15:
+            dt = np.maximum(0.0, t - t0)
+            env_k = np.exp(-dt * 9.5) * (t >= t0)
+            f_sw = 1850.0 * np.exp(-dt * 5.2) + 420.0 + k * 55.0
+            slashes += np.sin(2 * np.pi * f_sw * dt) * env_k * 0.36
+    sub = np.sin(2 * np.pi * (145.0 * np.exp(-p * 2.2) + 38.0) * t) * (0.45 + 0.45 * np.sin(np.pi * p)) * 0.65
+    howl = np.sin(2 * np.pi * (392.0 + 165.0 * np.sin(np.pi * p)) * t) * 0.18 * np.sin(np.pi * p)
+    return (np.tanh((cyclone * (0.55 + 0.38 * np.sin(np.pi * p)) + slashes + sub + howl) * 1.32) * 0.84 * _env(n, 0.010, 0.36)).astype(np.float32)
+
+
+def _seismic_stone_slam(dur_s: float = 1.9, seed: int = 4310) -> np.ndarray:
+    """EP43 Lumburr Stone Shatter & Rampage: colossal granite fist impact + sub-bass tectonic tremor + cascading rock crunch."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 180.0) / 120.0) ** 2) + 0.65 * np.exp(-0.5 * ((f - 760.0) / 360.0) ** 2)
+    crunch = np.fft.irfft(spec * bp, n).astype(np.float32)
+    crunch /= max(np.max(np.abs(crunch)), 1e-6)
+    hit = np.exp(-t * 2.6)
+    sub = np.sin(2 * np.pi * (125.0 * np.exp(-t * 5.0) + 32.0) * t) * hit * 0.90
+    granite = (np.sin(2 * np.pi * 196.0 * t) * 0.24 + np.sin(2 * np.pi * 293.66 * t) * 0.16) * np.exp(-t * 3.8)
+    return (np.tanh((sub + crunch * (0.42 + 0.45 * hit) + granite) * 1.30) * 0.84 * _env(n, 0.005, 0.30)).astype(np.float32)
+
+
+def _earth_splitter_quake(dur_s: float = 3.0, seed: int = 4370) -> np.ndarray:
+    """EP43 Lumburr Long Trời Lở Đất ultimate: colossal double-fist ground impact -> tearing tectonic faultline + erupting magma boulders!"""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    p = t / max(dur_s, 1e-6)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 140.0) / 110.0) ** 2) + 0.82 * np.exp(-0.5 * ((f - 580.0) / 380.0) ** 2)
+    quake = np.fft.irfft(spec * bp, n).astype(np.float32)
+    quake /= max(np.max(np.abs(quake)), 1e-6)
+    hit = np.exp(-np.maximum(0.0, t - 0.14) * 1.8) * (t >= 0.14)
+    sub = np.sin(2 * np.pi * (155.0 * np.exp(-np.maximum(0.0, t - 0.14) * 3.2) + 28.0) * t) * hit * 0.92
+    cracks = np.zeros(n, dtype=np.float32)
+    for k, t0 in enumerate((0.18, 0.52, 0.95, 1.42, 1.92)):
+        if t0 < dur_s - 0.15:
+            dt = np.maximum(0.0, t - t0)
+            cracks += np.sin(2 * np.pi * (340.0 * np.exp(-dt * 6.5) + 95.0) * dt) * np.exp(-dt * 8.0) * (t >= t0) * 0.34
+    horn = (np.sin(2 * np.pi * 73.42 * t) * 0.24 + np.sin(2 * np.pi * 110.0 * t) * 0.18) * np.sin(np.pi * p)
+    return (np.tanh((quake * (0.50 + 0.45 * hit) + sub + cracks + horn) * 1.34) * 0.85 * _env(n, 0.008, 0.38)).astype(np.float32)
+
+
+def _spirit_lute_flutter(dur_s: float = 1.8, seed: int = 4410) -> np.ndarray:
+    """EP44 Eland'orr Spirit Lantern & Butterfly flutter: crystalline plucked elven lute arpeggio + airy cyan butterfly wing shimmer."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 3200.0) / 1100.0) ** 2) + 0.65 * np.exp(-0.5 * ((f - 1450.0) / 480.0) ** 2)
+    flutter = np.fft.irfft(spec * bp, n).astype(np.float32)
+    flutter /= max(np.max(np.abs(flutter)), 1e-6)
+    mod = 0.55 + 0.45 * np.sin(2 * np.pi * 14.0 * t)
+    lute = np.zeros(n, dtype=np.float32)
+    notes = (523.25, 659.25, 783.99, 1046.50, 1318.51)
+    for k, freq in enumerate(notes):
+        t0 = k * 0.11
+        if t0 < dur_s - 0.1:
+            dt = np.maximum(0.0, t - t0)
+            env_k = np.exp(-dt * 4.2) * (t >= t0)
+            lute += (np.sin(2 * np.pi * freq * dt) * 0.24 + np.sin(2 * np.pi * freq * 2.0 * dt) * 0.10) * env_k
+    return (np.tanh((lute + flutter * mod * np.exp(-t * 1.1) * 0.46) * 1.24) * 0.80 * _env(n, 0.006, 0.26)).astype(np.float32)
+
+
+def _cocoon_break_swarm(dur_s: float = 3.0, seed: int = 4470) -> np.ndarray:
+    """EP44 Eland'orr Phá Kén ultimate: soaring elven lute harmonic bloom + crystalline swarm of thousands of Spirit Butterflies shockwave!"""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    p = t / max(dur_s, 1e-6)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 2400.0) / 1150.0) ** 2) + 0.80 * np.exp(-0.5 * ((f - 680.0) / 340.0) ** 2)
+    swarm = np.fft.irfft(spec * bp, n).astype(np.float32)
+    swarm /= max(np.max(np.abs(swarm)), 1e-6)
+    hit = np.exp(-np.maximum(0.0, t - 0.16) * 2.0) * (t >= 0.16)
+    sub = np.sin(2 * np.pi * (165.0 * np.exp(-np.maximum(0.0, t - 0.16) * 3.6) + 38.0) * t) * hit * 0.72
+    chord = (
+        np.sin(2 * np.pi * 523.25 * t) * 0.20
+        + np.sin(2 * np.pi * 659.25 * t) * 0.18
+        + np.sin(2 * np.pi * 783.99 * t) * 0.18
+        + np.sin(2 * np.pi * 1046.50 * t) * 0.16
+        + np.sin(2 * np.pi * 1567.98 * t) * 0.12
+    ) * (0.40 + 0.60 * hit)
+    return (np.tanh((swarm * (0.52 + 0.36 * np.sin(np.pi * p)) + sub + chord) * 1.28) * 0.82 * _env(n, 0.008, 0.36)).astype(np.float32)
+
+
+def _verno_vine_whip(dur_s: float = 1.6, seed: int = 4504) -> np.ndarray:
+    """EP45 Y'bneth Dây Leo / Cây Đổ / Thiên Nhiên Vỗ Về: snapping ancient timber creak + whipping thorny vines + heavy redwood trunk slam."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 1150.0) / 520.0) ** 2) + 0.85 * np.exp(-0.5 * ((f - 320.0) / 140.0) ** 2)
+    whip = np.fft.irfft(spec * bp, n).astype(np.float32)
+    whip /= max(np.max(np.abs(whip)), 1e-6)
+    slam = np.sin(2 * np.pi * (135.0 * np.exp(-t * 6.5) + 42.0) * t) * np.exp(-t * 3.8) * 0.84
+    wood = np.sin(2 * np.pi * 246.94 * t) * np.exp(-t * 5.2) * 0.24 + np.sin(2 * np.pi * 369.99 * t) * np.exp(-t * 6.0) * 0.16
+    return (np.tanh((slam + wood + whip * np.exp(-t * 2.1) * 0.62) * 1.32) * 0.82 * _env(n, 0.006, 0.24)).astype(np.float32)
+
+
+def _seed_realm_barrage(dur_s: float = 3.0, seed: int = 4570) -> np.ndarray:
+    """EP45 Y'bneth Hạt Giống Sinh Mệnh ultimate: resonant Verno forest chord + cascading barrage of 12 luminous falling seeds exploding across ground!"""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    p = t / max(dur_s, 1e-6)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 1600.0) / 820.0) ** 2) + 0.90 * np.exp(-0.5 * ((f - 280.0) / 140.0) ** 2)
+    rustle = np.fft.irfft(spec * bp, n).astype(np.float32)
+    rustle /= max(np.max(np.abs(rustle)), 1e-6)
+    barrage = np.zeros(n, dtype=np.float32)
+    for k in range(12):
+        t0 = 0.08 + k * 0.20
+        if t0 < dur_s - 0.12:
+            dt = np.maximum(0.0, t - t0)
+            m = (t >= t0).astype(np.float32)
+            freq_k = 190.0 + (k % 4) * 35.0
+            barrage += (np.sin(2 * np.pi * (freq_k * np.exp(-dt * 9.0) + 46.0) * dt) * np.exp(-dt * 6.5) * 0.44 + np.sin(2 * np.pi * (587.33 + (k % 5) * 110.0) * dt) * np.exp(-dt * 11.0) * 0.14) * m
+    chord = (
+        np.sin(2 * np.pi * 146.83 * t) * 0.22
+        + np.sin(2 * np.pi * 220.0 * t) * 0.20
+        + np.sin(2 * np.pi * 293.66 * t) * 0.18
+        + np.sin(2 * np.pi * 440.0 * t) * 0.14
+    ) * (0.45 + 0.55 * np.sin(np.pi * p))
+    return (np.tanh((barrage + rustle * 0.46 + chord) * 1.28) * 0.84 * _env(n, 0.008, 0.34)).astype(np.float32)
+
+
+def _totem_hoof_stomp(dur_s: float = 1.8, seed: int = 4604) -> np.ndarray:
+    """EP46 Baldum Vật Tổ Vỗ Tất & Địa Chấn: thundering centaur stone-hoof stomps + metallic Andura Cosmic Totem strike."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 260.0) / 140.0) ** 2) + 0.55 * np.exp(-0.5 * ((f - 1100.0) / 420.0) ** 2)
+    crunch = np.fft.irfft(spec * bp, n).astype(np.float32)
+    crunch /= max(np.max(np.abs(crunch)), 1e-6)
+    stomp = np.zeros(n, dtype=np.float32)
+    for k in range(3):
+        t0 = k * 0.42
+        if t0 < dur_s - 0.12:
+            dt = np.maximum(0.0, t - t0)
+            m = (t >= t0).astype(np.float32)
+            stomp += (np.sin(2 * np.pi * (145.0 * np.exp(-dt * 8.0) + 34.0) * dt) * np.exp(-dt * 4.5) * 0.68 + np.sin(2 * np.pi * 523.25 * dt) * np.exp(-dt * 9.0) * 0.14) * m
+    return (np.tanh((stomp + crunch * np.exp(-t * 1.4) * 0.46) * 1.30) * 0.84 * _env(n, 0.006, 0.24)).astype(np.float32)
+
+
+def _wild_prison_collapse(dur_s: float = 3.0, seed: int = 4670) -> np.ndarray:
+    """EP46 Baldum Địa Giam ultimate: crystalline Andura time-freeze lock -> cavernous subterranean rock prison collapse & upward shatter eruption!"""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    p = t / max(dur_s, 1e-6)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 180.0) / 110.0) ** 2) + 0.65 * np.exp(-0.5 * ((f - 980.0) / 480.0) ** 2)
+    quake = np.fft.irfft(spec * bp, n).astype(np.float32)
+    quake /= max(np.max(np.abs(quake)), 1e-6)
+    # Time-lock crystalline chime at 0.06s, subterranean cavern slam at 0.28s, explosive upward release at 1.85s
+    dt1 = np.maximum(0.0, t - 0.26)
+    slam1 = np.sin(2 * np.pi * (165.0 * np.exp(-dt1 * 5.0) + 30.0) * dt1) * np.exp(-dt1 * 2.2) * (t >= 0.26) * 0.84
+    dt2 = np.maximum(0.0, t - 1.80)
+    slam2 = np.sin(2 * np.pi * (210.0 * np.exp(-dt2 * 6.5) + 36.0) * dt2) * np.exp(-dt2 * 2.8) * (t >= 1.80) * 0.78
+    andura = (np.sin(2 * np.pi * 440.0 * t) * 0.16 + np.sin(2 * np.pi * 659.25 * t) * 0.15 + np.sin(2 * np.pi * 880.0 * t) * 0.12) * (0.35 + 0.65 * np.sin(np.pi * p))
+    return (np.tanh((slam1 + slam2 + quake * 0.56 + andura) * 1.30) * 0.84 * _env(n, 0.008, 0.34)).astype(np.float32)
+
+
+def _chameleon_vanish_shimmer(dur_s: float = 1.6, seed: int = 4704) -> np.ndarray:
+    """EP47 Krizzix Ẩn Đột / Ngụy Trang Đơn Lẻ / Vạn Vật Hấp Dẫn: iridescent stealth shimmer whoosh + arcane vacuum pull pop."""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 2800.0) / 1100.0) ** 2) + 0.70 * np.exp(-0.5 * ((f - 760.0) / 300.0) ** 2)
+    shimmer = np.fft.irfft(spec * bp, n).astype(np.float32)
+    shimmer /= max(np.max(np.abs(shimmer)), 1e-6)
+    chirp = np.sin(2 * np.pi * (420.0 + 780.0 * (1.0 - np.exp(-t * 3.8))) * t) * np.exp(-t * 3.2) * 0.34
+    pop = np.sin(2 * np.pi * (160.0 * np.exp(-np.maximum(0.0, t - 0.32) * 8.0) + 48.0) * t) * np.exp(-np.maximum(0.0, t - 0.32) * 5.2) * (t >= 0.32) * 0.66
+    return (np.tanh((shimmer * np.exp(-t * 1.4) * 0.52 + chirp + pop) * 1.26) * 0.80 * _env(n, 0.006, 0.24)).astype(np.float32)
+
+
+def _gravity_pull_smoke_burst(dur_s: float = 3.0, seed: int = 4770) -> np.ndarray:
+    """EP47 Krizzix Màn Khói Ẩn Thân / Ngụy Trang Đồng Bộ ultimate: ancient dragon-blood pulse + swirling emerald-cyan camouflage smoke veil + swift phantom escape whooshes!"""
+    n = max(1, int(dur_s * SR))
+    t = np.linspace(0.0, dur_s, n, endpoint=False, dtype=np.float32)
+    p = t / max(dur_s, 1e-6)
+    rng = np.random.default_rng(seed)
+    w = rng.standard_normal(n).astype(np.float32)
+    spec = np.fft.rfft(w)
+    f = np.fft.rfftfreq(n, 1.0 / SR)
+    bp = np.exp(-0.5 * ((f - 1900.0) / 960.0) ** 2) + 0.80 * np.exp(-0.5 * ((f - 460.0) / 220.0) ** 2)
+    veil = np.fft.irfft(spec * bp, n).astype(np.float32)
+    veil /= max(np.max(np.abs(veil)), 1e-6)
+    mod = 0.55 + 0.45 * np.sin(2 * np.pi * 6.5 * t)
+    pulse = np.sin(2 * np.pi * (140.0 * np.exp(-np.maximum(0.0, t - 0.14) * 4.2) + 42.0) * t) * np.exp(-np.maximum(0.0, t - 0.14) * 2.2) * (t >= 0.14) * 0.72
+    chord = (
+        np.sin(2 * np.pi * 329.63 * t) * 0.18
+        + np.sin(2 * np.pi * 493.88 * t) * 0.16
+        + np.sin(2 * np.pi * 659.25 * t) * 0.15
+        + np.sin(2 * np.pi * 987.77 * t) * 0.12
+    ) * (0.38 + 0.62 * np.sin(np.pi * p))
+    return (np.tanh((veil * mod * 0.62 + pulse + chord) * 1.26) * 0.82 * _env(n, 0.008, 0.34)).astype(np.float32)
+
+
 def run_gate3(ep: Episode) -> Path:
     total_dur = float(ep.data["duration_sec"])
     n_total = int(total_dur * SR)
@@ -1327,7 +1615,7 @@ def run_gate3(ep: Episode) -> Path:
                 _add(bgm, drum, ts, 0.28)
             _add(sfx, _riser(min(2.6, max(1.0, dur - 0.3)), 95.0, 480.0), max(st, en - 2.6), 0.22)
         elif bt == "climax":
-            is_high = preset in ("starfall_summon_1080p", "blade_storm_1080p", "bullet_storm_1080p", "holy_judgment_1080p", "sanctuary_bloom_1080p", "excalibur_summon_1080p", "frost_axe_1080p", "floral_blade_1080p", "embertrail_sweep_1080p", "scatter_bolt_1080p", "dual_balance_1080p", "holy_spear_convergence_1080p", "immortal_steed_1080p", "shadow_swarm_1080p", "soul_legion_1080p", "cataclysm_array_1080p", "inferno_bats_1080p", "purgatory_leap_1080p", "magic_prison_1080p", "thunderbird_summon_1080p", "solar_arrow_1080p", "chrono_vortex_1080p", "chrono_mortar_1080p", "chrono_slow_crush_1080p", "chrono_duo_dread_1080p", "archangel_judgment_1080p", "xeniel_splendor_1080p", "jinna_sanctum_1080p", "ignis_holyflame_1080p", "gildur_kingdom_1080p", "taara_steelbody_1080p", "ormarr_frenzy_1080p", "preyta_plague_1080p", "natalya_beam_1080p", "omen_arena_1080p", "zephys_skystrike_1080p", "enzo_execution_1080p", "raz_flurry_1080p", "kriknak_drone_drop_1080p", "mganga_detonation_1080p", "mina_dominion_1080p", "zip_bloat_1080p", "grakk_devour_1080p", "ai_i2v_thunder_cone", "ai_i2v_thunder_blink", "ai_i2v_solar_burst", "ai_i2v_solar_rain", "ai_i2v_chrono_burst", "ai_i2v_chrono_glide", "ai_i2v_chrono_shield", "ai_i2v_archangel_path", "ai_i2v_archangel_wings", "ai_i2v_xeniel_shield", "ai_i2v_xeniel_hammer", "ai_i2v_jinna_beads", "ai_i2v_jinna_banish", "ai_i2v_ignis_fireball", "ai_i2v_ignis_rain", "ai_i2v_gildur_blast", "ai_i2v_gildur_punch", "ai_i2v_taara_leap", "ai_i2v_taara_whirlwind", "ai_i2v_ormarr_charge", "ai_i2v_ormarr_slam", "ai_i2v_preyta_breath", "ai_i2v_preyta_bomb", "ai_i2v_natalya_spirits", "ai_i2v_natalya_nova", "ai_i2v_omen_beckon", "ai_i2v_omen_parry", "ai_i2v_zephys_dash", "ai_i2v_zephys_flurry", "ai_i2v_enzo_hook", "ai_i2v_enzo_pursuit", "ai_i2v_raz_vacuum", "ai_i2v_raz_uppercut", "ai_i2v_kriknak_larva", "ai_i2v_kriknak_charge", "ai_i2v_mganga_toxic", "ai_i2v_mganga_wave", "ai_i2v_mina_whirl", "ai_i2v_mina_hook", "ai_i2v_zip_hex", "ai_i2v_zip_gobble", "ai_i2v_grakk_quake", "ai_i2v_grakk_hook", "ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact", "ai_i2v_cataclysm_impact", "ai_i2v_inferno_impact", "ai_i2v_purgatory_impact", "ai_i2v_prison_impact", "ai_i2v_thunderbird_impact", "ai_i2v_solar_impact", "ai_i2v_chrono_impact", "ai_i2v_archangel_impact", "ai_i2v_xeniel_descent", "ai_i2v_jinna_vortex", "ai_i2v_ignis_purify", "ai_i2v_gildur_kingdom", "ai_i2v_taara_rampage", "ai_i2v_ormarr_frenzy", "ai_i2v_preyta_plague", "ai_i2v_natalya_beam", "ai_i2v_omen_execute", "ai_i2v_zephys_skystrike", "ai_i2v_enzo_execute", "ai_i2v_raz_flurry", "ai_i2v_kriknak_dive", "ai_i2v_mganga_burst", "ai_i2v_mina_reap", "ai_i2v_zip_roll", "ai_i2v_grakk_devour", "battlefield_epic_zoomout", "battlefield_breakout_zoomout", "thunder_aftermath_zoomout", "solar_aftermath_zoomout", "chrono_aftermath_zoomout", "archangel_aftermath_zoomout", "xeniel_aftermath_zoomout", "jinna_aftermath_zoomout", "ignis_aftermath_zoomout", "gildur_aftermath_zoomout", "taara_aftermath_zoomout", "ormarr_aftermath_zoomout", "preyta_aftermath_zoomout", "natalya_aftermath_zoomout", "omen_aftermath_zoomout", "zephys_aftermath_zoomout", "enzo_aftermath_zoomout", "raz_aftermath_zoomout", "kriknak_aftermath_zoomout", "mganga_aftermath_zoomout", "mina_aftermath_zoomout", "zip_aftermath_zoomout", "grakk_aftermath_zoomout")
+            is_high = preset in ("starfall_summon_1080p", "blade_storm_1080p", "bullet_storm_1080p", "holy_judgment_1080p", "sanctuary_bloom_1080p", "excalibur_summon_1080p", "frost_axe_1080p", "floral_blade_1080p", "embertrail_sweep_1080p", "scatter_bolt_1080p", "dual_balance_1080p", "holy_spear_convergence_1080p", "immortal_steed_1080p", "shadow_swarm_1080p", "soul_legion_1080p", "cataclysm_array_1080p", "inferno_bats_1080p", "purgatory_leap_1080p", "magic_prison_1080p", "thunderbird_summon_1080p", "solar_arrow_1080p", "chrono_vortex_1080p", "chrono_mortar_1080p", "chrono_slow_crush_1080p", "chrono_duo_dread_1080p", "archangel_judgment_1080p", "xeniel_splendor_1080p", "jinna_sanctum_1080p", "ignis_holyflame_1080p", "gildur_kingdom_1080p", "taara_steelbody_1080p", "ormarr_frenzy_1080p", "preyta_plague_1080p", "natalya_beam_1080p", "omen_arena_1080p", "zephys_skystrike_1080p", "enzo_execution_1080p", "raz_flurry_1080p", "kriknak_drone_drop_1080p", "mganga_detonation_1080p", "mina_dominion_1080p", "zip_bloat_1080p", "grakk_devour_1080p", "chaos_arrow_summon_1080p", "wind_blade_aerial_1080p", "tempest_hurricane_summon_1080p", "earth_bastion_protect_1080p", "earth_splitter_summon_1080p", "spirit_mark_volley_1080p", "cocoon_break_summon_1080p", "verno_thorns_surge_1080p", "natures_realm_summon_1080p", "baldum_fortitude_charge_1080p", "wild_prison_summon_1080p", "krizzix_ambush_bolt_1080p", "camo_smoke_summon_1080p", "ai_i2v_thunder_cone", "ai_i2v_thunder_blink", "ai_i2v_solar_burst", "ai_i2v_solar_rain", "ai_i2v_chrono_burst", "ai_i2v_chrono_glide", "ai_i2v_chrono_shield", "ai_i2v_archangel_path", "ai_i2v_archangel_wings", "ai_i2v_xeniel_shield", "ai_i2v_xeniel_hammer", "ai_i2v_jinna_beads", "ai_i2v_jinna_banish", "ai_i2v_ignis_fireball", "ai_i2v_ignis_rain", "ai_i2v_gildur_blast", "ai_i2v_gildur_punch", "ai_i2v_taara_leap", "ai_i2v_taara_whirlwind", "ai_i2v_ormarr_charge", "ai_i2v_ormarr_slam", "ai_i2v_preyta_breath", "ai_i2v_preyta_bomb", "ai_i2v_natalya_spirits", "ai_i2v_natalya_nova", "ai_i2v_omen_beckon", "ai_i2v_omen_parry", "ai_i2v_zephys_dash", "ai_i2v_zephys_flurry", "ai_i2v_enzo_hook", "ai_i2v_enzo_pursuit", "ai_i2v_raz_vacuum", "ai_i2v_raz_uppercut", "ai_i2v_kriknak_larva", "ai_i2v_kriknak_charge", "ai_i2v_mganga_toxic", "ai_i2v_mganga_wave", "ai_i2v_mina_whirl", "ai_i2v_mina_hook", "ai_i2v_zip_hex", "ai_i2v_zip_gobble", "ai_i2v_grakk_quake", "ai_i2v_grakk_hook", "ai_i2v_telannas_eagle", "ai_i2v_telannas_penetrate", "ai_i2v_zill_windshift", "ai_i2v_zill_elemental", "ai_i2v_lumburr_shatter", "ai_i2v_lumburr_rampage", "ai_i2v_elandorr_butterfly", "ai_i2v_elandorr_dance", "ai_i2v_ybneth_rush", "ai_i2v_ybneth_clap", "ai_i2v_baldum_toss", "ai_i2v_baldum_stomp", "ai_i2v_krizzix_stealth", "ai_i2v_krizzix_pull", "ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact", "ai_i2v_cataclysm_impact", "ai_i2v_inferno_impact", "ai_i2v_purgatory_impact", "ai_i2v_prison_impact", "ai_i2v_thunderbird_impact", "ai_i2v_solar_impact", "ai_i2v_chrono_impact", "ai_i2v_archangel_impact", "ai_i2v_xeniel_descent", "ai_i2v_jinna_vortex", "ai_i2v_ignis_purify", "ai_i2v_gildur_kingdom", "ai_i2v_taara_rampage", "ai_i2v_ormarr_frenzy", "ai_i2v_preyta_plague", "ai_i2v_natalya_beam", "ai_i2v_omen_execute", "ai_i2v_zephys_skystrike", "ai_i2v_enzo_execute", "ai_i2v_raz_flurry", "ai_i2v_kriknak_dive", "ai_i2v_mganga_burst", "ai_i2v_mina_reap", "ai_i2v_zip_roll", "ai_i2v_grakk_devour", "ai_i2v_chaos_arrow_impact", "ai_i2v_zill_tornado_impact", "ai_i2v_lumburr_quake_impact", "ai_i2v_elandorr_cocoon_impact", "ai_i2v_ybneth_seeds_impact", "ai_i2v_baldum_prison_impact", "ai_i2v_krizzix_vanish_impact", "battlefield_epic_zoomout", "battlefield_breakout_zoomout", "thunder_aftermath_zoomout", "solar_aftermath_zoomout", "chrono_aftermath_zoomout", "archangel_aftermath_zoomout", "xeniel_aftermath_zoomout", "jinna_aftermath_zoomout", "ignis_aftermath_zoomout", "gildur_aftermath_zoomout", "taara_aftermath_zoomout", "ormarr_aftermath_zoomout", "preyta_aftermath_zoomout", "natalya_aftermath_zoomout", "omen_aftermath_zoomout", "zephys_aftermath_zoomout", "enzo_aftermath_zoomout", "raz_aftermath_zoomout", "kriknak_aftermath_zoomout", "mganga_aftermath_zoomout", "mina_aftermath_zoomout", "zip_aftermath_zoomout", "grakk_aftermath_zoomout", "telannas_aftermath_zoomout", "zill_aftermath_zoomout", "lumburr_aftermath_zoomout", "elandorr_aftermath_zoomout", "verno_aftermath_zoomout", "baldum_aftermath_zoomout", "krizzix_aftermath_zoomout")
             ch = [98.0, 196.0, 293.66, 392.0, 587.33] if is_high else [73.42, 146.83, 220.0, 293.66, 349.23]
             _add(bgm, _pad(ch, dur + 0.15, 0.15, 0.35, shimmer=0.12 if is_high else 0.08), st, 0.45 if is_high else 0.40)
             for ts in np.arange(st + 0.1, en - 0.2, 0.625):
@@ -1335,7 +1623,7 @@ def run_gate3(ep: Episode) -> Path:
             arp = [587.33, 698.46, 880.0, 1174.66, 880.0, 698.46]
             for k, ts in enumerate(np.arange(st + 0.15, en - 0.2, 0.3125)):
                 _add(bgm, _note(arp[k % len(arp)], 0.32, 0.0), ts, 0.05, pan=0.25 if k % 2 else -0.25)
-            if preset in ("starfall_summon_1080p", "blade_storm_1080p", "bullet_storm_1080p", "holy_judgment_1080p", "sanctuary_bloom_1080p", "excalibur_summon_1080p", "frost_axe_1080p", "floral_blade_1080p", "embertrail_sweep_1080p", "scatter_bolt_1080p", "dual_balance_1080p", "holy_spear_convergence_1080p", "immortal_steed_1080p", "shadow_swarm_1080p", "soul_legion_1080p", "cataclysm_array_1080p", "inferno_bats_1080p", "purgatory_leap_1080p", "magic_prison_1080p", "thunderbird_summon_1080p", "solar_arrow_1080p", "chrono_vortex_1080p", "chrono_mortar_1080p", "chrono_slow_crush_1080p", "chrono_duo_dread_1080p", "archangel_judgment_1080p", "xeniel_splendor_1080p", "jinna_sanctum_1080p", "ignis_holyflame_1080p", "gildur_kingdom_1080p", "taara_steelbody_1080p", "ormarr_frenzy_1080p", "preyta_plague_1080p", "natalya_beam_1080p", "omen_arena_1080p", "zephys_skystrike_1080p", "enzo_execution_1080p", "raz_flurry_1080p", "kriknak_drone_drop_1080p", "mganga_detonation_1080p", "mina_dominion_1080p", "zip_bloat_1080p", "grakk_devour_1080p"):
+            if preset in ("starfall_summon_1080p", "blade_storm_1080p", "bullet_storm_1080p", "holy_judgment_1080p", "sanctuary_bloom_1080p", "excalibur_summon_1080p", "frost_axe_1080p", "floral_blade_1080p", "embertrail_sweep_1080p", "scatter_bolt_1080p", "dual_balance_1080p", "holy_spear_convergence_1080p", "immortal_steed_1080p", "shadow_swarm_1080p", "soul_legion_1080p", "cataclysm_array_1080p", "inferno_bats_1080p", "purgatory_leap_1080p", "magic_prison_1080p", "thunderbird_summon_1080p", "solar_arrow_1080p", "chrono_vortex_1080p", "chrono_mortar_1080p", "chrono_slow_crush_1080p", "chrono_duo_dread_1080p", "archangel_judgment_1080p", "xeniel_splendor_1080p", "jinna_sanctum_1080p", "ignis_holyflame_1080p", "gildur_kingdom_1080p", "taara_steelbody_1080p", "ormarr_frenzy_1080p", "preyta_plague_1080p", "natalya_beam_1080p", "omen_arena_1080p", "zephys_skystrike_1080p", "enzo_execution_1080p", "raz_flurry_1080p", "kriknak_drone_drop_1080p", "mganga_detonation_1080p", "mina_dominion_1080p", "zip_bloat_1080p", "grakk_devour_1080p", "chaos_arrow_summon_1080p", "wind_blade_aerial_1080p", "tempest_hurricane_summon_1080p", "earth_bastion_protect_1080p", "earth_splitter_summon_1080p", "spirit_mark_volley_1080p", "cocoon_break_summon_1080p", "verno_thorns_surge_1080p", "natures_realm_summon_1080p", "baldum_fortitude_charge_1080p", "wild_prison_summon_1080p", "krizzix_ambush_bolt_1080p", "camo_smoke_summon_1080p"):
                 _add(sfx, _riser(max(2.0, dur - 0.6), 120.0, 760.0), st + 0.5, 0.28)
                 if preset == "thunderbird_summon_1080p":
                     _add(sfx, _lightning_crack(1.2, 2070), st + 0.25, 0.48, pan=-0.20)
@@ -1479,6 +1767,81 @@ def run_gate3(ep: Episode) -> Path:
                     _add(sfx, _riser(max(1.8, dur - 0.5), 95.0, 740.0), st + 0.24, 0.36)
                     _add(sfx, _pad([61.74, 92.50, 123.47, 155.56, 185.0], max(1.8, dur - 0.35), 0.30, 0.65, shimmer=0.26), st + 0.20, 0.36)
                     _add(sfx, _boom(2.0, 170.0, 22.0), st + 0.30, 0.48)
+                elif preset == "chaos_arrow_summon_1080p":
+                    # Hỗn Mang Tiễn celestial bow draw -> golden Morning Star & abyssal dual-helix convergence riser!
+                    _add(sfx, _starlight_bow_volley(min(2.0, dur - 0.3), 4107), st + 0.06, 0.54)
+                    _add(sfx, _riser(max(1.8, dur - 0.5), 146.83, 1046.5), st + 0.22, 0.36)
+                    _add(sfx, _pad([146.83, 220.0, 293.66, 369.99, 440.0], max(1.8, dur - 0.35), 0.30, 0.65, shimmer=0.30), st + 0.18, 0.34)
+                    _add(sfx, _boom(1.9, 175.0, 26.0), st + 0.28, 0.44)
+                elif preset == "wind_blade_aerial_1080p":
+                    # EP42 Zill s04: Aerial Phong Đao boomerang twin crescent blades slicing demon wings in mid-air!
+                    _add(sfx, _wind_blade_gale(min(2.2, dur - 0.3), 4204), st + 0.12, 0.58, pan=-0.22)
+                    _add(sfx, _whoosh(0.55, 4205, 0.96), st + 0.52, 0.56, pan=0.26)
+                    _add(sfx, _wind_blade_gale(min(2.0, max(1.0, dur * 0.42)), 4206), st + max(1.2, dur * 0.52), 0.54, pan=0.18)
+                    _add(sfx, _shield_clang(0.75, 440.0, 4207), st + max(1.4, dur * 0.58), 0.42, pan=-0.16)
+                elif preset == "tempest_hurricane_summon_1080p":
+                    # EP42 Zill s07a: Phong Ba towering jade cyclone riser + howling wind blades!
+                    _add(sfx, _wind_blade_gale(min(2.2, dur - 0.3), 4207), st + 0.06, 0.60)
+                    _add(sfx, _riser(max(1.8, dur - 0.5), 130.81, 1174.66), st + 0.20, 0.38)
+                    _add(sfx, _pad([130.81, 196.0, 261.63, 392.0, 523.25], max(1.8, dur - 0.35), 0.30, 0.65, shimmer=0.30), st + 0.18, 0.34)
+                    _add(sfx, _boom(1.9, 168.0, 24.0), st + 0.28, 0.46)
+                elif preset == "earth_bastion_protect_1080p":
+                    # EP43 Lumburr s04: Ỷ Mạnh Vệ Yếu golden stone-armor bastion deflecting abyssal axe!
+                    _add(sfx, _seismic_stone_slam(min(1.8, dur - 0.3), 4304), st + 0.10, 0.56)
+                    _add(sfx, _shield_clang(0.95, 293.66, 4305), st + 0.48, 0.52, pan=0.18)
+                    _add(sfx, _celestial_horn(2.2, 98.0), st + max(1.0, dur * 0.45), 0.38, pan=-0.16)
+                elif preset == "earth_splitter_summon_1080p":
+                    # EP43 Lumburr s07a: Long Trời Lở Đất tectonic rumble + levitating boulders + ancient earth horn riser!
+                    _add(sfx, _seismic_stone_slam(min(2.0, dur - 0.3), 4307), st + 0.06, 0.60)
+                    _add(sfx, _celestial_horn(2.4, 73.42), st + 0.16, 0.42)
+                    _add(sfx, _riser(max(1.8, dur - 0.5), 73.42, 620.0), st + 0.22, 0.38)
+                    _add(sfx, _pad([73.42, 110.0, 146.83, 220.0, 293.66], max(1.8, dur - 0.35), 0.30, 0.65, shimmer=0.26), st + 0.18, 0.36)
+                elif preset == "spirit_mark_volley_1080p":
+                    # EP44 Eland'orr s04: 3-stack Tinh Linh Ấn spirit-bolt volley + crystalline butterfly detonation!
+                    _add(sfx, _spirit_lute_flutter(min(2.0, dur - 0.3), 4404), st + 0.08, 0.56, pan=-0.18)
+                    for k, pn in enumerate((-0.26, 0.0, 0.26)):
+                        _add(sfx, _note(783.99 + k * 130.81, 0.28, 0.0), st + 0.32 + k * 0.18, 0.22, pan=pn)
+                    _add(sfx, _boom(1.5, 210.0, 28.0), st + max(1.0, dur * 0.52), 0.44)
+                elif preset == "cocoon_break_summon_1080p":
+                    # EP44 Eland'orr s07a: Phá Kén soaring elven lute bloom + rising crystalline butterfly wings!
+                    _add(sfx, _spirit_lute_flutter(min(2.2, dur - 0.3), 4407), st + 0.06, 0.60)
+                    _add(sfx, _chrono_chime(2.2, 659.25), st + 0.22, 0.38, pan=-0.18)
+                    _add(sfx, _riser(max(1.8, dur - 0.5), 196.0, 1318.51), st + 0.20, 0.36)
+                    _add(sfx, _pad([130.81, 196.0, 261.63, 392.0, 523.25], max(1.8, dur - 0.35), 0.30, 0.65, shimmer=0.32), st + 0.18, 0.36)
+                elif preset == "verno_thorns_surge_1080p":
+                    # EP45 Y'bneth s04: Nội tại Đất Mẹ bush heal chime + Dây Leo whipping thorny vines!
+                    _add(sfx, _chrono_chime(1.2, 587.33), st + 0.10, 0.36, pan=-0.16)
+                    _add(sfx, _verno_vine_whip(min(1.8, dur - 0.3), 4504), st + 0.38, 0.60, pan=0.14)
+                    _add(sfx, _boom(1.6, 175.0, 26.0), st + max(1.0, dur * 0.54), 0.48)
+                elif preset == "natures_realm_summon_1080p":
+                    # EP45 Y'bneth s07a: Hạt Giống Sinh Mệnh deep ancient forest horn + emerald barrier expansion riser!
+                    _add(sfx, _verno_vine_whip(min(2.0, dur - 0.3), 4507), st + 0.06, 0.58)
+                    _add(sfx, _celestial_horn(2.4, 98.0), st + 0.16, 0.44, pan=-0.14)
+                    _add(sfx, _riser(max(1.8, dur - 0.5), 110.0, 880.0), st + 0.22, 0.36)
+                    _add(sfx, _pad([98.0, 146.83, 196.0, 293.66, 392.0], max(1.8, dur - 0.35), 0.30, 0.65, shimmer=0.28), st + 0.18, 0.36)
+                elif preset == "baldum_fortitude_charge_1080p":
+                    # EP46 Baldum s04: Nội tại Cường Tráng steel-stone parry + Cosmic Totem thunder smash!
+                    _add(sfx, _shield_clang(0.95, 246.94, 4604), st + 0.12, 0.54, pan=-0.16)
+                    _add(sfx, _totem_hoof_stomp(min(1.9, dur - 0.3), 4605), st + 0.36, 0.62)
+                    _add(sfx, _chrono_chime(1.3, 659.25), st + max(1.0, dur * 0.55), 0.36, pan=0.20)
+                elif preset == "wild_prison_summon_1080p":
+                    # EP46 Baldum s07a: Địa Giam Andura Cosmic Totem slam + time-lock chime + tectonic cavern riser!
+                    _add(sfx, _totem_hoof_stomp(min(2.0, dur - 0.3), 4607), st + 0.06, 0.62)
+                    _add(sfx, _chrono_chime(2.2, 523.25), st + 0.16, 0.42, pan=-0.18)
+                    _add(sfx, _celestial_horn(2.4, 82.41), st + 0.20, 0.46, pan=0.14)
+                    _add(sfx, _riser(max(1.8, dur - 0.5), 82.41, 780.0), st + 0.22, 0.38)
+                    _add(sfx, _pad([82.41, 123.47, 164.81, 246.94, 329.63], max(1.8, dur - 0.35), 0.30, 0.65, shimmer=0.30), st + 0.18, 0.36)
+                elif preset == "krizzix_ambush_bolt_1080p":
+                    # EP47 Krizzix s04: Nội tại Ẩn Đột stealth bush bolt slow burst!
+                    _add(sfx, _chameleon_vanish_shimmer(min(1.8, dur - 0.3), 4704), st + 0.10, 0.58, pan=-0.18)
+                    _add(sfx, _boom(1.5, 200.0, 30.0), st + 0.46, 0.48)
+                    _add(sfx, _chrono_chime(1.2, 783.99), st + max(1.0, dur * 0.54), 0.34, pan=0.22)
+                elif preset == "camo_smoke_summon_1080p":
+                    # EP47 Krizzix s07a: Màn Khói Ẩn Thân / Ngụy Trang Đồng Bộ squad stealth shroud & vision ping riser!
+                    _add(sfx, _chameleon_vanish_shimmer(min(2.0, dur - 0.3), 4707), st + 0.06, 0.60)
+                    _add(sfx, _chrono_chime(2.0, 880.0), st + 0.24, 0.38, pan=0.20)
+                    _add(sfx, _riser(max(1.8, dur - 0.5), 146.83, 1174.66), st + 0.20, 0.36)
+                    _add(sfx, _pad([146.83, 220.0, 293.66, 440.0, 587.33], max(1.8, dur - 0.35), 0.30, 0.65, shimmer=0.30), st + 0.18, 0.34)
             elif preset == "ai_i2v_thunder_cone":
                 for k, pn in enumerate((-0.35, 0.0, 0.35)):
                     _add(sfx, _lightning_crack(0.75, 2050 + k), st + 0.22 + k * 0.14, 0.50, pan=pn)
@@ -1762,7 +2125,90 @@ def run_gate3(ep: Episode) -> Path:
                 _add(sfx, _grakk_chain_hook(1.9, 4061), st + 0.06, 0.70)
                 _add(sfx, _shield_clang(1.0, 369.99, 4062), st + 0.38, 0.56, pan=0.22)
                 _add(sfx, _boom(1.8, 235.0, 24.0), st + 0.42, 0.54)
-            elif preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact", "ai_i2v_cataclysm_impact", "ai_i2v_inferno_impact", "ai_i2v_purgatory_impact", "ai_i2v_prison_impact", "ai_i2v_thunderbird_impact", "ai_i2v_solar_impact", "ai_i2v_chrono_impact", "ai_i2v_archangel_impact", "ai_i2v_xeniel_descent", "ai_i2v_jinna_vortex", "ai_i2v_ignis_purify", "ai_i2v_gildur_kingdom", "ai_i2v_taara_rampage", "ai_i2v_ormarr_frenzy", "ai_i2v_preyta_plague", "ai_i2v_natalya_beam", "ai_i2v_omen_execute", "ai_i2v_zephys_skystrike", "ai_i2v_enzo_execute", "ai_i2v_raz_flurry", "ai_i2v_kriknak_dive", "ai_i2v_mganga_burst", "ai_i2v_mina_reap", "ai_i2v_zip_roll", "ai_i2v_grakk_devour"):
+            elif preset == "ai_i2v_telannas_eagle":
+                # Sao Trời + Ưng Nhãn long-range elven bow volley piercing demon vanguard shields from treetops!
+                _add(sfx, _starlight_bow_volley(1.8, 4150), st + 0.04, 0.62, pan=-0.15)
+                for k, pn in enumerate((-0.24, 0.0, 0.26)):
+                    _add(sfx, _arrow_snap(0.28, 1.10 + k * 0.08, 4151 + k), st + 0.20 + k * 0.14, 0.46, pan=pn)
+                _add(sfx, _shield_clang(0.90, 392.0, 4155), st + 0.44, 0.50, pan=0.18)
+                _add(sfx, _boom(1.6, 220.0, 28.0), st + 0.38, 0.50)
+            elif preset == "ai_i2v_telannas_penetrate":
+                # Ám Tiễn mastered abyssal-starlight 3-arrow piercing barrage locking down vanguard & dark mage!
+                _add(sfx, _whoosh(0.48, 4160, 1.0), st + 0.04, 0.60, pan=-0.18)
+                _add(sfx, _starlight_bow_volley(1.9, 4161), st + 0.08, 0.64)
+                for k, pn in enumerate((-0.30, 0.0, 0.30)):
+                    _add(sfx, _lightning_crack(0.68, 4162 + k), st + 0.22 + k * 0.13, 0.46, pan=pn)
+                _add(sfx, _boom(1.8, 240.0, 24.0), st + 0.34, 0.54)
+            elif preset == "ai_i2v_zill_windshift":
+                # EP42 Zill s05: 3 Bão Tố storm marks chiming -> Phong Độn wind-blink teleport dash behind enemy!
+                for k, pn in enumerate((-0.28, 0.0, 0.28)):
+                    _add(sfx, _note(659.25 + k * 146.83, 0.24, 0.0), st + 0.10 + k * 0.14, 0.24, pan=pn)
+                _add(sfx, _wind_blade_gale(1.7, 4250), st + 0.24, 0.62, pan=0.18)
+                _add(sfx, _whoosh(0.42, 4251, 1.0), st + 0.46, 0.66, pan=-0.24)
+                _add(sfx, _boom(1.6, 215.0, 26.0), st + 0.52, 0.50)
+            elif preset == "ai_i2v_zill_elemental":
+                # EP42 Zill s06: Elemental wind body dispersing through dark bolts -> twin crescent blades crossing!
+                _add(sfx, _whoosh(0.55, 4260, 0.94), st + 0.06, 0.58, pan=-0.24)
+                _add(sfx, _wind_blade_gale(1.8, 4261), st + 0.16, 0.60, pan=0.16)
+                _add(sfx, _shield_clang(0.75, 587.33, 4262), st + 0.50, 0.44, pan=0.0)
+                _add(sfx, _boom(1.5, 200.0, 28.0), st + 0.42, 0.48)
+            elif preset == "ai_i2v_lumburr_shatter":
+                # EP43 Lumburr s05: Đất Bằng Dậy Sóng granite fist slam erupting jagged magma boulders!
+                _add(sfx, _seismic_stone_slam(1.9, 4350), st + 0.08, 0.68)
+                _add(sfx, _shield_clang(0.85, 246.94, 4351), st + 0.38, 0.48, pan=0.22)
+                _add(sfx, _boom(2.0, 240.0, 20.0), st + 0.18, 0.62)
+            elif preset == "ai_i2v_lumburr_rampage":
+                # EP43 Lumburr s06: Bất Khả Cản Phá unstoppable mountain charge smashing through dark hellfire!
+                _add(sfx, _whoosh(0.52, 4360, 0.88), st + 0.04, 0.56, pan=-0.20)
+                _add(sfx, _seismic_stone_slam(1.8, 4361), st + 0.16, 0.66)
+                _add(sfx, _shield_clang(0.80, 329.63, 4362), st + 0.42, 0.50, pan=0.18)
+                _add(sfx, _boom(1.9, 225.0, 22.0), st + 0.28, 0.58)
+            elif preset == "ai_i2v_elandorr_butterfly":
+                # EP44 Eland'orr s05: Phi Điệp butterfly release -> luminous teleport swap across moonlit clearing!
+                _add(sfx, _spirit_lute_flutter(1.8, 4450), st + 0.06, 0.62, pan=-0.22)
+                _add(sfx, _whoosh(0.42, 4451, 0.98), st + 0.32, 0.60, pan=0.24)
+                _add(sfx, _chrono_chime(1.2, 783.99), st + 0.44, 0.38, pan=0.18)
+                _add(sfx, _boom(1.4, 195.0, 30.0), st + 0.48, 0.42)
+            elif preset == "ai_i2v_elandorr_dance":
+                # EP44 Eland'orr s06: Điệp Vũ orbiting butterfly ring shattering dark mage orbs mid-air!
+                _add(sfx, _spirit_lute_flutter(1.9, 4460), st + 0.04, 0.62)
+                for k, pn in enumerate((-0.32, 0.0, 0.32)):
+                    _add(sfx, _note(987.77 + k * 146.83, 0.24, 0.0), st + 0.20 + k * 0.16, 0.24, pan=pn)
+                _add(sfx, _shield_clang(0.75, 587.33, 4461), st + 0.46, 0.42, pan=0.16)
+                _add(sfx, _boom(1.5, 205.0, 28.0), st + 0.42, 0.46)
+            elif preset == "ai_i2v_ybneth_rush":
+                # EP45 Y'bneth s05: Cây Đổ 5-stack empowered redwood shield charge ramming melee raiders!
+                _add(sfx, _verno_vine_whip(1.6, 4550), st + 0.04, 0.64)
+                _add(sfx, _boom(1.9, 250.0, 22.0), st + 0.28, 0.62)
+                _add(sfx, _shield_clang(0.85, 261.63, 4551), st + 0.42, 0.46, pan=0.22)
+            elif preset == "ai_i2v_ybneth_clap":
+                # EP45 Y'bneth s06: Thiên Nhiên Vỗ Về colossal twin-branch clap gathering & stunning raiders!
+                _add(sfx, _whoosh(0.45, 4560, 0.96), st + 0.06, 0.58, pan=-0.28)
+                _add(sfx, _whoosh(0.45, 4561, 0.96), st + 0.06, 0.58, pan=0.28)
+                _add(sfx, _verno_vine_whip(1.7, 4562), st + 0.26, 0.66)
+                _add(sfx, _boom(2.0, 270.0, 20.0), st + 0.28, 0.66)
+            elif preset == "ai_i2v_baldum_toss":
+                # EP46 Baldum s05: Vật Tổ Vỗ Tất galloping centaur charge & overhead Cosmic Totem toss!
+                _add(sfx, _totem_hoof_stomp(1.6, 4650), st + 0.04, 0.64)
+                _add(sfx, _whoosh(0.48, 4651, 0.98), st + 0.32, 0.62, pan=0.24)
+                _add(sfx, _boom(1.9, 260.0, 22.0), st + 0.36, 0.64)
+            elif preset == "ai_i2v_baldum_stomp":
+                # EP46 Baldum s06: Địa Chấn rapid 6-hit seismic centaur hoof shockwaves shattering dark steel!
+                _add(sfx, _totem_hoof_stomp(2.0, 4660), st + 0.04, 0.66)
+                _add(sfx, _boom(2.0, 280.0, 20.0), st + 0.24, 0.66)
+                _add(sfx, _shield_clang(0.85, 293.66, 4661), st + 0.44, 0.46, pan=-0.20)
+            elif preset == "ai_i2v_krizzix_stealth":
+                # EP47 Krizzix s05: Chiêu 1 Ngụy Trang Đơn Lẻ swift stealth phase & armor-shred shimmer!
+                _add(sfx, _chameleon_vanish_shimmer(1.8, 4750), st + 0.04, 0.62, pan=-0.24)
+                _add(sfx, _whoosh(0.42, 4751, 0.98), st + 0.26, 0.60, pan=0.26)
+                _add(sfx, _shield_clang(0.70, 523.25, 4752), st + 0.48, 0.40, pan=0.18)
+            elif preset == "ai_i2v_krizzix_pull":
+                # EP47 Krizzix s06: Chiêu 2 Vạn Vật Hấp Dẫn gravity vortex collapse stun & squad shield pop!
+                _add(sfx, _riser(0.55, 220.0, 960.0), st + 0.04, 0.46)
+                _add(sfx, _chameleon_vanish_shimmer(1.6, 4760), st + 0.16, 0.60)
+                _add(sfx, _boom(1.8, 250.0, 24.0), st + 0.42, 0.62)
+                _add(sfx, _chrono_chime(1.1, 659.25), st + 0.48, 0.36)
+            elif preset in ("ai_i2v_meteor_impact", "ai_i2v_blade_impact", "ai_i2v_silver_impact", "ai_i2v_holy_impact", "ai_i2v_sanctuary_impact", "ai_i2v_excalibur_impact", "ai_i2v_frost_impact", "ai_i2v_floral_impact", "ai_i2v_embertrail_impact", "ai_i2v_scatter_impact", "ai_i2v_dual_impact", "ai_i2v_spear_impact", "ai_i2v_abyss_impact", "ai_i2v_wraith_impact", "ai_i2v_soul_impact", "ai_i2v_cataclysm_impact", "ai_i2v_inferno_impact", "ai_i2v_purgatory_impact", "ai_i2v_prison_impact", "ai_i2v_thunderbird_impact", "ai_i2v_solar_impact", "ai_i2v_chrono_impact", "ai_i2v_archangel_impact", "ai_i2v_xeniel_descent", "ai_i2v_jinna_vortex", "ai_i2v_ignis_purify", "ai_i2v_gildur_kingdom", "ai_i2v_taara_rampage", "ai_i2v_ormarr_frenzy", "ai_i2v_preyta_plague", "ai_i2v_natalya_beam", "ai_i2v_omen_execute", "ai_i2v_zephys_skystrike", "ai_i2v_enzo_execute", "ai_i2v_raz_flurry", "ai_i2v_kriknak_dive", "ai_i2v_mganga_burst", "ai_i2v_mina_reap", "ai_i2v_zip_roll", "ai_i2v_grakk_devour", "ai_i2v_chaos_arrow_impact", "ai_i2v_zill_tornado_impact", "ai_i2v_lumburr_quake_impact", "ai_i2v_elandorr_cocoon_impact", "ai_i2v_ybneth_seeds_impact", "ai_i2v_baldum_prison_impact", "ai_i2v_krizzix_vanish_impact"):
                 _add(sfx, _whoosh(1.2, 91, 0.95), max(0.0, st - 0.25), 0.65)
                 if preset in ("ai_i2v_silver_impact", "ai_i2v_scatter_impact"):
                     for k in range(6):
@@ -2100,6 +2546,76 @@ def run_gate3(ep: Episode) -> Path:
                         if t_b < en - 0.15:
                             _add(sfx, _shield_clang(0.80, 261.63 + k * 42.0, 4075 + k), t_b, 0.38, pan=pn)
                     _add(sfx, _pad([61.74, 92.50, 123.47, 155.56, 185.0, 246.94], 2.9, 0.08, 1.6, shimmer=0.28), st + 0.22, 0.34)
+                elif preset == "ai_i2v_chaos_arrow_impact":
+                    # Hỗn Mang Tiễn piercing starlight-chaos shockwave obliterating Maloch's vanguard!
+                    _add(sfx, _starlight_bow_volley(1.0, 4170), st + 0.02, 0.62)
+                    _add(sfx, _chaos_arrow_detonation(min(3.0, dur - 0.08), 4171), st + 0.06, 0.72)
+                    _add(sfx, _boom(2.6, 290.0, 20.0), st + 0.18, 0.58)
+                    for k, pn in enumerate((-0.40, 0.40, 0.0)):
+                        t_b = st + 0.26 + k * 0.46
+                        if t_b < en - 0.15:
+                            _add(sfx, _shield_clang(0.78, 329.63 + k * 55.0, 4175 + k), t_b, 0.38, pan=pn)
+                    _add(sfx, _pad([146.83, 220.0, 293.66, 440.0, 587.33], 2.6, 0.08, 1.5, shimmer=0.30), st + 0.20, 0.32)
+                elif preset == "ai_i2v_zill_tornado_impact":
+                    # EP42 Zill s07b: Untargetable Phong Ba cyclone shredding winged demons & dark mage in rapid slashes!
+                    _add(sfx, _wind_blade_gale(1.0, 4270), st + 0.02, 0.64)
+                    _add(sfx, _tempest_hurricane_slash(min(3.0, dur - 0.08), 4271), st + 0.06, 0.74)
+                    _add(sfx, _boom(2.5, 275.0, 22.0), st + 0.18, 0.56)
+                    for k, pn in enumerate((-0.45, 0.45, -0.25, 0.25, 0.0)):
+                        t_b = st + 0.18 + k * 0.44
+                        if t_b < en - 0.15:
+                            _add(sfx, _shield_clang(0.62, 392.0 + k * 48.0, 4275 + k), t_b, 0.36, pan=pn)
+                    _add(sfx, _pad([130.81, 196.0, 261.63, 392.0, 587.33], 2.6, 0.08, 1.5, shimmer=0.30), st + 0.20, 0.32)
+                elif preset == "ai_i2v_lumburr_quake_impact":
+                    # EP43 Lumburr s07b: Long Trời Lở Đất massive tectonic magma fissure tearing canyon floor!
+                    _add(sfx, _seismic_stone_slam(1.1, 4370), st + 0.02, 0.68)
+                    _add(sfx, _earth_splitter_quake(min(3.0, dur - 0.08), 4371), st + 0.06, 0.76)
+                    _add(sfx, _boom(2.8, 305.0, 18.0), st + 0.16, 0.62)
+                    for k, pn in enumerate((-0.42, 0.42, 0.0)):
+                        t_b = st + 0.26 + k * 0.48
+                        if t_b < en - 0.15:
+                            _add(sfx, _shield_clang(0.76, 220.0 + k * 44.0, 4375 + k), t_b, 0.40, pan=pn)
+                    _add(sfx, _pad([73.42, 110.0, 146.83, 220.0, 293.66], 2.6, 0.08, 1.5, shimmer=0.26), st + 0.20, 0.34)
+                elif preset == "ai_i2v_elandorr_cocoon_impact":
+                    # EP44 Eland'orr s07b: Phá Kén crystalline butterfly swarm shockwave sweeping back shadow raiders!
+                    _add(sfx, _spirit_lute_flutter(1.1, 4470), st + 0.02, 0.64)
+                    _add(sfx, _cocoon_break_swarm(min(3.0, dur - 0.08), 4471), st + 0.06, 0.74)
+                    _add(sfx, _boom(2.4, 240.0, 24.0), st + 0.18, 0.54)
+                    for k, pn in enumerate((-0.40, 0.40, 0.0)):
+                        t_b = st + 0.24 + k * 0.45
+                        if t_b < en - 0.15:
+                            _add(sfx, _chrono_chime(0.85, 659.25 + k * 130.81), t_b, 0.34, pan=pn)
+                    _add(sfx, _pad([130.81, 196.0, 261.63, 392.0, 523.25], 2.6, 0.08, 1.5, shimmer=0.32), st + 0.20, 0.34)
+                elif preset == "ai_i2v_ybneth_seeds_impact":
+                    # EP45 Y'bneth s07b: Hạt Giống Sinh Mệnh 20-seed meteor barrage shattering flame raiders across Verno!
+                    _add(sfx, _verno_vine_whip(1.0, 4570), st + 0.02, 0.62)
+                    _add(sfx, _seed_realm_barrage(min(3.0, dur - 0.08), 4571), st + 0.05, 0.76)
+                    _add(sfx, _boom(2.6, 285.0, 20.0), st + 0.18, 0.60)
+                    for k, pn in enumerate((-0.42, 0.42, 0.0)):
+                        t_b = st + 0.28 + k * 0.48
+                        if t_b < en - 0.15:
+                            _add(sfx, _shield_clang(0.70, 261.63 + k * 55.0, 4575 + k), t_b, 0.38, pan=pn)
+                    _add(sfx, _pad([98.0, 146.83, 196.0, 293.66, 392.0], 2.6, 0.08, 1.5, shimmer=0.28), st + 0.20, 0.34)
+                elif preset == "ai_i2v_baldum_prison_impact":
+                    # EP46 Baldum s07b: Địa Giam subterranean earth prison collapse & Andura time-shatter eruption!
+                    _add(sfx, _totem_hoof_stomp(1.0, 4670), st + 0.02, 0.64)
+                    _add(sfx, _wild_prison_collapse(min(3.0, dur - 0.08), 4671), st + 0.05, 0.78)
+                    _add(sfx, _boom(2.8, 305.0, 18.0), st + 0.22, 0.62)
+                    for k, pn in enumerate((-0.40, 0.40, 0.0)):
+                        t_b = st + 0.30 + k * 0.50
+                        if t_b < en - 0.15:
+                            _add(sfx, _chrono_chime(0.80, 523.25 + k * 110.0), t_b, 0.34, pan=pn)
+                    _add(sfx, _pad([82.41, 123.47, 164.81, 246.94, 329.63], 2.6, 0.08, 1.5, shimmer=0.30), st + 0.20, 0.34)
+                elif preset == "ai_i2v_krizzix_vanish_impact":
+                    # EP47 Krizzix s07b: Màn Khói Ẩn Thân emerald-cyan stealth veil burst & phantom squad slip-out!
+                    _add(sfx, _chameleon_vanish_shimmer(1.1, 4770), st + 0.02, 0.64)
+                    _add(sfx, _gravity_pull_smoke_burst(min(3.0, dur - 0.08), 4771), st + 0.05, 0.76)
+                    _add(sfx, _boom(2.2, 225.0, 26.0), st + 0.18, 0.52)
+                    for k, pn in enumerate((-0.38, 0.38, 0.0)):
+                        t_b = st + 0.28 + k * 0.46
+                        if t_b < en - 0.15:
+                            _add(sfx, _whoosh(0.45, 4775 + k, 0.96), t_b, 0.50, pan=pn)
+                    _add(sfx, _pad([146.83, 220.0, 293.66, 440.0, 587.33], 2.6, 0.08, 1.5, shimmer=0.30), st + 0.20, 0.34)
                 elif preset == "ai_i2v_floral_impact":
                     for k in range(5):
                         _add(sfx, _note(987.77 + k * 140.0, 0.28, 0.0), st + 0.14 + k * 0.10, 0.16, pan=-0.40 + k * 0.20)
@@ -2109,7 +2625,7 @@ def run_gate3(ep: Episode) -> Path:
                     _add(sfx, _boom(2.4, 240.0, 26.0), st + 0.26, 0.62)
                     _add(sfx, _pad([293.66, 440.0, 587.33, 880.0], 2.2, 0.08, 1.4, shimmer=0.16), st + 0.28, 0.32)
                 _add(sfx, _boom(2.0, 210.0, 28.0), st + 0.32, 0.55)
-            elif preset in ("battlefield_epic_zoomout", "battlefield_breakout_zoomout", "thunder_aftermath_zoomout", "solar_aftermath_zoomout", "chrono_aftermath_zoomout", "archangel_aftermath_zoomout", "xeniel_aftermath_zoomout", "jinna_aftermath_zoomout", "ignis_aftermath_zoomout", "gildur_aftermath_zoomout", "taara_aftermath_zoomout", "ormarr_aftermath_zoomout", "preyta_aftermath_zoomout", "natalya_aftermath_zoomout", "omen_aftermath_zoomout", "zephys_aftermath_zoomout", "enzo_aftermath_zoomout", "raz_aftermath_zoomout", "kriknak_aftermath_zoomout", "mganga_aftermath_zoomout", "mina_aftermath_zoomout", "zip_aftermath_zoomout", "grakk_aftermath_zoomout"):
+            elif preset in ("battlefield_epic_zoomout", "battlefield_breakout_zoomout", "thunder_aftermath_zoomout", "solar_aftermath_zoomout", "chrono_aftermath_zoomout", "archangel_aftermath_zoomout", "xeniel_aftermath_zoomout", "jinna_aftermath_zoomout", "ignis_aftermath_zoomout", "gildur_aftermath_zoomout", "taara_aftermath_zoomout", "ormarr_aftermath_zoomout", "preyta_aftermath_zoomout", "natalya_aftermath_zoomout", "omen_aftermath_zoomout", "zephys_aftermath_zoomout", "enzo_aftermath_zoomout", "raz_aftermath_zoomout", "kriknak_aftermath_zoomout", "mganga_aftermath_zoomout", "mina_aftermath_zoomout", "zip_aftermath_zoomout", "grakk_aftermath_zoomout", "telannas_aftermath_zoomout", "zill_aftermath_zoomout", "lumburr_aftermath_zoomout", "elandorr_aftermath_zoomout", "verno_aftermath_zoomout", "baldum_aftermath_zoomout", "krizzix_aftermath_zoomout"):
                 for off in [0.25, 0.95, 1.65, 2.25]:
                     if st + off < en:
                         _add(sfx, _boom(1.4, 165.0, 32.0), st + off, 0.36)
@@ -2192,6 +2708,22 @@ def run_gate3(ep: Episode) -> Path:
                     _add(sfx, _grakk_chain_hook(1.6, 4095), st + 0.14, 0.36, pan=-0.14)
                     _add(sfx, _temple_bell(3.0, 92.50), st + 0.26, 0.36, pan=0.16)
                     _add(sfx, _pad([61.74, 92.50, 123.47, 155.56, 185.0], min(3.8, dur), 0.35, 1.5, shimmer=0.24), st + 0.18, 0.32)
+                elif preset == "telannas_aftermath_zoomout":
+                    _add(sfx, _chrono_chime(2.4, 587.33), st + 0.18, 0.36, pan=-0.16)
+                    _add(sfx, _celestial_horn(2.6, 146.83), st + 0.26, 0.32, pan=0.16)
+                    _add(sfx, _pad([146.83, 220.0, 293.66, 369.99, 587.33], min(3.8, dur), 0.35, 1.5, shimmer=0.28), st + 0.18, 0.30)
+                elif preset == "zill_aftermath_zoomout":
+                    _add(sfx, _wind_blade_gale(2.2, 4295), st + 0.14, 0.38, pan=-0.18)
+                    _add(sfx, _chrono_chime(2.2, 659.25), st + 0.28, 0.32, pan=0.18)
+                    _add(sfx, _pad([130.81, 196.0, 261.63, 392.0, 523.25], min(3.8, dur), 0.35, 1.5, shimmer=0.28), st + 0.18, 0.30)
+                elif preset == "lumburr_aftermath_zoomout":
+                    _add(sfx, _celestial_horn(2.8, 98.0), st + 0.16, 0.42, pan=-0.16)
+                    _add(sfx, _seismic_stone_slam(1.8, 4395), st + 0.26, 0.30, pan=0.16)
+                    _add(sfx, _pad([73.42, 110.0, 146.83, 220.0, 293.66], min(3.8, dur), 0.35, 1.5, shimmer=0.24), st + 0.18, 0.30)
+                elif preset == "elandorr_aftermath_zoomout":
+                    _add(sfx, _spirit_lute_flutter(2.4, 4495), st + 0.16, 0.44, pan=-0.16)
+                    _add(sfx, _chrono_chime(2.4, 659.25), st + 0.32, 0.34, pan=0.18)
+                    _add(sfx, _pad([130.81, 196.0, 261.63, 392.0, 523.25], min(3.8, dur), 0.35, 1.5, shimmer=0.30), st + 0.18, 0.30)
                 _add(sfx, _whoosh(min(2.8, dur), 92, 0.60), st + 0.1, 0.55)
             elif sc["id"] == "s08":
                 _add(sfx, _boom(1.8, 150.0, 34.0), st + 0.05, 0.45)
@@ -2228,7 +2760,7 @@ def run_gate3(ep: Episode) -> Path:
             if v_data.ndim > 1:
                 v_data = v_data.mean(axis=1)
             rms = float(np.sqrt(np.mean(v_data ** 2))) + 1e-8
-            target_rms = 0.130 if ln.get("speaker") == "Tel'Annas" else 0.155
+            target_rms = 0.130 if ln.get("cast_key") == "tel_annas" else 0.155
             v_norm = np.clip(v_data * (target_rms / rms), -0.92, 0.92)
             t_start = float(ln["start"])
             _add(voice, v_norm, t_start, 1.0)

@@ -1,0 +1,27 @@
+{
+  "episode_id": "EP42",
+  "packaged_at": "2026-12-31T10:19:19+0700",
+  "title": "[Fan-Made] ZILL — Ma Phong Ba: Lời Thề Gió Tự Do, Ngàn Năm Tự Trách & Đại Chiêu Phong Ba! | VẠN CHUYỆN · AOV - BÌNH NGUYÊN KÝ",
+  "files": {
+    "production_mp4": {
+      "path": "factory916/production/EP42/EP42_Zill_MaPhongBa_916_FanMade.mp4",
+      "sha256": "bf2ba0400f97a5a59c9f3c75bad74a96c5e85d88dd87f4744d8f0a9545b7a57b"
+    },
+    "rendered_mp4": {
+      "path": "06_RENDERED_SHORTS/EP42_Zill_MaPhongBa_916_FanMade.mp4",
+      "sha256": "bf2ba0400f97a5a59c9f3c75bad74a96c5e85d88dd87f4744d8f0a9545b7a57b"
+    },
+    "srt": {
+      "path": "factory916/production/EP42/EP42_Zill_MaPhongBa_916.srt",
+      "sha256": "17067a6ccf9c01e0ac5c5f5133edd9eb9d7949bf6b30f6a02d45eb07c5987a1a"
+    },
+    "thumbnail": {
+      "path": "factory916/production/EP42/EP42_cover_1080x1920.jpg",
+      "sha256": "27d9b799f30837bf336cb35396c9e737caa8a5acd7f8be1092461f422cb1189d"
+    },
+    "publish_package": {
+      "path": "factory916/production/EP42/PUBLISH_PACKAGE_EP42.md",
+      "sha256": "4d47a77ec6ca5a8503c151ff622c2ffc80caf367f23e622e6c233c42c8d2280c"
+    }
+  }
+}
